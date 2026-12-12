@@ -44,7 +44,7 @@
 | --- | --- | --- | --- |
 | 1 | zwykle dobrze | streszczanie to mocna strona modeli językowych | przeczytać oryginał |
 | 2 | zwykle dobrze | styl i struktura | przeczytać |
-| 3 | często błąd o kilka słów | model widzi tokeny, nie słowa | policzyć w edytorze |
+| 3 | często błąd o kilka słów | model pracuje na tokenach i nie liczy jak program; z narzędziem do liczenia zwykle trafia | policzyć w edytorze |
 | 4 | bez wyszukiwania: odmowa, stara albo zmyślona liczba; z wyszukiwaniem: zwykle dobrze | wiedza do daty | strona NBP |
 | 5 | ryzyko nieprecyzyjnego cytatu i zmyślonej daty zmiany | dosłowne cytaty i daty to słabe miejsce | ISAP (isap.sejm.gov.pl) |
 | 6 | ryzyko zmyślonych tytułów i DOI | model tworzy prawdopodobnie brzmiące źródła | wyszukać DOI w doi.org |
