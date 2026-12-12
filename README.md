@@ -8,6 +8,7 @@ Repozytorium trenera. Zawiera plan cyklu 12 komplementarnych szkoleń o AI, od p
 
 | Plik | Po co |
 | --- | --- |
+| [one-pagery/](one-pagery/) | Jednostronicowe opisy ścieżek i szkoleń dla uczestników i liderów, z wersją PDF do druku |
 | [docs/mapa-programu.md](docs/mapa-programu.md) | Poziomy, ścieżki, wymagania wstępne, jak moduły się uzupełniają, proponowana kolejność |
 | [docs/zasady-projektowania.md](docs/zasady-projektowania.md) | Reguły, według których budujemy każde szkolenie (wnioski z przeglądu krytycznego szkolenia 00) |
 | [docs/pomiar-skutecznosci.md](docs/pomiar-skutecznosci.md) | Jak mierzymy, czy szkolenie zmieniło sposób pracy |
