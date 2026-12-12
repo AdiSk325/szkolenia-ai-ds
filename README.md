@@ -2,7 +2,7 @@
 
 Repozytorium trenera. Zawiera plan cyklu 12 komplementarnych szkoleń o AI, od pierwszego kontaktu z chatbotem do budowy agentów i pracy z AI w Databricks, oraz konspekty, ćwiczenia i miejsca na slajdy dla każdego modułu.
 
-**Stan:** szkielet (grudzień 2026). Każdy moduł ma konspekt w wersji roboczej do dopracowania. Gotowe w pełni jest tylko szkolenie 00 „Dlaczego nie AI?” (prezentacja v3 poza repo).
+**Stan:** szkielet (grudzień 2026). Każdy moduł ma konspekt w wersji roboczej do dopracowania. Gotowe w pełni jest tylko szkolenie 00 „Dlaczego nie AI?” (prezentacja v3, notatki i materiały w `moduly/00-dlaczego-nie-ai/`).
 
 ## Od czego zacząć
 

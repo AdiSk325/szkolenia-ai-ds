@@ -1,6 +1,6 @@
 # Plan slajdów: 00. Dlaczego nie AI?
 
-Prezentacja v3 istnieje poza repo (artefakt Slides, link w [konspekcie](../README.md)). Poniżej jej układ, żeby repo pokazywało stan całego cyklu. Zasady v3: tekst na slajdach głównych co najmniej 40 px, źródła w notatkach prowadzącego, oznaczenia „badanie / doniesienie / źródło pierwotne” na slajdach.
+Prezentacja v3 jest w repo: [PDF](v3/prezentacja-v3.pdf), [HTML](v3/prezentacja-v3.html) i [notatki prowadzącego](v3/notatki-prowadzacego-v3.md). Wersja żywa: https://claude.ai/artifact/5Ljp3Yh1BdxfXBPaUR2jw9. Poniżej jej układ. Zasady v3: tekst na slajdach głównych co najmniej 40 px, źródła w notatkach prowadzącego, oznaczenia „badanie / doniesienie / źródło pierwotne” na slajdach.
 
 | # | Blok | Myśl slajdu | Kadr | Źródło i oznaczenie | Status |
 | --- | --- | --- | --- | --- | --- |
@@ -23,4 +23,10 @@ Do sprawdzenia przed edycją: slajdy drabiny nie mogą pokazywać Copilota w Wor
 
 ## Pliki
 
-Tu warto dodać eksport PDF prezentacji v3 po jej zamknięciu.
+- `v3/prezentacja-v3.pdf`: 27 stron 16:9, do udostępniania i druku (bez notatek).
+- `v3/prezentacja-v3.html`: wszystkie slajdy na jednej stronie, otwierasz w przeglądarce (fonty z Google Fonts, potrzebny internet).
+- `v3/notatki-prowadzacego-v3.md`: notatki prelegenta z każdego slajdu, z minutami i źródłami.
+- `v3/zrodlo/`: pliki artefaktu Slides (`deck.json` z kolejnością i sekcjami, `deck.css`, `slides/*.html`, jeden slajd na plik, canvas 1920×1080, notatki w `<aside>`). To z nich zbudowano PDF i HTML.
+- `archiwum-v1/`: pierwsza wersja (32 slajdy) w tym samym układzie, do porównania. Nie używać na szkoleniu.
+
+Po zmianach w artefakcie eksport trzeba odświeżyć: pobrać pliki `project/` z artefaktu do `zrodlo/` i przebudować PDF (skrypt w generatorze projektu).
