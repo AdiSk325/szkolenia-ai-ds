@@ -76,6 +76,12 @@ Projekt bez pomiaru przed nie wchodzi. Projekty na danych czerwonych nie wchodz�
 
 Odpowiedź: Dlatego wybieramy mały, powtarzalny problem. Celem jest jeden zmierzony krok, nie platforma.
 
+## Pojęcia ze słownika
+
+Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](../../docs/slownik.md).
+
+- [cały słownik; szczególnie ewaluacja](../../docs/slownik.md#5-praca-z-modelem-prompty-instrukcje-skille)
+
 ## Powiązania w cyklu
 
 - Korzysta z: cały cykl

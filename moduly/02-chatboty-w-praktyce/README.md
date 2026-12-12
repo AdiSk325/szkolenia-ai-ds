@@ -41,7 +41,7 @@ Uczestnik potrafi:
 | --- | --- | --- | --- |
 | 0:00–0:05 | Demo: notatka po spotkaniu w Copilot Chat w Teams | demo (nagranie) | Pokaż, potem powiedz |
 | 0:05–0:10 | Teza i agenda | kadr z tezą | Obietnica |
-| 0:10–0:25 | Mapa narzędzi: Copilot Chat (z licencją M365 i bez), ChatGPT, Claude, Gemini; co jest zatwierdzone u nas | tabela na slajdzie, zrzuty ekranu | Świadomy wybór |
+| 0:10–0:25 | Mapa narzędzi i sposobów dostępu: Copilot Chat (z licencją M365 i bez), ChatGPT, Claude, Gemini; konto prywatne, subskrypcja firmowa, asystent wbudowany, dedykowany chatbot, API; co jest zatwierdzone u nas | tabela na slajdzie, zrzuty ekranu | Świadomy wybór: od sposobu dostępu zależy, co dzieje się z danymi |
 | 0:25–0:50 | Ćwiczenie 1: Jedno zadanie, dwa narzędzia | ćwiczenie w parach | Sprawdza tezę |
 | 0:50–0:55 | Przerwa |  |  |
 | 0:55–1:15 | Funkcje, które zmieniają wynik: pliki, wyszukiwanie w sieci, pamięć, projekty, głos | nagrania 30–60 s | Narzędzie to więcej niż okno czatu |
@@ -69,6 +69,16 @@ Chatbot nie zna dokumentów, których mu nie dałeś, i nie zna faktów po dacie
 > W domu używam ChatGPT i jest lepszy niż firmowy Copilot.
 
 Odpowiedź: Możliwe, że do niektórych zadań tak, i ćwiczenie 1 pozwala to sprawdzić. Do danych firmowych używamy narzędzia zatwierdzonego, bo odpowiadamy za to, gdzie te dane trafiają.
+
+## Pojęcia ze słownika
+
+Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](../../docs/slownik.md).
+
+- [model rozumujący, multimodalność](../../docs/slownik.md#1-podstawy)
+- [ChatGPT, Claude, Gemini, Copilot Chat](../../docs/slownik.md#3-dostawcy-i-ich-produkty)
+- [konto prywatne, subskrypcja firmowa, asystent wbudowany, dedykowany chatbot, API](../../docs/slownik.md#4-sposoby-dostępu-do-modeli)
+- [projekt](../../docs/slownik.md#5-praca-z-modelem-prompty-instrukcje-skille)
+- [trenowanie na danych użytkownika](../../docs/slownik.md#9-bezpieczeństwo-dane-i-prawo)
 
 ## Powiązania w cyklu
 

@@ -7,7 +7,7 @@ Jedna myśl na slajd, tekst co najmniej 40 px, źródła w notatkach, oznaczenie
 | 1 | Otwarcie | Co dostaniesz i ile to potrwa | agenda i obietnica | | do zrobienia |
 | 2 | 0:00 Demo: zgłoszenie, plan, implementacja i testy w trybie agenta | [do dopracowania] | demo (nagranie) | | do zrobienia |
 | 3 | 0:10 Teza i agenda; badanie METR jako uczciwe ostrzeżenie | [do dopracowania] | kadr z liczbą | | do zrobienia |
-| 4 | 0:15 Tryby pracy i modele: podpowiedzi, chat, edycje, agent lokalny, agent w chmurze | [do dopracowania] | zrzuty ekranu | | do zrobienia |
+| 4 | 0:15 Tryby pracy i agenci kodujący: GitHub Copilot, Claude Code, OpenAI Codex, Google Antigravity, Cursor; podpowiedzi, chat, edycje, agent lokalny, agent w chmurze | [do dopracowania] | zrzuty ekranu, tabela porównawcza | | do zrobienia |
 | 5 | 0:35 Kontekst i instrukcje: pliki, workspace, plik instrukcji repo, AGENTS.md | [do dopracowania] | przykład pliku | | do zrobienia |
 | 6 | 0:50 Ćwiczenie 1: Feature z testami w trybie agenta | [do dopracowania] | ćwiczenie indywidualne | | do zrobienia |
 | 7 | 1:30 Weryfikacja: co jest naszym Lean? Testy, typy, lint, CI, przegląd przez AI i człowieka | [do dopracowania] | schemat | | do zrobienia |

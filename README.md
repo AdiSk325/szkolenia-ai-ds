@@ -1,6 +1,6 @@
 # Szkolenia AI: cykl dla zespołu i współpracowników
 
-Repozytorium trenera. Zawiera plan cyklu 11 komplementarnych szkoleń o AI, od pierwszego kontaktu z chatbotem do budowy agentów i pracy z AI w Databricks, oraz konspekty, ćwiczenia i miejsca na slajdy dla każdego modułu.
+Repozytorium trenera. Zawiera plan cyklu 12 komplementarnych szkoleń o AI, od pierwszego kontaktu z chatbotem do budowy agentów i pracy z AI w Databricks, oraz konspekty, ćwiczenia i miejsca na slajdy dla każdego modułu.
 
 **Stan:** szkielet (grudzień 2026). Każdy moduł ma konspekt w wersji roboczej do dopracowania. Gotowe w pełni jest tylko szkolenie 00 „Dlaczego nie AI?” (prezentacja v3 poza repo).
 
@@ -12,7 +12,7 @@ Repozytorium trenera. Zawiera plan cyklu 11 komplementarnych szkoleń o AI, od p
 | [docs/zasady-projektowania.md](docs/zasady-projektowania.md) | Reguły, według których budujemy każde szkolenie (wnioski z przeglądu krytycznego szkolenia 00) |
 | [docs/pomiar-skutecznosci.md](docs/pomiar-skutecznosci.md) | Jak mierzymy, czy szkolenie zmieniło sposób pracy |
 | [docs/zrodla-i-oznaczenia.md](docs/zrodla-i-oznaczenia.md) | Jak oznaczamy źródła: badanie, raport, doniesienie, dokumentacja, własny pomiar |
-| [docs/slownik.md](docs/slownik.md) | Słownik pojęć i decyzje, które słowa zostają po angielsku |
+| [docs/slownik.md](docs/slownik.md) | Żywy słownik pojęć: modele, dostawcy, sposoby dostępu, agenci, infrastruktura, bezpieczeństwo; z oznaczeniami źródeł |
 | [docs/pytania-otwarte.md](docs/pytania-otwarte.md) | Decyzje do podjęcia przed startem cyklu (licencje, narzędzia, dane, grupy) |
 | [szablony/](szablony/) | Szablony konspektu, ćwiczenia, planu slajdów, ankiety i karty źródeł |
 
@@ -31,6 +31,7 @@ Repozytorium trenera. Zawiera plan cyklu 11 komplementarnych szkoleń o AI, od p
 | 08 | [Data science w VS Code z AI](moduly/08-data-science-w-vscode/) | 3 Budowanie | DS, analitycy | 180 min |
 | 09 | [Databricks z AI](moduly/09-databricks-z-ai/) | 4 Platforma | DS, DE | 2 × 180 min |
 | 10 | [Projekt końcowy i demo day](moduly/10-projekt-koncowy/) | 4 Platforma | Ścieżki techniczne | 4 tyg. + 120 min |
+| 11 | [Modele otwarte, lokalnie i on-prem](moduly/11-modele-otwarte-i-infrastruktura/) | 3 Budowanie (do wyboru) | C, D, IT, decydujący o narzędziach | 180 min |
 
 ## Struktura modułu
 

@@ -70,6 +70,13 @@ Dobry prompt nie naprawi braku danych, których model nie ma, ani zadania, któr
 
 Odpowiedź: Sztuczki tak, ale kontekst i kryteria nie. Model nie zgadnie, czego oczekuje Twój zespół. Ćwiczenie A/B pokazuje różnicę na Twoim zadaniu.
 
+## Pojęcia ze słownika
+
+Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](../../docs/slownik.md).
+
+- [prompt, instrukcja stała, pamięć, projekt, biblioteka promptów](../../docs/slownik.md#5-praca-z-modelem-prompty-instrukcje-skille)
+- [okno kontekstowe](../../docs/slownik.md#1-podstawy)
+
 ## Powiązania w cyklu
 
 - Korzysta z: 02: pierwsze prompty i wynik zadania kotwicy

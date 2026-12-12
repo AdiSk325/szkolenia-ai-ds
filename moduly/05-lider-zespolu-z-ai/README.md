@@ -70,6 +70,13 @@ AI nie zastąpi rozmowy o ocenie, feedbacku trudnej sprawy ani decyzji o ludziac
 
 Odpowiedź: Kontrakt nie jest dla kontroli, tylko żeby nikt nie musiał zgadywać, czy wolno. Badania i doniesienia o „ukrytym używaniu AI” pokazują, że bez jasnych zasad ludzie używają AI po cichu i na prywatnych kontach (źródło do uzupełnienia, oznaczenie: raport).
 
+## Pojęcia ze słownika
+
+Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](../../docs/slownik.md).
+
+- [shadow AI, AI Act](../../docs/slownik.md#9-bezpieczeństwo-dane-i-prawo)
+- [subskrypcja firmowa a konto prywatne](../../docs/slownik.md#4-sposoby-dostępu-do-modeli)
+
 ## Powiązania w cyklu
 
 - Korzysta z: 00, 02

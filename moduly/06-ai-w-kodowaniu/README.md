@@ -42,7 +42,7 @@ Uczestnik potrafi:
 | --- | --- | --- | --- |
 | 0:00–0:10 | Demo: zgłoszenie, plan, implementacja i testy w trybie agenta | demo (nagranie) | Pokaż, potem powiedz |
 | 0:10–0:15 | Teza i agenda; badanie METR jako uczciwe ostrzeżenie | kadr z liczbą | Teza do obalenia |
-| 0:15–0:35 | Tryby pracy i modele: podpowiedzi, chat, edycje, agent lokalny, agent w chmurze | zrzuty ekranu | Wybór narzędzia do zadania |
+| 0:15–0:35 | Tryby pracy i agenci kodujący: GitHub Copilot, Claude Code, OpenAI Codex, Google Antigravity, Cursor; podpowiedzi, chat, edycje, agent lokalny, agent w chmurze | zrzuty ekranu, tabela porównawcza | Wybór narzędzia do zadania |
 | 0:35–0:50 | Kontekst i instrukcje: pliki, workspace, plik instrukcji repo, AGENTS.md | przykład pliku | Agent zna zasady zespołu |
 | 0:50–1:20 | Ćwiczenie 1: Feature z testami w trybie agenta | ćwiczenie indywidualne | Cykl pracy |
 | 1:20–1:30 | Przerwa |  |  |
@@ -72,6 +72,13 @@ Agent słabo radzi sobie z decyzjami architektonicznymi bez kontekstu, kodem bez
 > Badanie METR pokazało, że z AI jesteśmy wolniejsi.
 
 Odpowiedź: Pokazało to dla doświadczonych osób w znanych im repozytoriach i narzędzi z początku 2025 r. Dlatego mierzymy sami w ćwiczeniu 2, a reguła brzmi „zostań, jeśli wygrywa”.
+
+## Pojęcia ze słownika
+
+Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](../../docs/slownik.md).
+
+- [agent kodujący, tryb agenta, GitHub Copilot, Claude Code, OpenAI Codex, Google Antigravity, Cursor, plik instrukcji repo](../../docs/slownik.md#7-ai-w-kodowaniu)
+- [limit użycia](../../docs/slownik.md#4-sposoby-dostępu-do-modeli)
 
 ## Powiązania w cyklu
 

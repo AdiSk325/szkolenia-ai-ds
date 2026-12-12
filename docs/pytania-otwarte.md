@@ -9,6 +9,8 @@ Te decyzje trzeba podjąć przed startem rdzenia (moduły 01–04). Pytania doty
 - [ ] Czy ścieżki techniczne dostają GitHub Copilot (jaki plan) i czy wolno używać trybu agenta i modeli innych dostawców?
 - [ ] Czy jest workspace Databricks do ćwiczeń, z włączonymi funkcjami AI (Genie, AI Functions, Model Serving)? Kto płaci za zużycie?
 - [ ] Czy wolno podłączać zewnętrzne serwery MCP? Kto je zatwierdza?
+- [ ] Czy wolno instalować LM Studio lub Ollama na laptopach i czy firma ma serwer z GPU do modeli lokalnych? (moduł 11)
+- [ ] Czy narzędzia typu OpenClaw (agent osobisty z dostępem do komunikatorów i plików) są dozwolone? Propozycja: nie, poza środowiskiem testowym
 
 ## Dane i bezpieczeństwo
 

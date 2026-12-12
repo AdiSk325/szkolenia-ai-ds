@@ -71,6 +71,13 @@ AI nie zna kontekstu biznesowego danych ani sposobu ich zbierania. Statystyczne 
 
 Odpowiedź: Odpowiadasz za wnioski tak samo jak przy analizie bez AI. Dlatego ćwiczymy weryfikację, a nie generowanie.
 
+## Pojęcia ze słownika
+
+Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](../../docs/slownik.md).
+
+- [wnioskowanie](../../docs/slownik.md#1-podstawy)
+- [plik instrukcji repo](../../docs/slownik.md#7-ai-w-kodowaniu)
+
 ## Powiązania w cyklu
 
 - Korzysta z: 06: cykl pracy z agentem i plik instrukcji

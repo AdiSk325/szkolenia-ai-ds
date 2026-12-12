@@ -44,7 +44,7 @@ Uczestnik potrafi:
 | --- | --- | --- | --- |
 | 0:00–0:10 | Demo: zestaw skilli i agent robią przegląd PR według standardów zespołu | demo (nagranie) | Pokaż, potem powiedz |
 | 0:10–0:15 | Teza i agenda obu sesji | kadr z tezą | Obietnica |
-| 0:15–0:40 | Architektura: instrukcje, skille (wczytywane, gdy potrzebne), agenci, narzędzia, MCP, hooki, pluginy | jeden schemat | Mapa pojęć |
+| 0:15–0:40 | Architektura: instrukcje, skille (wczytywane, gdy potrzebne), agenci, narzędzia, MCP, hooki, pluginy; mapa frameworków (LangGraph, CrewAI, Microsoft Agent Framework, SDK dostawców) i platform (n8n) | jeden schemat | Mapa pojęć |
 | 0:40–1:20 | Ćwiczenie 1: Pierwszy skill w repo | ćwiczenie indywidualne | Skill w kodzie |
 | 1:20–1:30 | Przerwa |  |  |
 | 1:30–2:10 | Ćwiczenie 2: Agent z ograniczonymi narzędziami | ćwiczenie indywidualne | Specjalizacja |
@@ -59,7 +59,7 @@ Uczestnik potrafi:
 | 0:15–0:45 | MCP: podłączenie istniejącego serwera, potem anatomia minimalnego własnego | demo + schemat | Narzędzia dla agenta |
 | 0:45–1:25 | Ćwiczenie 3: Własny serwer MCP | ćwiczenie indywidualne | Integracja |
 | 1:25–1:35 | Przerwa |  |  |
-| 1:35–2:05 | Bezpieczeństwo agentów: prompt injection, uprawnienia, sekrety, człowiek w pętli, hooki | kadry z przykładami ataków | Granica |
+| 1:35–2:05 | Bezpieczeństwo agentów: prompt injection, uprawnienia, sekrety, człowiek w pętli, hooki; studium przypadku OpenClaw (agent osobisty z szerokimi uprawnieniami) | kadry z przykładami ataków, oznaczenie: doniesienie | Granica |
 | 2:05–2:40 | Ćwiczenie 4: Pakiet zespołowy z ewaluacją | ćwiczenie w zespołach | Wspólny zasób |
 | 2:40–3:00 | Dzielenie się w bibliotece zespołu, podsumowanie, ankieta | wezwanie do działania | Miara |
 
@@ -85,6 +85,15 @@ Agent z szerokimi uprawnieniami i niezaufanym wejściem (maile, strony, zgłosze
 > Za pół roku narzędzia się zmienią i to wszystko będzie do wyrzucenia.
 
 Odpowiedź: Nazwy i formaty tak, ale skille w otwartym formacie, MCP i zestawy testowe przenoszą się między narzędziami. Ewaluacja to zasób, który zostaje.
+
+## Pojęcia ze słownika
+
+Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](../../docs/slownik.md).
+
+- [MCP, subagent, frameworki agentowe (LangGraph, CrewAI, Microsoft Agent Framework, SDK dostawców), n8n, OpenClaw, prompt injection](../../docs/slownik.md#6-agenci-i-narzędzia-do-budowy-agentów)
+- [klucz API, API zgodne z OpenAI](../../docs/slownik.md#4-sposoby-dostępu-do-modeli)
+- [skill, ewaluacja](../../docs/slownik.md#5-praca-z-modelem-prompty-instrukcje-skille)
+- [embedding](../../docs/slownik.md#1-podstawy)
 
 ## Powiązania w cyklu
 

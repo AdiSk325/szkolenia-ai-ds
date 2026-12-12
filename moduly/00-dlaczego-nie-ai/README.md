@@ -67,6 +67,14 @@ Decyzje personalne, rozmowy wymagające zaufania, zadania, w których sam proces
 
 Odpowiedź: Mówimy to pierwsi. Badania pokazują mechanizmy (granica, weryfikacja, pomiar), nie skuteczność konkretnego narzędzia. Dlatego reguła brzmi „zostań, jeśli wygrywa”, a nie „AI zawsze wygrywa”, i dlatego mierzymy własne zadanie.
 
+## Pojęcia ze słownika
+
+Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](../../docs/slownik.md).
+
+- [poszarpana granica](../../docs/slownik.md#1-podstawy)
+- [Copilot Chat](../../docs/slownik.md#3-dostawcy-i-ich-produkty)
+- [zielone, żółte, czerwone](../../docs/slownik.md#9-bezpieczeństwo-dane-i-prawo)
+
 ## Powiązania w cyklu
 
 - Korzysta z: nic, to otwarcie cyklu

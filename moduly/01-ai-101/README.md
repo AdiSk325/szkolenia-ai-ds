@@ -41,7 +41,8 @@ Uczestnik potrafi:
 | --- | --- | --- | --- |
 | 0:00–0:05 | Demo: to samo pytanie, dwa prompty, dwie różne odpowiedzi; jedna z błędem | demo (nagranie) | Pokaż, potem powiedz |
 | 0:05–0:10 | Teza, obietnica, agenda; czym jest zadanie kotwica | kadr z tezą | Uczestnik wie, co dostanie |
-| 0:10–0:25 | Jak działa model językowy w 3 kadrach: przewidywanie kolejnego słowa, kontekst, wiedza do daty | schematy poglądowe | Model mentalny zamiast magii |
+| 0:10–0:20 | Jak działa model językowy w 3 kadrach: przewidywanie kolejnego słowa (tokeny), kontekst, wiedza do daty | schematy poglądowe | Model mentalny zamiast magii |
+| 0:20–0:25 | Kto robi modele: światowi dostawcy, modele duże i małe, otwartowagowe, polskie (Bielik, PLLuM) | jeden kadr: mapa dostawców | Firma, model i aplikacja to trzy różne rzeczy |
 | 0:25–0:40 | Ćwiczenie 1: Zgadnij, gdzie AI się pomyli | ćwiczenie indywidualne | Sprawdza tezę |
 | 0:40–0:50 | Gdzie AI nie pomaga albo szkodzi; poszarpana granica | kadr z liczbą | Granica |
 | 0:50–1:05 | Dane i bezpieczeństwo: zielone, żółte, czerwone; ćwiczenie 2 | ćwiczenie w parach | Odpowiedzialność za dane |
@@ -69,6 +70,15 @@ Fakty po dacie wiedzy modelu bez wyszukiwania, dokładne obliczenia bez narzędz
 > Skoro AI się myli, to szybciej zrobię to sam.
 
 Odpowiedź: Czasem tak, i reguła to dopuszcza: zostajesz przy AI tylko, jeśli wygrywa. Dlatego mierzymy zadanie kotwicę, łącznie ze sprawdzeniem wyniku.
+
+## Pojęcia ze słownika
+
+Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](../../docs/slownik.md).
+
+- [model językowy, token, okno kontekstowe, halucynacja, data wiedzy](../../docs/slownik.md#1-podstawy)
+- [model frontierowy, mały, otwartowagowy; Bielik, PLLuM](../../docs/slownik.md#2-modele-duże-małe-otwarte-polskie)
+- [dostawcy: OpenAI, Anthropic, Google, Microsoft i inni](../../docs/slownik.md#3-dostawcy-i-ich-produkty)
+- [zielone, żółte, czerwone; AI Act; RODO](../../docs/slownik.md#9-bezpieczeństwo-dane-i-prawo)
 
 ## Powiązania w cyklu
 

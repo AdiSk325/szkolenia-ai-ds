@@ -89,6 +89,14 @@ Genie nie naprawi niejasnych definicji biznesowych ani złej jakości danych. AI
 
 Odpowiedź: Biznes przestanie prosić o te same zestawienia co tydzień, a zespół danych zajmie się metadanymi, jakością i trudnymi pytaniami. Ktoś musi odpowiadać za to, że Genie odpowiada trafnie.
 
+## Pojęcia ze słownika
+
+Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](../../docs/slownik.md).
+
+- [Databricks: Genie, Genie Code, Agent Bricks](../../docs/slownik.md#3-dostawcy-i-ich-produkty)
+- [platforma chmurowa](../../docs/slownik.md#4-sposoby-dostępu-do-modeli)
+- [Agent Bricks](../../docs/slownik.md#6-agenci-i-narzędzia-do-budowy-agentów)
+
 ## Powiązania w cyklu
 
 - Korzysta z: 08: wzorce pracy z AI w analizie; 07: agenci i ewaluacja (zalecane)

@@ -1,6 +1,6 @@
 # Mapa programu
 
-Cykl ma 11 modułów na pięciu poziomach i cztery ścieżki. Wspólny rdzeń (01–04) przechodzi każdy. Potem ścieżki się rozchodzą: liderzy idą w prowadzenie zespołu, techniczni w kodowanie i agentów, zespół danych w VS Code i Databricks. Każdy uczestnik przez cały cykl pracuje na jednym własnym zadaniu („zadanie kotwica”) i rozbudowuje jeden własny zestaw narzędzi, więc kolejne moduły dokładają warstwę do tego samego, zamiast zaczynać od zera.
+Cykl ma 12 modułów na pięciu poziomach i cztery ścieżki. Wspólny rdzeń (01–04) przechodzi każdy. Potem ścieżki się rozchodzą: liderzy idą w prowadzenie zespołu, techniczni w kodowanie i agentów, zespół danych w VS Code i Databricks. Moduł 11 o modelach otwartych i własnej infrastrukturze jest do wyboru dla ścieżek technicznych, IT i osób decydujących o narzędziach. Pojęcia z całego cyklu zbiera [słownik](slownik.md). Każdy uczestnik przez cały cykl pracuje na jednym własnym zadaniu („zadanie kotwica”) i rozbudowuje jeden własny zestaw narzędzi, więc kolejne moduły dokładają warstwę do tego samego, zamiast zaczynać od zera.
 
 ## Poziomy i zależności
 
@@ -18,6 +18,7 @@ flowchart LR
     subgraph P3["Poziom 3: Budowanie"]
         M07["07 Budowa agentów i skilli"]
         M08["08 Data science w VS Code"]
+        M11["11 Modele otwarte i on-prem<br/>do wyboru"]
     end
     subgraph P4["Poziom 4: Platforma"]
         M09["09 Databricks z AI"]
@@ -34,9 +35,12 @@ flowchart LR
     M07 -.-> M09
     M07 --> M10
     M09 --> M10
+    M04 --> M11
+    M06 -.-> M11
+    M11 -.-> M07
 ```
 
-Strzałka ciągła to wymaganie wstępne. Przerywana to zalecenie: 00 otwiera cykl dla liderów, a 07 przydaje się w drugiej części 09 (agenci w Databricks).
+Strzałka ciągła to wymaganie wstępne. Przerywana to zalecenie: 00 otwiera cykl dla liderów, 07 przydaje się w drugiej części 09 (agenci w Databricks), 06 ułatwia pracę z API w 11, a 11 pozwala w 07 budować agentów na modelu lokalnym.
 
 ## Ścieżki
 
@@ -46,6 +50,7 @@ Strzałka ciągła to wymaganie wstępne. Przerywana to zalecenie: 00 otwiera cy
 | B. Lider | Chapter Leaderzy, kierownicy zespołów | 00, A, 05 | 10 h |
 | C. Twórca | Programiści, inżynierowie, automatyzujący | A, 06, 07, 10 | 18,5 h + projekt |
 | D. Dane | Data scientists, analitycy, data engineers | A, 06, 08, 09, 10 | 21,5 h + projekt |
+| Do wyboru | C, D, IT, architekci, osoby decydujące o narzędziach | 11 (po 04) | +3 h |
 
 Lider z zespołu technicznego może przejść B i C. Moduł 06 jest wspólny dla C i D, bo kodowanie z AI to podstawa pracy w notebookach i w Databricks.
 
@@ -64,6 +69,7 @@ Lider z zespołu technicznego może przejść B i C. Moduł 06 jest wspólny dla
 | 08 | 06 + Python, pandas | środowiskiem Python w VS Code |
 | 09 | 08 (zalecane 07) | dostępem do workspace'u Databricks ćwiczeniowego |
 | 10 | 07 lub 09 | pomysłem na problem zespołu do rozwiązania |
+| 11 | 04 (zalecane 06) | laptopem z min. 16 GB RAM i zgodą IT na LM Studio lub Ollama |
 
 ## Jak moduły się uzupełniają
 
@@ -81,6 +87,7 @@ Trzy nici przechodzą przez cały cykl. Każdy moduł dodaje do nich jedną wars
 | 07 | własnym skillem, agentem i serwerem MCP w repo zespołu |
 | 08 | skillem „raport EDA” i checklistą weryfikacji analizy |
 | 09 | przestrzenią Genie i prostym agentem w Databricks |
+| 11 | modelem otwartowagowym na własnym komputerze i kartą decyzji chmura / on-prem |
 | 10 | działającym rozwiązaniem dla swojego zespołu |
 
 ### Nić 2: weryfikacja („co jest naszym Lean?”)
@@ -99,7 +106,9 @@ Teza szkolenia 00 jest regułą działania w całym cyklu. Każdy moduł ma ćwi
 | Gdzie AI nie pomaga | 00, 01 | każdy moduł: slajd granicy |
 | Kąt lidera | 00, 05 | każdy moduł: sekcja „Kąt lidera” w konspekcie |
 | Rozwój juniorów i deskilling | 05 | 06, 08 |
-| Koszty i licencje | 02 | 07, 09 |
+| Koszty i licencje | 02 | 07, 09, 11 |
+| Modele, dostawcy i sposoby dostępu ([słownik](slownik.md)) | 01, 02 | 06, 09, 11 |
+| Dane, które nie mogą wyjść z firmy | 11 | 01, 02, 09 |
 
 ## Proponowana kolejność wdrożenia
 
@@ -108,7 +117,7 @@ Teza szkolenia 00 jest regułą działania w całym cyklu. Każdy moduł ma ćwi
 | 1. Kick-off | 00 dla liderów | Liderzy wiedzą, co dostaną zespoły, i kierują ludzi na ścieżki |
 | 2. Rdzeń | 01–04, co 2 tygodnie | Przerwa między modułami to czas na pracę z zadaniem kotwicą |
 | 3. Ścieżki | 05 równolegle z 04; 06 po 03 | 05 najlepiej po tym, jak zespoły przeszły 01–02 |
-| 4. Budowanie | 07, 08 | Grupy do 12 osób, warsztat przy komputerach |
+| 4. Budowanie | 07, 08, 11 | Grupy do 12 osób, warsztat przy komputerach; 11 przed 07, jeśli agenci mają działać na modelu lokalnym |
 | 5. Platforma i projekt | 09, potem 10 | Projekt 4 tygodnie z konsultacjami, na koniec demo day |
 
 Pilotaż każdego modułu w małej grupie (4–6 osób) przed pierwszą pełną edycją. Szczegóły do ustalenia w [pytaniach otwartych](pytania-otwarte.md).

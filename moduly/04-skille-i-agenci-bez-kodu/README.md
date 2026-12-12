@@ -42,7 +42,7 @@ Uczestnik potrafi:
 | 0:00–0:05 | Demo: agent wykonuje wieloetapowe zadanie od pliku do gotowego dokumentu | demo (nagranie) | Pokaż, potem powiedz |
 | 0:05–0:10 | Teza i agenda | kadr z tezą | Obietnica |
 | 0:10–0:30 | Drabina autonomii: prompt, instrukcja, skill, agent, automatyzacja; słownik | jeden schemat budowany krok po kroku | Wspólny język |
-| 0:30–0:40 | Gdzie to jest w naszych narzędziach | zrzuty ekranu | Uczestnik widzi swoje narzędzie |
+| 0:30–0:40 | Gdzie to jest w naszych narzędziach; platformy bez kodu i low-code (Copilot Studio, n8n) jako kolejny szczebel | zrzuty ekranu | Uczestnik widzi swoje narzędzie |
 | 0:40–1:05 | Ćwiczenie 1: Karta skilla dla zadania kotwicy | ćwiczenie indywidualne | Projekt przed budową |
 | 1:05–1:10 | Przerwa |  |  |
 | 1:10–1:35 | Ćwiczenie 2: Zbuduj i przetestuj na 5 przypadkach | ćwiczenie indywidualne | Sprawdza tezę |
@@ -69,6 +69,14 @@ Agent nie powinien sam wysyłać wiadomości na zewnątrz, zmieniać danych prod
 > To przecież tylko zapisany prompt.
 
 Odpowiedź: Na pierwszym szczeblu tak. Różnica pojawia się, gdy skill ma przykłady, kryteria, przypadki testowe i narzędzia, a zespół może go używać bez autora. Test na 5 przypadkach to pokazuje.
+
+## Pojęcia ze słownika
+
+Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](../../docs/slownik.md).
+
+- [skill, ewaluacja](../../docs/slownik.md#5-praca-z-modelem-prompty-instrukcje-skille)
+- [agent, narzędzie, człowiek w pętli; platformy bez kodu: Copilot Studio, n8n](../../docs/slownik.md#6-agenci-i-narzędzia-do-budowy-agentów)
+- [RAG, dedykowany chatbot](../../docs/slownik.md#4-sposoby-dostępu-do-modeli)
 
 ## Powiązania w cyklu
 
