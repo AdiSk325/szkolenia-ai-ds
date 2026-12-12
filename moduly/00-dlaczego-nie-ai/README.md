@@ -11,7 +11,7 @@ Konspekt trenera. Wersja robocza do dopracowania.
 | Liczba osób | do 40 |
 | Wymagania wstępne | nic |
 | Narzędzia i dostępy | Copilot Chat bez licencji M365 Copilot |
-| Status | gotowe w wersji v3, przebudowa poza repo |
+| Status | gotowe w wersji v3 (PDF, HTML i notatki w `slajdy/v3/`) |
 | Fakty o narzędziach sprawdzone | do zrobienia przed pierwszą edycją |
 
 ## Po tym szkoleniu uczestnik…
@@ -96,14 +96,20 @@ Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](..
 - Źródła z oznaczeniami: [materialy/zrodla.md](materialy/zrodla.md)
 - Handouty i dane ćwiczeniowe: [materialy/](materialy/)
 
-## Materiały poza repo
+## Materiały w repo
 
-- Prezentacja v3 (artefakt Slides): https://claude.ai/artifact/5Ljp3Yh1BdxfXBPaUR2jw9
-- Przegląd krytyczny i plan poprawek: https://claude.ai/artifact/Nzqkfe7WggkCCuwh8kVDY8
-- Weryfikacja źródeł: https://claude.ai/artifact/WTW3m5MZQqGgsENG8ZvXBL
-- Zestaw do nagrań demo i protokół testu #hashtagów: https://claude.ai/artifact/7beVgGG3fpYdVVyTjePhk4
+Gotowe szkolenie jest w repo. Wersje żywe (do dalszej edycji) zostają w Claude, linki niżej; pliki w repo to kopia ze stanu na 12.12.2026.
 
-Repo nie dubluje prezentacji. Gdy v3 będzie zamknięta, warto dodać tu eksport PDF do `slajdy/`.
+| Materiał | W repo | Wersja żywa |
+| --- | --- | --- |
+| Prezentacja v3 (27 slajdów: 15 głównych + appendix) | [PDF](slajdy/v3/prezentacja-v3.pdf) · [HTML](slajdy/v3/prezentacja-v3.html) · [notatki prowadzącego](slajdy/v3/notatki-prowadzacego-v3.md) · [pliki źródłowe](slajdy/v3/zrodlo/) | https://claude.ai/artifact/5Ljp3Yh1BdxfXBPaUR2jw9 |
+| Prezentacja v1 (archiwum, 32 slajdy) | [PDF](slajdy/archiwum-v1/prezentacja-v1.pdf) · [HTML](slajdy/archiwum-v1/prezentacja-v1.html) · [notatki](slajdy/archiwum-v1/notatki-prowadzacego-v1.md) | https://claude.ai/artifact/4RVQGfgTHzcopmBrJ7mYTk |
+| Materiał roboczy (założenia, scenariusz, treści) | [material-roboczy.md](materialy/claude-docs/material-roboczy.md) | https://claude.ai/artifact/7vpejDBrAT4Vymb7oh3mBM |
+| Przegląd krytyczny i plan poprawek | [przeglad-krytyczny.md](materialy/claude-docs/przeglad-krytyczny.md) | https://claude.ai/artifact/Nzqkfe7WggkCCuwh8kVDY8 |
+| Weryfikacja faktów i źródeł | [weryfikacja-zrodel.md](materialy/claude-docs/weryfikacja-zrodel.md) | https://claude.ai/artifact/WTW3m5MZQqGgsENG8ZvXBL |
+| Nagrania demo i test #hashtagów (10 prób) | [nagrania-demo-i-test-hashtagow.md](materialy/claude-docs/nagrania-demo-i-test-hashtagow.md) | https://claude.ai/artifact/7beVgGG3fpYdVVyTjePhk4 |
+
+Placeholdery do uzupełnienia przed szkoleniem: [data], zrzuty z nagrań, własny pomiar przed/po, wynik testu #hashtagów (X/10), linki do toolboxa i ankiety.
 
 ## Miejsce w cyklu
 

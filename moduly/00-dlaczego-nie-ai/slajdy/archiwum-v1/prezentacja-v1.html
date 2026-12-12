@@ -1,0 +1,668 @@
+<!DOCTYPE html><html lang="pl"><head><meta charset="utf-8"><title>Dlaczego nie użyłeś AI? Szkolenie dla Chapter Leaderów</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;1,500&display=swap"><style>section { padding:128px; background:#F7F4EE; color:#18202C; font-family:'Inter', Arial, sans-serif; font-size:32px; line-height:1.35; display:flex; flex-direction:column; }
+section.dark { background:#18202C; color:#F7F4EE; }
+section.accent { background:#9C4519; color:#FBF8F3; }
+section.foot { padding:128px 128px 160px; }
+
+.eyebrow { font-size:24px; font-weight:600; letter-spacing:3px; text-transform:uppercase; color:#A94C1C; margin:0 0 24px 0; }
+.dark .eyebrow { color:#F0A868; }
+.accent .eyebrow { color:#FBE3CF; }
+
+h1 { font-family:'Space Grotesk', Arial, sans-serif; font-size:120px; line-height:1.02; font-weight:600; letter-spacing:-2px; margin:0; }
+h2 { font-family:'Space Grotesk', Arial, sans-serif; font-size:72px; line-height:1.08; font-weight:600; letter-spacing:-1px; margin:0; }
+h3 { font-family:'Space Grotesk', Arial, sans-serif; font-size:32px; line-height:1.2; font-weight:600; margin:0; }
+
+.lead { font-size:32px; color:#4A5260; margin:24px 0 0 0; max-width:1400px; }
+.dark .lead { color:#C3CAD4; }
+.accent .lead { color:#FBE3CF; }
+.serif { font-family:'EB Garamond', Georgia, serif; font-style:italic; font-weight:500; }
+.body { font-size:28px; line-height:1.35; color:#4A5260; margin:0; }
+.dark .body { color:#C3CAD4; }
+.small { font-size:24px; line-height:1.35; color:#4A5260; margin:0; }
+.dark .small { color:#C3CAD4; }
+.source { position:absolute; left:128px; bottom:64px; width:1664px; font-size:24px; color:#6B7280; margin:0; }
+.dark .source { color:#9AA3AF; }
+
+.spacer { flex:1; }
+.row { display:flex; gap:32px; }
+.grid3 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:32px; }
+.card { flex:1; background:#ECE6DA; border-top:6px solid #A94C1C; padding:32px; display:flex; flex-direction:column; gap:12px; }
+.dark .card { background:#243042; border-top:6px solid #F0A868; }
+.num { font-family:'Space Grotesk', Arial, sans-serif; font-size:72px; font-weight:600; line-height:1; color:#A94C1C; margin:0; }
+.dark .num { color:#F0A868; }
+.mega { font-family:'Space Grotesk', Arial, sans-serif; font-size:240px; font-weight:600; line-height:0.9; letter-spacing:-6px; color:#A94C1C; margin:0; }
+.dark .mega { color:#F0A868; }
+.tag { font-size:24px; font-weight:600; color:#A94C1C; margin:0; }
+.dark .tag { color:#F0A868; }
+.box { background:#FBF8F3; border:2px solid #CFC6B5; padding:24px 28px; display:flex; flex-direction:column; gap:8px; }
+.box-hi { background:#F6E3D3; border:3px solid #A94C1C; padding:24px 28px; display:flex; flex-direction:column; gap:8px; }
+.op { font-family:'Space Grotesk', Arial, sans-serif; font-size:72px; font-weight:600; color:#A94C1C; margin:0; align-self:center; }
+.pill { font-size:28px; line-height:1.3; background:#F6E3D3; color:#18202C; padding:14px 22px; border-radius:12px; margin:0; }
+.pill-dark { font-size:28px; line-height:1.3; font-weight:600; background:#18202C; color:#F7F4EE; padding:14px 22px; border-radius:12px; margin:0; }
+.step { box-sizing:border-box; background:#ECE6DA; border-top:6px solid #A94C1C; padding:20px; display:flex; flex-direction:column; gap:8px; }
+.step-hi { box-sizing:border-box; background:#18202C; border-top:6px solid #F0A868; padding:20px; display:flex; flex-direction:column; gap:8px; }
+.day1 { box-sizing:border-box; width:88px; height:88px; line-height:88px; text-align:center; font-size:28px; font-weight:600; background:#ECE6DA; color:#18202C; margin:0; }
+.day2 { box-sizing:border-box; width:88px; height:88px; line-height:88px; text-align:center; font-size:28px; font-weight:600; background:#E6B38F; color:#18202C; margin:0; }
+.day3 { box-sizing:border-box; width:88px; height:88px; line-height:88px; text-align:center; font-size:28px; font-weight:600; background:#A94C1C; color:#FBF8F3; margin:0; }
+.rule { width:160px; height:6px; background:#F0A868; }
+
+.rise { animation:rise 600ms ease-out both; animation-delay:calc(var(--i, 0) * 140ms); }
+@keyframes rise { from { opacity:0; transform:translateY(24px); } to { opacity:1; transform:translateY(0px); } }
+
+
+html,body{margin:0;padding:0;background:#222}
+section{width:1920px;height:1080px;box-sizing:border-box;position:relative;overflow:hidden;margin:0 auto 24px;page-break-after:always;break-after:page}
+aside{display:none!important}
+.rise{animation:none!important;opacity:1!important;transform:none!important}
+@page{size:1920px 1080px;margin:0}
+@media print{body{background:none}section{margin:0}}
+</style></head><body>
+<section id="cover" class="dark" lang="pl" data-transition="fade">
+<p class="eyebrow">Szkolenie dla Chapter Leaderów · AI w codziennej pracy</p>
+<div class="spacer"></div>
+<div class="rule"></div>
+<h1 style="margin-top:40px; max-width:1500px">Dlaczego nie użyłeś AI?</h1>
+<p class="lead" style="max-width:1300px">Od romantycznego rzemiosła do pracy „przemysłowej” — i co to znaczy dla Ciebie, Twojego zespołu i Copilota, którego już masz.</p>
+<div class="spacer"></div>
+<p class="small">[Prowadzący] · [data szkolenia]</p>
+<aside>Zanim zaczniemy, jedno pytanie: kto dziś rano zrobił coś, przy czym AI mogło pomóc, a nie pomogło? Nie podnoście rąk. Zapamiętajcie to zadanie, wrócimy do niego za godzinę.</aside>
+</section>
+
+<section id="strych" lang="pl">
+<p class="eyebrow">Matematyka, wersja romantyczna</p>
+<div class="row" style="flex:1; gap:96px; align-items:center">
+<div style="flex:1.4; display:flex; flex-direction:column; gap:40px">
+<p class="serif" style="font-size:96px; line-height:1.05; margin:0">Jeden człowiek.<br>Lata pracy.<br>Kartka i ołówek.</p>
+<p class="body" style="max-width:860px">Andrew Wiles przez około siedem lat w tajemnicy pracował nad Wielkim Twierdzeniem Fermata. Tak wyobrażamy sobie wielką pracę umysłową.</p>
+</div>
+<div class="box-hi rise" style="flex:1; --i:3">
+<p class="tag">Pytanie do sali</p>
+<p style="font-size:40px; line-height:1.2; font-weight:600; margin:0">Kto w Twoim zespole pracuje na takim „strychu”?</p>
+<p class="small">„To wiem tylko ja, bo siedzę w tym od lat.”</p>
+</div>
+</div>
+<aside>Matematyka to archetyp samotnej pracy umysłowej. Tak ją sobie wyobrażamy i tak przez stulecia działała. To też trochę obraz naszej pracy eksperckiej: „to wiem tylko ja”. Zapytać salę, kto u siebie ma taką osobę na strychu — często odpowiedź brzmi: ja.</aside>
+</section>
+
+<section id="fabryka" class="foot" lang="pl">
+<p class="eyebrow">Matematyka, wersja przemysłowa · 2024–2026</p>
+<h2>Fabryka prawdy</h2>
+<div class="row" style="margin-top:56px">
+<div class="card rise" style="--i:1"><p class="num">22 mln</p><p class="small">implikacji między prawami algebraicznymi rozstrzygniętych w projekcie Terence’a Tao (Equational Theories Project)</p></div>
+<div class="card rise" style="--i:2"><p class="num">7 mies.</p><p class="small">2 miesiące na rozstrzygnięcie wszystkiego przez ludzi i automaty, 5 na pełną weryfikację w Lean</p></div>
+<div class="card rise" style="--i:3"><p class="num">~100</p><p class="small">problemów Erdősa przesuniętych do „rozwiązane” od jesieni 2025, głównie przez odnalezienie zapomnianej literatury</p></div>
+<div class="card rise" style="--i:4"><p class="num">9 z 353</p><p class="small">otwartych problemów Erdősa rozwiązał samodzielnie agent DeepMind, za kilkaset dolarów na problem</p></div>
+</div>
+<div class="spacer"></div>
+<p style="font-size:40px; font-weight:600; line-height:1.2; margin:0; max-width:1500px">Najwięcej dało nie „geniuszowanie”, tylko <span style="color:#A94C1C">znalezienie i połączenie wiedzy, która już istniała</span>.</p>
+<p class="source">Źródła: T. Tao i in., ETP (arXiv 2512.07087); Scientific American, 12.02.2026; Tsoukalas i in., DeepMind (arXiv 2605.22763)</p>
+<aside>We wrześniu 2024 Terence Tao ogłasza projekt: rozstrzygnąć ponad 22 miliony implikacji między prostymi prawami algebraicznymi. Pracują dziesiątki ludzi i automaty, każdy wynik sprawdza Lean. Po dwóch miesiącach wszystko jest rozstrzygnięte nieformalnie, po kolejnych pięciu w pełni zweryfikowane. Równolegle AI przesuwa problemy Erdősa do kategorii „rozwiązane”: około stu od jesieni 2025, w większości przez znalezienie zapomnianych rozwiązań w literaturze. Agent DeepMind rozwiązał samodzielnie 9 z 353. Puenta: to, co w organizacjach nazywamy „wiedzą, która gdzieś jest”, ma ogromną wartość, jeśli ktoś ją znajdzie.</aside>
+</section>
+
+<section id="riemann" class="foot" lang="pl">
+<p class="eyebrow">Listopad 2026 · 167 lat po Riemannie</p>
+<h2>Hipoteza Riemanna: sprawdzona, zanim zrozumiana</h2>
+<div class="row" style="margin-top:48px; gap:32px; align-items:stretch">
+<div class="card rise" style="--i:1"><p class="num">17 mln</p><p class="small">linii dowodu w Lean plus 4-stronicowa notatka: tak wygląda dowód zrobiony przez matematyka razem z Claude</p></div>
+<div class="card rise" style="--i:2"><p class="num">&lt; 1 doba</p><p class="small">tyle zajęła niezależna weryfikacja przez zespoły utrzymujące narzędzia do sprawdzania dowodów</p></div>
+<div class="card rise" style="--i:3"><p class="num">250 000</p><p class="small">stron miała wersja w języku naturalnym napisana przez AI; autor nazwał ją nieczytelnym „slopem”</p></div>
+</div>
+<div class="spacer"></div>
+<div class="row" style="gap:64px; align-items:flex-end">
+<p style="flex:1.4; font-size:40px; font-weight:600; line-height:1.2; margin:0">Bez weryfikacji: 250 000 stron „slopu”. <span style="color:#A94C1C">Z weryfikacją: dowód.</span></p>
+<div class="box" style="flex:1"><p class="tag">Otwarte</p><p class="small">Kto ten dowód rozumie? Czym jest wiedza, której nikt jeszcze nie pojął? Pytania czekają w toolboxie.</p></div>
+</div>
+<p class="source">Źródła: Al Jazeera, 21.11.2026; IEEE Spectrum („riemann-ai-proof”); TechSpot, 11.2026. Status: zweryfikowany formalnie, ludzkie zrozumienie i nagroda Clay wciąż otwarte.</p>
+<aside>Kulminacja hooka. 20 listopada 2026 Levent Alpöge ogłosił, że razem z Claude znalazł dowód Hipotezy Riemanna, najsłynniejszego otwartego problemu matematyki od 1859 roku. Dowód przyszedł jako krótka notatka i miliony linii Lean; zespoły narzędzi do sprawdzania dowodów potwierdziły go w ciągu doby. Wersja „po ludzku”, napisana przez AI, miała ćwierć miliona stron i była nieczytelna. Puenta: ten sam model bez weryfikacji produkuje „slop”, z weryfikacją — dowód. Otwarte pytania (rozumienie, odpowiedzialność, czym jest dowód) zostawić sali, rozwinięcie w toolboxie i w appendixie.</aside>
+</section>
+
+<section id="formula" class="foot" lang="pl">
+<p class="eyebrow">Formuła</p>
+<h2>Żaden składnik osobno nie wystarcza</h2>
+<div class="row" style="margin-top:64px; gap:16px; align-items:stretch">
+<div class="box rise" style="flex:1; --i:1"><p class="tag">Człowiek</p><h3>Ekspert</h3><p class="small">wybiera problem, ocenia wynik, bierze odpowiedzialność</p></div>
+<p class="op">+</p>
+<div class="box rise" style="flex:1; --i:2"><p class="tag">Rygor</p><h3>Weryfikacja</h3><p class="small">Lean sprawdza każdy krok dowodu</p></div>
+<p class="op">+</p>
+<div class="box rise" style="flex:1; --i:3"><p class="tag">Pamięć</p><h3>Baza wiedzy</h3><p class="small">Mathlib: wspólna biblioteka udowodnionych faktów</p></div>
+<p class="op">+</p>
+<div class="box rise" style="flex:1; --i:4"><p class="tag">Silnik</p><h3>AI</h3><p class="small">szuka, łączy, proponuje, liczy</p></div>
+<p class="op">=</p>
+<div class="box-hi rise" style="flex:1.2; --i:5"><p class="tag">Wynik</p><h3>Matematyka „przemysłowa”</h3><p class="small">skala, której nikt nie ogarnie sam</p></div>
+</div>
+<div class="spacer"></div>
+<div class="row" style="gap:64px; align-items:flex-end">
+<div style="flex:1"><p class="small" style="font-weight:600">Terence Tao, 2024, o modelu o1</p><p class="serif" style="font-size:44px; line-height:1.15; margin:8px 0 0 0; color:#4A5260">„przeciętny, ale nie całkiem niekompetentny doktorant”</p></div>
+<div style="flex:1"><p class="small" style="font-weight:600; color:#A94C1C">Terence Tao, marzec 2026</p><p class="serif" style="font-size:44px; line-height:1.15; margin:8px 0 0 0">„AI oszczędza więcej czasu, niż marnuje”</p></div>
+</div>
+<p class="source">Źródła: OpenAI Academy, 6.03.2026 (wystąpienie Tao na IPAM); wpis Tao z 09.2024 (do weryfikacji w oryginale)</p>
+<aside>Tao w 2024 porównywał AI do przeciętnego doktoranta. W 2026 mówi, że AI oszczędza więcej czasu, niż marnuje, i używa go do szukania literatury, kodu, wykresów, obliczeń i sprawdzania, czy pomysł warto drążyć. Tańsza eksploracja pozwala mu próbować „szalonych rzeczy”. Ale bez czterech składników naraz to nie działa. Lean jest kluczowy: to on trzyma AI w ryzach, bo AI potrafi wyprodukować piękny dowód z ukrytym błędem.</aside>
+</section>
+
+<section id="przeklad" lang="pl">
+<p class="eyebrow">Przekład na naszą organizację</p>
+<h2>Wasza formuła już tu jest</h2>
+<div style="display:grid; grid-template-columns:200px 1fr 1fr 1fr 1fr; gap:24px 24px; margin-top:56px; align-items:stretch">
+<p class="tag" style="align-self:center">Matematyka</p>
+<div class="box"><h3>Ekspert matematyk</h3></div>
+<div class="box"><h3>Lean</h3></div>
+<div class="box"><h3>Mathlib</h3></div>
+<div class="box"><h3>Modele AI</h3></div>
+<div></div>
+<x-shape kind="arrow-down" style="background:#A94C1C; width:32px; height:56px; justify-self:center"></x-shape>
+<x-shape kind="arrow-down" style="background:#A94C1C; width:32px; height:56px; justify-self:center"></x-shape>
+<x-shape kind="arrow-down" style="background:#A94C1C; width:32px; height:56px; justify-self:center"></x-shape>
+<x-shape kind="arrow-down" style="background:#A94C1C; width:32px; height:56px; justify-self:center"></x-shape>
+<p class="tag" style="align-self:center">U nas</p>
+<div class="box-hi rise" style="--i:1"><h3>Wy</h3><p class="small">eksperci domenowi i liderzy ludzi</p></div>
+<div class="box-hi rise" style="--i:2"><h3>Weryfikacja</h3><p class="small">testy, code review, Definition of Done, akceptacja biznesu</p></div>
+<div class="box-hi rise" style="--i:3"><h3>Wiedza</h3><p class="small">Confluence, SharePoint, repozytoria, lata wątków w Teams</p></div>
+<div class="box-hi rise" style="--i:4"><h3>Copilot</h3><p class="small">w Teams, dostępny dla każdego w organizacji</p></div>
+</div>
+<div class="spacer"></div>
+<p style="font-size:40px; font-weight:600; line-height:1.2; margin:0">Brakuje nie narzędzi, tylko <span style="color:#A94C1C">nawyku łączenia tych czterech rzeczy</span>.</p>
+<aside>Spójrzcie na wasze chaptery. Eksperci: jesteście. Weryfikacja: testy, review, DoD, akceptacja biznesu. Baza wiedzy: Confluence, SharePoint, repozytoria, lata wątków w Teams, których nikt nie ogarnia. AI: Copilot jest w każdym Teamsie. Tu warto wpleść jedną prawdziwą historię z organizacji [do uzupełnienia].</aside>
+</section>
+
+<section id="granica" class="foot" lang="pl">
+<p class="eyebrow">Harvard × BCG · 758 konsultantów · eksperyment z losowym przydziałem</p>
+<h2>Granica jest poszarpana i ruchoma</h2>
+<div class="row" style="margin-top:40px; gap:64px; align-items:flex-start">
+<div style="position:relative; width:940px; height:540px">
+<svg style="position:absolute; left:0; top:0" width="940" height="500" viewBox="0 0 940 500" aria-label="Poszarpana linia dzieli zadania na te w zasięgu AI i te poza nim; podobne zadania lądują po obu stronach">
+<path d="M0 0 L940 0 L940 170 L860 270 L760 100 L680 240 L600 180 L510 320 L420 110 L340 250 L250 130 L170 300 L90 160 L0 270 Z" fill="#F6E3D3"/>
+<path d="M0 270 L90 160 L170 300 L250 130 L340 250 L420 110 L510 320 L600 180 L680 240 L760 100 L860 270 L940 170 L940 500 L0 500 Z" fill="#ECE6DA"/>
+<path d="M0 270 L90 160 L170 300 L250 130 L340 250 L420 110 L510 320 L600 180 L680 240 L760 100 L860 270 L940 170" fill="none" stroke="#A94C1C" stroke-width="6" stroke-linejoin="round"/>
+<circle cx="90" cy="100" r="16" fill="#A94C1C"/>
+<circle cx="420" cy="60" r="16" fill="#A94C1C"/>
+<circle cx="510" cy="250" r="16" fill="#A94C1C"/>
+<circle cx="760" cy="50" r="16" fill="#A94C1C"/>
+<circle cx="170" cy="380" r="16" fill="none" stroke="#18202C" stroke-width="5"/>
+<circle cx="600" cy="280" r="16" fill="none" stroke="#18202C" stroke-width="5"/>
+<circle cx="860" cy="360" r="16" fill="none" stroke="#18202C" stroke-width="5"/>
+<circle cx="340" cy="330" r="16" fill="none" stroke="#18202C" stroke-width="5"/>
+</svg>
+<p style="position:absolute; left:120px; top:16px; width:280px; font-size:24px; font-weight:600; color:#A94C1C; margin:0">W zasięgu AI</p>
+<p style="position:absolute; left:560px; top:420px; width:360px; font-size:24px; font-weight:600; color:#18202C; margin:0; text-align:right">Poza zasięgiem AI</p>
+<p style="position:absolute; left:0px; top:508px; width:940px; font-size:24px; color:#4A5260; margin:0">Zadania podobnie trudne dla człowieka lądują po różnych stronach granicy.</p>
+</div>
+<div style="flex:1; display:flex; flex-direction:column; gap:20px">
+<p class="tag">Zadania w zasięgu AI</p>
+<div class="row" style="gap:24px; align-items:baseline"><p class="num" style="width:300px; white-space:nowrap">+12,2%</p><p class="body">więcej ukończonych zadań</p></div>
+<div class="row" style="gap:24px; align-items:baseline"><p class="num" style="width:300px; white-space:nowrap">~25%</p><p class="body">szybciej</p></div>
+<div class="row" style="gap:24px; align-items:baseline"><p class="num" style="width:300px; white-space:nowrap">~40%</p><p class="body">wyższa jakość</p></div>
+<p class="tag" style="margin-top:24px; color:#18202C">Zadanie tuż za granicą</p>
+<p class="body">Z AI wyraźnie rzadziej poprawne rozwiązanie niż bez AI. Granicy nie wyczytasz z prezentacji: trzeba ją poznać na własnych zadaniach.</p>
+</div>
+</div>
+<p class="source">Źródło: Dell’Acqua, Mollick, Lakhani i in., „Navigating the Jagged Technological Frontier”, Organization Science 2026 (wcześniej HBS WP 24-013)</p>
+<aside>Harvard i BCG, 758 konsultantów. Przy zadaniach w zasięgu AI: więcej ukończonych zadań, szybciej, wyraźnie wyższa jakość. Przy zadaniu tuż za granicą, podobnie trudnym w oczach człowieka: wyniki gorsze niż bez AI. Granica przesuwa się z każdą wersją modelu. Liczby ~25% i ~40% sprawdzić w tabeli wyników przed szkoleniem.</aside>
+</section>
+
+<section id="zespol" class="foot" lang="pl">
+<p class="eyebrow">Harvard × Procter &amp; Gamble · 776 profesjonalistów · realne projekty produktowe</p>
+<h2>AI zachowuje się jak członek zespołu</h2>
+<div class="row" style="margin-top:48px; gap:72px; align-items:flex-start">
+<div style="display:grid; grid-template-columns:180px 360px 360px; gap:16px; flex:none">
+<div></div>
+<p class="tag" style="text-align:center">Bez AI</p>
+<p class="tag" style="text-align:center">Z AI</p>
+<p class="tag" style="align-self:center">Sam</p>
+<div class="box" style="height:150px; justify-content:center"><p class="body" style="text-align:center">punkt odniesienia</p></div>
+<div class="box-hi rise" style="height:150px; justify-content:center; --i:1"><p style="font-size:32px; font-weight:600; text-align:center; margin:0">≈ zespół bez AI</p></div>
+<p class="tag" style="align-self:center">Zespół</p>
+<div class="box" style="height:150px; justify-content:center"><p class="body" style="text-align:center">klasyczna współpraca</p></div>
+<div class="box-hi rise" style="height:150px; justify-content:center; --i:2"><p style="font-size:32px; font-weight:600; text-align:center; margin:0">najlepsze wyniki</p></div>
+</div>
+<div style="flex:1; display:flex; flex-direction:column; gap:28px">
+<div class="rise" style="--i:3"><h3>Osoba z AI dorównała zespołowi bez AI</h3><p class="body" style="margin-top:8px">AI przejmuje część tego, co dawał drugi człowiek przy stole.</p></div>
+<div class="rise" style="--i:4"><h3>Mniej silosów</h3><p class="body" style="margin-top:8px">R&amp;D i biznes z AI proponowali rozwiązania bardziej zrównoważone, nie tylko „swoje”.</p></div>
+<div class="rise" style="--i:5"><h3>Lepsze emocje w pracy</h3><p class="body" style="margin-top:8px">Uczestnicy z AI deklarowali więcej pozytywnych emocji.</p></div>
+</div>
+</div>
+<p class="source">Źródło: Dell’Acqua i in., „The Cybernetic Teammate”, NBER w33641 (2025), Organization Science 2026</p>
+<aside>Procter &amp; Gamble, prawie 800 osób przy realnych projektach produktowych. Pojedyncza osoba z AI osiągała wyniki zespołu bez AI. Ludzie z R&amp;D i z biznesu, pracując z AI, proponowali rozwiązania bardziej zrównoważone. Dla liderów matrycowych to ważne: AI łagodzi silosy kompetencyjne między chapterami i zespołami produktowymi.</aside>
+</section>
+
+<section id="percepcja" class="foot" lang="pl">
+<p class="eyebrow">METR 2025 · 16 doświadczonych programistów · 246 zadań we własnych repozytoriach</p>
+<h2>Odczucie to nie pomiar</h2>
+<div style="position:relative; width:1664px; height:440px; margin-top:48px">
+<div style="position:absolute; left:998px; top:0px; width:4px; height:380px; background:#18202C"></div>
+<p style="position:absolute; left:0px; top:56px; width:540px; font-size:28px; font-weight:600; margin:0">Prognoza przed badaniem</p>
+<div style="position:absolute; left:1002px; top:40px; width:480px; height:80px; background:#CFC6B5"></div>
+<p style="position:absolute; left:1500px; top:56px; width:160px; font-size:40px; font-weight:600; margin:0">+24%</p>
+<p style="position:absolute; left:0px; top:186px; width:540px; font-size:28px; font-weight:600; margin:0">Odczucie po badaniu</p>
+<div style="position:absolute; left:1002px; top:170px; width:400px; height:80px; background:#CFC6B5"></div>
+<p style="position:absolute; left:1420px; top:186px; width:160px; font-size:40px; font-weight:600; margin:0">+20%</p>
+<p style="position:absolute; left:0px; top:316px; width:540px; font-size:28px; font-weight:600; color:#A94C1C; margin:0">Pomiar</p>
+<div style="position:absolute; left:618px; top:300px; width:380px; height:80px; background:#A94C1C"></div>
+<p style="position:absolute; left:640px; top:316px; width:340px; font-size:40px; font-weight:600; color:#FBF8F3; margin:0">−19%</p>
+<p style="position:absolute; left:640px; top:396px; width:720px; font-size:24px; color:#4A5260; margin:0; text-align:center">← wolniej · tempo pracy z AI · szybciej →</p>
+</div>
+<div class="spacer"></div>
+<p class="body" style="max-width:1500px"><b style="color:#18202C">Wniosek nie brzmi „AI nie działa”.</b> Eksperci w dobrze znanym kodzie, z narzędziami z początku 2025, zyskali najmniej, a mimo to czuli przyspieszenie. Mierz, zamiast wierzyć.</p>
+<p class="source">Źródło: Becker, Rush, Barnes, Rein, „Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity”, METR, 10.07.2025</p>
+<aside>Spodziewali się przyspieszenia o 24%. Byli wolniejsi o 19%, a po fakcie wierzyli, że przyspieszyli o 20%. To nie jest argument przeciw AI, tylko przeciw wierze bez pomiaru. Ekspert w terenie, który zna na pamięć, zyskuje najmniej. Dla liderów: wybierzcie jedno powtarzalne zadanie w zespole i zmierzcie je przed i po.</aside>
+</section>
+
+<section id="przekonania" lang="pl">
+<p class="eyebrow">Podsumowanie</p>
+<h2>Sześć przekonań na start</h2>
+<div class="grid3" style="margin-top:40px">
+<div class="card rise" style="--i:1"><p class="tag">01</p><h3>AI to narzędzie do pracy z informacją</h3><p class="small">nie do wydzielonych „zadań AI”</p></div>
+<div class="card rise" style="--i:2"><p class="tag">02</p><h3>Granica jest poszarpana i ruchoma</h3><p class="small">poznajesz ją na własnych zadaniach, nie z prezentacji</p></div>
+<div class="card rise" style="--i:3"><p class="tag">03</p><h3>Jakość daje weryfikacja</h3><p class="small">ekspert ze sprawdzaniem bije sam model</p></div>
+<div class="card rise" style="--i:4"><p class="tag">04</p><h3>Wartość rośnie z systemu</h3><p class="small">nie z pojedynczego „magicznego” promptu</p></div>
+<div class="card rise" style="--i:5"><p class="tag">05</p><h3>Mierz, zamiast wierzyć</h3><p class="small">odczucie przyspieszenia bywa złudzeniem</p></div>
+<div class="card rise" style="--i:6"><p class="tag">06</p><h3>Decyzja zostaje przy człowieku</h3><p class="small">a adopcję niosą liderzy liniowi</p></div>
+</div>
+<aside>Slajd do zrobienia zdjęcia. Przeczytać powoli i przy każdym przekonaniu podać jedno słowo z wcześniejszych slajdów: Tao, BCG, Lean, P&amp;G, METR, MIT.</aside>
+</section>
+
+<section id="czasowniki" lang="pl" data-transition="fade">
+<p class="eyebrow">Mapa zastosowań</p>
+<h2>Wszędzie, gdzie pracujesz z informacją</h2>
+<div class="row" style="margin-top:48px; gap:16px; align-items:flex-start">
+<div style="flex:1; display:flex; flex-direction:column; gap:16px">
+<div class="box" style="background:#ECE6DA"><h3>Dane</h3></div>
+<p class="pill rise" style="--i:1">przetworzyć</p>
+<p class="pill rise" style="--i:2">uporządkować</p>
+<p class="pill rise" style="--i:3">wyczyścić i ujednolicić</p>
+</div>
+<x-shape kind="arrow-right" style="background:#A94C1C; width:48px; height:28px; margin-top:28px; flex:none"></x-shape>
+<div style="flex:1; display:flex; flex-direction:column; gap:16px">
+<div class="box" style="background:#ECE6DA"><h3>Informacja</h3></div>
+<p class="pill rise" style="--i:4">przeanalizować</p>
+<p class="pill rise" style="--i:5">przetłumaczyć formę w formę</p>
+<p class="pill rise" style="--i:6">wykonać procedurę</p>
+</div>
+<x-shape kind="arrow-right" style="background:#A94C1C; width:48px; height:28px; margin-top:28px; flex:none"></x-shape>
+<div style="flex:1; display:flex; flex-direction:column; gap:16px">
+<div class="box" style="background:#ECE6DA"><h3>Wiedza</h3></div>
+<p class="pill rise" style="--i:7">zsyntetyzować</p>
+<p class="pill rise" style="--i:8">połączyć źródła</p>
+<p class="pill rise" style="--i:9">zebrać pomysły</p>
+</div>
+<x-shape kind="arrow-right" style="background:#A94C1C; width:48px; height:28px; margin-top:28px; flex:none"></x-shape>
+<div style="flex:1; display:flex; flex-direction:column; gap:16px">
+<div class="box" style="background:#18202C; border:2px solid #18202C"><h3 style="color:#F7F4EE">Decyzja</h3></div>
+<p class="pill rise" style="--i:10">przygotować opcje i rekomendację</p>
+<p class="pill-dark rise" style="--i:11">decyduje człowiek</p>
+</div>
+</div>
+<div class="spacer"></div>
+<p style="font-size:40px; font-weight:600; line-height:1.2; margin:0">Którego z tych czasowników <span style="color:#A94C1C">nie ma</span> w Twoim tygodniu?</p>
+<aside>Zamiast listy narzędzi lista czasowników. AI pomaga na każdym etapie od danych do wiedzy i przygotowuje decyzję, ale decyzja zostaje po stronie człowieka. „Przetłumaczyć” nie znaczy tylko języki obce: user story na przypadki testowe, SQL na opis dla biznesu, notatka na zadania. Szybkie pytanie do sali na koniec.</aside>
+</section>
+
+<section id="teza" class="accent" lang="pl" data-transition="fade">
+<p class="eyebrow">Teza</p>
+<div class="spacer"></div>
+<p style="font-size:44px; line-height:1.2; margin:0; color:#E9B48F">Stare pytanie: „Gdzie mogę użyć AI?”</p>
+<p style="font-size:24px; font-weight:600; letter-spacing:3px; text-transform:uppercase; margin:56px 0 16px 0; color:#FBE3CF">Nowe pytanie</p>
+<h1 class="rise" style="font-size:104px; max-width:1600px; --i:2">Dlaczego nie użyłem AI w ostatnim zadaniu?</h1>
+<p class="lead rise" style="max-width:1400px; margin-top:48px; --i:4">Odwróć ciężar dowodu: przy pracy z informacją AI jest pierwszym krokiem. Rezygnacja wymaga powodu, który umiesz nazwać.</p>
+<div class="spacer"></div>
+<aside>Pauza przed slajdem. „Wszyscy tu pytamy: gdzie mogę użyć AI? To pytanie zakłada, że AI to wyjątek. Odwróćmy ciężar dowodu.” Wrócić do zadania z porannego pytania ze slajdu 1: „Pomyślcie o nim teraz. Dlaczego nie?” Dla liderów wersja zespołowa: „Dlaczego mój zespół nie użył AI w ostatnim sprincie?”</aside>
+</section>
+
+<section id="audyt" lang="pl">
+<p class="eyebrow">Ćwiczenie · 2 minuty, sam ze sobą</p>
+<h2>Audyt ostatniego tygodnia</h2>
+<div class="row" style="margin-top:40px; gap:64px; align-items:flex-start">
+<div style="flex:1.15; display:flex; flex-direction:column; gap:16px">
+<p class="tag">Karta pracy: 5 ostatnich zadań</p>
+<table style="width:100%; font-size:24px; color:#18202C">
+<tr style="background:#ECE6DA"><th style="width:44%">Zadanie</th><th style="width:22%">Czasownik</th><th style="width:34%">Dlaczego nie AI?</th></tr>
+<tr><td>Raport statusu dla PO</td><td>zsyntetyzować</td><td>nie pomyślałem</td></tr>
+<tr><td>Przypadki testowe do story</td><td>przetłumaczyć</td><td>nie ufam</td></tr>
+<tr><td>Odpowiedź na długi wątek</td><td>przetworzyć</td><td>szybciej sam</td></tr>
+<tr><td>…</td><td>…</td><td>…</td></tr>
+<tr><td>…</td><td>…</td><td>…</td></tr>
+</table>
+<p class="small">Wpisz w czacie spotkania jedno zadanie i swój powód. Pełna karta pracy jest w toolboxie.</p>
+</div>
+<div style="flex:1; display:flex; flex-direction:column; gap:16px">
+<p class="tag">Sześć typowych odpowiedzi</p>
+<table style="width:100%; font-size:24px; color:#18202C">
+<tr style="background:#F6E3D3"><th style="width:46%">Powód</th><th style="width:54%">Ruch na jutro</th></tr>
+<tr><td>Nie pomyślałem</td><td>wyzwalacz przy każdym zadaniu</td></tr>
+<tr><td>Szybciej sam</td><td>zmierz to zadanie 3 razy</td></tr>
+<tr><td>Nie ufam wynikom</td><td>dopisz checklistę weryfikacji</td></tr>
+<tr><td>Nie wolno (dane)</td><td>zgłoś na listę barier</td></tr>
+<tr><td>Copilot za słaby</td><td>wejdź wyżej na drabinie</td></tr>
+<tr><td>Zastąpi mnie</td><td>zacznij od zadania, którego nie lubisz</td></tr>
+</table>
+</div>
+</div>
+<aside>Wersja online: 2 minuty ciszy, każdy przypomina sobie ostatnie zadania i wpisuje w czacie spotkania jedno zadanie i powód „dlaczego nie AI”. Prowadzący czyta na głos 3–4 odpowiedzi i odpowiada z prawej tabeli. Pełna karta na 5 zadań jest w toolboxie.</aside>
+</section>
+
+<section id="sep-copilot" class="dark" lang="pl" data-transition="fade">
+<p class="eyebrow">Copilot Chat</p>
+<div class="spacer"></div>
+<div class="rule"></div>
+<h1 style="margin-top:40px">Copilot, którego już masz</h1>
+<p class="lead">„Jest słaby, bo nie ma skilli, agentów, MCP…” Sprawdźmy, ile da się zrobić w wersji dostępnej dla każdego, z odrobiną kreatywności i konsekwencji.</p>
+<div class="spacer"></div>
+<aside>Teraz narzędzie, które każdy ma i o którym każdy mówi, że jest słabe. Od tego momentu dużo demo na żywo.</aside>
+</section>
+
+<section id="slaby" class="foot" lang="pl">
+<p class="eyebrow">„Copilot jest słaby”</p>
+<h2>Funkcja to opakowanie. Zawartość zrobisz sam.</h2>
+<table style="margin-top:40px; width:1664px; font-size:26px; color:#18202C">
+<tr style="background:#ECE6DA"><th style="width:22%">Podobno brakuje</th><th style="width:34%">Czym to jest naprawdę</th><th style="width:44%">Zamiennik w Copilocie</th></tr>
+<tr><td>Skille</td><td>instrukcja, przykłady, szablon wyniku</td><td>#hashtag zapisany w pamięci + plik procedury</td></tr>
+<tr><td>Projekty i pamięć</td><td>stały kontekst pracy</td><td>Notebooks i pamięć Copilota</td></tr>
+<tr><td>Agenci</td><td>łańcuch kroków z kontrolą</td><td>rozmowa wieloetapowa z checklistą na każdym kroku</td></tr>
+<tr><td>MCP i narzędzia</td><td>dostęp do danych z innych systemów</td><td>załączony plik, eksport z systemu do Excela</td></tr>
+<tr><td>Biblioteka zespołu</td><td>wspólne, sprawdzone procedury</td><td>zapisane prompty + kanał chaptera z procedurami</td></tr>
+</table>
+<div class="spacer"></div>
+<p class="body" style="max-width:1500px">Wszystko to działa w Copilot Chat, który ma każdy, bez dodatkowej licencji. Notebooks trafiły do Copilot Chat w czerwcu 2026.</p>
+<p class="source">Źródła: Microsoft 365 Copilot, „What’s new” (styczeń i czerwiec 2026); support.microsoft.com (Prompt Gallery, pamięć i instrukcje). [Przykłady do walidacji z działem odpowiedzialnym przed szkoleniem.]</p>
+<aside>Uczciwie: nie ma tu wygody Claude Code ani dowolnych serwerów MCP. Ale większość tych funkcji to wygodne opakowanie na trzy rzeczy: instrukcję, kontekst i powtarzalność. Każdą z nich da się zrobić ręcznie. Przed szkoleniem sprawdzić, co jest włączone w naszym tenancie i czy mamy pełną licencję M365 Copilot, czy Copilot Chat.</aside>
+</section>
+
+<section id="drabina" lang="pl">
+<p class="eyebrow">Sześć szczebli</p>
+<h2>Od jednego zdania do systemu zespołu</h2>
+<div style="position:relative; width:1664px; height:620px; margin-top:32px">
+<div class="step" style="position:absolute; left:0px; top:420px; width:261px; height:200px"><p class="tag">1</p><h3>Pytanie</h3><p class="small">„Podsumuj wątek”</p></div>
+<div class="step" style="position:absolute; left:281px; top:344px; width:261px; height:276px"><p class="tag">2</p><h3>Dobry prompt</h3><p class="small">cel, kontekst, źródła, oczekiwania</p></div>
+<div class="step" style="position:absolute; left:562px; top:268px; width:261px; height:352px"><p class="tag">3</p><h3>Rozmowa</h3><p class="small">pytania od AI, szkic, krytyka, poprawka</p></div>
+<div class="step" style="position:absolute; left:843px; top:192px; width:261px; height:428px"><p class="tag">4</p><h3>Wielokrotny użytek</h3><p class="small">zapisane prompty, pamięć, #hashtagi</p></div>
+<div class="step" style="position:absolute; left:1124px; top:116px; width:261px; height:504px"><p class="tag">5</p><h3>Własny system</h3><p class="small">procedury w plikach, Notebook z materiałami</p></div>
+<div class="step-hi" style="position:absolute; left:1403px; top:40px; width:261px; height:580px"><p class="tag" style="color:#F0A868">6</p><h3 style="color:#F7F4EE">System zespołu</h3><p class="small" style="color:#C3CAD4">biblioteka promptów i procedur w kanale chaptera</p></div>
+<p style="position:absolute; left:0px; top:290px; width:261px; font-size:24px; font-weight:600; line-height:1.25; color:#A94C1C; margin:0">Stąd większość ocenia Copilota</p>
+<x-shape kind="arrow-down" style="position:absolute; left:112px; top:364px; width:32px; height:44px; background:#A94C1C"></x-shape>
+</div>
+<aside>Sześć szczebli: pytanie, dobry prompt, rozmowa wieloetapowa, prompt wielokrotnego użytku, własny system, system zespołu. Większość ludzi stoi na pierwszym i ocenia narzędzie z tej wysokości. Kolejne slajdy to demo szczebli 2, 3, 5 i przykład złożony.</aside>
+</section>
+
+<section id="prompt" lang="pl">
+<p class="eyebrow">Szczebel 2 · demo na żywo</p>
+<h2>Anatomia dobrego promptu</h2>
+<div class="row" style="margin-top:48px; gap:64px; align-items:flex-start">
+<div style="width:460px; display:flex; flex-direction:column; gap:16px; flex:none">
+<p class="tag" style="color:#6B7280">Zamiast tego</p>
+<div class="box"><p class="body" style="font-size:32px">„Przygotuj mnie do rozmowy 1:1.”</p></div>
+<p class="small">Wynik: ogólniki, które pasują do każdego człowieka i każdego zespołu.</p>
+</div>
+<div style="flex:1; display:flex; flex-direction:column; gap:16px">
+<p class="tag">Napisz tak</p>
+<div class="row rise" style="gap:24px; align-items:flex-start; --i:1"><p class="pill-dark" style="width:200px; flex:none">Cel</p><p class="body" style="padding-top:14px">Chcę przygotować się do rozmowy 1:1 z osobą z mojego chaptera.</p></div>
+<div class="row rise" style="gap:24px; align-items:flex-start; --i:2"><p class="pill-dark" style="width:200px; flex:none">Kontekst</p><p class="body" style="padding-top:14px">Jestem liderem testerów; osoba jest u nas 8 miesięcy, kwartał temu zmieniła zespół produktowy.</p></div>
+<div class="row rise" style="gap:24px; align-items:flex-start; --i:3"><p class="pill-dark" style="width:200px; flex:none">Źródła</p><p class="body" style="padding-top:14px">Nasze czaty z ostatniego miesiąca i notatka z poprzedniego 1:1 [plik].</p></div>
+<div class="row rise" style="gap:24px; align-items:flex-start; --i:4"><p class="pill-dark" style="width:200px; flex:none">Oczekiwania</p><p class="body" style="padding-top:14px">5 tematów z pytaniem otwartym przy każdym; osobno sygnały do obserwacji. Maks. pół strony.</p></div>
+</div>
+</div>
+<aside>Demo na żywo: ten sam temat, prompt jednozdaniowy kontra prompt z celem, kontekstem, źródłami i oczekiwaniami. Pokazać różnicę na ekranie. Dane do demo zanonimizowane. Dodać: „Zanim odpowiesz, zadaj mi 3 pytania” — to już wejście na szczebel 3.</aside>
+</section>
+
+<section id="hashtag" lang="pl">
+<p class="eyebrow">Szczebel 4–5 · skill bez skilli</p>
+<h2>Twój własny #hashtag w pamięci Copilota</h2>
+<div class="row" style="margin-top:40px; gap:56px; align-items:flex-start">
+<div style="flex:1.15; display:flex; flex-direction:column; gap:16px">
+<p class="tag">1. Raz: zdefiniuj</p>
+<div class="box"><p class="small" style="color:#18202C">„Zapamiętaj: gdy napiszę <b>#review-testów</b>, sprawdź dołączoną story i przypadki testowe: 1) pokrycie kryteriów akceptacji w tabeli, 2) brakujące ścieżki negatywne i graniczne, 3) czytelność kroków. Wynik: tabela uwag + 3 zdania podsumowania. Na końcu checklista: czy każda uwaga ma propozycję?”</p></div>
+<p class="tag" style="margin-top:8px">2. Potem: używaj</p>
+<div class="box-hi"><p class="small" style="color:#18202C"><b>#review-testów</b> [wklejona story i przypadki]</p></div>
+</div>
+<div style="flex:1; display:flex; flex-direction:column; gap:20px">
+<p class="tag">3. Zawsze: udoskonalaj</p>
+<div class="rise" style="--i:1"><h3>Jeden hashtag = jedna procedura</h3><p class="small" style="margin-top:6px">krótka nazwa, jasny wynik, checklista na końcu</p></div>
+<div class="rise" style="--i:2"><h3>Testuj na 3 przykładach</h3><p class="small" style="margin-top:6px">po każdym słabym wyniku jedna poprawka definicji</p></div>
+<div class="rise" style="--i:3"><h3>Trzymaj kopię w pliku lub Notebooku</h3><p class="small" style="margin-top:6px">pamięć bywa zawodna, plik da się udostępnić zespołowi</p></div>
+</div>
+</div>
+<aside>Demo na żywo w Copilot Chat. Najpierw zapisujemy definicję w pamięci, potem w nowej rozmowie wywołujemy samym hashtagiem. To jest odpowiednik skilla: instrukcja, kroki, format wyniku i checklista, uruchamiane jednym słowem. Przed szkoleniem przetestować, czy pamięć niezawodnie przywołuje definicję; jeśli nie, pokazać wariant z plikiem w Notebooku.</aside>
+</section>
+
+<section id="lancuch" lang="pl">
+<p class="eyebrow">Szczebel 3 + 5 · przykład złożony</p>
+<h2>Od transkrypcji do decyzji</h2>
+<div class="row" style="margin-top:64px; gap:8px; align-items:stretch">
+<div class="box rise" style="flex:1; --i:1"><p class="tag">1</p><h3>Ustalenia</h3><p class="small">z wklejonej transkrypcji: decyzje, otwarte kwestie, ryzyka z cytatem i osobą</p></div>
+<x-shape kind="arrow-right" style="background:#A94C1C; width:48px; height:24px; align-self:center; flex:none"></x-shape>
+<div class="box rise" style="flex:1; --i:2"><p class="tag">2</p><h3>Zadania</h3><p class="small">tabela: tytuł, właściciel, termin, kryterium końca</p></div>
+<x-shape kind="arrow-right" style="background:#A94C1C; width:48px; height:24px; align-self:center; flex:none"></x-shape>
+<div class="box rise" style="flex:1; --i:3"><p class="tag">3</p><h3>Komunikacja</h3><p class="small">mail do osób spoza spotkania, 5 zdań, bez żargonu</p></div>
+<x-shape kind="arrow-right" style="background:#A94C1C; width:48px; height:24px; align-self:center; flex:none"></x-shape>
+<div class="box rise" style="flex:1; --i:4"><p class="tag">4</p><h3>Następny krok</h3><p class="small">3 pytania, które zamkną ryzyka</p></div>
+<x-shape kind="arrow-right" style="background:#A94C1C; width:48px; height:24px; align-self:center; flex:none"></x-shape>
+<div class="box-hi rise" style="flex:1; --i:5"><p class="tag">5</p><h3>Człowiek</h3><p class="small">sprawdza, poprawia, podpisuje i wysyła</p></div>
+</div>
+<div class="row" style="margin-top:40px; gap:24px; align-items:center; background:#ECE6DA; padding:28px 32px">
+<x-icon name="CheckCircle" style="color:#A94C1C; width:48px; height:48px"></x-icon>
+<p class="body" style="color:#18202C"><b>Na każdym kroku:</b> sprawdź wynik, popraw, dopiero potem idź dalej. Odpowiedzialność zostaje przy autorze.</p>
+</div>
+<div class="spacer"></div>
+<p class="body">Czas: [przed / po — zmierzyć na własnym przykładzie]. Ten sam łańcuch zapisany jako procedura służy całemu chapterowi.</p>
+<aside>Łańcuch na żywo na zanonimizowanej transkrypcji. Na każdym kroku człowiek sprawdza i poprawia. Pokazać, że to autor podpisuje wynik. Przed szkoleniem zmierzyć ten łańcuch na własnym przykładzie i wpisać realny czas przed i po.</aside>
+</section>
+
+<section id="przyklady" lang="pl">
+<p class="eyebrow">Mój warsztat · to samo podejście, różne narzędzia</p>
+<h2>AI tam, gdzie przetwarzam informację, także po pracy</h2>
+<div class="grid3" style="margin-top:40px">
+<div class="card rise" style="--i:1"><h3>Jadłospis tygodniowy</h3><p class="small">plan posiłków i lista zakupów z bazy przepisów</p></div>
+<div class="card rise" style="--i:2"><h3>ChoirBookAI</h3><p class="small">nuty i śpiewnik dla parafialnego chóru</p></div>
+<div class="card rise" style="--i:3"><h3>Organista</h3><p class="small">dobór pieśni na Mszę, rotacja repertuaru, rejestracje organowe</p></div>
+<div class="card rise" style="--i:4"><h3>Korepetycje</h3><p class="small">materiały i zadania maturalne z matematyki</p></div>
+<div class="card rise" style="--i:5"><h3>Nauka Lean</h3><p class="small">lekcje krok po kroku i eksperymenty z formalizacją</p></div>
+<div class="card rise" style="--i:6"><h3>Data Science</h3><p class="small">system procedur do audytowalnego budowania modeli</p></div>
+</div>
+<div class="spacer"></div>
+<p class="body">Szczegóły chętnie pokażę po szkoleniu. Każdy z tych systemów zaczął się od jednego „dlaczego nie AI?”.</p>
+<aside>Galeria własnych przykładów, bez wchodzenia w szczegóły. Celem jest pokazanie, że ten sam sposób myślenia (czasownik, procedura, weryfikacja) działa w bardzo różnych dziedzinach. Kto zainteresowany, dostaje szczegóły offline. [Uzupełnić 1 zdanie o tym, od czego zaczął się każdy z systemów.]</aside>
+</section>
+
+<section id="styl" class="dark" lang="pl">
+<p class="eyebrow">Najważniejsze na koniec</p>
+<h2>Nie kopiuj mojego stylu. Zbuduj własny.</h2>
+<div class="row" style="margin-top:64px; gap:32px; align-items:stretch">
+<div class="card rise" style="--i:1"><p class="tag">01 · Zauważ</p><h3>Pytaj „dlaczego nie AI?”</h3><p class="small">przy każdym zadaniu z informacją, przez 30 dni</p></div>
+<div class="card rise" style="--i:2"><p class="tag">02 · Zapisz</p><h3>Co zadziałało, zostaje</h3><p class="small">zapisany prompt, #hashtag, procedura w pliku</p></div>
+<div class="card rise" style="--i:3"><p class="tag">03 · Udoskonalaj</p><h3>Jedna poprawka po każdym użyciu</h3><p class="small">definicja, przykład, punkt checklisty</p></div>
+</div>
+<div class="spacer"></div>
+<p class="lead" style="max-width:1500px">System pracy z AI to nie narzędzie. To Twoje nawyki i Twoja biblioteka, budowane konsekwentnie.</p>
+<aside>Nie narzucam swojego stylu. Moje przykłady to tylko dowód, że się da. Każdy z was pracuje inaczej, więc i jego system będzie inny. Wspólne są trzy ruchy: zauważ, zapisz, udoskonalaj.</aside>
+</section>
+
+<section id="toolbox" lang="pl">
+<p class="eyebrow">Po szkoleniu</p>
+<h2>Toolbox do samodzielnej praktyki</h2>
+<div class="row" style="margin-top:56px; gap:32px; align-items:stretch">
+<div class="card rise" style="--i:1"><x-icon name="Tool" style="color:#A94C1C; width:48px; height:48px"></x-icon><h3>Zadania z Copilot Chat</h3><p class="small">od podstawowych po sprytne i kreatywne, każde z promptem startowym</p></div>
+<div class="card rise" style="--i:2"><x-icon name="Chat" style="color:#A94C1C; width:48px; height:48px"></x-icon><h3>Pytania do dyskusji</h3><p class="small">na spotkanie chaptera i do samorefleksji</p></div>
+<div class="card rise" style="--i:3"><x-icon name="Users" style="color:#A94C1C; width:48px; height:48px"></x-icon><h3>Wspólne miejsce</h3><p class="small">wrzuć swój prompt, #hashtag lub procedurę i pochwal się pomysłem</p></div>
+</div>
+<div class="spacer"></div>
+<p style="font-size:40px; font-weight:600; line-height:1.2; margin:0">Kaskada: jeśli uznasz, że to ma sens, <span style="color:#A94C1C">przenieś to do swojego chaptera</span>.</p>
+<p class="small" style="margin-top:16px">[Link do folderu z toolboxem] · [kanał lub miejsce na wspólne prompty]</p>
+<aside>Zapowiedź toolboxu wysyłanego po szkoleniu. Samodzielna praktyka odbywa się po spotkaniu. Zachęcić do dzielenia się własnymi rozwiązaniami. Kaskada do zespołów jest dobrowolna: „jeśli uznacie, że ma sens”.</aside>
+</section>
+
+<section id="finale" class="dark" lang="pl">
+<p class="eyebrow">Powrót na strych</p>
+<div class="spacer"></div>
+<p class="serif" style="font-size:120px; line-height:1.02; margin:0">Romantyk nie zniknął.</p>
+<p class="lead" style="max-width:1400px; margin-top:40px">To on wybiera problem, ocenia, czy dowód jest piękny, i podpisuje się pod wynikiem. Zniknęło tylko przepisywanie na czysto.</p>
+<div class="spacer"></div>
+<div class="rule"></div>
+<p style="font-size:44px; font-weight:600; line-height:1.2; margin:32px 0 0 0">Jutro, przy pierwszym zadaniu: <span style="color:#F0A868">dlaczego nie AI?</span></p>
+<aside>Klamra z romantykiem ze slajdu 2. Romantyk nie zniknął: wybiera problem, ocenia piękno dowodu, bierze odpowiedzialność. Zniknęło przepisywanie na czysto. Jedno zdanie do zapamiętania: „Jutro, przy pierwszym zadaniu, zapytajcie siebie: dlaczego nie AI?”</aside>
+</section>
+
+<section id="sep-appendix" class="dark" lang="pl" data-transition="fade">
+<p class="eyebrow">Appendix</p>
+<div class="spacer"></div>
+<div class="rule"></div>
+<h1 style="margin-top:40px">Pogłębienia, analizy i źródła</h1>
+<p class="lead">Do pytań po prezentacji i do samodzielnej lektury.</p>
+<div class="spacer"></div>
+<aside>Appendix nie jest prezentowany w głównej godzinie. Służy do odpowiedzi na pytania i jako materiał do rozesłania.</aside>
+</section>
+
+<section id="pytania" lang="pl">
+<p class="eyebrow">Appendix · Riemann i nasza praca</p>
+<h2>Pytania otwarte do dyskusji</h2>
+<div class="grid3" style="margin-top:40px">
+<div class="card"><h3>Czy wynik sprawdzony, ale niezrozumiany, jest wiedzą?</h3><p class="small">Gdzie w naszej pracy akceptujemy wyniki, których nie rozumiemy?</p></div>
+<div class="card"><h3>Kto odpowiada za wynik zrobiony z AI?</h3><p class="small">Autor, recenzent, a może ten, kto zaprojektował weryfikację?</p></div>
+<div class="card"><h3>Co jest naszym Lean?</h3><p class="small">Które z naszych testów i przeglądów naprawdę coś sprawdzają?</p></div>
+<div class="card"><h3>Gdzie produkujemy „slop”?</h3><p class="small">Dokumenty, których nikt nie czyta, bo są za długie lub zbyt ogólne</p></div>
+<div class="card"><h3>Kim jest ekspert, gdy AI pisze dowód?</h3><p class="small">Ten, kto wybiera problem, ocenia wynik i umie zadać właściwe pytanie?</p></div>
+<div class="card"><h3>Jak nie oduczyć się myślenia?</h3><p class="small">Co juniorzy muszą umieć sami, zanim przyspieszą z AI?</p></div>
+</div>
+<aside>Pytania wyrastające z historii Riemanna, do zostawienia sali i do toolboxu. Dobre na spotkanie chaptera po szkoleniu.</aside>
+</section>
+
+<section id="piloty" class="foot" lang="pl">
+<p class="eyebrow">Appendix · MIT NANDA · „The GenAI Divide” · 2025</p>
+<div class="row" style="flex:1; gap:96px; align-items:center">
+<div style="flex:1; display:flex; flex-direction:column; gap:24px">
+<p class="mega">95%</p>
+<p style="font-size:40px; font-weight:600; line-height:1.2; margin:0">firmowych pilotaży genAI bez mierzalnego efektu w wynikach</p>
+<p class="body">Wysoka adopcja, mała transformacja.</p>
+</div>
+<div style="flex:1.1; display:flex; flex-direction:column; gap:24px">
+<p class="tag">Co odróżniało udane wdrożenia</p>
+<div class="box-hi rise" style="--i:1"><h3>Adopcję prowadzili menedżerowie liniowi</h3><p class="small">nie tylko centralne laboratorium AI. <b style="color:#A94C1C">To jesteście Wy.</b></p></div>
+<div class="box rise" style="--i:2"><h3>AI wpięte w realny przepływ pracy</h3><p class="small">zamiast osobnego demo obok codziennych zadań</p></div>
+<div class="box rise" style="--i:3"><h3>Uczenie się z użycia</h3><p class="small">ludzie i systemy, które poprawiają się z każdą iteracją</p></div>
+</div>
+</div>
+<p class="source">Źródło: MIT NANDA, „The GenAI Divide: State of AI in Business 2025” (za: Fortune, 18.08.2025). Metodologia była krytykowana; dotyczy pilotaży z celem wynikowym.</p>
+<aside>Około 95% firmowych pilotaży genAI nie dało mierzalnego efektu w wynikach. Co odróżniało udane? Między innymi to, że adopcję prowadzili menedżerowie liniowi, a nie tylko centralne laboratorium AI. Pauza: „To jesteście wy.” Uczciwie dodać, że metodologia raportu była krytykowana — mówimy o pilotażach z celem P&amp;L, nie o codziennej pracy jednostki.</aside>
+</section>
+
+<section id="frontier" class="foot" lang="pl">
+<p class="eyebrow">Appendix · Microsoft Work Trend Index · 2026</p>
+<div class="row" style="flex:1; gap:96px; align-items:center">
+<div style="flex:1; display:flex; flex-direction:column; gap:24px">
+<p class="mega">16%</p>
+<p style="font-size:40px; font-weight:600; line-height:1.2; margin:0">użytkowników AI to „Frontier Professionals”</p>
+<p class="body">Używają agentów do wieloetapowej pracy i budują własne systemy.</p>
+</div>
+<div style="flex:1.1; display:flex; flex-direction:column; gap:24px">
+<p class="tag">Co ich wyróżnia</p>
+<div class="box-hi rise" style="--i:1"><h3>Nie oddają AI swojego myślenia</h3><p class="small">AI wykonuje, oni decydują, co jest dobre</p></div>
+<div class="box rise" style="--i:2"><h3>Wyżej cenią krytyczne myślenie i kontrolę jakości</h3><p class="small">w każdej mierze z tej kategorii w badaniu</p></div>
+<div class="box rise" style="--i:3"><h3>Chronią własne umiejętności</h3><p class="small">żeby nie zanikały przy codziennym użyciu AI</p></div>
+</div>
+</div>
+<p class="source">Źródło: Microsoft, „2026 Work Trend Index Annual Report: Agents, human agency, and the opportunity for every organization”, 5.05.2026</p>
+<aside>Najbardziej zaawansowani użytkownicy AI to około 16% badanych. Wyróżnia ich nie to, że bardziej ufają AI, tylko to, że wyżej cenią krytyczne myślenie i kontrolę jakości. To dobra wiadomość dla ekspertów: im lepiej znasz swoją dziedzinę, tym lepiej sprawdzasz AI.</aside>
+</section>
+
+<section id="role" lang="pl">
+<p class="eyebrow">Appendix · czasowniki × role w chapterach</p>
+<h2>„Przetłumacz” nie znaczy „na angielski”</h2>
+<table style="margin-top:40px; width:1664px; font-size:24px; color:#18202C">
+<tr style="background:#ECE6DA"><th style="width:17%">Rola</th><th style="width:42%">Przetłumacz formę w formę</th><th style="width:41%">Przygotuj decyzję</th></tr>
+<tr><td>Programista</td><td>diff z PR → opis zmian dla recenzenta i biznesu</td><td>dwa warianty architektury z ryzykami</td></tr>
+<tr><td>Analityk systemowy</td><td>notatka z warsztatu → user stories z kryteriami</td><td>lista sprzeczności i pytań w wymaganiach</td></tr>
+<tr><td>Tester</td><td>user story → przypadki testowe i ścieżki brzegowe</td><td>zakres regresji według ryzyka zmian</td></tr>
+<tr><td>BI</td><td>zapytanie SQL → wyjaśnienie dla biznesu</td><td>narracja do dashboardu: co się zmieniło i dlaczego</td></tr>
+<tr><td>Data Science</td><td>wyniki modelu → podsumowanie dla interesariuszy</td><td>hipotezy i eksperymenty do sprawdzenia</td></tr>
+<tr style="background:#F6E3D3"><td>Lider ludzi</td><td>notatki z 1:1 → plan rozwoju</td><td>agenda trudnej rozmowy, argumenty za i przeciw</td></tr>
+</table>
+<div class="spacer"></div>
+<p class="body">Ćwiczenie: każda rola na sali dopisuje jeden własny przykład.</p>
+<aside>Przejść po rolach z sali. Poprosić każdą rolę o jeden własny przykład tłumaczenia formy w formę. Wiersz lidera podkreślony, bo wszyscy na sali są też liderami ludzi.</aside>
+</section>
+
+<section id="skill" lang="pl">
+<p class="eyebrow">Appendix · szczebel 5 · procedura w pliku</p>
+<h2>Procedura w pliku zamiast w głowie</h2>
+<div class="row" style="margin-top:40px; gap:64px; align-items:flex-start">
+<div class="box" style="flex:1.1; gap:14px; padding:32px 36px">
+<p class="small" style="font-weight:600; color:#18202C">Procedura - review przypadków testowych.docx</p>
+<hr style="border-top:2px solid #CFC6B5; margin:4px 0">
+<p class="small"><b style="color:#A94C1C">ROLA</b> doświadczony test lead w naszej organizacji</p>
+<p class="small"><b style="color:#A94C1C">WEJŚCIE</b> przypadki testowe + user story</p>
+<p class="small"><b style="color:#A94C1C">KROKI</b> pokrycie kryteriów, ścieżki negatywne, czytelność</p>
+<p class="small"><b style="color:#A94C1C">STANDARD</b> 3–5 zasad naszego zespołu</p>
+<p class="small"><b style="color:#A94C1C">FORMAT</b> tabela uwag + 3 zdania podsumowania</p>
+<p class="small"><b style="color:#A94C1C">CHECKLISTA</b> każda uwaga ma propozycję? nic spoza story?</p>
+<p class="small"><b style="color:#A94C1C">PRZYKŁADY</b> dwie dobre uwagi</p>
+</div>
+<div style="flex:1; display:flex; flex-direction:column; gap:24px">
+<p class="tag">Wywołanie</p>
+<div class="box-hi"><p class="body" style="color:#18202C">„Wykonaj procedurę z załączonego pliku [Procedura…] na materiale z pliku […]. Na końcu przejdź checklistę i pokaż jej wynik.” Plik możesz też trzymać w Notebooku.</p></div>
+<p class="tag" style="margin-top:8px">Dlaczego to działa</p>
+<p class="body">Instrukcja nie ginie w historii czatu.</p>
+<p class="body">Zespół poprawia jeden plik, korzystają wszyscy.</p>
+<p class="body"><b style="color:#18202C">Checklista to Twój mały Lean.</b></p>
+</div>
+</div>
+<aside>Pokazać plik w OneDrive: rola, kroki, szablon wyniku, checklista weryfikacji, dwa przykłady. To jest skill, tylko trzymany w dokumencie. Wywołanie jednym promptem. Klamra do matematyki: checklista pełni rolę Lean — sprawdza, zanim wynik pójdzie dalej. Warto pokazać przypadek, w którym checklista złapała błąd Copilota.</aside>
+</section>
+
+<section id="lider" lang="pl" data-transition="fade">
+<p class="eyebrow">Appendix · Lider jako mnożnik</p>
+<h2>Pięć nawyków chaptera</h2>
+<div class="row" style="margin-top:56px; gap:24px; align-items:stretch">
+<div class="card rise" style="--i:1"><p class="tag">01</p><h3>Pokazuj, nie tylko mów</h3><p class="small">własne użycie na ekranie, na spotkaniu chaptera</p></div>
+<div class="card rise" style="--i:2"><p class="tag">02</p><h3>Wspólna biblioteka</h3><p class="small">procedury i prompty w kanale chaptera</p></div>
+<div class="card rise" style="--i:3"><p class="tag">03</p><h3>10 minut na sprint</h3><p class="small">show &amp; tell: co zadziałało, co nie</p></div>
+<div class="card rise" style="--i:4"><p class="tag">04</p><h3>Mierz wybrane zadania</h3><p class="small">czas i jakość przed i po, zamiast odczuć</p></div>
+<div class="card rise" style="--i:5"><p class="tag">05</p><h3>Jawność</h3><p class="small">mówimy, gdzie pomogło AI; za wynik odpowiada autor</p></div>
+</div>
+<div class="spacer"></div>
+<p style="font-size:40px; font-weight:600; line-height:1.2; margin:0">Juniorzy: <span style="color:#A94C1C">najpierw rozumieć, potem przyspieszać.</span></p>
+<aside>Lider pokazuje własne użycie, nie tylko o nim mówi. Zespół ma wspólną bibliotekę promptów i procedur. Raz na sprint 10 minut show &amp; tell. Mierzymy wybrane zadania przed i po. Mówienie „zrobiłem to z AI” jest normalne, a odpowiedzialność zostaje przy autorze. Ryzyko oduczania się: lider pilnuje, żeby juniorzy najpierw rozumieli. Dyskusja: który nawyk wprowadzisz jako pierwszy?</aside>
+</section>
+
+<section id="wyzwanie" lang="pl">
+<p class="eyebrow">Appendix · plan na 30 dni, propozycja</p>
+<h2>Wyzwanie: codziennie jedno „dlaczego nie AI?”</h2>
+<div style="display:flex; flex-direction:column; gap:32px; margin-top:56px">
+<div class="row" style="gap:40px; align-items:center">
+<div style="width:560px; flex:none"><p class="tag">Dni 1–10 · Ja</p><p class="body">jedno zadanie dziennie przechodzi test, wynik w kanale chaptera</p></div>
+<div class="row" style="gap:12px"><p class="day1">1</p><p class="day1">2</p><p class="day1">3</p><p class="day1">4</p><p class="day1">5</p><p class="day1">6</p><p class="day1">7</p><p class="day1">8</p><p class="day1">9</p><p class="day1">10</p></div>
+</div>
+<div class="row" style="gap:40px; align-items:center">
+<div style="width:560px; flex:none"><p class="tag">Dni 11–20 · Para</p><p class="body">wymiana najlepszego promptu tygodnia, poprawki we dwoje</p></div>
+<div class="row" style="gap:12px"><p class="day2">11</p><p class="day2">12</p><p class="day2">13</p><p class="day2">14</p><p class="day2">15</p><p class="day2">16</p><p class="day2">17</p><p class="day2">18</p><p class="day2">19</p><p class="day2">20</p></div>
+</div>
+<div class="row" style="gap:40px; align-items:center">
+<div style="width:560px; flex:none"><p class="tag">Dni 21–30 · Chapter</p><p class="body">3 procedury w bibliotece i lista barier dla organizacji</p></div>
+<div class="row" style="gap:12px"><p class="day3">21</p><p class="day3">22</p><p class="day3">23</p><p class="day3">24</p><p class="day3">25</p><p class="day3">26</p><p class="day3">27</p><p class="day3">28</p><p class="day3">29</p><p class="day3">30</p></div>
+</div>
+</div>
+<aside>Codziennie jedno zadanie przechodzi test „dlaczego nie AI?”. Wynik ląduje w kanale chaptera. Po 30 dniach chapter ma własną bibliotekę procedur i listę barier do zgłoszenia. Etapy to propozycja do dopasowania z liderami.</aside>
+</section>
+
+<section id="zrodla" lang="pl">
+<p class="eyebrow">Appendix</p>
+<h2>Źródła</h2>
+<div class="row" style="margin-top:40px; gap:64px; align-items:flex-start">
+<div style="flex:1; display:flex; flex-direction:column; gap:14px">
+<p class="tag">Matematyka</p>
+<p class="small">T. Tao i in., Equational Theories Project, arXiv 2512.07087</p>
+<p class="small">Scientific American, „AI uncovers solutions to Erdős problems”, 12.02.2026</p>
+<p class="small">Tsoukalas i in. (DeepMind), arXiv 2605.22763, 05.2026</p>
+<p class="small">OpenAI Academy, „Terence Tao: AI is ready for primetime”, 6.03.2026</p>
+<p class="small">Al Jazeera, 21.11.2026; IEEE Spectrum; TechSpot: dowód Hipotezy Riemanna</p>
+<p class="small">Quanta Magazine: Tao (06.2026), problemy Erdősa (08.2026)</p>
+</div>
+<div style="flex:1; display:flex; flex-direction:column; gap:14px">
+<p class="tag">Praca i organizacje</p>
+<p class="small">Dell’Acqua i in., „Navigating the Jagged Technological Frontier”, Organization Science 2026</p>
+<p class="small">Dell’Acqua i in., „The Cybernetic Teammate”, NBER w33641</p>
+<p class="small">METR, „Early-2025 AI and experienced OS developers”, 10.07.2025</p>
+<p class="small">MIT NANDA, „The GenAI Divide 2025” (za: Fortune, 18.08.2025)</p>
+<p class="small">Microsoft, Work Trend Index 2026, 5.05.2026</p>
+<p class="small">Anthropic Economic Index, 01.2026; Microsoft 365 Copilot „What’s new” 2026</p>
+</div>
+</div>
+<aside>Pełne linki w dokumencie roboczym, w sekcji Źródła.</aside>
+</section>
+
+</body></html>
