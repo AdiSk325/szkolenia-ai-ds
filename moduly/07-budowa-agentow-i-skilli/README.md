@@ -1,0 +1,127 @@
+# 07. Budowa własnych agentów i zestawów skilli
+
+Konspekt trenera. Wersja robocza do dopracowania.
+
+| | |
+| --- | --- |
+| Poziom | 3 Budowanie |
+| Ścieżki | C. Twórca (zalecane dla D) |
+| Czas | 2 × 180 min (dwie sesje w odstępie 1–2 tygodni) |
+| Forma | warsztat przy komputerach |
+| Liczba osób | do 12 |
+| Wymagania wstępne | 04, 06 |
+| Narzędzia i dostępy | VS Code z Copilotem (lub inny agent kodujący), Python lub Node, repo zespołu |
+| Status | szkic |
+| Fakty o narzędziach sprawdzone | do zrobienia przed pierwszą edycją |
+
+## Po tym szkoleniu uczestnik…
+
+…buduje w repo zespołu skill, wyspecjalizowanego agenta i serwer MCP, sprawdza je zestawem przypadków testowych i udostępnia zespołowi jako pakiet.
+
+## Teza do obalenia
+
+„Dobry agent to instrukcje, narzędzia i ewaluacja. Bez ewaluacji to tylko demo.” Uczestnicy mierzą wynik agenta na zestawie przypadków przed i po poprawkach.
+
+## Bohater i jego poniedziałek
+
+Programista z plikiem instrukcji z modułu 06, który chce, żeby agent robił przegląd PR według standardów zespołu albo obsługiwał wewnętrzne API.
+
+## Cele
+
+Uczestnik potrafi:
+
+1. zaprojektować architekturę: instrukcje, skille, agenci, narzędzia, MCP, hooki, pluginy
+2. napisać skill (`SKILL.md` + skrypt) i agenta z ograniczonym zestawem narzędzi
+3. zbudować minimalny serwer MCP i podłączyć go do agenta
+4. przygotować zestaw przypadków testowych i ocenić agenta przed i po poprawkach
+5. zabezpieczyć agenta: uprawnienia, sekrety, prompt injection, człowiek w pętli
+
+## Agenda
+
+### Sesja 1 (180 min)
+
+| Czas | Blok | Forma | Po co |
+| --- | --- | --- | --- |
+| 0:00–0:10 | Demo: zestaw skilli i agent robią przegląd PR według standardów zespołu | demo (nagranie) | Pokaż, potem powiedz |
+| 0:10–0:15 | Teza i agenda obu sesji | kadr z tezą | Obietnica |
+| 0:15–0:40 | Architektura: instrukcje, skille (wczytywane, gdy potrzebne), agenci, narzędzia, MCP, hooki, pluginy | jeden schemat | Mapa pojęć |
+| 0:40–1:20 | Ćwiczenie 1: Pierwszy skill w repo | ćwiczenie indywidualne | Skill w kodzie |
+| 1:20–1:30 | Przerwa |  |  |
+| 1:30–2:10 | Ćwiczenie 2: Agent z ograniczonymi narzędziami | ćwiczenie indywidualne | Specjalizacja |
+| 2:10–2:45 | Ewaluacja: zestaw przypadków, kryteria, ocena ręczna i przez model | przykład tabeli wyników | Nić weryfikacji |
+| 2:45–3:00 | Podsumowanie, zadanie między sesjami: skill dla własnego zespołu z 5 przypadkami testowymi | wezwanie do działania | Praca własna |
+
+### Sesja 2 (180 min)
+
+| Czas | Blok | Forma | Po co |
+| --- | --- | --- | --- |
+| 0:00–0:15 | Przegląd zadań między sesjami: co zadziałało, co nie | rundka | Uczenie się od siebie |
+| 0:15–0:45 | MCP: podłączenie istniejącego serwera, potem anatomia minimalnego własnego | demo + schemat | Narzędzia dla agenta |
+| 0:45–1:25 | Ćwiczenie 3: Własny serwer MCP | ćwiczenie indywidualne | Integracja |
+| 1:25–1:35 | Przerwa |  |  |
+| 1:35–2:05 | Bezpieczeństwo agentów: prompt injection, uprawnienia, sekrety, człowiek w pętli, hooki | kadry z przykładami ataków | Granica |
+| 2:05–2:40 | Ćwiczenie 4: Pakiet zespołowy z ewaluacją | ćwiczenie w zespołach | Wspólny zasób |
+| 2:40–3:00 | Dzielenie się w bibliotece zespołu, podsumowanie, ankieta | wezwanie do działania | Miara |
+
+## Ćwiczenia
+
+| # | Ćwiczenie | Czas | Forma | Sprawdza cel |
+| --- | --- | --- | --- | --- |
+| 1 | [Pierwszy skill w repo](cwiczenia/cw-01-pierwszy-skill-w-repo.md) | 40 min | indywidualnie | 2 |
+| 2 | [Agent z ograniczonymi narzędziami](cwiczenia/cw-02-agent-z-ograniczonymi-narzedziami.md) | 40 min | indywidualnie | 2 |
+| 3 | [Własny serwer MCP](cwiczenia/cw-03-wlasny-serwer-mcp.md) | 40 min | indywidualnie | 3 |
+| 4 | [Pakiet zespołowy z ewaluacją](cwiczenia/cw-04-pakiet-zespolowy-z-ewaluacja.md) | 35 min | w zespołach | 4 |
+
+## Kąt lidera
+
+Lider decyduje, które agenty mają dostęp do jakich systemów, kto zatwierdza nowy serwer MCP i kto utrzymuje pakiet zespołu po odejściu autora.
+
+## Gdzie AI nie pomaga
+
+Agent z szerokimi uprawnieniami i niezaufanym wejściem (maile, strony, zgłoszenia od klientów) to ryzyko prompt injection. Nie każda procedura potrzebuje agenta: skrypt bywa prostszy i pewniejszy.
+
+## Najsilniejszy kontrargument
+
+> Za pół roku narzędzia się zmienią i to wszystko będzie do wyrzucenia.
+
+Odpowiedź: Nazwy i formaty tak, ale skille w otwartym formacie, MCP i zestawy testowe przenoszą się między narzędziami. Ewaluacja to zasób, który zostaje.
+
+## Powiązania w cyklu
+
+- Korzysta z: 04: karta skilla; 06: plik instrukcji repo i cykl pracy z agentem
+- Przygotowuje do: 09 (agenci w Databricks), 10 (projekt końcowy)
+- Mapa całego cyklu: [docs/mapa-programu.md](../../docs/mapa-programu.md)
+
+## Pomiar
+
+- Ankieta: wspólny rdzeń z [szablonu](../../szablony/ankieta-przed-po.md) i pytania modułowe:
+    - Czy budowałeś skill, agenta lub serwer MCP?
+    - Czy mierzysz jakość agenta na zestawie przypadków?
+- Ćwiczenie sprawdzające tezę: pomiar opisany w sekcji „Teza do obalenia”
+- Miara po 30 dniach: Liczba pakietów w bibliotece zespołu, które mają ewaluację i README; liczba użytkowników innych niż autor
+
+## Materiały
+
+- Plan slajdów: [slajdy/README.md](slajdy/README.md)
+- Ćwiczenia: [cwiczenia/](cwiczenia/)
+- Źródła z oznaczeniami: [materialy/zrodla.md](materialy/zrodla.md)
+- Handouty i dane ćwiczeniowe: [materialy/](materialy/)
+
+## Ryzyka i plan B
+
+| Ryzyko | Plan B |
+| --- | --- |
+| Polityka firmy nie pozwala na zewnętrzne serwery MCP | Ćwiczenie 3 tylko na serwerze lokalnym z danymi testowymi |
+| Duże różnice poziomu w grupie | Ćwiczenia z wersją podstawową i rozszerzoną; pary mieszane |
+
+## Pytania otwarte
+
+- [ ] Język szablonu serwera MCP (Python czy TypeScript)
+- [ ] Czy budujemy na VS Code + Copilot, czy też na innych agentach kodujących
+- [ ] Format pluginów i miejsce biblioteki zespołu
+- [ ] Pre-mortem: „Jest miesiąc po szkoleniu i nikt nie zmienił sposobu pracy. Dlaczego?”
+
+## Historia edycji
+
+| Data | Grupa | Osób | Ankieta (śr. 1–5) | Wniosek | Zmiana na następną edycję |
+| --- | --- | --- | --- | --- | --- |
