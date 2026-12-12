@@ -1,21 +1,27 @@
 # Plan slajdów: 06. AI w kodowaniu i projektach
 
-Jedna myśl na slajd, tekst co najmniej 40 px, źródła w notatkach, oznaczenie rodzaju źródła na slajdzie. Plan kadrów wynika z agendy w [konspekcie](../README.md); myśli slajdów są do dopracowania.
+Jedna myśl na slajd, tekst co najmniej 40 px, źródła w notatkach, oznaczenie rodzaju źródła na slajdzie. Budżet: około 1 slajdu głównego na 4–5 minut mówienia, ćwiczenia mają jeden slajd z instrukcją.
 
-| # | Blok agendy | Myśl slajdu (jedno zdanie) | Kadr | Źródło i oznaczenie | Status |
+| # | Blok | Myśl slajdu (jedno zdanie) | Kadr | Źródło i oznaczenie | Status |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Otwarcie | Co dostaniesz i ile to potrwa | agenda i obietnica | | do zrobienia |
-| 2 | 0:00 Demo: zgłoszenie, plan, implementacja i testy w trybie agenta | [do dopracowania] | demo (nagranie) | | do zrobienia |
-| 3 | 0:10 Teza i agenda; badanie METR jako uczciwe ostrzeżenie | [do dopracowania] | kadr z liczbą | | do zrobienia |
-| 4 | 0:15 Tryby pracy i agenci kodujący: GitHub Copilot, Claude Code, OpenAI Codex, Google Antigravity, Cursor; podpowiedzi, chat, edycje, agent lokalny, agent w chmurze | [do dopracowania] | zrzuty ekranu, tabela porównawcza | | do zrobienia |
-| 5 | 0:35 Kontekst i instrukcje: pliki, workspace, plik instrukcji repo, AGENTS.md | [do dopracowania] | przykład pliku | | do zrobienia |
-| 6 | 0:50 Ćwiczenie 1: Feature z testami w trybie agenta | [do dopracowania] | ćwiczenie indywidualne | | do zrobienia |
-| 7 | 1:30 Weryfikacja: co jest naszym Lean? Testy, typy, lint, CI, przegląd przez AI i człowieka | [do dopracowania] | schemat | | do zrobienia |
-| 8 | 1:50 Ćwiczenie 2: Z agentem i bez, w parach | [do dopracowania] | ćwiczenie w parach | | do zrobienia |
-| 9 | 2:20 Ryzyka: sekrety, zmyślone pakiety, licencje, bezpieczeństwo, deskilling juniorów | [do dopracowania] | kadry z przykładami | | do zrobienia |
-| 10 | 2:40 Ćwiczenie 3: Plik instrukcji naszego repo; podsumowanie, ankieta | [do dopracowania] | ćwiczenie + wezwanie do działania | | do zrobienia |
+| 1 | Otwarcie | Za 3 godziny prowadzisz zadanie z agentem od zgłoszenia do zielonych testów | agenda i obietnica |  | do zrobienia |
+| 2 | Demo | Zgłoszenie, plan, kod, testy: agent w 4 minuty | nagranie |  | do zrobienia |
+| 3 | Teza | Agent pisze szybciej, ale bez testów nie przyspieszasz | kadr z tezą |  | do zrobienia |
+| 4 | Dowód | Doświadczeni programiści z AI: 19% wolniej, choć czuli się szybsi | jedna liczba | METR 2025 [badanie] | do zrobienia |
+| 5 | Narzędzia | Pięć agentów kodujących, ta sama zasada pracy | tabela: Copilot, Claude Code, Codex, Antigravity, Cursor | słownik, sekcja 7 [dokumentacja] | do zrobienia |
+| 6 | Tryby | Podpowiedź, chat, edycja, agent: im wyżej, tym ważniejszy plan | schemat |  | do zrobienia |
+| 7 | Cykl | Zbadaj, zaplanuj, zaimplementuj, zweryfikuj | schemat 4 kroków |  | do zrobienia |
+| 8 | Kontekst | Plik instrukcji repo: agent zna zasady zespołu | przykład pliku |  | do zrobienia |
+| 9 | Ćwiczenie 1 | Feature z testami w trybie agenta | instrukcja |  | do zrobienia |
+| 10 | Weryfikacja | Co jest naszym Lean? Testy, typy, lint, CI | schemat sita |  | do zrobienia |
+| 11 | Ćwiczenie 2 | Z agentem i bez, w parach | instrukcja + tabela czasów |  | do zrobienia |
+| 12 | Ćwiczenie 2: wynik | Nasza mediana: X minut różnicy | jedna liczba | własny pomiar | do zrobienia |
+| 13 | Ryzyka | Zmyślone pakiety, sekrety w kodzie, licencje | 3 kadry z przykładami |  | do zrobienia |
+| 14 | Juniorzy | Agent nie zastąpi zrozumienia kodu, który zatwierdzasz | kadr |  | do zrobienia |
+| 15 | Ćwiczenie 3 | Plik instrukcji Twojego repo | instrukcja |  | do zrobienia |
+| 16 | Zamknięcie | PR z plikiem instrukcji do repo zespołu w tym tygodniu | wezwanie do działania + ankieta |  | do zrobienia |
 
-Kadr: demo (nagranie), zrzut ekranu, jedna liczba, obraz, pytanie do sali, schemat poglądowy.
+Kadr: demo (nagranie), zrzut ekranu, jedna liczba, obraz, pytanie do sali, schemat poglądowy. Liczby oznaczone „własny pomiar” uzupełniamy wynikami grupy na żywo albo z poprzedniej edycji.
 
 ## Appendix
 

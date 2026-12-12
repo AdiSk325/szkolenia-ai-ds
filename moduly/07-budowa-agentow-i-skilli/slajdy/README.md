@@ -1,25 +1,26 @@
 # Plan slajdów: 07. Budowa własnych agentów i zestawów skilli
 
-Jedna myśl na slajd, tekst co najmniej 40 px, źródła w notatkach, oznaczenie rodzaju źródła na slajdzie. Plan kadrów wynika z agendy w [konspekcie](../README.md); myśli slajdów są do dopracowania.
+Jedna myśl na slajd, tekst co najmniej 40 px, źródła w notatkach, oznaczenie rodzaju źródła na slajdzie. Budżet: około 1 slajdu głównego na 4–5 minut mówienia, ćwiczenia mają jeden slajd z instrukcją.
 
-| # | Blok agendy | Myśl slajdu (jedno zdanie) | Kadr | Źródło i oznaczenie | Status |
+| # | Blok | Myśl slajdu (jedno zdanie) | Kadr | Źródło i oznaczenie | Status |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Otwarcie | Co dostaniesz i ile to potrwa | agenda i obietnica | | do zrobienia |
-| 2 | S1 0:00 Demo: zestaw skilli i agent robią przegląd PR według standardów zespołu | [do dopracowania] | demo (nagranie) | | do zrobienia |
-| 3 | S1 0:10 Teza i agenda obu sesji | [do dopracowania] | kadr z tezą | | do zrobienia |
-| 4 | S1 0:15 Architektura: instrukcje, skille (wczytywane, gdy potrzebne), agenci, narzędzia, MCP, hooki, pluginy; mapa frameworków (LangGraph, CrewAI, Microsoft Agent Framework, SDK dostawców) i platform (n8n) | [do dopracowania] | jeden schemat | | do zrobienia |
-| 5 | S1 0:40 Ćwiczenie 1: Pierwszy skill w repo | [do dopracowania] | ćwiczenie indywidualne | | do zrobienia |
-| 6 | S1 1:30 Ćwiczenie 2: Agent z ograniczonymi narzędziami | [do dopracowania] | ćwiczenie indywidualne | | do zrobienia |
-| 7 | S1 2:10 Ewaluacja: zestaw przypadków, kryteria, ocena ręczna i przez model | [do dopracowania] | przykład tabeli wyników | | do zrobienia |
-| 8 | S1 2:45 Podsumowanie, zadanie między sesjami: skill dla własnego zespołu z 5 przypadkami testowymi | [do dopracowania] | wezwanie do działania | | do zrobienia |
-| 9 | S2 0:00 Przegląd zadań między sesjami: co zadziałało, co nie | [do dopracowania] | rundka | | do zrobienia |
-| 10 | S2 0:15 MCP: podłączenie istniejącego serwera, potem anatomia minimalnego własnego | [do dopracowania] | demo + schemat | | do zrobienia |
-| 11 | S2 0:45 Ćwiczenie 3: Własny serwer MCP | [do dopracowania] | ćwiczenie indywidualne | | do zrobienia |
-| 12 | S2 1:35 Bezpieczeństwo agentów: prompt injection, uprawnienia, sekrety, człowiek w pętli, hooki; studium przypadku OpenClaw (agent osobisty z szerokimi uprawnieniami) | [do dopracowania] | kadry z przykładami ataków, oznaczenie: doniesienie | | do zrobienia |
-| 13 | S2 2:05 Ćwiczenie 4: Pakiet zespołowy z ewaluacją | [do dopracowania] | ćwiczenie w zespołach | | do zrobienia |
-| 14 | S2 2:40 Dzielenie się w bibliotece zespołu, podsumowanie, ankieta | [do dopracowania] | wezwanie do działania | | do zrobienia |
+| 1 | S1 Otwarcie | Po dwóch sesjach zespół ma pakiet: skill, agent, MCP i wynik ewaluacji | agenda i obietnica |  | do zrobienia |
+| 2 | S1 Demo | Agent robi przegląd PR według standardu zespołu | nagranie |  | do zrobienia |
+| 3 | S1 Teza | Dobry agent to instrukcje, narzędzia i ewaluacja. Bez ewaluacji to tylko demo | kadr z tezą |  | do zrobienia |
+| 4 | S1 Architektura | Instrukcje, skille, agenci, narzędzia, MCP, hooki, pluginy: co jest czym | jeden schemat | dokumentacja VS Code [dokumentacja] | do zrobienia |
+| 5 | S1 Ekosystem | Frameworki i platformy: kiedy LangGraph, kiedy n8n, kiedy wystarczy skill | mapa |  | do zrobienia |
+| 6 | S1 Ćwiczenie 1 | Pierwszy skill w repo | instrukcja |  | do zrobienia |
+| 7 | S1 Ćwiczenie 2 | Agent z ograniczonymi narzędziami | instrukcja |  | do zrobienia |
+| 8 | S1 Ewaluacja | 10 przypadków, oczekiwany wynik, ocena przed i po | przykład tabeli |  | do zrobienia |
+| 9 | S1 Zamknięcie | Zadanie: skill dla Twojego zespołu z 5 przypadkami testowymi | wezwanie do działania |  | do zrobienia |
+| 10 | S2 MCP | Jeden serwer, wiele narzędzi | schemat |  | do zrobienia |
+| 11 | S2 Ćwiczenie 3 | Własny serwer MCP | instrukcja |  | do zrobienia |
+| 12 | S2 Bezpieczeństwo | Prompt injection: polecenie ukryte w treści przejmuje agenta | przykład ataku |  | do zrobienia |
+| 13 | S2 Bezpieczeństwo | OpenClaw: popularny agent osobisty, ryzykowny w domyślnej konfiguracji | studium przypadku | TechRadar [doniesienie] | do zrobienia |
+| 14 | S2 Ćwiczenie 4 | Pakiet zespołowy z ewaluacją | instrukcja |  | do zrobienia |
+| 15 | S2 Zamknięcie | Pakiet w bibliotece zespołu z właścicielem | wezwanie do działania + ankieta |  | do zrobienia |
 
-Kadr: demo (nagranie), zrzut ekranu, jedna liczba, obraz, pytanie do sali, schemat poglądowy.
+Kadr: demo (nagranie), zrzut ekranu, jedna liczba, obraz, pytanie do sali, schemat poglądowy. Liczby oznaczone „własny pomiar” uzupełniamy wynikami grupy na żywo albo z poprzedniej edycji.
 
 ## Appendix
 

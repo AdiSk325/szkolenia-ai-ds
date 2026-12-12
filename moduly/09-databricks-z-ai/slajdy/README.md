@@ -1,25 +1,26 @@
 # Plan slajdów: 09. Databricks z AI
 
-Jedna myśl na slajd, tekst co najmniej 40 px, źródła w notatkach, oznaczenie rodzaju źródła na slajdzie. Plan kadrów wynika z agendy w [konspekcie](../README.md); myśli slajdów są do dopracowania.
+Jedna myśl na slajd, tekst co najmniej 40 px, źródła w notatkach, oznaczenie rodzaju źródła na slajdzie. Budżet: około 1 slajdu głównego na 4–5 minut mówienia, ćwiczenia mają jeden slajd z instrukcją.
 
-| # | Blok agendy | Myśl slajdu (jedno zdanie) | Kadr | Źródło i oznaczenie | Status |
+| # | Blok | Myśl slajdu (jedno zdanie) | Kadr | Źródło i oznaczenie | Status |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Otwarcie | Co dostaniesz i ile to potrwa | agenda i obietnica | | do zrobienia |
-| 2 | S1 0:00 Demo: pytanie biznesowe, Genie, SQL, weryfikacja wyniku | [do dopracowania] | demo (nagranie) | | do zrobienia |
-| 3 | S1 0:10 Teza i agenda obu sesji | [do dopracowania] | kadr z tezą | | do zrobienia |
-| 4 | S1 0:15 Mapa AI w Databricks: asystent w notebookach i SQL (Genie Code), Genie dla biznesu, AI Functions, Model Serving i AI Gateway, Agent Bricks, MLflow | [do dopracowania] | jeden schemat | | do zrobienia |
-| 5 | S1 0:40 Ćwiczenie 1: Pipeline z asystentem w notebooku | [do dopracowania] | ćwiczenie indywidualne | | do zrobienia |
-| 6 | S1 1:30 Ćwiczenie 2: Metadane A/B w Unity Catalog | [do dopracowania] | ćwiczenie w parach | | do zrobienia |
-| 7 | S1 2:10 Ćwiczenie 3: Przestrzeń Genie dla zespołu biznesowego | [do dopracowania] | ćwiczenie w parach | | do zrobienia |
-| 8 | S1 2:45 Podsumowanie sesji 1, zadanie: 10 prawdziwych pytań biznesu | [do dopracowania] | wezwanie do działania | | do zrobienia |
-| 9 | S2 0:00 VS Code i Databricks: rozszerzenie, Databricks Connect, asset bundles; agent w VS Code pracujący na kodzie Databricks | [do dopracowania] | demo | | do zrobienia |
-| 10 | S2 0:20 AI Functions w SQL: klasyfikacja, ekstrakcja, streszczenie na tabeli; koszty | [do dopracowania] | demo + kadr z kosztem | | do zrobienia |
-| 11 | S2 0:50 Ćwiczenie 4: AI Functions na tabeli i ocena próbki | [do dopracowania] | ćwiczenie indywidualne | | do zrobienia |
-| 12 | S2 1:40 Agenci w Databricks: Agent Bricks, narzędzia jako funkcje Unity Catalog, MLflow tracing i ewaluacja | [do dopracowania] | schemat | | do zrobienia |
-| 13 | S2 2:10 Ćwiczenie 5: Agent z narzędziem i ewaluacja w MLflow | [do dopracowania] | ćwiczenie indywidualne | | do zrobienia |
-| 14 | S2 2:45 Governance i koszty, podsumowanie, ankieta | [do dopracowania] | wezwanie do działania | | do zrobienia |
+| 1 | S1 Otwarcie | Po dwóch sesjach biznes ma przestrzeń Genie, a Ty agenta z ewaluacją | agenda i obietnica |  | do zrobienia |
+| 2 | S1 Demo | Pytanie biznesowe, Genie, SQL, sprawdzenie | nagranie |  | do zrobienia |
+| 3 | S1 Teza | W Databricks AI jest tak dobre jak metadane w Unity Catalog | kadr z tezą |  | do zrobienia |
+| 4 | S1 Mapa | Genie Code, Genie i Genie One, AI Functions, Model Serving, Agent Bricks, MLflow | jeden schemat | Databricks 2026 [doniesienie, dokumentacja] | do zrobienia |
+| 5 | S1 Ćwiczenie 1 | Pipeline z asystentem w notebooku | instrukcja |  | do zrobienia |
+| 6 | S1 Ćwiczenie 2 | Metadane A/B: 10 pytań przed i po opisaniu tabel | instrukcja |  | do zrobienia |
+| 7 | S1 Ćwiczenie 2: wynik | Trafność: X/10 → Y/10 | dwie liczby | własny pomiar | do zrobienia |
+| 8 | S1 Ćwiczenie 3 | Przestrzeń Genie dla zespołu biznesowego | instrukcja |  | do zrobienia |
+| 9 | S2 VS Code | Databricks w VS Code: rozszerzenie, Databricks Connect, asset bundles | zrzut ekranu |  | do zrobienia |
+| 10 | S2 AI Functions | Model w SQL na tabeli: najpierw próbka i koszt | kadr z kosztem |  | do zrobienia |
+| 11 | S2 Ćwiczenie 4 | AI Functions na tabeli i ocena próbki | instrukcja |  | do zrobienia |
+| 12 | S2 Agenci | Agent z narzędziem w Unity Catalog i śladem w MLflow | schemat |  | do zrobienia |
+| 13 | S2 Ćwiczenie 5 | Agent z ewaluacją w MLflow | instrukcja |  | do zrobienia |
+| 14 | S2 Governance | Kto odpowiada za metadane, przestrzenie Genie i budżet | kadr |  | do zrobienia |
+| 15 | S2 Zamknięcie | Jedna przestrzeń Genie dla biznesu w ciągu 30 dni | wezwanie do działania + ankieta |  | do zrobienia |
 
-Kadr: demo (nagranie), zrzut ekranu, jedna liczba, obraz, pytanie do sali, schemat poglądowy.
+Kadr: demo (nagranie), zrzut ekranu, jedna liczba, obraz, pytanie do sali, schemat poglądowy. Liczby oznaczone „własny pomiar” uzupełniamy wynikami grupy na żywo albo z poprzedniej edycji.
 
 ## Appendix
 

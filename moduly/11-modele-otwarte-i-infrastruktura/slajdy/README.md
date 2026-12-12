@@ -1,20 +1,25 @@
-# Plan slajdów: 11. Modele otwarte, lokalnie i on-prem: własna infrastruktura AI
+# Plan slajdów: 11. Modele otwarte, lokalnie i on-prem
 
-Jedna myśl na slajd, tekst co najmniej 40 px, źródła w notatkach, oznaczenie rodzaju źródła na slajdzie. Plan kadrów wynika z agendy w [konspekcie](../README.md); myśli slajdów są do dopracowania.
+Jedna myśl na slajd, tekst co najmniej 40 px, źródła w notatkach, oznaczenie rodzaju źródła na slajdzie. Budżet: około 1 slajdu głównego na 4–5 minut mówienia, ćwiczenia mają jeden slajd z instrukcją.
 
-| # | Blok agendy | Myśl slajdu (jedno zdanie) | Kadr | Źródło i oznaczenie | Status |
+| # | Blok | Myśl slajdu (jedno zdanie) | Kadr | Źródło i oznaczenie | Status |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Otwarcie | Co dostaniesz i ile to potrwa | agenda i obietnica | | do zrobienia |
-| 2 | 0:00 Demo: ten sam wewnętrzny dokument streszczony przez Bielika w LM Studio na laptopie bez internetu i przez model w chmurze | [do dopracowania] | demo (nagranie) | | do zrobienia |
-| 3 | 0:10 Teza i agenda | [do dopracowania] | kadr z tezą | | do zrobienia |
-| 4 | 0:15 Mapa: chmura, on-prem, hybryda; sposoby dostępu do modeli; open weights a open source; licencje; polskie modele | [do dopracowania] | jeden schemat + tabela sposobów dostępu | | do zrobienia |
-| 5 | 0:35 Ćwiczenie 1: Model na moim komputerze | [do dopracowania] | ćwiczenie indywidualne | | do zrobienia |
-| 6 | 1:15 Ćwiczenie 2: Lokalny czy chmura, na trzech typach zadań | [do dopracowania] | ćwiczenie w parach | | do zrobienia |
-| 7 | 1:45 Architektura agentowa on-prem: GPU i vLLM, API zgodne z OpenAI, n8n lub framework agentowy, serwery MCP, baza wektorowa i RAG, monitoring, Open WebUI; koszty i utrzymanie | [do dopracowania] | schemat + krótkie demo n8n z lokalnym modelem | | do zrobienia |
-| 8 | 2:10 Ćwiczenie 3: Karta decyzji dla procesu firmy | [do dopracowania] | ćwiczenie w grupach | | do zrobienia |
-| 9 | 2:40 Podsumowanie, ankieta | [do dopracowania] | wezwanie do działania | | do zrobienia |
+| 1 | Otwarcie | Za 3 godziny masz model na laptopie i kartę decyzji dla procesu firmy | agenda i obietnica |  | do zrobienia |
+| 2 | Demo | Ten sam dokument: Bielik na laptopie bez internetu i model w chmurze | nagranie |  | do zrobienia |
+| 3 | Teza | Dane nie mogą wyjść z firmy? To nie znaczy, że AI odpada | kadr z tezą |  | do zrobienia |
+| 4 | Mapa | Chmura, on-prem, hybryda | schemat 3 wariantów | słownik, sekcja 8 | do zrobienia |
+| 5 | Mapa | Open weights to nie to samo co open source. Czytaj licencję | kadr | karty modeli [dokumentacja] | do zrobienia |
+| 6 | Polskie modele | Bielik i PLLuM: kto, jak duże, na jakiej licencji | tabela | SpeakLeash, NASK [doniesienie, dokumentacja] | do zrobienia |
+| 7 | Ćwiczenie 1 | Model na moim komputerze | instrukcja |  | do zrobienia |
+| 8 | Ćwiczenie 2 | Lokalny czy chmura: 3 typy zadań | instrukcja + rubryka |  | do zrobienia |
+| 9 | Ćwiczenie 2: wynik | Lokalny wystarcza w X z 3 typów zadań | tabela grupy | własny pomiar | do zrobienia |
+| 10 | Architektura | On-prem: serwer GPU, vLLM, n8n lub framework, MCP, RAG, monitoring, Open WebUI | jeden schemat |  | do zrobienia |
+| 11 | Koszty | Sprzęt i ludzie do utrzymania kontra płatność za tokeny | porównanie |  | do zrobienia |
+| 12 | Ryzyka | Agent osobisty z pełnym dostępem: przypadek OpenClaw | studium przypadku | TechRadar [doniesienie] | do zrobienia |
+| 13 | Ćwiczenie 3 | Karta decyzji dla procesu firmy | instrukcja + szablon |  | do zrobienia |
+| 14 | Zamknięcie | Karta decyzji trafia do IT. Model lokalny w Twoim następnym agencie (07) | wezwanie do działania + ankieta |  | do zrobienia |
 
-Kadr: demo (nagranie), zrzut ekranu, jedna liczba, obraz, pytanie do sali, schemat poglądowy.
+Kadr: demo (nagranie), zrzut ekranu, jedna liczba, obraz, pytanie do sali, schemat poglądowy. Liczby oznaczone „własny pomiar” uzupełniamy wynikami grupy na żywo albo z poprzedniej edycji.
 
 ## Appendix
 

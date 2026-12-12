@@ -1,20 +1,18 @@
 # Plan slajdów: 10. Projekt końcowy i demo day
 
-Jedna myśl na slajd, tekst co najmniej 40 px, źródła w notatkach, oznaczenie rodzaju źródła na slajdzie. Plan kadrów wynika z agendy w [konspekcie](../README.md); myśli slajdów są do dopracowania.
+Jedna myśl na slajd, tekst co najmniej 40 px, źródła w notatkach, oznaczenie rodzaju źródła na slajdzie. Budżet: około 1 slajdu głównego na 4–5 minut mówienia, ćwiczenia mają jeden slajd z instrukcją.
 
-| # | Blok agendy | Myśl slajdu (jedno zdanie) | Kadr | Źródło i oznaczenie | Status |
+| # | Blok | Myśl slajdu (jedno zdanie) | Kadr | Źródło i oznaczenie | Status |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Otwarcie | Co dostaniesz i ile to potrwa | agenda i obietnica | | do zrobienia |
-| 2 | S1 0:00 Kick-off: przykłady dobrych i złych projektów | [do dopracowania] | kadry | | do zrobienia |
-| 3 | S1 0:10 Kryteria: problem, pomiar, dane zielone, ewaluacja, właściciel | [do dopracowania] | checklista | | do zrobienia |
-| 4 | S1 0:25 Praca w zespołach: karta projektu | [do dopracowania] | ćwiczenie w zespołach | | do zrobienia |
-| 5 | S1 0:50 Harmonogram 4 tygodni i konsultacje | [do dopracowania] | kadr z kalendarzem | | do zrobienia |
-| 6 | S2 0:00 Otwarcie demo day, zasady oceny | [do dopracowania] | kadr | | do zrobienia |
-| 7 | S2 0:10 Prezentacje zespołów: 7 minut + 3 minuty pytań (do 9 zespołów) | [do dopracowania] | demo zespołów | | do zrobienia |
-| 8 | S2 1:40 Wnioski z całego cyklu: zebrane pomiary, co wchodzi do biblioteki | [do dopracowania] | kadr z wynikami | | do zrobienia |
-| 9 | S2 1:55 Zamknięcie cyklu, ankieta | [do dopracowania] | wezwanie do działania | | do zrobienia |
+| 1 | Kick-off | Jeden problem zespołu, cztery tygodnie, jedna liczba przed i po | agenda i obietnica |  | do zrobienia |
+| 2 | Kick-off | Dobry projekt: mały, powtarzalny, zmierzony, na danych zielonych | przykłady dobrych i złych projektów |  | do zrobienia |
+| 3 | Kick-off | Karta projektu | instrukcja |  | do zrobienia |
+| 4 | Kick-off | Harmonogram i konsultacje | kalendarz |  | do zrobienia |
+| 5 | Demo day | Zasady: 7 minut, problem, demo, liczby, jak skorzystać | kadr |  | do zrobienia |
+| 6 | Demo day | Wyniki całego cyklu: zadania kotwice, skille, agenci | wykres krzywej czasu 01 → 04 → 10 | własny pomiar | do zrobienia |
+| 7 | Demo day | Co wchodzi do codziennej pracy zespołów | lista decyzji liderów |  | do zrobienia |
 
-Kadr: demo (nagranie), zrzut ekranu, jedna liczba, obraz, pytanie do sali, schemat poglądowy.
+Kadr: demo (nagranie), zrzut ekranu, jedna liczba, obraz, pytanie do sali, schemat poglądowy. Liczby oznaczone „własny pomiar” uzupełniamy wynikami grupy na żywo albo z poprzedniej edycji.
 
 ## Appendix
 
