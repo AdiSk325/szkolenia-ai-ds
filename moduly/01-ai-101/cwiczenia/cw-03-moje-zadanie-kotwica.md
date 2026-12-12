@@ -6,35 +6,49 @@
 | Czas | 15 min |
 | Forma | indywidualnie |
 | Sprawdza cel | 4: wybrać swoje zadanie kotwicę i zmierzyć jego czas bez AI |
-| Potrzebne | arkusz cyklu |
+| Potrzebne | arkusz cyklu (kolumny poniżej) |
 
 ## Instrukcja dla uczestnika
 
 1. Wypisz 3 zadania, które robisz co tydzień i które polegają na pracy z tekstem, danymi lub kodem.
-2. Wybierz jedno: powtarzalne, zielone pod względem danych, zajmujące co najmniej 20 minut.
-3. Zapisz, ile trwa bez AI i po czym poznajesz, że jest dobrze zrobione (3 kryteria).
-4. Wpisz to do arkusza cyklu.
+2. Wybierz jedno, które jest: **powtarzalne** (co najmniej raz w tygodniu), **zielone** pod względem danych albo da się je zanonimizować, **zajmuje co najmniej 20 minut**.
+3. Zapisz, ile trwa bez AI. Jeśli nie wiesz, zmierz je w tym tygodniu, zanim użyjesz AI.
+4. Zapisz 3 kryteria, po których poznajesz, że jest dobrze zrobione. To będzie Twoja rubryka do końca cyklu.
+5. Wpisz wszystko do arkusza cyklu.
+
+## Przykłady dobrych zadań kotwic
+
+| Rola | Zadanie | Kryteria jakości |
+| --- | --- | --- |
+| Lider | Notatka po spotkaniu zespołu z decyzjami i zadaniami | Wszystkie decyzje są, każde zadanie ma osobę i termin, mieści się na pół strony |
+| Analityk | Komentarz do tygodniowego raportu sprzedaży | Liczby zgadzają się z raportem, są 3 najważniejsze zmiany, jest jedna rekomendacja |
+| Programista | Opis pull requesta | Co i dlaczego, jak przetestowano, ryzyka |
+| Specjalista | Odpowiedź na typowe zapytanie klienta | Poprawna merytorycznie, w tonie firmy, z następnym krokiem |
+
+## Arkusz cyklu: kolumny
+
+| Osoba | Zadanie kotwica | Kryteria (3) | Czas bez AI (min) | Czas 02 | Czas 03 | Czas 04 | 30 dni po |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 
 ## Kryteria sukcesu
 
-- [ ] Zadanie ma czas bazowy
-- [ ] Zadanie ma 3 kryteria jakości, które posłużą jako rubryka
+- [ ] Zadanie ma czas bazowy (lub plan, kiedy go zmierzysz)
+- [ ] Zadanie ma 3 kryteria jakości
 
 ## Przebieg dla trenera
 
-- Przygotowanie przed szkoleniem: [do uzupełnienia]
-- Co mówisz na start: [do uzupełnienia]
-- Na co patrzysz w trakcie: [do uzupełnienia]
-- Omówienie (pytania do sali): [do uzupełnienia]
+- **Na start:** „To zadanie będzie z Wami przez cały cykl. Na końcu sprawdzimy, czy AI Wam pomogło. Jeśli nie, to też jest wynik.”
+- **W trakcie:** podejdź (lub zajrzyj do czatu) do osób, które wybrały zadanie zbyt ogólne („pisanie maili”) albo czerwone („analiza danych klientów”). Pomóż zawęzić.
+- **Omówienie:** 3–4 osoby czytają swoje zadanie. Pytanie do sali: „Kto wybrał zadanie, którego nie lubi robić?” Takie zadania dają najlepszą motywację.
 
 ## Pomiar
 
-Co zapisujemy: czas, wynik według kryteriów, z AI i bez AI, jeśli dotyczy. [do uzupełnienia]
+Odsetek uczestników z wpisanym zadaniem i czasem bazowym. To jest miara 30 dni po module 01.
 
 ## Plan B
 
-[do uzupełnienia]
+Jeśli ktoś nie ma powtarzalnego zadania: niech wybierze zadanie z listy przykładów najbliższe swojej pracy.
 
 ## Pytania otwarte
 
-- [ ] Materiały z pola „Potrzebne” przygotowane i sprawdzone na aktualnej wersji narzędzia
+- [ ] Gdzie jest arkusz cyklu i kto ma do niego dostęp (uczestnicy widzą tylko swoje wiersze?)
