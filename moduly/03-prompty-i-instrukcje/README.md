@@ -96,6 +96,7 @@ Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](..
 - Plan slajdów: [slajdy/README.md](slajdy/README.md)
 - Ćwiczenia: [cwiczenia/](cwiczenia/)
 - Źródła z oznaczeniami: [materialy/zrodla.md](materialy/zrodla.md)
+- Ściąga dla uczestników: [materialy/sciaga-prompt.md](materialy/sciaga-prompt.md)
 - Handouty i dane ćwiczeniowe: [materialy/](materialy/)
 
 ## Ryzyka i plan B
