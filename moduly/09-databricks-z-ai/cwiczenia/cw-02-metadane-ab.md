@@ -21,18 +21,18 @@
 
 ## Przebieg dla trenera
 
-- Przygotowanie przed szkoleniem: [do uzupełnienia]
-- Co mówisz na start: [do uzupełnienia]
-- Na co patrzysz w trakcie: [do uzupełnienia]
-- Omówienie (pytania do sali): [do uzupełnienia]
+- **Przygotowanie:** Kopie tabel bez opisów, lista 10 pytań biznesowych z poprawnymi odpowiedziami.
+- **Na start:** „Teza modułu: AI w Databricks jest tak dobre jak metadane. Sprawdzamy na liczbach.”
+- **W trakcie:** Asystent może zaproponować opisy: uczestnicy muszą je sprawdzić, nie przepisać.
+- **Omówienie:** Wynik przed i po dla każdej pary. Który opis zmienił najwięcej?
 
 ## Pomiar
 
-Co zapisujemy: czas, wynik według kryteriów, z AI i bez AI, jeśli dotyczy. [do uzupełnienia]
+Średnia trafność przed i po w grupie (własny pomiar do kolejnych edycji).
 
 ## Plan B
 
-[do uzupełnienia]
+Funkcje AI wyłączone: pokazać wynik z przygotowania na nagraniu.
 
 ## Pytania otwarte
 

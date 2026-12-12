@@ -22,18 +22,18 @@
 
 ## Przebieg dla trenera
 
-- Przygotowanie przed szkoleniem: [do uzupełnienia]
-- Co mówisz na start: [do uzupełnienia]
-- Na co patrzysz w trakcie: [do uzupełnienia]
-- Omówienie (pytania do sali): [do uzupełnienia]
+- **Przygotowanie:** Szablon tabeli ewaluacji (przypadek, oczekiwany wynik, wynik, ocena) i szablon README pakietu.
+- **Na start:** „Bez liczby przed i po nie wiecie, czy poprawka pomogła.”
+- **W trakcie:** Pilnuj, żeby przypadki testowe były napisane przed uruchomieniem agenta.
+- **Omówienie:** Każdy zespół podaje wynik przed i po. Pytanie: „Kto będzie utrzymywał ten pakiet za pół roku?”
 
 ## Pomiar
 
-Co zapisujemy: czas, wynik według kryteriów, z AI i bez AI, jeśli dotyczy. [do uzupełnienia]
+Liczba pakietów z wynikiem ewaluacji i README.
 
 ## Plan B
 
-[do uzupełnienia]
+Brak czasu: 5 przypadków zamiast 10.
 
 ## Pytania otwarte
 

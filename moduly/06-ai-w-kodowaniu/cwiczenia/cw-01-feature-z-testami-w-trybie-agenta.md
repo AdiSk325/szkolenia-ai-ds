@@ -22,18 +22,18 @@
 
 ## Przebieg dla trenera
 
-- Przygotowanie przed szkoleniem: [do uzupełnienia]
-- Co mówisz na start: [do uzupełnienia]
-- Na co patrzysz w trakcie: [do uzupełnienia]
-- Omówienie (pytania do sali): [do uzupełnienia]
+- **Przygotowanie:** Repo ćwiczeniowe z testami i 3 zgłoszeniami o rosnącej trudności. Sprawdź dzień wcześniej, że agent rozwiązuje zgłoszenie #1 w mniej niż 10 minut.
+- **Na start:** „Najpierw plan, potem kod. Agent, który od razu pisze, to agent, który zgaduje.”
+- **W trakcie:** Najczęstszy błąd: akceptowanie diffu bez czytania. Pytaj: „Co zmienił agent i dlaczego?”
+- **Omówienie:** 2 osoby pokazują plan agenta i swoją poprawkę planu. Pytanie: „Co by się stało bez tej poprawki?”
 
 ## Pomiar
 
-Co zapisujemy: czas, wynik według kryteriów, z AI i bez AI, jeśli dotyczy. [do uzupełnienia]
+Odsetek uczestników z zielonymi testami i zapisaną poprawką diffu.
 
 ## Plan B
 
-[do uzupełnienia]
+Agent nie działa (limity, sieć): para pracuje na jednym komputerze, trener pokazuje nagranie.
 
 ## Pytania otwarte
 

@@ -22,18 +22,18 @@
 
 ## Przebieg dla trenera
 
-- Przygotowanie przed szkoleniem: [do uzupełnienia]
-- Co mówisz na start: [do uzupełnienia]
-- Na co patrzysz w trakcie: [do uzupełnienia]
-- Omówienie (pytania do sali): [do uzupełnienia]
+- **Przygotowanie:** Zestaw 3 zadań z kluczem (klasyfikacja 20 zgłoszeń, streszczenie polskiego dokumentu, zadanie wieloetapowe), rubryka, dostęp do modelu w chmurze.
+- **Na start:** „Teza modułu: model lokalny wystarcza w prostych zadaniach, przegrywa w trudnych. Sprawdzamy.”
+- **W trakcie:** Pilnuj tej samej rubryki i tego samego promptu dla obu modeli.
+- **Omówienie:** Wspólna tabela: gdzie model lokalny wygrał lub zremisował? Czy teza się obroniła?
 
 ## Pomiar
 
-Co zapisujemy: czas, wynik według kryteriów, z AI i bez AI, jeśli dotyczy. [do uzupełnienia]
+Tabela 3 typy zadań × 2 modele (średnie oceny i czasy) jako własny pomiar.
 
 ## Plan B
 
-[do uzupełnienia]
+Brak dostępu do chmury: porównanie dwóch modeli lokalnych różnej wielkości.
 
 ## Pytania otwarte
 

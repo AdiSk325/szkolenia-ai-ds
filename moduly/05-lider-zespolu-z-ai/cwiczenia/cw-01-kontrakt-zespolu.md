@@ -21,18 +21,18 @@
 
 ## Przebieg dla trenera
 
-- Przygotowanie przed szkoleniem: [do uzupełnienia]
-- Co mówisz na start: [do uzupełnienia]
-- Na co patrzysz w trakcie: [do uzupełnienia]
-- Omówienie (pytania do sali): [do uzupełnienia]
+- **Przygotowanie:** Wydrukuj lub udostępnij zasady firmy (zielone, żółte, czerwone) i szablon kontraktu: 4 sekcje (dane, jawność, weryfikacja, czego nie robimy).
+- **Na start:** „Kontrakt nie jest regulaminem. To odpowiedź na pytanie, które ludzie boją się zadać: czy mi wolno?”
+- **W trakcie:** Grupy często piszą zakazy. Dopytuj o zasady pozytywne: co zachęcamy robić z AI.
+- **Omówienie:** Wymiana między grupami: każda znajduje jedną lukę u innej. Pytanie: „Co powiesz zespołowi, który już używa AI po cichu?”
 
 ## Pomiar
 
-Co zapisujemy: czas, wynik według kryteriów, z AI i bez AI, jeśli dotyczy. [do uzupełnienia]
+Liczba liderów, którzy w ciągu 30 dni spisali kontrakt z własnym zespołem.
 
 ## Plan B
 
-[do uzupełnienia]
+Online: praca w pokojach Teams, wspólny dokument z 4 sekcjami.
 
 ## Pytania otwarte
 

@@ -21,18 +21,18 @@
 
 ## Przebieg dla trenera
 
-- Przygotowanie przed szkoleniem: [do uzupełnienia]
-- Co mówisz na start: [do uzupełnienia]
-- Na co patrzysz w trakcie: [do uzupełnienia]
-- Omówienie (pytania do sali): [do uzupełnienia]
+- **Przygotowanie:** link do ankiety 30 dni po gotowy przed szkoleniem; slajd zamknięcia z miejscem na zadania wpisywane w czacie.
+- **Na start:** „Jedno zadanie, jeden tydzień, dwie liczby. Tyle wystarczy, żeby sprawdzić regułę na sobie.”
+- **W trakcie:** czytaj zadania w czacie i od razu chwal konkretne („notatka po spotkaniu w poniedziałek”), dopytuj o ogólne („maile”).
+- **Omówienie:** przeczytaj na głos 3 zadania z czatu. Zapowiedz, że wyniki zbiorcze pokażesz na następnym spotkaniu liderów.
 
 ## Pomiar
 
-Co zapisujemy: czas, wynik według kryteriów, z AI i bez AI, jeśli dotyczy. [do uzupełnienia]
+Liczba zadań wpisanych w czacie; w ankiecie 30 dni po: odsetek liderów z dwiema liczbami (czas bez AI i z AI).
 
 ## Plan B
 
-[do uzupełnienia]
+Mało wpisów w czacie: ankieta Forms z jednym polem otwartym na ekranie przez ostatnie 2 minuty.
 
 ## Pytania otwarte
 

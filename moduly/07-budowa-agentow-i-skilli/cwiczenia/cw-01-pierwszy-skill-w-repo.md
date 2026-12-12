@@ -22,18 +22,18 @@
 
 ## Przebieg dla trenera
 
-- Przygotowanie przed szkoleniem: [do uzupełnienia]
-- Co mówisz na start: [do uzupełnienia]
-- Na co patrzysz w trakcie: [do uzupełnienia]
-- Omówienie (pytania do sali): [do uzupełnienia]
+- **Przygotowanie:** Przykładowy skill (folder z `SKILL.md` i skryptem) w repo ćwiczeniowym; dokumentacja skilli w VS Code.
+- **Na start:** „Opis skilla decyduje, czy agent go użyje. Piszemy go jak dla nowego członka zespołu.”
+- **W trakcie:** Najczęstszy błąd: za ogólny opis. Test: czy agent sam wczytał skill przy pasującym zadaniu?
+- **Omówienie:** Pokaz 2 skilli, które zostały wczytane bez wskazania, i 1, który nie został. Co różni ich opisy?
 
 ## Pomiar
 
-Co zapisujemy: czas, wynik według kryteriów, z AI i bez AI, jeśli dotyczy. [do uzupełnienia]
+Odsetek skilli wczytanych automatycznie przy teście.
 
 ## Plan B
 
-[do uzupełnienia]
+Agent nie obsługuje skilli: skill jako plik instrukcji wskazywany ręcznie.
 
 ## Pytania otwarte
 

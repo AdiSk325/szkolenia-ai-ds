@@ -20,18 +20,18 @@
 
 ## Przebieg dla trenera
 
-- Przygotowanie przed szkoleniem: [do uzupełnienia]
-- Co mówisz na start: [do uzupełnienia]
-- Na co patrzysz w trakcie: [do uzupełnienia]
-- Omówienie (pytania do sali): [do uzupełnienia]
+- **Przygotowanie:** Przykładowy plik instrukcji (stos, konwencje, testy, zakazy) i lista kontrolna: czy agent zna sposób uruchomienia testów?
+- **Na start:** „Ten plik to najtańszy sposób, żeby agent pracował jak członek Waszego zespołu.”
+- **W trakcie:** Dopytuj o sekcję zakazów (np. nie zmieniaj migracji, nie dodawaj zależności bez pytania).
+- **Omówienie:** Jedna osoba pokazuje, że agent zastosował zasadę z pliku. Zadanie domowe: PR z plikiem do repo zespołu.
 
 ## Pomiar
 
-Co zapisujemy: czas, wynik według kryteriów, z AI i bez AI, jeśli dotyczy. [do uzupełnienia]
+Liczba repozytoriów zespołu z plikiem instrukcji po 30 dniach.
 
 ## Plan B
 
-[do uzupełnienia]
+Brak dostępu do własnego repo: plik dla repo ćwiczeniowego.
 
 ## Pytania otwarte
 

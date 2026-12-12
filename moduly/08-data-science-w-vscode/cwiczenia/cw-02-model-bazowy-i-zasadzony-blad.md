@@ -22,18 +22,18 @@
 
 ## Przebieg dla trenera
 
-- Przygotowanie przed szkoleniem: [do uzupełnienia]
-- Co mówisz na start: [do uzupełnienia]
-- Na co patrzysz w trakcie: [do uzupełnienia]
-- Omówienie (pytania do sali): [do uzupełnienia]
+- **Przygotowanie:** Zbiór z zasadzonym wyciekiem (np. zmienna liczona po zdarzeniu docelowym) i klucz; metryki „za dobre, żeby były prawdziwe”.
+- **Na start:** „Jeśli wynik jest podejrzanie dobry, to zwykle jest zły.”
+- **W trakcie:** Nie podpowiadaj od razu. Po 15 minutach daj wskazówkę: „Sprawdź, kiedy powstaje każda zmienna.”
+- **Omówienie:** Kto znalazł błąd i jak? Porównaj: z checklistą i bez. Dopisz punkt do checklisty.
 
 ## Pomiar
 
-Co zapisujemy: czas, wynik według kryteriów, z AI i bez AI, jeśli dotyczy. [do uzupełnienia]
+Odsetek osób, które znalazły błąd (to pomiar tezy modułu).
 
 ## Plan B
 
-[do uzupełnienia]
+Grupa utknęła: wspólne szukanie błędu na ekranie trenera.
 
 ## Pytania otwarte
 

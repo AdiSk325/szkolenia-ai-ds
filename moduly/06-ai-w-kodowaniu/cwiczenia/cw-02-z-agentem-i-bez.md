@@ -22,18 +22,18 @@
 
 ## Przebieg dla trenera
 
-- Przygotowanie przed szkoleniem: [do uzupełnienia]
-- Co mówisz na start: [do uzupełnienia]
-- Na co patrzysz w trakcie: [do uzupełnienia]
-- Omówienie (pytania do sali): [do uzupełnienia]
+- **Przygotowanie:** Pary zadań o podobnej trudności (np. ten sam typ błędu w dwóch modułach). Wspólna tabela czasów.
+- **Na start:** „To jest nasz mały METR. Jeśli agent nie przyspieszy, zapisujemy to i rozmawiamy, dlaczego.”
+- **W trakcie:** Stoper startuje od przeczytania zgłoszenia, kończy się na zielonych testach i przejrzanym diffie.
+- **Omówienie:** Pokaż tabelę 4 czasów na parę. Pytania: „Kiedy agent pomógł? Kiedy przeszkadzał? Czy znajomość kodu zmieniała wynik?”
 
 ## Pomiar
 
-Co zapisujemy: czas, wynik według kryteriów, z AI i bez AI, jeśli dotyczy. [do uzupełnienia]
+Mediana różnicy czasu z agentem i bez; zapisana w historii edycji jako własny pomiar.
 
 ## Plan B
 
-[do uzupełnienia]
+Brak czasu: tylko jedno zadanie na parę, osoba z agentem i bez równolegle.
 
 ## Pytania otwarte
 

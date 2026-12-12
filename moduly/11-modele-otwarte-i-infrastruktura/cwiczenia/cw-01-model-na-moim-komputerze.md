@@ -22,18 +22,18 @@
 
 ## Przebieg dla trenera
 
-- Przygotowanie przed szkoleniem: [do uzupełnienia]
-- Co mówisz na start: [do uzupełnienia]
-- Na co patrzysz w trakcie: [do uzupełnienia]
-- Omówienie (pytania do sali): [do uzupełnienia]
+- **Przygotowanie:** Instrukcja instalacji LM Studio lub Ollama wysłana tydzień wcześniej, modele pobrane przed szkoleniem (kopia na dysku sieciowym), skrypt testowy do lokalnego API.
+- **Na start:** „Za 30 minut odetniesz Wi-Fi, a model dalej będzie odpowiadał.”
+- **W trakcie:** Pomagaj dobrać rozmiar modelu do pamięci: przy 16 GB RAM modele ok. 8–12B w kwantyzacji 4-bit.
+- **Omówienie:** Kto uruchomił Bielika lub PLLuM? Jak szybko odpowiada? Pokaz skryptu z lokalnym API.
 
 ## Pomiar
 
-Co zapisujemy: czas, wynik według kryteriów, z AI i bez AI, jeśli dotyczy. [do uzupełnienia]
+Odsetek uczestników z działającym modelem i lokalnym API.
 
 ## Plan B
 
-[do uzupełnienia]
+Słabe laptopy: wspólny serwer szkoleniowy z Ollama lub vLLM i Open WebUI.
 
 ## Pytania otwarte
 

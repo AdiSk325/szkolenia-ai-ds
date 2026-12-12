@@ -22,18 +22,18 @@
 
 ## Przebieg dla trenera
 
-- Przygotowanie przed szkoleniem: [do uzupełnienia]
-- Co mówisz na start: [do uzupełnienia]
-- Na co patrzysz w trakcie: [do uzupełnienia]
-- Omówienie (pytania do sali): [do uzupełnienia]
+- **Przygotowanie:** Szablon agenta, funkcja w Unity Catalog jako narzędzie, 10 pytań z oczekiwanymi odpowiedziami, MLflow z włączonym tracingiem.
+- **Na start:** „Ślad wywołania pokazuje, co agent naprawdę zrobił. Ewaluacja mówi, jak często robi to dobrze.”
+- **W trakcie:** Pomagaj czytać ślad: które narzędzie, z jakimi argumentami, z jakim wynikiem.
+- **Omówienie:** Wynik ewaluacji przed i po poprawce. Pytanie: „Gdzie był błąd: w narzędziu, instrukcji czy danych?”
 
 ## Pomiar
 
-Co zapisujemy: czas, wynik według kryteriów, z AI i bez AI, jeśli dotyczy. [do uzupełnienia]
+Liczba agentów z ewaluacją przed i po.
 
 ## Plan B
 
-[do uzupełnienia]
+Agent Bricks niedostępny: szablon kodu z frameworkiem agentowym i MLflow.
 
 ## Pytania otwarte
 

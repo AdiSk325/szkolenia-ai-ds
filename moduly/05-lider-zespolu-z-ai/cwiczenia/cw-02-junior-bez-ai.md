@@ -21,18 +21,18 @@
 
 ## Przebieg dla trenera
 
-- Przygotowanie przed szkoleniem: [do uzupełnienia]
-- Co mówisz na start: [do uzupełnienia]
-- Na co patrzysz w trakcie: [do uzupełnienia]
-- Omówienie (pytania do sali): [do uzupełnienia]
+- **Przygotowanie:** Przygotuj 3 przykładowe role z zespołów uczestników.
+- **Na start:** „Jeśli junior od pierwszego dnia deleguje wszystko do AI, za 3 lata nie będzie miał kim zostać.”
+- **W trakcie:** Pilnuj konkretu: nie „myślenie krytyczne”, tylko „samodzielnie napisać zapytanie SQL z JOIN i sprawdzić wynik”.
+- **Omówienie:** Każda grupa czyta 3 umiejętności. Pytanie: „Jak to sprawdzisz w ocenie pracy, skoro junior i tak może użyć AI?”
 
 ## Pomiar
 
-Co zapisujemy: czas, wynik według kryteriów, z AI i bez AI, jeśli dotyczy. [do uzupełnienia]
+Lista umiejętności „najpierw bez AI” dla każdej roli; trafia do materiałów modułu 05 i 06.
 
 ## Plan B
 
-[do uzupełnienia]
+Mała grupa: jedna wspólna dyskusja zamiast pracy w grupach.
 
 ## Pytania otwarte
 

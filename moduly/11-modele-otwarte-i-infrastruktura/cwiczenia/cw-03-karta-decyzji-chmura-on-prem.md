@@ -22,18 +22,18 @@
 
 ## Przebieg dla trenera
 
-- Przygotowanie przed szkoleniem: [do uzupełnienia]
-- Co mówisz na start: [do uzupełnienia]
-- Na co patrzysz w trakcie: [do uzupełnienia]
-- Omówienie (pytania do sali): [do uzupełnienia]
+- **Przygotowanie:** Szablon karty decyzji (klasa danych, jakość, skala, budżet, kompetencje) i tabela sposobów dostępu ze słownika.
+- **Na start:** „Wybór chmura czy on-prem to decyzja o danych, ludziach i pieniądzach, nie o modzie.”
+- **W trakcie:** Dopytuj o utrzymanie: kto będzie aktualizował model i serwer za rok?
+- **Omówienie:** Każda grupa przedstawia wybór w 2 minuty. Pytanie od IT lub bezpieczeństwa, jeśli są na sali.
 
 ## Pomiar
 
-Co zapisujemy: czas, wynik według kryteriów, z AI i bez AI, jeśli dotyczy. [do uzupełnienia]
+Liczba kart decyzji przekazanych do IT.
 
 ## Plan B
 
-[do uzupełnienia]
+Brak procesów od uczestników: 3 przykładowe procesy od trenera.
 
 ## Pytania otwarte
 

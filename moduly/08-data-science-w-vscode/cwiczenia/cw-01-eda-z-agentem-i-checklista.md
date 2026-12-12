@@ -22,18 +22,18 @@
 
 ## Przebieg dla trenera
 
-- Przygotowanie przed szkoleniem: [do uzupełnienia]
-- Co mówisz na start: [do uzupełnienia]
-- Na co patrzysz w trakcie: [do uzupełnienia]
-- Omówienie (pytania do sali): [do uzupełnienia]
+- **Przygotowanie:** Zbiór ćwiczeniowy z pułapkami (braki, złe typy, duplikaty, wartości odstające) i checklista EDA; klucz pułapek dla trenera.
+- **Na start:** „Agent zrobi EDA w 3 minuty. Waszym zadaniem jest znaleźć, czego nie zrobił.”
+- **W trakcie:** Dopytuj o typy kolumn i braki: czy obsłużone świadomie, czy przez agenta „po cichu”.
+- **Omówienie:** Lista pułapek: ile osób znalazło każdą. Brakujące punkty trafiają do checklisty zespołu.
 
 ## Pomiar
 
-Co zapisujemy: czas, wynik według kryteriów, z AI i bez AI, jeśli dotyczy. [do uzupełnienia]
+Odsetek znalezionych pułapek (średnio na osobę).
 
 ## Plan B
 
-[do uzupełnienia]
+Problemy ze środowiskiem: notebook w przeglądarce (np. Codespaces) przygotowany wcześniej.
 
 ## Pytania otwarte
 

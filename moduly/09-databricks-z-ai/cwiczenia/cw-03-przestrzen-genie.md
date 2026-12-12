@@ -21,18 +21,18 @@
 
 ## Przebieg dla trenera
 
-- Przygotowanie przed szkoleniem: [do uzupełnienia]
-- Co mówisz na start: [do uzupełnienia]
-- Na co patrzysz w trakcie: [do uzupełnienia]
-- Omówienie (pytania do sali): [do uzupełnienia]
+- **Przygotowanie:** Tabele z opisami z ćwiczenia 2; lista 10 pytań testowych, w tym 2 podchwytliwe.
+- **Na start:** „Przestrzeń Genie to produkt dla biznesu. Nie oddajemy go bez testu.”
+- **W trakcie:** Pilnuj pytań podchwytliwych: czy Genie przyznaje, że nie wie?
+- **Omówienie:** Kto osiągnął 8/10? Co zmieniły instrukcje i przykładowe zapytania?
 
 ## Pomiar
 
-Co zapisujemy: czas, wynik według kryteriów, z AI i bez AI, jeśli dotyczy. [do uzupełnienia]
+Odsetek przestrzeni z wynikiem co najmniej 8/10.
 
 ## Plan B
 
-[do uzupełnienia]
+Genie niedostępne w regionie: demo trenera na innym workspace lub nagranie.
 
 ## Pytania otwarte
 

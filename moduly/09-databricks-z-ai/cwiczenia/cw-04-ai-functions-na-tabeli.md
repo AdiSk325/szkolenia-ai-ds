@@ -21,18 +21,18 @@
 
 ## Przebieg dla trenera
 
-- Przygotowanie przed szkoleniem: [do uzupełnienia]
-- Co mówisz na start: [do uzupełnienia]
-- Na co patrzysz w trakcie: [do uzupełnienia]
-- Omówienie (pytania do sali): [do uzupełnienia]
+- **Przygotowanie:** Tabela z syntetycznymi tekstami (np. zgłoszenia), klucz poprawnych etykiet dla próbki, budżet na zużycie.
+- **Na start:** „Model w SQL na milionie wierszy to milion zapytań. Najpierw próbka i koszt.”
+- **W trakcie:** Pilnuj, żeby uruchamiać na próbce, nie na całej tabeli.
+- **Omówienie:** Trafność na próbce i szacunek kosztu. Decyzja: używamy czy nie?
 
 ## Pomiar
 
-Co zapisujemy: czas, wynik według kryteriów, z AI i bez AI, jeśli dotyczy. [do uzupełnienia]
+Trafność i koszt na 1000 wierszy, zapisane dla kolejnych edycji.
 
 ## Plan B
 
-[do uzupełnienia]
+Limit budżetu: 100 wierszy zamiast pełnej tabeli.
 
 ## Pytania otwarte
 

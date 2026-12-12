@@ -22,18 +22,18 @@
 
 ## Przebieg dla trenera
 
-- Przygotowanie przed szkoleniem: [do uzupełnienia]
-- Co mówisz na start: [do uzupełnienia]
-- Na co patrzysz w trakcie: [do uzupełnienia]
-- Omówienie (pytania do sali): [do uzupełnienia]
+- **Przygotowanie:** Szablon 4 slajdów, harmonogram demo day, liderzy zaproszeni jako odbiorcy.
+- **Na start:** „7 minut: problem, demo, liczby, jak inni mogą z tego skorzystać.”
+- **W trakcie:** Pilnuj czasu. Nagranie demo jako plan B.
+- **Omówienie:** Liderzy wybierają rozwiązania do wdrożenia w zespołach.
 
 ## Pomiar
 
-Co zapisujemy: czas, wynik według kryteriów, z AI i bez AI, jeśli dotyczy. [do uzupełnienia]
+Liczba rozwiązań używanych 30 dni po demo day.
 
 ## Plan B
 
-[do uzupełnienia]
+Demo nie działa: nagranie.
 
 ## Pytania otwarte
 

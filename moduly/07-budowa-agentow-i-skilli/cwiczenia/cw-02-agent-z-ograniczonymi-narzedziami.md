@@ -21,18 +21,18 @@
 
 ## Przebieg dla trenera
 
-- Przygotowanie przed szkoleniem: [do uzupełnienia]
-- Co mówisz na start: [do uzupełnienia]
-- Na co patrzysz w trakcie: [do uzupełnienia]
-- Omówienie (pytania do sali): [do uzupełnienia]
+- **Przygotowanie:** 3 przykładowe PR-y lub zmiany do przeglądu; standard przeglądu zespołu jako plik.
+- **Na start:** „Najbezpieczniejszy agent to ten, który ma tylko narzędzia potrzebne do zadania.”
+- **W trakcie:** Sprawdzaj w logach, czy agent próbował narzędzi spoza listy.
+- **Omówienie:** Porównanie wyników recenzenta-agenta ze standardem. Pytanie: „Czego agent nie widzi, a człowiek tak?”
 
 ## Pomiar
 
-Co zapisujemy: czas, wynik według kryteriów, z AI i bez AI, jeśli dotyczy. [do uzupełnienia]
+Zgodność ze standardem w X z 3 przypadków.
 
 ## Plan B
 
-[do uzupełnienia]
+Brak custom agents: rola i ograniczenia w instrukcji, narzędzia wyłączone ręcznie.
 
 ## Pytania otwarte
 

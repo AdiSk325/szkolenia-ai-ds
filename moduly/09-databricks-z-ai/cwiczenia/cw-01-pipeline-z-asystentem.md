@@ -22,18 +22,18 @@
 
 ## Przebieg dla trenera
 
-- Przygotowanie przed szkoleniem: [do uzupełnienia]
-- Co mówisz na start: [do uzupełnienia]
-- Na co patrzysz w trakcie: [do uzupełnienia]
-- Omówienie (pytania do sali): [do uzupełnienia]
+- **Przygotowanie:** Workspace ćwiczeniowy z surowymi tabelami, zapytania kontrolne (liczba wierszy, sumy), celowo wprowadzony błąd w notebooku.
+- **Na start:** „Asystent pisze transformację, zapytanie kontrolne mówi, czy jest dobra.”
+- **W trakcie:** Pilnuj, żeby uczestnicy uruchomili zapytania kontrolne przed uznaniem pracy za skończoną.
+- **Omówienie:** Jak asystent wyjaśnił i naprawił błąd? Czy naprawa była poprawna?
 
 ## Pomiar
 
-Co zapisujemy: czas, wynik według kryteriów, z AI i bez AI, jeśli dotyczy. [do uzupełnienia]
+Odsetek tabel przechodzących zapytania kontrolne.
 
 ## Plan B
 
-[do uzupełnienia]
+Asystent niedostępny: praca z asystentem w VS Code przez Databricks Connect albo nagranie.
 
 ## Pytania otwarte
 

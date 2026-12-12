@@ -21,18 +21,18 @@
 
 ## Przebieg dla trenera
 
-- Przygotowanie przed szkoleniem: [do uzupełnienia]
-- Co mówisz na start: [do uzupełnienia]
-- Na co patrzysz w trakcie: [do uzupełnienia]
-- Omówienie (pytania do sali): [do uzupełnienia]
+- **Przygotowanie:** Szablon serwera MCP (Python lub TypeScript) z jednym narzędziem; testowe API lub katalog z plikami; instrukcja podłączenia do VS Code.
+- **Na start:** „MCP to wtyczka: raz napisany serwer działa w wielu narzędziach.”
+- **W trakcie:** Pilnuj sekretów: klucze w zmiennych środowiskowych, nie w kodzie.
+- **Omówienie:** Demo jednego serwera na żywo. Pytanie: „Jakie wewnętrzne narzędzie warto tak udostępnić agentom? Kto musi to zatwierdzić?”
 
 ## Pomiar
 
-Co zapisujemy: czas, wynik według kryteriów, z AI i bez AI, jeśli dotyczy. [do uzupełnienia]
+Odsetek uczestników z działającym serwerem; lista pomysłów na serwery dla firmy.
 
 ## Plan B
 
-[do uzupełnienia]
+Problemy z instalacją: podłączenie gotowego serwera z szablonu zamiast pisania własnego.
 
 ## Pytania otwarte
 

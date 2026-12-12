@@ -23,18 +23,18 @@
 
 ## Przebieg dla trenera
 
-- Przygotowanie przed szkoleniem: [do uzupełnienia]
-- Co mówisz na start: [do uzupełnienia]
-- Na co patrzysz w trakcie: [do uzupełnienia]
-- Omówienie (pytania do sali): [do uzupełnienia]
+- **Przygotowanie:** Szablon karty projektu i 3 przykłady dobrych kart.
+- **Na start:** „Mały problem zmierzony przed i po jest lepszy niż wielki bez pomiaru.”
+- **W trakcie:** Odrzucaj projekty bez pomiaru przed albo na danych czerwonych.
+- **Omówienie:** Każdy zespół czyta problem i pomiar. Grupa ocenia: czy da się to zrobić w 4 tygodnie?
 
 ## Pomiar
 
-Co zapisujemy: czas, wynik według kryteriów, z AI i bez AI, jeśli dotyczy. [do uzupełnienia]
+Liczba kart zatwierdzonych na kick-offie.
 
 ## Plan B
 
-[do uzupełnienia]
+Zespół bez pomysłu: lista problemów zebrana wcześniej od liderów.
 
 ## Pytania otwarte
 
