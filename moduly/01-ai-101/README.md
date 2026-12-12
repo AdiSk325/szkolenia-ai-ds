@@ -1,6 +1,6 @@
 # 01. AI 101: jak to działa i gdzie się myli
 
-Konspekt trenera. Wersja robocza do dopracowania.
+Konspekt trenera. Prezentacja v2: [PDF](slajdy/v2/prezentacja-v2.pdf), [notatki prowadzącego](slajdy/v2/notatki-prowadzacego-v2.md), wersja żywa https://claude.ai/artifact/1GWrYYje7uigtgeYGiyK9r.
 
 | | |
 | --- | --- |
@@ -11,8 +11,8 @@ Konspekt trenera. Wersja robocza do dopracowania.
 | Liczba osób | do 25 |
 | Wymagania wstępne | nic |
 | Narzędzia i dostępy | zatwierdzony chatbot (np. Copilot Chat) |
-| Status | szkic |
-| Fakty o narzędziach sprawdzone | do zrobienia przed pierwszą edycją |
+| Status | materiały v2 gotowe (prezentacja, notatki, dokumenty robocze); do pierwszej edycji |
+| Fakty o narzędziach sprawdzone | 12.12.2026, [weryfikacja](materialy/claude-docs/weryfikacja-zrodel.md); powtórzyć tydzień przed edycją |
 
 ## Po tym szkoleniu uczestnik…
 
@@ -39,12 +39,12 @@ Uczestnik potrafi:
 
 | Czas | Blok | Forma | Po co |
 | --- | --- | --- | --- |
-| 0:00–0:05 | Demo: to samo pytanie, dwa prompty, dwie różne odpowiedzi; jedna z błędem | demo (nagranie) | Pokaż, potem powiedz |
+| 0:00–0:05 | Pokaz: jedna rozmowa, dwie prośby o ten sam akapit (streszczenie i liczba słów); sala zgaduje, która odpowiedź jest błędna | demo (nagranie) | Pokaż, potem powiedz |
 | 0:05–0:10 | Teza, obietnica, agenda; czym jest zadanie kotwica | kadr z tezą | Uczestnik wie, co dostanie |
-| 0:10–0:20 | Jak działa model językowy w 3 kadrach: przewidywanie kolejnego słowa (tokeny), kontekst, wiedza do daty | schematy poglądowe | Model mentalny zamiast magii |
-| 0:20–0:25 | Kto robi modele: światowi dostawcy, modele duże i małe, otwartowagowe, polskie (Bielik, PLLuM) | jeden kadr: mapa dostawców | Firma, model i aplikacja to trzy różne rzeczy |
-| 0:25–0:40 | Ćwiczenie 1: Zgadnij, gdzie AI się pomyli | ćwiczenie indywidualne | Sprawdza tezę |
-| 0:40–0:50 | Gdzie AI nie pomaga albo szkodzi; poszarpana granica | kadr z liczbą | Granica |
+| 0:10–0:21 | Jak działa model językowy w 4 kadrach (przewidywanie, tokeny, okno kontekstowe, data wiedzy) i skąd halucynacje; każdy kadr z pytaniem do sali | schematy poglądowe | Model mentalny zamiast magii |
+| 0:21–0:25 | Kto robi modele: światowi dostawcy, modele duże i małe, otwartowagowe, polskie (Bielik, PLLuM) | jeden kadr: mapa dostawców | Firma, model i aplikacja to trzy różne rzeczy |
+| 0:25–0:37 | Ćwiczenie 1: Zgadnij, gdzie AI się pomyli | ćwiczenie indywidualne | Sprawdza tezę |
+| 0:37–0:50 | Wynik ćwiczenia 1 jako poszarpana granica; zmyślone przypisy; gdzie AI nie pomaga albo szkodzi | kadr z liczbą | Granica |
 | 0:50–1:05 | Dane i bezpieczeństwo: zielone, żółte, czerwone; ćwiczenie 2 | ćwiczenie w parach | Odpowiedzialność za dane |
 | 1:05–1:20 | Ćwiczenie 3: Moje zadanie kotwica i czas bazowy | ćwiczenie indywidualne | Start pomiaru cyklu |
 | 1:20–1:30 | Podsumowanie, zapowiedź 02, ankieta | wezwanie do działania | Miara |
@@ -96,7 +96,8 @@ Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](..
 
 ## Materiały
 
-- Plan slajdów: [slajdy/README.md](slajdy/README.md)
+- Prezentacja v2 i plan slajdów: [slajdy/README.md](slajdy/README.md)
+- Dokumenty robocze: [materiał roboczy](materialy/claude-docs/material-roboczy.md) (łuk, skrypt, scenariusz nagrania, obiekcje), [przegląd krytyczny](materialy/claude-docs/przeglad-krytyczny.md), [weryfikacja źródeł](materialy/claude-docs/weryfikacja-zrodel.md)
 - Ćwiczenia: [cwiczenia/](cwiczenia/)
 - Źródła z oznaczeniami: [materialy/zrodla.md](materialy/zrodla.md)
 - Ściąga dla uczestników: [materialy/sciaga-ai-101.md](materialy/sciaga-ai-101.md)
@@ -114,6 +115,7 @@ Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](..
 - [ ] Zestaw 6 zadań do ćwiczenia 1, sprawdzony na aktualnej wersji narzędzia
 - [ ] Zasady zielone, żółte, czerwone od działu bezpieczeństwa
 - [ ] Gdzie jest arkusz cyklu
+- [ ] Nagranie pokazu (scenariusz w materiale roboczym) i zrzuty ekranu na slajd 2
 - [ ] Pre-mortem: „Jest miesiąc po szkoleniu i nikt nie zmienił sposobu pracy. Dlaczego?”
 
 ## Historia edycji

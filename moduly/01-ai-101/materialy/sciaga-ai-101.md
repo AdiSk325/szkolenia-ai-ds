@@ -20,6 +20,16 @@ Jedna strona dla uczestnika po module 01.
 - Aktualne fakty: kursy, przepisy, ceny, wydarzenia
 - Dosłowne cytaty i źródła (tytuły, DOI, numery artykułów)
 
+## Jak sprawdzić w minutę
+
+| Gdy w odpowiedzi jest… | Sprawdź tak |
+| --- | --- |
+| liczba, suma, procent | przelicz w Excelu albo edytorze |
+| kurs, cena, przepis | źródło pierwotne: NBP, ISAP, strona producenta |
+| cytat | znajdź go w oryginale słowo w słowo |
+| artykuł, DOI, orzeczenie | otwórz link; DOI wpisz w doi.org |
+| nazwisko, data, funkcja | dwa niezależne źródła |
+
 ## Gdzie AI nie używamy
 
 - Decyzje o ludziach (zatrudnienie, oceny, zwolnienia)
