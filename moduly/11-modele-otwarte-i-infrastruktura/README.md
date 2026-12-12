@@ -114,8 +114,7 @@ Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](..
 ## Pytania otwarte
 
 - [ ] Czy firma ma lub planuje serwer z GPU do modeli lokalnych
-- [ ] Licencje Bielika i PLLuM do użytku komercyjnego w naszym przypadku (sprawdzić przy konkretnym modelu)
-- [ ] Licencja LM Studio do użytku firmowego
+- [ ] Warunki użytkowania Bielika (bielik.ai/terms) do przeczytania z prawnikiem; wybór wariantów PLLuM bez „nc” w nazwie
 - [ ] Czy włączamy demo n8n z lokalnym modelem
 - [ ] Pre-mortem: „Jest miesiąc po szkoleniu i nikt nie zmienił sposobu pracy. Dlaczego?”
 

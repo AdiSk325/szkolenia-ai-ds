@@ -68,7 +68,7 @@ AI nie zastąpi rozmowy o ocenie, feedbacku trudnej sprawy ani decyzji o ludziac
 
 > Moi ludzie są dorośli, nie potrzebują kontraktu.
 
-Odpowiedź: Kontrakt nie jest dla kontroli, tylko żeby nikt nie musiał zgadywać, czy wolno. Badania i doniesienia o „ukrytym używaniu AI” pokazują, że bez jasnych zasad ludzie używają AI po cichu i na prywatnych kontach (źródło do uzupełnienia, oznaczenie: raport).
+Odpowiedź: Kontrakt nie jest dla kontroli, tylko żeby nikt nie musiał zgadywać, czy wolno. Badania i doniesienia o „ukrytym używaniu AI” pokazują, że bez jasnych zasad ludzie używają AI po cichu: w badaniu Deloitte na 25 tys. pracowników w Wielkiej Brytanii (2026) 31% użytkowników AI używa jej w pracy bez wiedzy pracodawcy, a 17% płaci za własne narzędzia (oznaczenie: raport).
 
 ## Pojęcia ze słownika
 
@@ -107,7 +107,6 @@ Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](..
 ## Pytania otwarte
 
 - [ ] Czy istnieje polityka firmy dotycząca AI? Kto jest jej właścicielem?
-- [ ] Źródło o ukrytym używaniu AI w pracy (raport, do weryfikacji)
 - [ ] Weryfikacja aktualnego stanu doniesień Shopify i Duolingo
 - [ ] Pre-mortem: „Jest miesiąc po szkoleniu i nikt nie zmienił sposobu pracy. Dlaczego?”
 

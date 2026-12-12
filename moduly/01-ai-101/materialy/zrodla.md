@@ -4,7 +4,7 @@ Oznaczenia według [docs/zrodla-i-oznaczenia.md](../../../docs/zrodla-i-oznaczen
 
 | Twierdzenie na slajdzie | Źródło | Oznaczenie | Czego NIE mówi (zastrzeżenie) | Sprawdzone |
 | --- | --- | --- | --- | --- |
-| Poszarpana granica | Dell'Acqua i in. (2023), HBS Working Paper 24-013 https://www.hbs.edu/faculty/Pages/item.aspx?num=64700 | badanie | GPT-4, 2023, konsultanci | do sprawdzenia |
+| Poszarpana granica | Dell'Acqua i in., SSRN 2023 https://papers.ssrn.com/abstract=4573321; Organization Science 2025 https://doi.org/10.1287/orsc.2025.21838 | badanie | GPT-4, 2023, 758 konsultantów BCG | do sprawdzenia |
 | Obowiązek budowania kompetencji w zakresie AI | Rozporządzenie (UE) 2024/1689 (AI Act), art. 4 https://eur-lex.europa.eu/eli/reg/2024/1689/oj | dokumentacja | Nie określa formy szkolenia | do sprawdzenia |
 
 ## Handouty i dane

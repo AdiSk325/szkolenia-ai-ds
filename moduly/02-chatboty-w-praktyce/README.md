@@ -62,7 +62,7 @@ Lider ustala, którego narzędzia zespół używa do danych firmowych, i mówi t
 
 ## Gdzie AI nie pomaga
 
-Chatbot nie zna dokumentów, których mu nie dałeś, i nie zna faktów po dacie wiedzy, jeśli nie używa wyszukiwania. Bez licencji M365 Copilot nie widzi Twojej poczty ani plików w firmie.
+Chatbot nie zna dokumentów, których mu nie dałeś, i nie zna faktów po dacie wiedzy, jeśli nie używa wyszukiwania. Bez licencji M365 Copilot nie widzi Twojej poczty ani plików w firmie (tylko pliki, które wgrasz), a od kwietnia 2026 nie działa wewnątrz Word, Excel i PowerPoint.
 
 ## Najsilniejszy kontrargument
 
@@ -111,7 +111,7 @@ Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](..
 ## Pytania otwarte
 
 - [ ] Lista zatwierdzonych chatbotów w firmie
-- [ ] Które funkcje Copilot Chat są dostępne bez licencji M365 Copilot (sprawdzić w dokumentacji Microsoft przed edycją)
+- [ ] Czy w naszej organizacji Copilot Chat bez licencji działa w Teams i Outlook (od kwietnia 2026 nie działa w Word, Excel, PowerPoint)
 - [ ] Rubryka oceny do ćwiczenia 1
 - [ ] Pre-mortem: „Jest miesiąc po szkoleniu i nikt nie zmienił sposobu pracy. Dlaczego?”
 

@@ -50,8 +50,8 @@ Kolumna „Moduł” mówi, gdzie pojęcie pada po raz pierwszy i gdzie wraca.
 | Open weights a open source | Otwarte wagi nie oznaczają, że znamy dane treningowe i kod treningu. Model w pełni open source publikuje też to. Licencje modeli bywają własne (np. „community license”) i trzeba je czytać | 11 |
 | Kwantyzacja | Zmniejszenie precyzji wag (np. do 4 bitów), żeby model zmieścił się w mniejszej pamięci. Kosztem jest trochę jakości | 11 |
 | Rodziny modeli otwartowagowych | Przykłady (stan na 2026 r.): Llama (Meta), Gemma (Google), Mistral (Francja), Qwen (Alibaba), DeepSeek, Kimi (Moonshot AI), GLM (Z.ai), gpt-oss (OpenAI). Ranking zmienia się co kilka miesięcy | 11 |
-| Bielik | Polski otwartowagowy model językowy Fundacji SpeakLeash, trenowany z ACK Cyfronet AGH. Wersja 11B v3.1 (listopad 2026) na licencji Apache 2.0, obsługuje 56 języków, zoptymalizowana pod polski. Wyniki benchmarków podaje sama fundacja | 01, 11 |
-| PLLuM | Rodzina polskich modeli rozwijana przez konsorcjum pod kierunkiem NASK (projekt HIVE AI) z Ministerstwem Cyfryzacji. W maju 2026 wydano 11 modeli w rozmiarach 4B, 8B, 12B i 70B, w wariantach bazowym, instrukcyjnym i dialogowym. Licencje sprawdzać przy konkretnym modelu | 01, 11 |
+| Bielik | Polski otwartowagowy model językowy Fundacji SpeakLeash, trenowany z ACK Cyfronet AGH. Wersja 11B v3.1 (listopad 2026) na licencji Apache 2.0 z dodatkowymi warunkami użytkowania (bielik.ai/terms), obsługuje 56 języków, zoptymalizowana pod polski. Wyniki benchmarków podaje sama fundacja | 01, 11 |
+| PLLuM | Rodzina polskich modeli rozwijana przez konsorcjum pod kierunkiem NASK (projekt HIVE AI) z Ministerstwem Cyfryzacji. W maju 2026 wydano 11 modeli w rozmiarach 4B, 8B, 12B i 70B, w wariantach bazowym, instrukcyjnym i dialogowym. Licencje różne: modele z „nc” w nazwie tylko do użytku niekomercyjnego, PLLuM-12B i 4B z serii 2512 na Apache 2.0, Llama-PLLuM na licencji Llama 3.1 | 01, 11 |
 | Duży czy mały model: kiedy który | Duży: trudne rozumowanie, kod, długie dokumenty, gdy dane mogą trafić do chmury. Mały i otwarty: dane, które nie mogą wyjść z firmy, proste powtarzalne zadania (klasyfikacja, ekstrakcja, streszczenia), niski koszt w dużej skali, praca bez internetu | 11 |
 
 ## 3. Dostawcy i ich produkty
@@ -63,7 +63,7 @@ Firma, model i aplikacja to trzy różne rzeczy. Ta sama firma ma zwykle rodzin�
 | OpenAI (USA) | GPT, otwartowagowe gpt-oss | ChatGPT | API, Codex (agent kodujący: CLI, rozszerzenie IDE, chmura, aplikacja) | 02, 06 |
 | Anthropic (USA) | Claude | Claude (web, desktop, mobile; od września 2026 z wbudowanymi funkcjami dawnego Cowork, plus Claude Docs i Claude Slides w becie) | API, Claude Code (agent kodujący w terminalu i IDE) | 02, 06 |
 | Google (USA) | Gemini, otwartowagowe Gemma | Gemini | API (AI Studio, Vertex AI), Google Antigravity (agentowa platforma programistyczna: aplikacja, CLI, SDK) | 02, 06 |
-| Microsoft (USA) | korzysta głównie z modeli OpenAI i innych dostawców | Microsoft 365 Copilot i Copilot Chat (w Teams, Outlook, przeglądarce) | GitHub Copilot, Microsoft Foundry (dawniej Azure AI Foundry), Copilot Studio | 02, 04, 06 |
+| Microsoft (USA) | korzysta głównie z modeli OpenAI i innych dostawców | Microsoft 365 Copilot (licencja płatna, widzi dane z pracy) i Copilot Chat (bez licencji: web, wgrane pliki; od kwietnia 2026 bez Copilota w Word, Excel, PowerPoint) | GitHub Copilot, Microsoft Foundry (dawniej Azure AI Foundry), Copilot Studio | 02, 04, 06 |
 | Meta (USA) | Llama (otwartowagowe) | Meta AI | wagi do pobrania | 11 |
 | Mistral AI (Francja) | Mistral (część otwartowagowa) | Le Chat | API, wagi do pobrania | 11 |
 | DeepSeek, Alibaba (Qwen), Moonshot (Kimi), Z.ai (GLM) (Chiny) | otwartowagowe | własne chatboty | API, wagi do pobrania | 11 |
@@ -79,7 +79,7 @@ Ten sam model może być dostępny na kilka sposobów, a od sposobu dostępu zal
 | --- | --- | --- | --- | --- |
 | Chatbot w przeglądarce, konto prywatne | ChatGPT, Claude, Gemini na prywatnym koncie (darmowym lub płatnym) | Zależnie od ustawień dostawca może używać rozmów do trenowania. Firma nie ma kontroli. Danych firmowych nie wklejamy | 0 zł lub abonament | 01, 02 |
 | Subskrypcja firmowa | ChatGPT Business i Enterprise, Claude Team i Enterprise, Gemini w Google Workspace | Umowa z firmą, zwykle bez trenowania na danych, panel administratora, SSO | abonament za osobę | 02 |
-| Asystent wbudowany w narzędzie | Copilot Chat w Microsoft 365, Genie w Databricks, Copilot w GitHub | Dane zostają w ramach usługi, którą firma już ma; uprawnienia jak w tym narzędziu | w licencji narzędzia lub dodatkowo | 02, 06, 09 |
+| Asystent wbudowany w narzędzie | Copilot Chat i Microsoft 365 Copilot, Genie w Databricks, Copilot w GitHub | Dane zostają w ramach usługi, którą firma już ma; uprawnienia jak w tym narzędziu | w licencji narzędzia lub dodatkowo | 02, 06, 09 |
 | Dedykowany chatbot | Chatbot zbudowany przez firmę na własnych dokumentach (RAG), np. w Copilot Studio, Databricks lub na własnym serwerze | Firma decyduje o danych i dostępie | koszt budowy i utrzymania | 04, 09, 11 |
 | API | Program wysyła zapytania do modelu z kluczem API | Warunki umowy API; dane zwykle nie służą do trenowania | płatność za tokeny | 07 |
 | Platforma chmurowa | Modele różnych dostawców przez Microsoft Foundry, AWS Bedrock, Google Vertex AI, Databricks | Dane w chmurze i regionie, które firma wybrała, pod jej umową z chmurą | płatność za tokeny lub zarezerwowaną moc | 09, 11 |
@@ -140,7 +140,7 @@ Ten sam model może być dostępny na kilka sposobów, a od sposobu dostępu zal
 | On-prem | Model i cała infrastruktura działają na serwerach firmy. Pełna kontrola nad danymi, ale sprzęt, utrzymanie i zwykle słabsze modele | 11 |
 | Hybryda | Dane wrażliwe obsługuje model lokalny, resztę model w chmurze. Najczęstszy wybór dojrzałych firm | 11 |
 | Suwerenność danych | Wymóg, żeby dane i przetwarzanie zostały w określonym kraju, regionie lub firmie | 11 |
-| LM Studio | Aplikacja desktopowa z interfejsem graficznym do pobierania i uruchamiania modeli otwartowagowych na własnym komputerze; ma wbudowany lokalny serwer API zgodny z OpenAI | 11 |
+| LM Studio | Aplikacja desktopowa z interfejsem graficznym do pobierania i uruchamiania modeli otwartowagowych na własnym komputerze; ma wbudowany lokalny serwer API zgodny z OpenAI. Od lipca 2025 darmowa także do użytku w pracy | 11 |
 | Ollama | Narzędzie do uruchamiania modeli lokalnie z linii poleceń i jako usługa w tle, z API zgodnym z OpenAI | 11 |
 | llama.cpp, GGUF | Silnik, na którym działa wiele lokalnych narzędzi, i format plików modeli, których używa | 11 |
 | vLLM | Serwer do wydajnego udostępniania modeli wielu użytkownikom na GPU. Typowy wybór do on-prem w skali zespołu lub firmy | 11 |
@@ -154,7 +154,7 @@ Ten sam model może być dostępny na kilka sposobów, a od sposobu dostępu zal
 | --- | --- | --- |
 | Zielone, żółte, czerwone | Wspólne zasady cyklu: co wolno wkleić do AI, co trzeba najpierw sprawdzić, czego nie robimy | 01 |
 | Trenowanie na danych użytkownika | Czy dostawca używa rozmów do ulepszania modeli. Zależy od rodzaju konta i ustawień; w kontach firmowych i API zwykle wyłączone | 02 |
-| Shadow AI | Używanie AI w pracy na prywatnych kontach, bez wiedzy i zasad firmy | 05 |
+| Shadow AI | Używanie AI w pracy na prywatnych kontach, bez wiedzy i zasad firmy. W badaniu Deloitte w Wielkiej Brytanii (2026) dotyczyło 31% użytkowników AI | 05 |
 | AI Act | Rozporządzenie UE 2024/1689 o sztucznej inteligencji. Art. 4 zobowiązuje firmy do zapewnienia pracownikom odpowiednich kompetencji w zakresie AI | 01, 05 |
 | RODO a AI | Dane osobowe w promptach i plikach podlegają RODO tak samo jak w innych narzędziach | 01 |
 
@@ -197,9 +197,14 @@ Oznaczenia według [zrodla-i-oznaczenia.md](zrodla-i-oznaczenia.md). Sprawdzone 
 | n8n i licencja | [Jimmy Song: n8n Deep Dive](https://jimmysong.io/en/blog/n8n-deep-dive/) (wpis z 2025 r., licencję sprawdzić w repozytorium n8n) | doniesienie |
 | LM Studio, Ollama, llama.cpp | [Machine Learning Mastery, lipiec 2026](https://machinelearningmastery.com/ollama-vs-lm-studio-vs-llama-cpp-which-local-ai-runtime-should-you-use-in-2026/) | doniesienie |
 | Rodziny modeli otwartowagowych | [DEV: Best open-weight LLMs in July 2026](https://dev.to/techlatestnet/best-open-weight-llms-in-july-2026-tested-compared-2f33) | doniesienie |
+| Licencje PLLuM i Bielika | [SSD Nodes: Bielik vs PLLuM na własnym serwerze, 9 grudnia 2026](https://www.ssdnodes.com/learn/lang/pl/bielik-vs-pllum-on-your-own-server); karty modeli na Hugging Face | doniesienie; dokumentacja |
+| LM Studio darmowe w pracy | [Blog LM Studio, 8 lipca 2025](https://www.lmstudio.ai/blog/free-for-work) | dokumentacja |
+| Copilot Chat z licencją i bez | [Microsoft Support, aktualizacja 18 listopada 2026](https://support.microsoft.com/en-au/topic/what-s-the-difference-between-using-copilot-chat-with-or-without-a-microsoft-365-copilot-license-5810b659-fbe0-48ee-9fe6-d731fe86cdeb); [Purdue IT, kwiecień 2026](https://it.purdue.edu/newsroom/articles/260403-microsoft-removes-in-app-copilot-chat-features-for-non-licensesd-users.php) | dokumentacja; doniesienie |
+| Microsoft Foundry (dawniej Azure AI Foundry, zmiana nazwy na Ignite 2025) | [Microsoft Foundry Blog, grudzień 2025](https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-oct-nov-2025/) | dokumentacja |
+| Shadow AI: 31% użytkowników AI w pracy bez wiedzy pracodawcy | [Deloitte UK GenAI Workforce Survey 2026](https://www.deloitte.com/uk/en/issues/generative-ai/genai-workforce-survey-shadow-ai.html) | raport |
 | Skille w VS Code i GitHub Copilot | [VS Code: Agent Skills](https://code.visualstudio.com/docs/copilot/customization/agent-skills); [GitHub Changelog, 18 grudnia 2025](https://github.blog/changelog/2025-12-18-github-copilot-now-supports-agent-skills/) | dokumentacja |
 | Genie One, Genie Code | [Databricks, 16 czerwca 2026](https://www.databricks.com/company/newsroom/press-releases/databricks-launches-genie-one-all-new-agentic-coworker-every-team) | doniesienie (informacja dostawcy) |
 | Microsoft Agent Framework | [Microsoft Learn: Compare orchestration frameworks](https://learn.microsoft.com/en-us/training/modules/aaai-implement-multi-agent-orchestration-azure-ai-foundry/6-compare-orchestration-frameworks) | dokumentacja |
 | AI Act, art. 4 | [EUR-Lex: Rozporządzenie 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) | dokumentacja |
 
-Do sprawdzenia przy następnej aktualizacji: obecna nazwa Microsoft Foundry, licencje modeli PLLuM, zakres funkcji Copilot Chat bez licencji M365 Copilot, licencja LM Studio do użytku firmowego.
+Do sprawdzenia przy następnej aktualizacji: aktualna licencja n8n w repozytorium projektu, warunki użytkowania Bielika, zmiany w Copilot Chat bez licencji (Microsoft zmienia zakres co kilka miesięcy).

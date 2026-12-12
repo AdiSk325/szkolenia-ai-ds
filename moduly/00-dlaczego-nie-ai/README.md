@@ -123,6 +123,7 @@ To szkolenie otwiera cykl dla liderów. Daje im regułę, którą potem przejmuj
 - [ ] Własny pomiar jednego zadania (czas przed i po)
 - [ ] Linki do toolboxu i ankiety
 - [ ] Własny przykład opowiedziany w 60 sekund
+- [ ] Sprawdzić, czy drabina Copilota w v3 nie pokazuje Copilota w Word, Excel lub PowerPoint: od 15 kwietnia 2026 użytkownicy bez licencji go tam nie mają (zostaje web, aplikacja Microsoft 365 Copilot, Outlook)
 - [ ] Pre-mortem: „Jest miesiąc po szkoleniu i nikt nie zmienił sposobu pracy. Dlaczego?”
 
 ## Historia edycji
