@@ -24,6 +24,18 @@ Przykłady z modułów 00 i 01 oraz z przeglądów krytycznych tych modułów.
 | Halucynacje: definicja, przyczyny, przykłady, jak unikać | Zgadywanie się opłaca: model woli brzmieć pewnie |
 | Wyniki badań | Doświadczeni programiści z AI: 19% wolniej, choć czuli się szybsi [badanie] |
 
+## Forma na slajdzie (S7, S8)
+
+Przykłady z talii 00 v5 i 01 v2, poprawione w 00 v6 i 01 v3.
+
+| Na slajdzie było | Jest | Gdzie trafiła reszta |
+| --- | --- | --- |
+| Okładka: „Kick-off cyklu szkoleń AI · 30 minut · dla wszystkich”, zdanie obietnicy i pasek agendy | Sam tytuł „Dlaczego (nie) AI?” | Obietnicę i plan prowadzący mówi w dwóch zdaniach (notatki do okładki) |
+| Nadtytuł „Ćwiczenie 1 · 14 minut · dwie anonimowe ankiety” | Tytuł „Twoje zadanie. Trzy próby.” i trzy kroki | Czas, zegar i ankiety w notatkach i w pliku ćwiczenia |
+| „Jak to działa · 2 z 4” i dwa zdania wyjaśnienia o tokenach | Podział słowa na kawałki i słowo „Tokeny” na klik | Wyjaśnienie mówi prowadzący |
+| Tytuł „AI pomogło, bo miało ścisłe ramy” przed historią z Riemannem | Liczba 17 374 215, „Nikt ich nie przeczytał.”, na klik „Program sprawdził je w dobę.” i cztery słowa ram | Puenta pada w opowieści, slajd idzie za nią |
+| „Teza do obalenia” i „Za 20 minut sprawdzisz to sam” | Teza i pytanie na klik „Umiesz przewidzieć, gdzie?” | Że to teza do obalenia i kiedy ją sprawdzimy, mówi prowadzący |
+
 ## Notatka prowadzącego
 
 Słaba: „Omówić slajd. Podać przykład.”

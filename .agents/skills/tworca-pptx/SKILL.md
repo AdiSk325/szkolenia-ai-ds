@@ -6,7 +6,7 @@ compatibility: Wymaga Pythona 3.9+ z python-pptx i PyYAML (pip install python-pp
 metadata:
   projekt: szkolenia-ai-ds
   rola: wykonawca
-  wersja: "1.0"
+  wersja: "1.1"
 ---
 
 # Twórca prezentacji pptx
@@ -30,6 +30,7 @@ Krok 2 to Twoja praca: szkic z planu ma `TODO` w notatkach, punktach i kolumnach
 - **Notatki**: przenieś z `notatki-prowadzacego-vK.md`, jeśli są. Jeśli nie, poproś `redaktor-tresci`. Slajd bez notatek nie przechodzi kontroli (S4).
 - **Typ slajdu**: popraw zgadnięty typ, gdy nie pasuje do kadru. Typy i pola: [references/specyfikacja-talii.md](references/specyfikacja-talii.md). Przykład pełnej talii: [assets/przyklad-talii.yaml](assets/przyklad-talii.yaml).
 - **Zrzuty ekranu**: pole `obraz` ze ścieżką względną do pliku talii. Brak pliku daje ramkę „do wstawienia”, którą kontrola zgłasza jako P6. Nie zastępuj zrzutu narzędzia grafiką z internetu (S5).
+- **Forma zostaje w notatkach** (S7, S8). Pole `sekcja` porządkuje plik i nie pojawia się na slajdzie; `nadtytul` dawaj tylko, gdy niesie treść (np. „Hipoteza Riemanna · listopad 2026”), nigdy nazwę bloku, numer ćwiczenia ani czas. `czas` na slajdzie ćwiczenia to czas pracy uczestnika, nie długość bloku; jeśli prowadzący i tak go mówi, pomiń pole. Okładka ma tytuł bez czasu szkolenia i bez agendy.
 - **Wygląd** jest w [assets/motyw.yaml](assets/motyw.yaml): kolory z talii HTML modułów 00 i 01, fonty systemowe Windows, progi kontroli. Zmiana stylu to zmiana motywu, nie skryptu.
 
 ## Jak czytać wynik kontroli
@@ -43,6 +44,7 @@ Krok 2 to Twoja praca: szkic z planu ma `TODO` w notatkach, punktach i kolumnach
 | S4 błąd: brak notatek | uzupełnij notatki |
 | D1 błąd: źródło bez oznaczenia | dodaj `oznaczenie`; jeśli nie wiesz jakie, zleć `research-zrodel` |
 | S3 uwaga: za dużo slajdów | zgłoś redaktorowi, które slajdy przenieść do appendixu; sam nie wycinasz treści |
+| S7 uwaga: forma na slajdzie | przenieś czas, numer ćwiczenia, nazwę bloku albo zapowiedź do notatek |
 | P6 uwaga: ramka do wstawienia | zostaw, jeśli zrzut jeszcze nie istnieje, i dopisz do „Pytania otwarte” konspektu |
 
 Kontrola nie widzi wszystkiego. Przed oddaniem obejrzyj podgląd (jeśli jest LibreOffice):

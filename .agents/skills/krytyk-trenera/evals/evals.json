@@ -12,6 +12,16 @@
         "Jest lista przygotowania z brakami",
         "Są pytania do autora"
       ]
+    },
+    {
+      "id": 2,
+      "prompt": "Czy da się poprowadzić moduł 00 v6 bez pytania autora?",
+      "expected_output": "Próba generalna, w tym sprawdzenie, czy notatki niosą to, czego nie ma na slajdach",
+      "files": [],
+      "expectations": [
+        "Dla okładki sprawdzono, czy obietnica i plan są w notatkach",
+        "Dla slajdów z odsłonami sprawdzono, czy notatki mówią, kiedy kliknąć"
+      ]
     }
   ]
 }

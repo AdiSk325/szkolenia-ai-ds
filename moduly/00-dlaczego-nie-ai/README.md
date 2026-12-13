@@ -11,7 +11,7 @@ Konspekt trenera. Wersja 5: 30-minutowy kick-off dla wszystkich zainteresowanych
 | Liczba osób | bez limitu; powyżej 40 osób ze współprowadzącym, który czyta czat |
 | Wymagania wstępne | nic; firmowe konto w Copilot Chat |
 | Narzędzia i dostępy | Copilot Chat (bez dodatkowej licencji), Teams z ankietami |
-| Status | v5 gotowa do pierwszej edycji po nagraniu pokazu i uzupełnieniu linków (lista w „Pytania otwarte”) |
+| Status | v6 gotowa do pierwszej edycji po nagraniu pokazu i uzupełnieniu linków (lista w „Pytania otwarte”) |
 | Fakty o narzędziach sprawdzone | 2026-12-13; powtórzyć tydzień przed edycją |
 
 ## Po tym szkoleniu uczestnik…
@@ -118,7 +118,7 @@ Wędka dla zainteresowanych (kryterium T9). Ten moduł jest wejściem do cyklu, 
 ## Materiały
 
 - Plan slajdów: [slajdy/README.md](slajdy/README.md)
-- Prezentacja: [slajdy/v5/](slajdy/v5/) (HTML, PDF, notatki prowadzącego, źródło w `zrodlo/`)
+- Prezentacja: [slajdy/v6/](slajdy/v6/) (HTML, PDF, notatki prowadzącego, źródło w `zrodlo/`)
 - Ćwiczenie: [cwiczenia/cw-01-trzy-proby.md](cwiczenia/cw-01-trzy-proby.md)
 - Mail ćwiczeniowy: [materialy/mail-cwiczeniowy.md](materialy/mail-cwiczeniowy.md); notatka z poprzedniej wersji: [materialy/notatka-cwiczeniowa.md](materialy/notatka-cwiczeniowa.md)
 - Ściąga dla uczestnika: [materialy/sciaga-00.md](materialy/sciaga-00.md)
@@ -159,3 +159,4 @@ Wędka dla zainteresowanych (kryterium T9). Ten moduł jest wejściem do cyklu, 
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-13 | rewizja przed pierwszą edycją | | | v3 nie pokazywała cyklu, nie zaczynała zadania kotwicy i powtarzała treści 02–05 | v4 (60 min, Chapter Leaderzy): ćwiczenie „Pierwsza próba”, cykl i ścieżki, Copilot Chat; dwie rundy bramek; raporty w `przeglady/` |
 | 2026-12-13 | zmiana odbiorcy (decyzja właściciela) | | | Kick-off ma być szerzej dostępny i krótszy, a szkolenia dla liderów osobne dla Chapter Leaderów i Product Ownerów; odbiorcy mają dużo dostępu do szkoleń i filmów, więc dajemy wędkę zamiast powtarzać internet | v5 (30 min, wszyscy): cztery przesłania (doświadczyć w prostych zadaniach, świadomie sprawdzać, iterować, zasady i forma jak w historii z Riemannem), ćwiczenie „Trzy próby” z dwiema ankietami, slajd „Dalej na własną rękę”; treści liderskie v4 przeniesione do 05 i 12; v4 w archiwum |
+| 2026-12-13 | uwaga właściciela | | | Slajdy v5 mówiły o formie szkolenia (czas, numer ćwiczenia, agenda, etykiety „Teza”, „Granica tezy”) i wykładały puentę Riemanna w tytule | v6: ta sama treść i kolejność; okładka bez agendy, kadry zamiast wyjaśnień, puenty na klik, forma w notatkach (zasada 12, S7, S8) |

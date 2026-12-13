@@ -2,7 +2,7 @@
 
 Każde szkolenie w cyklu budujemy od strony tego, co uczestnik ma zrobić w poniedziałek, a nie od strony tego, co wie prowadzący. Zasady wynikają z przeglądu krytycznego szkolenia 00 „Dlaczego nie AI?” (grudzień 2026), w którym większość słabości miała właśnie to jedno źródło.
 
-## Jedenaście zasad
+## Dwanaście zasad
 
 1. **Test jednego zdania.** Zanim powstanie slajd, dokończ zdanie: „Po tym szkoleniu uczestnik…”. Każdy slajd, który tego zdania nie wspiera, idzie do appendixu.
 2. **Uczestnik jest bohaterem.** Eksperci, geniusze i firmy z nagłówków są tylko dowodem, że metoda działa. Bohaterem jest osoba z sali i jej zwykłe zadanie.
@@ -15,12 +15,13 @@ Każde szkolenie w cyklu budujemy od strony tego, co uczestnik ma zrobić w poni
 9. **Publiczność decyduje o temacie.** Kick-off 00 jest dla wszystkich zainteresowanych, więc mówi o zwykłych zadaniach każdego. Dla liderów „jak ja używam AI” to połowa tematu, a druga połowa to „jak prowadzę ludzi, którzy używają AI”; dlatego Chapter Leader (05) i Product Owner (12) mają osobne ścieżki. Każdy konspekt ma sekcję „Kąt lidera”.
 10. **Mierz.** Każde szkolenie ma ankietę przed i po oraz miarę zmiany zachowania po 30 dniach. Zasady w [pomiar-skutecznosci.md](pomiar-skutecznosci.md).
 11. **Daj wędkę, nie powielaj internetu.** Uczestnicy mają dostęp do mnóstwa kursów, filmów i podcastów. Nasze szkolenie robi to, czego one nie zrobią: ćwiczenie na zadaniu uczestnika, w narzędziu firmy, z jej zasadami. Każde kończy się sekcją „Dalej na własną rękę” z [biblioteki materiałów otwartych](materialy-otwarte.md): oficjalne materiały dostawców, kursy, podcasty, wywiady i debaty, po polsku i po angielsku.
+12. **Slajd wspiera narrację, forma zostaje u trenera.** Slajd pokazuje to, o czym mówimy (kadr, hasło, pytanie, przykład), a nie to, jak szkolenie jest zbudowane. Czas trwania, numery ćwiczeń, agenda, nazwy bloków („Teza”, „Granica”) i zapowiedzi („za 20 minut sprawdzisz”) są założeniem formy dla prowadzącego: żyją w konspekcie i notatkach. Slajd nie tłumaczy wszystkiego od razu: wniosek mówi prowadzący, a puenta pojawia się na ekranie dopiero wtedy, gdy pada. Uczestnik, który patrzy na slajd, ma myśleć o swoim zadaniu, nie o tym, w którym miejscu programu jest.
 
 ## Reguły praktyczne
 
 - **Dema nagrane, na żywo najwyżej jedno.** Nagrania 30–90 sekund z narzędzia, którego dotyczy szkolenie. Każde demo na żywo ma nagranie jako plan B.
 - **Zrzuty ekranu narzędzia na slajdach.** Szkolenie z narzędzia pokazuje to narzędzie.
-- **Agenda i obietnica w pierwszej minucie.** Uczestnik wie, co dostanie i ile to potrwa.
+- **Agenda i obietnica w pierwszej minucie, powiedziane, nie wypisane.** Uczestnik wie, co dostanie i ile to potrwa, bo prowadzący mówi to w dwóch zdaniach; okładka ma tylko tytuł.
 - **Jeden przykład opowiedziany w 60 sekund** (problem, pierwsza próba, co nie działało, co poprawiłem) zamiast galerii kafelków.
 - **Dwa zakończenia, nie trzy.** Jedno wezwanie do działania i klamra.
 - **Realny budżet czasu.** Online w 60 minut mieści się 12–15 slajdów głównych. Ćwiczenie zajmuje co najmniej dwa razy tyle, ile zakładasz.
@@ -34,6 +35,7 @@ Każde szkolenie w cyklu budujemy od strony tego, co uczestnik ma zrobić w poni
 - [ ] Teza jest sformułowana tak, że da się ją obalić, i ma ćwiczenie, które ją sprawdza
 - [ ] Pierwszy blok to demo na realnym zadaniu uczestnika
 - [ ] Jest slajd granicy: gdzie AI nie pomaga
+- [ ] Slajdy główne nie mówią o formie (czas, numery ćwiczeń, agenda, nazwy bloków) i nie wykładają puenty przed czasem (S7, S8)
 - [ ] Kontrargument i odpowiedź są w notatkach
 - [ ] Każde źródło ma oznaczenie i datę weryfikacji
 - [ ] Kąt lidera jest w agendzie albo w notatkach

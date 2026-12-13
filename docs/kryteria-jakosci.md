@@ -33,12 +33,14 @@ Kolumna „Skrypt” mówi, czy kryterium sprawdza automat: `audyt` (`audytor-ma
 
 | ID | Kryterium | Skrypt |
 | --- | --- | --- |
-| S1 | Jedna myśl na slajd, tytuł jest tą myślą w jednym zdaniu (do 14 słów), slajd do 45 słów, lista do 4 punktów | pptx |
+| S1 | Jedna myśl na slajd, wyrażona tytułem w jednym zdaniu (do 14 słów) albo jednym kadrem (liczba, obraz, pytanie); slajd do 45 słów, lista do 4 punktów | pptx |
 | S2 | Tekst główny co najmniej 40 px w talii 1920×1080 (20 pt w PowerPoint 16:9); stopka i oznaczenia co najmniej 24 px (12 pt); nic nie wychodzi poza slajd | pptx |
 | S3 | Budżet: około 1 slajd główny na 4 minuty (online 60 min = 12–15 slajdów) | audyt, pptx |
 | S4 | Każdy slajd główny ma notatki prowadzącego: co mówię, ile to trwa, przejście | audyt, pptx |
 | S5 | Szkolenie z narzędzia pokazuje to narzędzie (zrzuty, nagrania 30–90 s); demo na żywo najwyżej jedno, z nagraniem jako planem B | |
-| S6 | Agenda i obietnica w pierwszej minucie; dwa zakończenia: jedno wezwanie do działania i klamra | |
+| S6 | Obietnicę i plan prowadzący mówi w pierwszej minucie (są w notatkach do okładki), okładka ich nie wypisuje; dwa zakończenia: jedno wezwanie do działania i klamra | |
+| S7 | Slajd mówi o treści, nie o formie szkolenia: bez czasu trwania i bloków, numerów modułów i ćwiczeń, agendy, etykiet w rodzaju „Teza”, „Granica tezy”, „Jak to działa · 1 z 4”, „Co właśnie zobaczyliśmy”, zapowiedzi „Za 20 minut…”, „Dziś nauczysz się…”. Forma, czasy i przejścia są w notatkach prowadzącego. Slajd ćwiczenia pokazuje to, co uczestnik robi (kroki, pytanie, materiał), a czas pracy podaje prowadzący | audyt, pptx |
+| S8 | Slajd wspiera narrację, nie zastępuje jej: pokazuje kadr, hasło, pytanie albo przykład, a wyjaśnienie, wniosek i definicję mówi prowadzący. Puenta pojawia się wtedy, gdy pada (odsłona na klik albo następny slajd), nie razem z pytaniem. Slajd główny bez tabeli ma do 30 słów (slajd ćwiczenia, oznaczony `data-rola="cwiczenie"`, do 45); zdania tłumaczące („To jest…”, „To jeden z powodów…”) idą do notatek | audyt |
 
 ## C. Ćwiczenia
 

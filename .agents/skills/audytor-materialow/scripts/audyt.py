@@ -243,6 +243,44 @@ def check_agenda(m: Modul, p: Path, md: str, hdr: dict):
                 m.dodaj("P2", "błąd", rel(p), f"agenda części {i} kończy się po {part[-1][1]} min, a czas modułu to {exp} min")
 
 
+# S7: forma szkolenia na slajdzie (czas, numery, etykiety bloków, zapowiedzi).
+FORMA_NA_SLAJDZIE = [
+    (r"\b(ćwiczenie|moduł)\s*\d+", "numer ćwiczenia lub modułu"),
+    (r"·\s*\d+\s*min|\b\d+\s*min(ut[ay]?)?\s*·", "czas bloku w nadtytule"),
+    (r"\b(za|po tych|przez)\s+(\d+|pół)\s*(min|minut|godzin)", "zapowiedź czasu"),
+    (r"\bpół godziny\b|\b\d+\s*minut\s*(dla|·)", "czas szkolenia"),
+    (r"\b(teza do obalenia|granica tezy|reguła całego cyklu|co właśnie zobaczyliśmy|do następnego spotkania|sprawdzamy tezę)\b", "etykieta bloku"),
+    (r"^teza$|^na koniec$|^pokaz\b", "etykieta bloku"),
+    (r"\b\d\s+z\s+\d\b", "licznik części"),
+    (r"\bdziś (nauczysz|zobaczysz|poznasz|dowiesz)", "zapowiedź"),
+    (r"\bagenda\b|\bplan szkolenia\b", "agenda"),
+]
+MAX_SLOW_SLAJD_GLOWNY = 30
+
+
+def check_forma_na_slajdach(m: Modul):
+    """S7 i S8 na slajdach głównych najnowszej talii HTML (tekst bez notatek)."""
+    deck = latest_deck(m.katalog)
+    h = next(iter(deck.glob("prezentacja-*.html")), None) if deck else None
+    if not h:
+        return
+    for i, sec in enumerate(re.findall(r"<section\b.*?</section>", read(h), re.S), 1):
+        bez = re.sub(r"<aside\b.*?</aside>", "", sec, flags=re.S)
+        linie = [x.strip() for x in strip_html(bez).splitlines() if x.strip()]
+        if linie and linie[0].lower().startswith("appendix"):
+            break
+        for linia in linie:
+            for wzor, co in FORMA_NA_SLAJDZIE:
+                if re.search(wzor, linia, re.I):
+                    m.dodaj("S7", "uwaga", rel(h), f"slajd {i}: {co} na slajdzie: „{linia[:60]}”; przenieś do notatek")
+                    break
+        tresc = re.sub(r'<p class="(ev|source)"[^>]*>.*?</p>', "", bez, flags=re.S)
+        slowa = len(strip_html(tresc).split())
+        limit = 45 if 'data-rola="cwiczenie"' in sec[:200] else MAX_SLOW_SLAJD_GLOWNY
+        if "<table" not in bez and slowa > limit:
+            m.dodaj("S8", "uwaga", rel(h), f"slajd {i}: {slowa} słów (slajd główny do {limit}); wyjaśnienie do notatek")
+
+
 def check_slides(m: Modul):
     p = m.katalog / "slajdy" / "README.md"
     md = read(p)
@@ -403,6 +441,7 @@ def audit(mod_dir: Path, days: int):
     check_structure(m)
     check_konspekt(m)
     check_slides(m)
+    check_forma_na_slajdach(m)
     check_exercises(m)
     q = check_sources(m, days)
     check_links(m)

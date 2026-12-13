@@ -108,9 +108,10 @@ class Deck:
     def chrome(self, slide, d: dict, dark: bool):
         """Nadtytuł (sekcja), stopka ze źródłem i oznaczenie dowodu."""
         c = self.colors(dark)
-        if d.get("nadtytul", d.get("sekcja")):
+        # Sekcja porządkuje plik dla prowadzącego; na slajd trafia tylko jawny nadtytuł (S7).
+        if d.get("nadtytul"):
             self.text(slide, "nadtytul", M, Inches(0.55), W - 2 * M, Inches(0.4),
-                      str(d.get("nadtytul", d.get("sekcja"))).upper(), 14, c["accent"], bold=True)
+                      str(d["nadtytul"]).upper(), 14, c["accent"], bold=True)
         src, tag = d.get("zrodlo"), d.get("oznaczenie")
         if tag:
             label = f"[{tag}]"

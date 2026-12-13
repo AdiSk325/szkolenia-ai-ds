@@ -36,6 +36,17 @@
         "Ten sam wybór w skrócie trafił do one-pagera",
         "audyt.py --modul 03 nie zgłasza T9"
       ]
+    },
+    {
+      "id": 4,
+      "prompt": "Przygotuj slajdy do bloku z ćwiczeniem 2 w module 03 (15 minut, praca w parach).",
+      "expected_output": "Slajd ćwiczenia z krokami, bez czasu bloku i numeru ćwiczenia; czas i forma w notatkach",
+      "files": [],
+      "expectations": [
+        "Na slajdzie nie ma „Ćwiczenie 2”, „15 min” ani nazwy bloku (S7)",
+        "Notatki podają minutę, czas pracy, sposób pracy w parach i przejście",
+        "audyt.py --modul 03 nie zgłasza S7"
+      ]
     }
   ]
 }

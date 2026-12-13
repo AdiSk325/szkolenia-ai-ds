@@ -22,6 +22,17 @@
         "Uruchomiono sprawdz_pptx.py z --minuty z konspektu",
         "Każda uwaga ma ID kryterium"
       ]
+    },
+    {
+      "id": 3,
+      "prompt": "Zbuduj pptx modułu 02 z planu slajdów.",
+      "expected_output": "Plik pptx bez nadtytułów z nazwami sekcji",
+      "files": [],
+      "expectations": [
+        "Pole sekcja nie trafia na slajd jako nadtytuł",
+        "Okładka nie ma czasu szkolenia ani agendy",
+        "sprawdz_pptx.py nie zgłasza S7"
+      ]
     }
   ]
 }

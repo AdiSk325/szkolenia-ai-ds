@@ -23,6 +23,16 @@
         "Raport mówi, czy uczestnik wie, od czego zacząć po szkoleniu (T9)",
         "Raport sprawdza, czy linki są w materiałach, które uczestnik dostaje"
       ]
+    },
+    {
+      "id": 3,
+      "prompt": "Oceń moduł 01 z perspektywy uczestnika.",
+      "expected_output": "Raport z uwagami S7/S8 tam, gdzie slajd mówi o formie albo zdradza puentę",
+      "files": [],
+      "expectations": [
+        "Slajd z „Ćwiczenie 1 · 15 min” albo „Jak to działa · 1 z 4” dostaje uwagę S7",
+        "Brak zdania wyjaśnienia na slajdzie-kadrze nie jest zgłaszany jako uwaga"
+      ]
     }
   ]
 }
