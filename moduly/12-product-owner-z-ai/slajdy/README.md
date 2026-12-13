@@ -1,25 +1,39 @@
 # Plan slajdów: 12. Product Owner z AI
 
-Jedna myśl na slajd, tekst co najmniej 40 px, źródła w notatkach, oznaczenie rodzaju źródła na slajdzie. Budżet: około 1 slajdu głównego na 4–5 minut mówienia, ćwiczenia mają jeden slajd z instrukcją.
+Talia v1 (13.12.2026): 19 slajdów głównych i appendix. Slajd wspiera narrację trenera: forma szkolenia (czasy, agenda, numery ćwiczeń) jest w notatkach, nie na slajdach (zasada 12, kryteria S7 i S8). Puenty odsłaniane na klik (`fragment`).
 
-| # | Blok | Myśl slajdu (jedno zdanie) | Kadr | Źródło i oznaczenie | Status |
-| --- | --- | --- | --- | --- | --- |
-| 1 | Demo | Jedno zdanie w backlogu, dwie minuty z AI, pięć kryteriów i jedno wymyślone | nagranie 60–90 s |  | do zrobienia |
-| 2 | Teza | Historyjka z AI i checklistą zostawia mniej pytań. Sprawdzimy to dziś | kadr z tezą |  | do zrobienia |
-| 3 | Agenda | Dwie godziny, dwa ćwiczenia, jeden szablon na czwartek | agenda i obietnica |  | do zrobienia |
-| 4 | Weryfikacja | Testowalne kryterium akceptacji to Twój Lean | przykład „zakładając, gdy, wtedy” |  | do zrobienia |
-| 5 | Ćwiczenie 1 | Historyjka z AI i bez AI: kto zostawi mniej pytań? | instrukcja |  | do zrobienia |
-| 6 | Wynik | Wynik grupy: pytania do obu wersji | jedna liczba | ćwiczenie 1 [własny pomiar] | do zrobienia |
-| 7 | Ćwiczenie 2 | Synteza to nie głosowanie | instrukcja |  | do zrobienia |
-| 8 | Granica | Kolejność backlogu i cel produktu zostają u Ciebie | cytat z Scrum Guide | Scrum Guide 2020 [dokumentacja] | do zrobienia |
-| 9 | Lider | Interesariusz przynosi wymagania z AI: pytaj o problem, nie o tekst | pytanie do sali |  | do zrobienia |
-| 10 | Zamknięcie | Twoje zadanie kotwica PO na 2 tygodnie | wezwanie do działania |  | do zrobienia |
-| 11 | Dalej | Trzy materiały na start: podcast, kurs, debata | lista z oznaczeniem PL/EN | biblioteka materiałów otwartych | do zrobienia |
+- Podgląd talii (prywatny, do prowadzenia z przeglądarki): https://claude.ai/artifact/6Tj7w1kn3WiYa5k8C55cZf
+- Źródło: [v1/zrodlo/](v1/zrodlo/) (deck.json, deck.css, slides/*.html z notatkami w `<aside>`)
+- Eksporty: [prezentacja-v1.html](v1/prezentacja-v1.html), [prezentacja-v1.pdf](v1/prezentacja-v1.pdf) (plan B), [notatki-prowadzacego-v1.md](v1/notatki-prowadzacego-v1.md)
+
+| # | Id | Myśl slajdu | Źródło i oznaczenie |
+| --- | --- | --- | --- |
+| 1 | cover | Historyjka przed czwartkiem | |
+| 2 | jedno-zdanie | Historyjka w jednym zdaniu: ile pytań zada zespół? | historyjka syntetyczna |
+| 3 | wersja-ai | Wersja z AI wygląda dobrze; jedno kryterium jest wymyślone | nagranie demo |
+| 4 | teza | Historyjka z AI i checklistą zostawia zespołowi mniej pytań | teza do sprawdzenia |
+| 5 | lean-po | Testowalne kryterium: da się sprawdzić albo nie | |
+| 6 | prosba | Prośba w czterech częściach; czego nie wiesz, wpisz jako pytanie | |
+| 7 | cw1 | Ta sama historyjka, dwie wersje, druga para liczy pytania | ćwiczenie 1 |
+| 8 | checklista | Pięć punktów przed refinementem | |
+| 9 | wynik | Ile pytań zadała druga para? | własny pomiar grupy |
+| 10 | kompletne | Wygląda kompletnie: szkic do refinementu, nie zamiast | kontrargument |
+| 11 | badanie | Historyjki z modeli: podobne, mniej różnorodne, rzadziej spełniają kryteria | Quattrocchi i in. 2025 [badanie, preprint] |
+| 12 | cw2 | Dwanaście rozmów z klientami | ćwiczenie 2, dane syntetyczne |
+| 13 | synteza | Wzorzec czy pojedynczy głos (notatka 6) | |
+| 14 | cw3 | Twoja historyjka i Twój szablon | ćwiczenie 3 |
+| 15 | granica | Tego nie oddajesz AI | Scrum Guide 2020 [dokumentacja] |
+| 16 | interesariusz | Wymagania z AI: zapytaj o problem | |
+| 17 | dwa-tygodnie | Najbliższe dwa sprinty: z AI, bez AI, policz pytania | |
+| 18 | wedka | Gdzie szukać dalej | biblioteka materiałów otwartych |
+| 19 | finale | Zdanie zostaje Twoje | klamra |
 
 ## Appendix
 
-Pytania z sali: AI w narzędziu do backlogu, generowanie roadmapy, prototypy z AI.
-
-## Pliki
-
-Tu trafiają pliki prezentacji i nagrania demo.
+| Id | Po co |
+| --- | --- |
+| sep-app | separator |
+| gherkin | prosta prośba czy rozbudowany proces: 81% vs 67% przypadków brzegowych (Siddeeq i in. 2026, preprint) |
+| narzedzie | AI wbudowane w narzędzie do backlogu: szablon działa wszędzie, licencja i zasady danych firmy |
+| szablon | pełny szablon prośby do skopiowania |
+| zrodla | źródła |

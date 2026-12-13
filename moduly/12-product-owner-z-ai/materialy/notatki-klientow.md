@@ -14,11 +14,3 @@ Notatki są wymyślone do ćwiczenia. Produkt: aplikacja „Grafik” do planowa
 10. Dostaję powiadomienie o każdej zmianie w całym zespole, nie tylko w moich dyżurach.
 11. Chciałbym, żeby dyżury pojawiały się w moim kalendarzu w telefonie.
 12. Najwięcej czasu tracę na raport godzin na koniec miesiąca.
-
-## Klucz
-
-- Eksport i raport godzin (Excel, rozliczenia): notatki 1, 4, 7, 9, 12 (5 notatek).
-- Za dużo albo niejasne powiadomienia: 2, 5, 10 (3 notatki).
-- Cena dla małych zespołów i za nieaktywnych: 3, 8 (2 notatki).
-- Pojedyncze głosy: 6 (dostępność, przyciski za małe), 11 (integracja z kalendarzem).
-- Czego nie ma w notatkach, a warto zapytać: jak często zmieniają się grafiki, kto zatwierdza zmiany, z jakich telefonów korzystają użytkownicy.

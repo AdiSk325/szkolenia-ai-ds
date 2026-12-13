@@ -26,7 +26,7 @@ Kolumna „Moduł” mówi, gdzie pojęcie pada po raz pierwszy i gdzie wraca.
 | Pojęcie | Co to jest | Moduł |
 | --- | --- | --- |
 | AI, sztuczna inteligencja | Szeroka dziedzina. Na szkoleniach mówimy głównie o modelach językowych i narzędziach na nich zbudowanych | 01 |
-| Zadanie kotwica | Jedno powtarzalne zadanie uczestnika (co tydzień, co najmniej 20 minut), na którym przez cały cykl sprawdza AI: z AI i bez AI, z pomiarem czasu i jakości. Pojęcie cyklu, nie branżowe | 00, 01, 05 |
+| Zadanie kotwica | Jedno powtarzalne zadanie uczestnika (co tydzień, co najmniej 20 minut), na którym przez cały cykl sprawdza AI: z AI i bez AI, z pomiarem czasu i jakości. Pojęcie cyklu, nie branżowe | 00, 01, 05, 12 |
 | Model językowy, LLM | Model (Large Language Model) wytrenowany na ogromnej ilości tekstu, który przewiduje kolejne fragmenty tekstu na podstawie tego, co dostał. Z tej prostej zasady biorą się zarówno jego umiejętności, jak i błędy | 01 |
 | Token | Kawałek tekstu, na którym pracuje model (słowo, część słowa, znak). Za tokeny płaci się w API i w tokenach mierzy się okno kontekstowe. Polski tekst zużywa zwykle więcej tokenów niż angielski | 01, 02 |
 | Okno kontekstowe, kontekst | Wszystko, co model „widzi” naraz: instrukcje, rozmowa, wklejone pliki. Co się nie mieści albo nie zostało podane, tego model nie wie | 01, 03 |
@@ -174,6 +174,9 @@ Angielskie słowa zostają tylko wtedy, gdy są w tym słowniku. Pierwsze użyci
 | człowiek w pętli (human-in-the-loop) | po polsku |
 | poszarpana granica (jagged frontier) | po polsku |
 | on-prem, chmura | „on-prem” zostaje, bo tak mówią zespoły IT |
+| Product Owner, Scrum Master, backlog, refinement, sprint | po angielsku, bo tak mówią zespoły produktowe; przy pierwszym użyciu w module 12 krótko po polsku (backlog: uporządkowana lista pracy produktu; refinement: spotkanie, na którym zespół doprecyzowuje pozycje backlogu; sprint: kilkutygodniowy cykl pracy) |
+| historyjka użytkownika (user story), kryteria akceptacji | po polsku; kryterium w formie „zakładając…, gdy…, wtedy…” (moduł 12) |
+| preprint | po polsku z wyjaśnieniem: badanie opublikowane przed recenzją naukową |
 
 Do decyzji: „skill” czy „umiejętność”. Propozycja: „skill”, bo tak nazywają to narzędzia.
 

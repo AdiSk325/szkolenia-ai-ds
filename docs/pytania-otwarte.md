@@ -55,3 +55,9 @@ Szczegółowe pytania pogrupowane tematycznie są poniżej.
 
 - [ ] Czy firma ma politykę AI i kto jest jej właścicielem? Moduł 05 zakłada, że kontrakt zespołu odsyła do zasad firmy; bez nich kontrakt wpisuje zasadę danych z modułu 01 z dopiskiem „do potwierdzenia z bezpieczeństwem”.
 - [ ] Czy liderzy mogą prowadzić w zespole anonimową ankietę pulsu o jawnym użyciu AI (miara 30 dni w module 05), i w jakim narzędziu.
+
+## Dodane 13.12.2026 (moduł 12 v1)
+
+- [ ] Czy uczestnik modułu 12 może na szkoleniu wkleić do Copilot Chat pozycję z własnego backlogu (bez nazw klientów i danych osobowych)? Do decyzji ćwiczenie 3 domyślnie pracuje na historyjce zapasowej.
+- [ ] Nagranie pokazu i test ćwiczeń 1 i 2 modułu 12 w Copilot Chat bez licencji Microsoft 365 Copilot (właściciel: Adrian); wynik do `moduly/12-product-owner-z-ai/materialy/klucze-trenera.md`.
+- [ ] Linki do ankiet modułu 12 („przed”, „Wynik ćwiczenia 1”, „Czy AI dobrze policzyło?”, „po”, po 30 dniach) i kto je zakłada.

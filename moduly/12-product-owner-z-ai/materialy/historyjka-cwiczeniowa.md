@@ -1,6 +1,6 @@
 # Historyjka ćwiczeniowa i checklista (dane syntetyczne)
 
-Produkt jest wymyślony: aplikacja „Grafik” do planowania dyżurów w małych zespołach.
+Produkt jest wymyślony: aplikacja „Grafik” do planowania dyżurów w małych zespołach. Ten plik dostaje uczestnik; klucze są osobno, tylko dla trenera: [klucze-trenera.md](klucze-trenera.md).
 
 ## Historyjka
 
@@ -16,14 +16,10 @@ Kontekst, który PO zna: dyżury mają godziny od–do; wymiana wymaga zgody dru
 4. Nic nie zostało dopisane bez podstawy w kontekście (zaznacz, co jest założeniem).
 5. Historyjka mieści się w jednym sprincie albo wiadomo, jak ją podzielić.
 
-## Klucz
+## Historyjka zapasowa do ćwiczenia 3
 
-Kryteria referencyjne:
+Dla osób, które nie mogą użyć pozycji z własnego backlogu. Wynika z syntezy notatek klientów w ćwiczeniu 2 (wzorzec z pięciu notatek).
 
-- Zakładając, że mam dyżur w piątek, gdy proponuję wymianę osobie z wolnym piątkiem, wtedy ta osoba dostaje powiadomienie z prośbą.
-- Zakładając, że druga osoba przyjęła prośbę w dzień roboczy, gdy obie strony potwierdzą, wtedy grafik zmienia się od razu.
-- Zakładając, że wymiana dotyczy weekendu, gdy obie strony potwierdzą, wtedy wymiana czeka na zgodę kierownika zespołu.
-- Zakładając, że druga osoba odmówi albo nie odpowie w ustalonym czasie, gdy minie ten czas, wtedy proponujący dostaje informację.
-- Zakładając, że wymiana tworzy konflikt godzin, gdy ktoś ją proponuje, wtedy aplikacja ją blokuje i mówi dlaczego.
+> Jako kierowniczka zespołu chcę eksportować godziny dyżurów, żeby rozliczyć miesiąc bez przepisywania.
 
-Typowe dopiski AI bez podstawy: limit wymian w miesiącu, wymiana „na pół dyżuru”, powiadomienia mailowe, rola działu kadr. Każdy to pytanie do zespołu, nie gotowe kryterium. „Ustalony czas” odpowiedzi to otwarte pytanie także w kluczu.
+Kontekst, który PO zna: kadry i księgowość pracują w Excelu; rozliczenie jest miesięczne, kadry czasem proszą co tydzień; dyżury mają godziny od–do; w zespole bywają zamiany dyżurów (historyjka z ćwiczenia 1).
