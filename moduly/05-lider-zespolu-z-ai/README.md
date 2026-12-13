@@ -1,129 +1,170 @@
 # 05. Chapter Leader z AI: zespół, który pracuje z AI
 
-Konspekt trenera. Wersja robocza do dopracowania. Od 13.12.2026 to szkolenie ścieżki B dla Chapter Leaderów; Product Ownerzy mają osobny moduł [12](../12-product-owner-z-ai/README.md). Treści liderskie z kick-offu v4 (trzy rozmowy na start, wybór ścieżek dla zespołu, pierwsza próba na zadaniu lidera) przeniesiono tutaj; archiwum: [00/slajdy/v4](../00-dlaczego-nie-ai/slajdy/v4/).
+Konspekt trenera. Prezentacja v1: [PDF](slajdy/v1/prezentacja-v1.pdf), [HTML](slajdy/v1/prezentacja-v1.html), [notatki prowadzącego](slajdy/v1/notatki-prowadzacego-v1.md), wersja żywa https://claude.ai/artifact/QnfE5hDSJVezPGTm9qtRT9. Szkolenie ścieżki B dla Chapter Leaderów; Product Ownerzy mają osobny moduł [12](../12-product-owner-z-ai/README.md). Treści liderskie z kick-offu v4 (trzy rozmowy na start, wybór ścieżek dla zespołu) przeniesiono tutaj; archiwum: [00/slajdy/v4](../00-dlaczego-nie-ai/slajdy/v4/).
 
 | | |
 | --- | --- |
 | Poziom | 2 Praca z AI |
 | Ścieżki | B. Chapter Leader |
 | Czas | 90 min |
-| Forma | warsztat stacjonarny lub online z pracą w grupach |
-| Liczba osób | do 16 |
-| Wymagania wstępne | 02 (rdzeń A w toku), zalecane 00 |
-| Narzędzia i dostępy | chatbot, tablica do pracy grupowej |
-| Status | szkic |
-| Fakty o narzędziach sprawdzone | do zrobienia przed pierwszą edycją |
+| Forma | warsztat online (Teams z pokojami do pracy w grupach) albo stacjonarnie |
+| Liczba osób | 8–16 (grupy po 3–4) |
+| Wymagania wstępne | 01 (zasady zielone, żółte, czerwone), zalecane 00 i 02 |
+| Narzędzia i dostępy | Teams z pokojami podgrupowymi i ankietami; wspólny dokument na grupę (Word online albo Loop); Copilot Chat tylko u prowadzącego (pokaz własnego użycia) |
+| Status | v1 gotowa do pilotażu po uzupełnieniu pytań otwartych |
+| Fakty o narzędziach sprawdzone | 2026-12-13 (źródła w [materialy/zrodla.md](materialy/zrodla.md)); powtórzyć przed edycją, jeśli minęło 30 dni |
 
 ## Po tym szkoleniu uczestnik…
 
-…ma spisany z zespołem kontrakt używania AI, wie, jak oceniać pracę zrobioną z AI i czego junior musi nauczyć się bez AI, i mierzy adopcję w zespole.
+…wychodzi ze szkicem jednostronicowego kontraktu używania AI (napisanym w grupie dla zespołu jednej osoby i z jedną zmianą zapisaną dla własnego zespołu), sprawdzonym na sześciu pytaniach, które ludzie boją się zadać, z listą trzech umiejętności, których junior uczy się bez AI, i z dwiema miarami adopcji na najbliższe 30 dni.
 
 ## Teza do obalenia
 
-„Zespół przyjmuje AI tak szybko, jak lider pokazuje własne użycie i ustala zasady.” Sprawdzamy po 30 dniach: adopcja w zespołach liderów, którzy przeprowadzili rozmowę i spisali kontrakt, vs pozostałych.
+„Jedna strona zasad odpowiada na większość pytań, których ludzie boją się zadać o AI.” Sprawdza ją ćwiczenie 1: każda grupa testuje swój kontrakt na [sześciu pytaniach zespołu](materialy/szesc-pytan-zespolu.md) i podaje w anonimowej ankiecie, na ile odpowiada jasno. Teza przetrwa, jeśli średnio kontrakty odpowiadają jasno na co najmniej 4 z 6. W skróconym teście (pytania 1–3) próg to 2 z 3. Jeśli teza nie przetrwa, mówimy to na głos i pytamy, czego zabrakło: jednej strony, wiedzy o zasadach firmy czy odwagi, żeby coś rozstrzygnąć.
+
+Druga, dłuższa część tezy wraca po 30 dniach: zespoły liderów, którzy przeprowadzili rozmowę i spisali kontrakt, mówią o użyciu AI jawnie częściej niż przed szkoleniem (miara w sekcji „Pomiar”).
 
 ## Bohater i jego poniedziałek
 
-Lider, któremu pracownik oddał raport zrobiony z AI i który nie wie, czy pochwalić, czy zapytać, ile w tym jego pracy.
+Chapter Leader, któremu Ola z zespołu oddała w piątek świetnie wyglądający raport. W poniedziałek lider znajduje w nim liczbę, której nie ma w danych, i nie wie, czy zapytać o AI, czy udać, że nie widzi. Po szkoleniu wie, o co zapytać, i ma kontrakt, dzięki któremu Ola następnym razem sama napisze, co zrobiło AI, a co sprawdziła.
 
 ## Cele
 
 Uczestnik potrafi:
 
-1. przeprowadzić rozmowę z zespołem o obawach wobec AI według scenariusza
-2. spisać kontrakt zespołu: zielone, żółte, czerwone, jawność użycia, weryfikacja
-3. ocenić pracę zrobioną z AI według tych samych kryteriów co bez AI
-4. wskazać 3 umiejętności, których junior w zespole musi nauczyć się bez AI
-5. ustalić 2 miary adopcji AI w zespole
+1. przeprowadzić pierwszą rozmowę z zespołem o AI: pokazać własne użycie i zadać trzy pytania (strach, jawność, juniorzy)
+2. spisać kontrakt zespołu na jedną stronę: do czego zachęcamy, jakie dane, jak mówimy o użyciu AI, kto sprawdza, czego nie robimy z AI
+3. ocenić pracę zrobioną z AI według tych samych kryteriów co bez AI, trzema pytaniami o drogę do wyniku
+4. wskazać 3 umiejętności, których junior w jego zespole uczy się bez AI, i sposób sprawdzania ich w ocenie pracy
+5. ustalić 2 miary adopcji AI w zespole, które mierzą zadania, a nie ludzi
 
 ## Agenda
 
 | Czas | Blok | Forma | Po co |
 | --- | --- | --- | --- |
-| 0:00–0:05 | Scenka: pracownik oddaje raport zrobiony z AI. Co robisz? | scenka (nagranie lub odegranie) | Pokaż, potem powiedz |
-| 0:05–0:10 | Teza i agenda | kadr z tezą | Obietnica |
-| 0:10–0:25 | Trzy rozmowy na start: strach („Które zadania chcesz oddać AI?”), jawność („Jak mówimy o pracy zrobionej z AI?”), juniorzy („Czego musisz umieć bez AI?”); pokaż własne użycie na swoim zadaniu kotwicy | pytania do sali, czat | Lider jako wzór |
-| 0:25–0:45 | Ćwiczenie 1: Kontrakt zespołu | ćwiczenie w grupach | Zasady |
-| 0:45–1:00 | Ćwiczenie 2: Junior bez AI | dyskusja w grupach | Rozwój ludzi i deskilling |
-| 1:00–1:15 | Mierzenie adopcji: zadania kotwice zespołu, 2 miary, bez rankingu ludzi; kogo z zespołu wysyłasz na ścieżki A, C, D | kadr z przykładową tablicą i mapą ścieżek | Miara i rozwój |
-| 1:15–1:25 | Shopify i Duolingo: ta sama decyzja, dwa odbiory | 2 kadry, oznaczenie: doniesienie | Komunikacja zmiany |
-| 1:25–1:30 | Moje zobowiązanie na 30 dni, ankieta | wezwanie do działania | Miara |
+| 0:00–0:08 | Scenka: raport Oli. Ankieta „Co mówisz Oli?”, odsłona błędu i tego, że Ola użyła AI | pokaz raportu, anonimowa ankieta | Pokaż, potem powiedz |
+| 0:08–0:14 | Ludzie używają AI po cichu (31%), a wsparcie lidera zmienia nastawienie (15% i 55%); teza | 2 kadry z liczbą, kadr z tezą | Po co lider ma zasady |
+| 0:14–0:22 | Pokaż swoje: prowadzący pokazuje własne użycie na zadaniu lidera; trzy rozmowy na start (strach, jawność, juniorzy); czat: które pytanie jest najtrudniejsze w Twoim zespole | pokaz, czat | Cel 1 |
+| 0:22–0:49 | Ćwiczenie 1: Kontrakt zespołu i test sześciu pytań; na koniec każdy zapisuje jedną zmianę dla własnego zespołu | grupy po 3–4 w pokojach, ankieta | Cel 2, sprawdza tezę |
+| 0:49–0:56 | Ocena pracy z AI: te same kryteria, trzy pytania o drogę; wracamy do Oli | kadr, pytanie do sali | Cel 3 |
+| 0:56–0:58 | Juniorzy: dowód z eksperymentu (50% i 67%) | kadr z dwiema liczbami | Po co ćwiczenie 2 |
+| 0:58–1:13 | Ćwiczenie 2: Junior bez AI | grupy po 3–4 w pokojach | Cel 4 |
+| 1:13–1:20 | Gdzie lider nie używa AI; dwie miary adopcji bez rankingu ludzi (minuta na zapisanie własnych); kogo wysyłasz na które ścieżki | 3 kadry, czat | Cel 5, granica |
+| 1:20–1:24 | Shopify i Duolingo: podobny kierunek, burza tylko przy jednym | kadr porównawczy, pytanie do sali | Komunikacja zmiany |
+| 1:24–1:30 | Zobowiązanie na 30 dni z ankietą „po” (1:24–1:27), dalej na własną rękę, klamra do Oli | karta zobowiązania, ankieta | Miara |
 
 ## Ćwiczenia
 
 | # | Ćwiczenie | Czas | Forma | Sprawdza cel |
 | --- | --- | --- | --- | --- |
-| 1 | [Kontrakt zespołu](cwiczenia/cw-01-kontrakt-zespolu.md) | 20 min | w grupach po 3–4 | 2 |
-| 2 | [Junior bez AI](cwiczenia/cw-02-junior-bez-ai.md) | 15 min | w grupach | 4 |
+| 1 | [Kontrakt zespołu](cwiczenia/cw-01-kontrakt-zespolu.md) | 27 min | grupy po 3–4, anonimowa ankieta | 2 |
+| 2 | [Junior bez AI](cwiczenia/cw-02-junior-bez-ai.md) | 15 min | grupy po 3–4 | 4 |
+
+Cel 1 sprawdza pytanie do czatu przy slajdzie „trzy rozmowy”, cel 3 pytanie do sali przy slajdzie „ocena” (co powiesz Oli), cel 5 minuta na zapisanie dwóch miar przy slajdzie „miary” i karta zobowiązania w ankiecie „po”.
 
 ## Kąt lidera
 
-To jest moduł lidera. Każdy blok kończy się pytaniem „co zrobisz w swoim zespole w tym miesiącu?”.
+To moduł lidera. Lider robi tu dwie rzeczy naraz: używa AI jako wzór (pokazuje swoje użycie pierwszy, zanim zapyta o cudze) i prowadzi ludzi, którzy już używają AI, często po cichu. Każdy blok kończy się pytaniem „co zrobisz w swoim zespole w tym miesiącu?”, a odpowiedzi zbiera karta zobowiązania.
 
 ## Gdzie AI nie pomaga
 
-AI nie zastąpi rozmowy o ocenie, feedbacku trudnej sprawy ani decyzji o ludziach. Nie mierzymy adopcji rankingiem osób.
+Lider nie używa AI do: oceny pracownika i rozmowy o niej, feedbacku w trudnej sprawie, decyzji o ludziach (awans, przydział, zwolnienie) i do rankingu, kto „ile używa AI”. AI może pomóc przygotować się do rozmowy (lista pytań, struktura), ale nie dostaje danych o osobie i nie pisze oceny. Juniorzy: zadania, na których budują podstawy, robią najpierw bez AI.
 
 ## Najsilniejszy kontrargument
 
-> Moi ludzie są dorośli, nie potrzebują kontraktu.
+> Moi ludzie są dorośli, nie potrzebują kontraktu. A firma i tak ma swoją politykę.
 
-Odpowiedź: Kontrakt nie jest dla kontroli, tylko żeby nikt nie musiał zgadywać, czy wolno. Badania i doniesienia o „ukrytym używaniu AI” pokazują, że bez jasnych zasad ludzie używają AI po cichu: w badaniu Deloitte na 25 tys. pracowników w Wielkiej Brytanii (2026) 31% użytkowników AI używa jej w pracy bez wiedzy pracodawcy, a 17% płaci za własne narzędzia (oznaczenie: raport).
+Odpowiedź (prowadzący mówi to przy slajdzie z liczbą 31%, zanim zrobi to sala): kontrakt nie jest dla kontroli, tylko żeby nikt nie musiał zgadywać, czy wolno. Polityka firmy mówi, czego nie wolno w całej firmie; kontrakt zespołu mówi, jak pracujemy u nas: do czego zachęcamy, jak mówimy o użyciu AI i kto sprawdza. Bez tego ludzie używają AI po cichu: w ankiecie Deloitte wśród 25 tys. pracowników w Wielkiej Brytanii (2026) 31% użytkowników AI używa jej w pracy bez wiedzy pracodawcy (raport, ankieta deklaratywna, inny kraj). Zastrzeżenie do drugiej liczby: BCG (2025) pokazuje związek wsparcia lidera z nastawieniem (15% i 55%), nie dowód przyczyny; mówimy to wprost.
 
 ## Pojęcia ze słownika
 
 Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](../../docs/slownik.md).
 
-- [shadow AI, AI Act](../../docs/slownik.md#9-bezpieczeństwo-dane-i-prawo)
+- [shadow AI; zielone, żółte, czerwone](../../docs/slownik.md#9-bezpieczeństwo-dane-i-prawo)
 - [subskrypcja firmowa a konto prywatne](../../docs/slownik.md#4-sposoby-dostępu-do-modeli)
+- [zadanie kotwica](../../docs/slownik.md#1-podstawy)
+- [kontrakt zespołu (AI)](../../docs/slownik.md#9-bezpieczeństwo-dane-i-prawo)
 
 ## Dalej na własną rękę
 
-Wędka dla zainteresowanych (kryterium T9). Nie powtarzamy na szkoleniu tego, co te materiały robią dobrze. Opisy, zastrzeżenia i daty sprawdzenia: [biblioteka materiałów otwartych](../../docs/materialy-otwarte.md).
+Wędka dla zainteresowanych (kryterium T9). Nie powtarzamy na szkoleniu tego, co te materiały robią dobrze (strategia AI w firmie, ogólne „jak działa AI”); szkolenie robi to, czego nie zrobią: kontrakt dla Twojego zespołu, sprawdzony pytaniami Twoich ludzi. Opisy, zastrzeżenia i daty sprawdzenia: [biblioteka materiałów otwartych](../../docs/materialy-otwarte.md).
 
 | Kategoria | Pozycja | Język | Po co |
 | --- | --- | --- | --- |
-| Oficjalne materiały dostawców | [Copilot skilling center](https://adoption.microsoft.com/copilot/skilling-center) (MO-D2)<br>[OpenAI Academy](https://academy.openai.com) (MO-D5) | EN | sekcja dla liderów: jak prowadzić wdrożenie Copilota; ścieżka „Lead AI Adoption” |
+| Oficjalne materiały dostawców | [Copilot skilling center](https://adoption.microsoft.com/copilot/skilling-center) (MO-D2)<br>[Transform your business with Microsoft AI](https://learn.microsoft.com/en-gb/training/paths/transform-your-business-with-microsoft-ai) (MO-D12)<br>[OpenAI Academy](https://academy.openai.com) (MO-D5) | EN | sekcja dla liderów: jak prowadzić wdrożenie narzędzia, które macie; strategia i skalowanie AI w organizacji (tego nie robimy na sali); ścieżka „Lead AI Adoption” |
 | Kursy i szkolenia | [Elements of AI: Podstawy sztucznej inteligencji](https://www.elementsofai.pl/) (MO-K1)<br>[Anthropic Academy: AI Fluency: Framework & Foundations](https://anthropic.skilljar.com/) (MO-D4) | PL, EN | kurs, który możesz polecić zespołowi po polsku; kurs o nawykach pracy z AI dla Ciebie i zespołu |
 | Podcasty | [Hard Fork](https://podcasts.apple.com/us/podcast/id1528594034) (MO-P3)<br>[AI CODZIENNIE, czyli co słychać w sztucznej inteligencji](https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig) (MO-P1) | EN, PL | tygodniowy komentarz: co mówią firmy o AI i pracy; po polsku, 3 minuty dziennie |
-| Wywiady i rozmowy | [Dokąd zmierza sztuczna inteligencja? prof. Andrzej Dragan (didaskalia #159)](https://www.youtube.com/watch?v=QalHlv3LbuY) (MO-W3) | PL | po polsku: rozmowa o przyszłości AI, materiał na dyskusję w zespole |
-| Debaty | [The Hopkins Forum: Will AI Make Work Obsolete?](https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work) (MO-B1)<br>[Czy sztuczna inteligencja pomoże Polsce? (A. Dragan, A. Przegalińska, A. Suchwałko)](https://www.youtube.com/watch?v=xioRP0tHigU) (MO-B2) | EN, PL | debata o tym, czy AI zabierze pracę: argumenty na rozmowę z zespołem; po polsku: różne zdania o AI w gospodarce |
+| Wywiady i rozmowy | [AI w polskim biznesie: entuzjazm, efektywność i cienka granica bezpieczeństwa](https://www.forbes.pl/inwestowanie/jak-ai-zmienia-polski-biznes-praktyczne-korzysci-i-ukryte-ryzyka-podcast/e9qvg8f) (MO-W4)<br>[Dokąd zmierza sztuczna inteligencja? prof. Andrzej Dragan (didaskalia #159)](https://www.youtube.com/watch?v=QalHlv3LbuY) (MO-W3) | PL | menedżerowie polskich banków i firm o tym, jak wdrażają AI i gdzie widzą ryzyko; rozmowa o przyszłości AI na dyskusję w zespole |
+| Debaty | [The Hopkins Forum: Will AI Make Work Obsolete?](https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work) (MO-B1)<br>[Czy sztuczna inteligencja pomoże Polsce? (A. Dragan, A. Przegalińska, A. Suchwałko)](https://www.youtube.com/watch?v=xioRP0tHigU) (MO-B2) | EN, PL | obie strony sporu o to, czy AI zabierze pracę: argumenty na rozmowę o strachu w zespole; po polsku: różne zdania o AI w gospodarce |
+
+Brak polskiej pozycji wśród oficjalnych materiałów dostawców (stan 13.12.2026): Microsoft Learn ma interfejs po polsku, ale treść modułów dla liderów po angielsku. W wywiadach i rozmowach nie ma pozycji po angielsku, bo polskie dwie lepiej pasują do rozmowy z zespołem.
 
 ## Powiązania w cyklu
 
-- Korzysta z: 00 (próbuj kilka razy, zasady i forma), 01–02 (zadanie kotwica, zielone, żółte, czerwone)
-- Przygotowuje do: kierowanie zespołu na ścieżki A, C i D; rozmowy z zespołem po module 01; odbiór projektów na demo day (10)
+- Korzysta z: 00 (próbuj kilka razy; oczekiwanie, kontekst, forma, zasady), 01 (zielone, żółte, czerwone; zadanie kotwica; model się myli w przewidywalnych miejscach), 02 (praca z chatbotem na co dzień)
+- Przygotowuje do: rozmów z zespołem po module 01; kierowania ludzi na ścieżki A, C, D i E; odbioru projektów na demo day (10). Listy umiejętności „najpierw bez AI” trafiają do modułu 06 (AI w kodowaniu)
+- Spina cyklu: reguła „Spróbuj z AI. Zostań, jeśli wygrywa” wraca jako miara zespołu (zadania kotwice zmierzone z AI i bez AI), a pytanie „co jest naszym Lean?” jako punkt „kto sprawdza” w kontrakcie
 - Mapa całego cyklu: [docs/mapa-programu.md](../../docs/mapa-programu.md)
 
 ## Pomiar
 
 - Ankieta: wspólny rdzeń z [szablonu](../../szablony/ankieta-przed-po.md) i pytania modułowe:
-    - Czy masz spisane zasady używania AI w zespole?
-    - Czy wiesz, czego Twój junior powinien nauczyć się bez AI?
-- Ćwiczenie sprawdzające tezę: pomiar opisany w sekcji „Teza do obalenia”
-- Miara po 30 dniach: Odsetek liderów ze spisanym kontraktem; adopcja w ich zespołach vs pozostałych
+    - Czy masz spisane z zespołem zasady używania AI? (tak, szkic, nie)
+    - Jakie dwie miary adopcji AI ustalasz na 30 dni? (pole tekstowe)
+- Ćwiczenie sprawdzające tezę: ćwiczenie 1, wynik testu sześciu pytań (ile grup odpowiada jasno na co najmniej 4 z 6) zapisany zbiorczo w „Historii edycji”
+- Ankieta „przed”: wysłana dzień wcześniej z zaproszeniem (rdzeń i dwa pytania modułowe), w minucie 0 tylko przypomnienie; ankieta „po”: minuty 1:24–1:27 (krótka: rdzeń, dwa pytania modułowe, pole zobowiązania) i po 30 dniach
+- Miara po 30 dniach: odsetek liderów, którzy przeprowadzili rozmowę i spisali kontrakt z zespołem; w ich zespołach odsetek osób, które w anonimowej ankiecie pulsu odpowiadają „tak” na pytanie „Czy w ostatnich 2 tygodniach powiedziałeś komuś w zespole, że użyłeś AI w pracy?”, przed i po
+
+## Przygotowanie trenera
+
+- Tydzień przed: sprawdzić źródła starsze niż 30 dni i linki z „Dalej na własną rękę”; zapytać organizatora, czy firma ma politykę AI i zasady zielone, żółte, czerwone (link wkleisz do czatu i do szablonu kontraktu). Jeśli nie ma, obowiązuje zasada danych z modułu 01.
+- Własny przykład do slajdu „moje użycie”: jedno zadanie lidera, które naprawdę zrobiłeś z AI (prośba, wynik, co sprawdziłeś). Przykład na slajdzie (komunikat o zmianie dyżurów, pełny tekst w [materialy/przyklad-lidera.md](materialy/przyklad-lidera.md)) jest zastępczy; własny działa lepiej. Możesz podmienić tekst slajdu w artefakcie albo opowiedzieć własny przykład na tle zastępczego. Bez danych osobowych.
+- Z czego prezentujesz: z artefaktu Slides w trybie prezentacji (link w nagłówku konspektu); tylko tam działają odsłony na klik. Z artefaktu można pobrać pptx (Udostępnij, Eksport) i prowadzić z PowerPointa. Plan B, gdy nie masz dostępu do artefaktu: PDF z repo; odsłony są w nim pokazane od razu, więc przy slajdach 3, 5, 12, 17 i 20 najpierw zadaj pytanie, a slajd pokaż po odpowiedzi sali.
+- Ankiety tworzy prowadzący albo organizator dzień wcześniej (Forms albo ankiety w spotkaniu Teams); ankieta „przed” idzie z zaproszeniem.
+- Dzień wcześniej: lista uczestników z działami od organizatora; pokoje podgrupowe w Teams (grupy po 3–4, losowo, ale liderzy z tego samego działu razem), dla każdej grupy kopia [pustego szablonu kontraktu](materialy/szablon-kontraktu-pusty.md) jako wspólny dokument (bez przykładu, żeby test tezy był uczciwy); trzy ankiety w spotkaniu: „Co mówisz Oli?” (4 odpowiedzi, anonimowa), „Test sześciu pytań” (0–6 i „skrócony test: 0–3”, anonimowa, jedna odpowiedź na grupę, uruchamiana po zamknięciu pokoi), „po” (rdzeń, dwa pytania modułowe, pole zobowiązania).
+- [Raport Oli](materialy/raport-oli.md) otwarty w drugiej karcie (plan B, gdy slajd jest nieczytelny) i [teksty do czatu](materialy/teksty-do-czatu.md) w kolejności.
+- Stacjonarnie: wydruk szablonu kontraktu (1 na grupę), sześć pytań na kartkach, flipchart na wyniki testu; ankiety przez telefon (Forms) albo podniesienie rąk przy pytaniu o Olę (wtedy bez anonimowości: zapytaj „kto wybrał A”, nie „kto z was”).
+- Po szkoleniu: wiadomość ze [ściągą](materialy/sciaga-05.md), szablonem kontraktu i przypomnieniem o zobowiązaniu; po 30 dniach ankieta „po” z pytaniem o rozmowę i kontrakt.
 
 ## Materiały
 
 - Plan slajdów: [slajdy/README.md](slajdy/README.md)
+- Prezentacja: [slajdy/v1/](slajdy/v1/) (HTML, PDF, notatki prowadzącego, źródło w `zrodlo/`)
 - Ćwiczenia: [cwiczenia/](cwiczenia/)
-- Źródła z oznaczeniami: [materialy/zrodla.md](materialy/zrodla.md)
-- Handouty i dane ćwiczeniowe: [materialy/](materialy/)
+- Raport do scenki: [materialy/raport-oli.md](materialy/raport-oli.md); przykład lidera do slajdu „moje użycie”: [materialy/przyklad-lidera.md](materialy/przyklad-lidera.md)
+- Szablon kontraktu z przykładem (dla uczestników po szkoleniu): [materialy/szablon-kontraktu.md](materialy/szablon-kontraktu.md); pusty dla grup na sali: [materialy/szablon-kontraktu-pusty.md](materialy/szablon-kontraktu-pusty.md)
+- Sześć pytań zespołu: [materialy/szesc-pytan-zespolu.md](materialy/szesc-pytan-zespolu.md)
+- Teksty do czatu: [materialy/teksty-do-czatu.md](materialy/teksty-do-czatu.md)
+- Ściąga dla uczestnika: [materialy/sciaga-05.md](materialy/sciaga-05.md)
+- Źródła z oznaczeniami: [materialy/zrodla.md](materialy/zrodla.md); benchmark: [materialy/benchmark.md](materialy/benchmark.md)
+- One-pager: [one-pagery/szkolenia/05-lider-zespolu-z-ai.md](../../one-pagery/szkolenia/05-lider-zespolu-z-ai.md)
 
 ## Ryzyka i plan B
 
 | Ryzyko | Plan B |
 | --- | --- |
-| Liderzy oczekują gotowej polityki firmy | Pokazać, co jest polityką firmy, a co decyzją zespołu; kontrakt to drugie |
+| Liderzy oczekują gotowej polityki firmy | Pokazać różnicę: polityka firmy mówi, czego nie wolno w całej firmie; kontrakt mówi, jak pracujemy u nas. Pytania o politykę do listy pytań otwartych; w kontrakcie link „zasady firmy” |
+| Firma nie ma zasad zielone, żółte, czerwone | Kontrakt wpisuje zasadę danych z modułu 01 i pole „do potwierdzenia z bezpieczeństwem”; to też odpowiedź na pytanie 1 z sześciu |
+| Pokoje podgrupowe nie działają albo grupa ma mniej niż 6 osób | Jeden wspólny kontrakt całej grupy w jednym dokumencie, prowadzący pisze, sala dyktuje; test sześciu pytań na głos |
+| Ćwiczenie 1 się przeciąga | Test sześciu pytań skrócony do pytań 1, 2, 3 (próg 2 z 3); omówienie do wyniku ankiety i jednej luki |
+| Start opóźniony o 10 minut | Scenka bez ankiety (pytanie retoryczne i odsłona), slajd BCG pominięty, pokaz własnego użycia opowiedziany jednym zdaniem; Shopify i Duolingo jednym zdaniem w notatkach do finału |
+| Sceptyk: „u nas AI jest zakazane” | Nie rozstrzygamy na sali; kontrakt może zawierać „czego nie robimy” i „kiedy wracamy do tematu”. Uwaga: zakaz bez rozmowy to warunek używania po cichu (31%) |
+| Pytanie „Czy AI zabierze moim ludziom pracę?” | Nie prognozujemy. Mówimy, co wiemy: dziś AI zmienia zadania, a w USA młodsi w zawodach najbardziej narażonych mają mniej etatów (appendix, badanie, dokument roboczy). Dlatego juniorzy i ćwiczenie 2. Debata MO-B1 w czacie. Pytania o plany firmy: do listy pytań otwartych |
+| Lider chce mierzyć, kto ile używa AI | Granica na slajdzie: mierzymy zadania, nie ludzi. Ranking zabija jawność, którą chcemy zbudować |
+| Link do dokumentów grup nie działa | Prowadzący wkleja do czatu pięć pytań szablonu jako tekst; grupa pisze w czacie pokoju albo w notatce jednej osoby, którą ta udostępnia na ekranie |
+| Ktoś opowiada o konkretnym pracowniku | Przerwać łagodnie: „bez nazwisk, mówimy o sytuacjach” (U7) |
 
 ## Pytania otwarte
 
-- [ ] Czy istnieje polityka firmy dotycząca AI? Kto jest jej właścicielem?
-- [ ] Weryfikacja aktualnego stanu doniesień Shopify i Duolingo
-- [ ] Pre-mortem: „Jest miesiąc po szkoleniu i nikt nie zmienił sposobu pracy. Dlaczego?”
+- [ ] Czy firma ma politykę AI i zasady zielone, żółte, czerwone? Kto jest właścicielem? (właściciel pytania: Adrian; dopisane do [docs/pytania-otwarte.md](../../docs/pytania-otwarte.md))
+- [ ] Linki do ankiet „przed”, „po” i po 30 dniach; kto zapisuje zbiorczy wynik testu sześciu pytań w „Historii edycji”
+- [ ] Pilotaż w grupie 4–6 liderów; sprawdzić, czy 25 minut wystarcza na kontrakt i test
+- [ ] Przed edycją po 13.01.2027: sprawdzić ponownie źródła i doniesienia o Shopify i Duolingo
+- [ ] Pre-mortem: „Jest miesiąc po szkoleniu i nikt nie zmienił sposobu pracy. Dlaczego?” Odpowiedzi z pilotażu wpisać jako poprawki
 
 ## Historia edycji
 
 | Data | Grupa | Osób | Ankieta (śr. 1–5) | Wniosek | Zmiana na następną edycję |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-13 | (szkic) | | | Kick-off 00 jest teraz dla wszystkich; szkolenia liderskie osobno dla Chapter Leaderów (05) i Product Ownerów (12) | Przejęte z 00 v4: trzy rozmowy na start, wybór ścieżek dla zespołu; dodana sekcja „Dalej na własną rękę” |
+| 2026-12-13 | (v1, przed pilotażem) | | | Pełny potok skilli: research i benchmark, konspekt, ćwiczenia, materiały, prezentacja v1; bramki: audytor, krytyk uczestnika i krytyk trenera bez pozycji blokujących; raporty i odpowiedź redakcji w [przeglady/](przeglady/) | Nowa teza sprawdzana na sali (test sześciu pytań), scenka z raportem Oli, dowód o juniorach (badanie dostawcy), dwie miary bez rankingu. Po bramkach: dokładniejsze podpisy liczb BCG i puenta Shopify i Duolingo bez oceny, której źródła nie mówią; ćwiczenie 1 ma 27 min, pusty szablon dla grup i minutę na zmianę dla własnego zespołu; minuta na zapis dwóch miar; ankieta „przed” dzień wcześniej, „po” ma 3 minuty; z czego prezentować i plan B bez odsłon; próg skróconego testu |

@@ -26,6 +26,7 @@ Kolumna „Moduł” mówi, gdzie pojęcie pada po raz pierwszy i gdzie wraca.
 | Pojęcie | Co to jest | Moduł |
 | --- | --- | --- |
 | AI, sztuczna inteligencja | Szeroka dziedzina. Na szkoleniach mówimy głównie o modelach językowych i narzędziach na nich zbudowanych | 01 |
+| Zadanie kotwica | Jedno powtarzalne zadanie uczestnika (co tydzień, co najmniej 20 minut), na którym przez cały cykl sprawdza AI: z AI i bez AI, z pomiarem czasu i jakości. Pojęcie cyklu, nie branżowe | 00, 01, 05 |
 | Model językowy, LLM | Model (Large Language Model) wytrenowany na ogromnej ilości tekstu, który przewiduje kolejne fragmenty tekstu na podstawie tego, co dostał. Z tej prostej zasady biorą się zarówno jego umiejętności, jak i błędy | 01 |
 | Token | Kawałek tekstu, na którym pracuje model (słowo, część słowa, znak). Za tokeny płaci się w API i w tokenach mierzy się okno kontekstowe. Polski tekst zużywa zwykle więcej tokenów niż angielski | 01, 02 |
 | Okno kontekstowe, kontekst | Wszystko, co model „widzi” naraz: instrukcje, rozmowa, wklejone pliki. Co się nie mieści albo nie zostało podane, tego model nie wie | 01, 03 |
@@ -156,6 +157,7 @@ Ten sam model może być dostępny na kilka sposobów, a od sposobu dostępu zal
 | Zielone, żółte, czerwone | Wspólne zasady cyklu: co wolno wkleić do AI, co trzeba najpierw sprawdzić, czego nie robimy | 01 |
 | Trenowanie na danych użytkownika | Czy dostawca używa rozmów do ulepszania modeli. Zależy od rodzaju konta i ustawień; w kontach firmowych i API zwykle wyłączone | 02 |
 | Shadow AI | Używanie AI w pracy na prywatnych kontach, bez wiedzy i zasad firmy. W badaniu Deloitte w Wielkiej Brytanii (2026) dotyczyło 31% użytkowników AI | 05 |
+| Kontrakt zespołu (AI) | Jednostronicowa umowa zespołu i lidera: do czego zachęcamy, jakie dane gdzie, jak mówimy o użyciu AI, kto sprawdza, czego nie robimy z AI. Uzupełnia politykę firmy, nie zastępuje jej | 05 |
 | AI Act | Rozporządzenie UE 2024/1689 o sztucznej inteligencji. Art. 4 od 27.07.2026 (po zmianie rozporządzeniem 2026/1744) zobowiązuje firmy do podejmowania środków, które wspierają rozwój kompetencji pracowników w zakresie AI; nie trzeba gwarantować poziomu każdej osoby | 01, 05 |
 | RODO a AI | Dane osobowe w promptach i plikach podlegają RODO tak samo jak w innych narzędziach | 01 |
 
