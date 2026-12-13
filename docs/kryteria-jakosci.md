@@ -16,6 +16,7 @@ Kolumna „Skrypt” mówi, czy kryterium sprawdza automat: `audyt` (`audytor-ma
 | T6 | Kąt lidera: jak prowadzę ludzi, którzy używają AI | audyt (obecność) |
 | T7 | Bohaterem jest osoba z sali (Chapter Leader, analityk, specjalista) i jej zwykłe zadanie, nie ekspert z nagłówków | |
 | T8 | Spina cyklu jest widoczna: zadanie kotwica, reguła „Spróbuj z AI. Zostań, jeśli wygrywa”, powiązanie z modułem poprzednim i następnym | |
+| T9 | Wędka: konspekt i one-pager mają sekcję „Dalej na własną rękę” z pozycjami z [biblioteki materiałów otwartych](materialy-otwarte.md) w pięciu kategoriach (oficjalne materiały dostawców, kursy i szkolenia, podcasty, wywiady i rozmowy, debaty), po polsku i po angielsku, każda z jednym zdaniem „po co”; brak polskiej pozycji jest nazwany wprost; szkolenie nie powiela tego, co te materiały robią dobrze | audyt |
 
 ## D. Dowody i źródła
 
@@ -26,6 +27,7 @@ Kolumna „Skrypt” mówi, czy kryterium sprawdza automat: `audyt` (`audytor-ma
 | D3 | Fakty o narzędziach (funkcje, licencje, nazwy) sprawdzone najwyżej 30 dni przed edycją; data w konspekcie | audyt |
 | D4 | Liczba z jednego źródła ma dopisek „jedno źródło”; badanie innego narzędzia, czasu lub grupy jest tak opisane | |
 | D5 | Schemat zrobiony przez nas jest podpisany „schemat poglądowy”; wykres z publikacji tylko z prawem do użycia | |
+| D6 | Pozycja w bibliotece materiałów otwartych jest bezpłatna albo wymaga tylko darmowej rejestracji, otwarta przez nas, z zastrzeżeniem i datą sprawdzenia nie starszą niż 90 dni przed edycją | audyt |
 
 ## S. Slajdy
 

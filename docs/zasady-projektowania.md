@@ -2,7 +2,7 @@
 
 Każde szkolenie w cyklu budujemy od strony tego, co uczestnik ma zrobić w poniedziałek, a nie od strony tego, co wie prowadzący. Zasady wynikają z przeglądu krytycznego szkolenia 00 „Dlaczego nie AI?” (grudzień 2026), w którym większość słabości miała właśnie to jedno źródło.
 
-## Dziesięć zasad
+## Jedenaście zasad
 
 1. **Test jednego zdania.** Zanim powstanie slajd, dokończ zdanie: „Po tym szkoleniu uczestnik…”. Każdy slajd, który tego zdania nie wspiera, idzie do appendixu.
 2. **Uczestnik jest bohaterem.** Eksperci, geniusze i firmy z nagłówków są tylko dowodem, że metoda działa. Bohaterem jest osoba z sali i jej zwykłe zadanie.
@@ -12,8 +12,9 @@ Każde szkolenie w cyklu budujemy od strony tego, co uczestnik ma zrobić w poni
 6. **Granica czyni tezę wiarygodną.** Każde szkolenie pokazuje też, gdzie AI nie pomaga albo szkodzi.
 7. **Hierarchia dowodów na widoku.** Każde źródło ma oznaczenie: badanie, raport, doniesienie, dokumentacja albo własny pomiar. Zasady w [zrodla-i-oznaczenia.md](zrodla-i-oznaczenia.md).
 8. **Slajd to kadr, nie strona.** Jedna myśl, jeden obraz lub jedna liczba, tekst co najmniej 40 px (online slajd bywa wielkości pół ekranu laptopa). Szczegóły idą do handoutu i notatek prowadzącego.
-9. **Publiczność decyduje o temacie.** Dla liderów „jak ja używam AI” to połowa tematu. Druga połowa to „jak prowadzę ludzi, którzy używają AI”. Każdy konspekt ma sekcję „Kąt lidera”.
+9. **Publiczność decyduje o temacie.** Kick-off 00 jest dla wszystkich zainteresowanych, więc mówi o zwykłych zadaniach każdego. Dla liderów „jak ja używam AI” to połowa tematu, a druga połowa to „jak prowadzę ludzi, którzy używają AI”; dlatego Chapter Leader (05) i Product Owner (12) mają osobne ścieżki. Każdy konspekt ma sekcję „Kąt lidera”.
 10. **Mierz.** Każde szkolenie ma ankietę przed i po oraz miarę zmiany zachowania po 30 dniach. Zasady w [pomiar-skutecznosci.md](pomiar-skutecznosci.md).
+11. **Daj wędkę, nie powielaj internetu.** Uczestnicy mają dostęp do mnóstwa kursów, filmów i podcastów. Nasze szkolenie robi to, czego one nie zrobią: ćwiczenie na zadaniu uczestnika, w narzędziu firmy, z jej zasadami. Każde kończy się sekcją „Dalej na własną rękę” z [biblioteki materiałów otwartych](materialy-otwarte.md): oficjalne materiały dostawców, kursy, podcasty, wywiady i debaty, po polsku i po angielsku.
 
 ## Reguły praktyczne
 
@@ -39,4 +40,5 @@ Każde szkolenie w cyklu budujemy od strony tego, co uczestnik ma zrobić w poni
 - [ ] Nagrania demo istnieją jako plan B
 - [ ] Ankieta przed i po jest przygotowana, miara po 30 dniach ustalona
 - [ ] Pre-mortem: „Jest miesiąc po szkoleniu i nikt nie zmienił sposobu pracy. Dlaczego?” Odpowiedzi wpisane jako poprawki
+- [ ] Sekcja „Dalej na własną rękę” jest w konspekcie i one-pagerze (pięć kategorii, PL i EN, pozycje sprawdzone w ostatnich 90 dniach)
 - [ ] Pilotaż w grupie 4–6 osób odbył się, wnioski są w historii edycji

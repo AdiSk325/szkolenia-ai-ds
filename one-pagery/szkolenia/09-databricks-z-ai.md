@@ -45,4 +45,14 @@ Genie nie naprawi niejasnych definicji biznesowych ani złej jakości danych. AI
 - Dostęp do workspace'u Databricks ćwiczeniowego
 - Ukończony moduł 08
 
+## Dalej na własną rękę
+
+Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: [biblioteka materiałów otwartych](../../docs/materialy-otwarte.md).
+
+- **EN** [Databricks Free Edition](https://docs.databricks.com/aws/getting-started/free-edition): bezpłatny workspace do ćwiczeń po szkoleniu
+- **EN** [Latent Space: The AI Engineer Podcast](https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast-codegen-agents/id1674008350): inżynierowie o platformach danych i agentach
+- **EN** [Terence Tao: Kepler, Newton, and the true nature of mathematical discovery](https://dwarkesh.com/p/terence-tao): weryfikacja wyników: tło ewaluacji w MLflow
+- **EN** [Open to Debate](https://podcasts.apple.com/lr/podcast/open-to-debate/id216713308): zaufanie do agentów z dostępem do danych
+- **PL** [Bliskie Spotkania z AI](https://rephonic.com/podcasts/bliskie-spotkania-z-ai): po polsku: infrastruktura AI
+
 Konspekt trenera: [moduly/09-databricks-z-ai](../../moduly/09-databricks-z-ai/README.md)

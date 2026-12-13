@@ -45,4 +45,14 @@ Chatbot nie zna dokumentów, których mu nie dałeś, i nie zna faktów po dacie
 - Zadanie kotwica i jego czas z modułu 01
 - Copilot Chat w Teams i w przeglądarce
 
+## Dalej na własną rękę
+
+Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: [biblioteka materiałów otwartych](../../docs/materialy-otwarte.md).
+
+- **PL/EN** [Build foundational generative AI skills (ścieżka „Explore Microsoft Copilot Chat”)](https://learn.microsoft.com/pl-pl/training/paths/explore-microsoft-365-copilot-business-chat): ścieżka Microsoft o Copilot Chat, do powtórki w domu
+- **EN** [How I use LLMs](https://www.youtube.com/watch?v=EWvNQjAaOHw): porównanie wielu narzędzi w jednym nagraniu
+- **PL** [AI CODZIENNIE, czyli co słychać w sztucznej inteligencji](https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig): krótkie wiadomości o nowych funkcjach czatów
+- **PL** [Dokąd zmierza sztuczna inteligencja? prof. Andrzej Dragan (didaskalia #159)](https://www.youtube.com/watch?v=QalHlv3LbuY): po polsku: jak myśleć o modelach, z którymi rozmawiasz
+- **EN** [The Hopkins Forum: Will AI Make Work Obsolete?](https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work): czy AI zabierze pracę: obie strony w jednej debacie
+
 Konspekt trenera: [moduly/02-chatboty-w-praktyce](../../moduly/02-chatboty-w-praktyce/README.md)

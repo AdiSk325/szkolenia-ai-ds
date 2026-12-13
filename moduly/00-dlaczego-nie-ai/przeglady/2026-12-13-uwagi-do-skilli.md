@@ -25,3 +25,10 @@ Pełny cykl orkiestratora (potok A na module gotowym, z rewizją): weryfikacja �
 | audytor, krytycy | Kolumna „Gdzie” bez formatu dla uwag w kilku plikach; brak unikalnego numeru pozycji, więc odpowiedź redakcji odwołuje się opisowo | Numer pozycji (np. `U3-1`) obok ID kryterium |
 | audytor | Niejasne, jak traktować `materialy/claude-docs/` (archiwum czy obowiązujące), gdy konspekt do nich linkuje | Zasada: claude-docs to archiwum; obowiązujące materiały poza tym folderem |
 | wszystkie oceniające | Krytycy w rundzie 2 wracają do pozycji odrzuconych w rundzie 1 (matematyka), bo nie czytają odpowiedzi redakcji | Celowo dobre dla czystego kontekstu; orkiestrator powinien wtedy wprost oznaczać „powtórzone, odrzucone wcześniej” |
+
+## Co poprawiono 13.12.2026 (zmiana odbiorcy i „wędka”)
+
+- `audyt.py`: notatki prowadzącego trafiają do pakietu trenera (regex `<aside>` naprawiony); starsze wersje prezentacji (vK < najnowszej) są traktowane jak archiwum; raporty w `przeglady/` nie są już liczone jako miejsca do uzupełnienia; nowa kontrola T9 i D6 (sekcja „Dalej na własną rękę” w konspekcie i one-pagerze, pięć kategorii, PL i EN, ID z biblioteki, wiek pozycji).
+- `research-zrodel`: tryb „wędka” i miejsca wyszukiwania; `redaktor-tresci`: krok 4a; `audytor-materialow`: punkt 6 przeglądu ręcznego; `krytyk-uczestnika`: kontrola wędki i persony Paweł (zainteresowany z korporacji) i Ewa (Product Owner); `orkiestrator-szkolen`: krok 3a w potoku A i wędka w potoku B; nowe evals.
+- One-pagery: eksport HTML i PDF generowany teraz z plików Markdown (`generator/onepager_md2html.py` w plikach projektu), a nie z osobnych danych.
+- Nadal otwarte: brak skilla do talii HTML (tworca-pptx robi tylko pptx), brak potoku „rewizja”, brak reguły werdyktu w krytyku trenera.

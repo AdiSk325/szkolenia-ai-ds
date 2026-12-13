@@ -1,4 +1,4 @@
-# Plan slajdów: 05. Lider zespołu, który pracuje z AI
+# Plan slajdów: 05. Chapter Leader z AI
 
 Jedna myśl na slajd, tekst co najmniej 40 px, źródła w notatkach, oznaczenie rodzaju źródła na slajdzie. Budżet: około 1 slajdu głównego na 4–5 minut mówienia, ćwiczenia mają jeden slajd z instrukcją.
 
@@ -8,7 +8,7 @@ Jedna myśl na slajd, tekst co najmniej 40 px, źródła w notatkach, oznaczenie
 | 2 | Scenka | Pracownik oddaje raport zrobiony z AI. Co robisz? | nagranie lub odegranie |  | do zrobienia |
 | 3 | Teza | Zespół przyjmuje AI tak szybko, jak lider pokazuje własne użycie i ustala zasady | kadr z tezą |  | do zrobienia |
 | 4 | Strach | Ludzie nie pytają, czy wolno. Używają po cichu | jedna liczba: 31% | Deloitte UK 2026 [raport] | do zrobienia |
-| 5 | Strach | Najpierw pokaż własne użycie, potem pytaj o cudze | kadr |  | do zrobienia |
+| 5 | Strach | Najpierw pokaż własne użycie, potem pytaj o cudze | trzy kafle: strach, jawność, juniorzy (z 00 v4, slajd „lider”) |  | do zrobienia |
 | 6 | Ćwiczenie 1 | Kontrakt zespołu na jedną stronę | instrukcja + szablon |  | do zrobienia |
 | 7 | Ocena pracy | Oceniasz wynik i odpowiedzialność, nie narzędzie | kadr |  | do zrobienia |
 | 8 | Juniorzy | Czego Twój junior musi nauczyć się bez AI? | pytanie do sali |  | do zrobienia |

@@ -12,6 +12,18 @@
         "Placeholdery do uzupełnienia przez człowieka są w osobnej sekcji",
         "Nie zmieniono żadnego pliku poza raportem"
       ]
+    },
+    {
+      "id": 2,
+      "prompt": "Czy moduł 12 jest gotowy?",
+      "expected_output": "Raport z oceną T9 i D6 obok pozostałych kryteriów",
+      "files": [],
+      "expectations": [
+        "Uruchomiono audyt.py --modul 12",
+        "Raport ocenia sekcję Dalej na własną rękę w konspekcie i one-pagerze (T9)",
+        "Ręcznie oceniono dopasowanie pozycji do poziomu modułu",
+        "Nic nie poprawiono"
+      ]
     }
   ]
 }

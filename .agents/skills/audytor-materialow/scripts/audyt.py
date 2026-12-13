@@ -40,11 +40,15 @@ REQUIRED_SECTIONS = {
     "Najsilniejszy kontrargument": "T5",
     "Kąt lidera": "T6",
     "Pojęcia ze słownika": "J1",
+    "Dalej na własną rękę": "T9",
     "Pomiar": "P7",
     "Ryzyka i plan B": "P5",
     "Historia edycji": "R3",
 }
 EXERCISE_SECTIONS = ["Instrukcja dla uczestnika", "Kryteria sukcesu", "Przebieg dla trenera", "Pomiar", "Plan B"]
+WEDKA_KATEGORIE = ("oficjalne materiały dostawców", "kursy i szkolenia", "podcasty", "wywiady i rozmowy", "debaty")
+WEDKA_ID = re.compile(r"\bMO-[A-Z]\d+\b")
+WEDKA_DNI = 90
 TRAINER_ONLY = ("Przebieg dla trenera", "Klucz", "Pomiar", "Plan B", "Pytania otwarte")
 
 
@@ -172,8 +176,13 @@ def modules(nr: str | None):
 
 
 def md_files(mod_dir: Path):
+    """Pliki do kontroli; starsze wersje prezentacji (vK < najnowszej) traktujemy jak archiwum."""
+    latest = latest_deck(mod_dir)
     for p in sorted(mod_dir.rglob("*.md")):
         if "zrodlo" in p.parts or "archiwum" in "/".join(p.parts):
+            continue
+        old = [x for x in p.relative_to(mod_dir).parts if re.fullmatch(r"v\d+", x)]
+        if old and latest is not None and old[0] != latest.name:
             continue
         yield p
 
@@ -325,10 +334,65 @@ def check_links(m: Modul):
                     m.dodaj("J1", "błąd", f"{rel(p)}:{ln}", f"brak kotwicy w słowniku: #{frag}")
 
 
+def biblioteka() -> dict:
+    """ID z docs/materialy-otwarte.md -> (data sprawdzenia, wiersz)."""
+    p = ROOT / "docs" / "materialy-otwarte.md"
+    out = {}
+    for i, line in enumerate(read(p).splitlines(), 1):
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if cells and WEDKA_ID.fullmatch(cells[0] or ""):
+            out[cells[0]] = (parse_date(cells[-1]), f"{rel(p)}:{i}")
+    return out
+
+
+def wedka_body(md: str):
+    key, body = find_section(sections(md), "Dalej na własną rękę")
+    return key, body
+
+
+def check_wedka(m: Modul):
+    """T9 i D6: sekcja „Dalej na własną rękę” w konspekcie i one-pagerze."""
+    p = m.katalog / "README.md"
+    md = read(p)
+    if not md:
+        return
+    key, body = wedka_body(md)
+    lib = biblioteka()
+    if key is not None and body:
+        low = body.lower()
+        for kat in WEDKA_KATEGORIE:
+            row = next((l for l in body.splitlines() if l.lower().lstrip("| ").startswith(kat)), None)
+            if not row or len(re.sub(r"[|\s-]", "", row.lower().replace(kat, ""))) < 5:
+                m.dodaj("T9", "uwaga", f"{rel(p)} § {key}", f"brak pozycji w kategorii „{kat}”")
+        if not re.search(r"\bEN\b", body):
+            m.dodaj("T9", "uwaga", f"{rel(p)} § {key}", "brak pozycji po angielsku (EN)")
+        if not re.search(r"\bPL\b", body):
+            m.dodaj("T9", "uwaga", f"{rel(p)} § {key}", "brak pozycji po polsku (PL) i brak zdania, że jej nie ma")
+        ids = sorted(set(WEDKA_ID.findall(body)))
+        if not ids:
+            m.dodaj("T9", "uwaga", f"{rel(p)} § {key}", "pozycje bez ID z biblioteki docs/materialy-otwarte.md")
+        for i in ids:
+            if i not in lib:
+                m.dodaj("T9", "błąd", f"{rel(p)} § {key}", f"{i} nie istnieje w docs/materialy-otwarte.md")
+                continue
+            d, where = lib[i]
+            if not d:
+                m.dodaj("D6", "uwaga", where, f"{i}: brak daty sprawdzenia")
+            elif (dt.date.today() - d).days > WEDKA_DNI:
+                m.dodaj("D6", "uwaga", where, f"{i}: sprawdzone {d}, ponad {WEDKA_DNI} dni temu")
+    op = next(iter((ROOT / "one-pagery" / "szkolenia").glob(f"{m.nr}-*.md")), None)
+    if op:
+        okey, obody = wedka_body(read(op))
+        if okey is None:
+            m.dodaj("T9", "błąd", rel(op), "one-pager bez sekcji „Dalej na własną rękę”")
+        elif not (re.search(r"\bPL\b", obody or "") and re.search(r"\bEN\b", obody or "")):
+            m.dodaj("T9", "uwaga", f"{rel(op)} § {okey}", "one-pager: brak oznaczenia PL albo EN przy pozycjach")
+
+
 def check_placeholders(m: Modul):
     for p in md_files(m.katalog):
-        if p.parent.name == "claude-docs":
-            continue
+        if p.parent.name in ("claude-docs", "przeglady"):
+            continue  # raporty cytują placeholdery, które opisują
         for ln, line in enumerate(read(p).splitlines(), 1):
             if PLACEHOLDER.search(line):
                 m.dodaj("P6", "uwaga", f"{rel(p)}:{ln}", line.strip()[:110])
@@ -343,6 +407,7 @@ def audit(mod_dir: Path, days: int):
     q = check_sources(m, days)
     check_links(m)
     check_placeholders(m)
+    check_wedka(m)
     return m, q
 
 
@@ -367,7 +432,7 @@ def deck_text(mod_dir: Path, with_notes: bool) -> str:
     for i, sec in enumerate(re.findall(r"<section\b.*?</section>", read(h), re.S), 1):
         out.append(f"\n### Slajd {i}\n\n{strip_html(sec)}")
         if with_notes:
-            notes = " ".join(strip_html(a) for a in re.findall(r"<aside\b.*?</aside>", sec, re.S))
+            notes = " ".join(strip_html(a) for a in re.findall(r"<aside\b[^>]*>(.*?)</aside>", sec, re.S))
             out.append(f"\n> Notatki: {notes or '(brak)'}")
     return "\n".join(out) + "\n"
 

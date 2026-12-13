@@ -80,6 +80,18 @@ Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](..
 - [agent kodujący, tryb agenta, GitHub Copilot, Claude Code, OpenAI Codex, Google Antigravity, Cursor, plik instrukcji repo](../../docs/slownik.md#7-ai-w-kodowaniu)
 - [limit użycia](../../docs/slownik.md#4-sposoby-dostępu-do-modeli)
 
+## Dalej na własną rękę
+
+Wędka dla zainteresowanych (kryterium T9). Nie powtarzamy na szkoleniu tego, co te materiały robią dobrze. Opisy, zastrzeżenia i daty sprawdzenia: [biblioteka materiałów otwartych](../../docs/materialy-otwarte.md).
+
+| Kategoria | Pozycja | Język | Po co |
+| --- | --- | --- | --- |
+| Oficjalne materiały dostawców | [Best practices for using GitHub Copilot](https://docs.github.com/en/enterprise-cloud@latest/copilot/get-started/best-practices) (MO-D8) | EN | oficjalne dobre praktyki GitHub Copilot |
+| Kursy i szkolenia | [Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) (MO-K3)<br>PL: brak sprawdzonego kursu o kodowaniu z AI (stan 2026-12-13) | EN, PL | agenci od podstaw, z certyfikatem |
+| Podcasty | [Latent Space: The AI Engineer Podcast](https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast-codegen-agents/id1674008350) (MO-P5)<br>[Bliskie Spotkania z AI](https://rephonic.com/podcasts/bliskie-spotkania-z-ai) (MO-P2) | EN, PL | inżynierowie o agentach kodujących; po polsku: rozmowy techniczne |
+| Wywiady i rozmowy | [Terence Tao: Kepler, Newton, and the true nature of mathematical discovery](https://dwarkesh.com/p/terence-tao) (MO-W2) | EN | weryfikacja jako wąskie gardło: to samo dotyczy przeglądu kodu |
+| Debaty | [Open to Debate](https://podcasts.apple.com/lr/podcast/open-to-debate/id216713308) (MO-B3)<br>[Czy sztuczna inteligencja pomoże Polsce? (A. Dragan, A. Przegalińska, A. Suchwałko)](https://www.youtube.com/watch?v=xioRP0tHigU) (MO-B2) | EN, PL | debata o zaufaniu do agentów; po polsku: panel o AI w Polsce |
+
 ## Powiązania w cyklu
 
 - Korzysta z: 03: struktura promptu; 04: drabina autonomii
@@ -119,3 +131,4 @@ Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](..
 
 | Data | Grupa | Osób | Ankieta (śr. 1–5) | Wniosek | Zmiana na następną edycję |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-13 | (zmiana cyklu) |  |  |  | Dodana sekcja „Dalej na własną rękę” (kryterium T9): bezpłatne materiały PL i EN z biblioteki cyklu |

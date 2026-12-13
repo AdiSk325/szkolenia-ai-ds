@@ -44,4 +44,14 @@ AI nie zna kontekstu biznesowego danych ani sposobu ich zbierania. Statystyczne 
 - Środowisko Python w VS Code
 - Znajomość pandas
 
+## Dalej na własną rękę
+
+Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: [biblioteka materiałów otwartych](../../docs/materialy-otwarte.md).
+
+- **EN** [Best practices for using GitHub Copilot](https://docs.github.com/en/enterprise-cloud@latest/copilot/get-started/best-practices): dobre praktyki Copilota w VS Code
+- **EN** [How I use LLMs](https://www.youtube.com/watch?v=EWvNQjAaOHw): jak ekspert pracuje z modelami, także przy analizie danych
+- **PL** [Bliskie Spotkania z AI](https://rephonic.com/podcasts/bliskie-spotkania-z-ai): po polsku: rozmowy z praktykami AI
+- **EN** [Terence Tao: Kepler, Newton, and the true nature of mathematical discovery](https://dwarkesh.com/p/terence-tao): dlaczego wynik trzeba umieć sprawdzić
+- **EN** [The Hopkins Forum: Will AI Make Work Obsolete?](https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work): debata o pracy: co AI zmienia w zawodach analitycznych
+
 Konspekt trenera: [moduly/08-data-science-w-vscode](../../moduly/08-data-science-w-vscode/README.md)

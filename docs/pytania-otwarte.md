@@ -44,3 +44,9 @@ Szczegółowe pytania pogrupowane tematycznie są poniżej.
 - [ ] Gdzie wspólny kanał „Jak to zrobiłem z AI” i biblioteka promptów, skilli i agentów?
 - [ ] Czy współpracownicy zewnętrzni mają te same narzędzia i dostęp do danych co pracownicy?
 - [ ] Czy będzie drugi prowadzący lub asystent na warsztatach 06–09?
+
+## Dodane 13.12.2026 (kick-off dla wszystkich, ścieżki liderskie)
+
+- [ ] Kick-off 00 jest otwarty dla wszystkich: ile terminów, jaki kanał zaproszeń (intranet, newsletter), kto prowadzi przy grupach powyżej 40 osób (współprowadzący)?
+- [ ] Ścieżka E Product Owner i moduł 12: czy PO w firmie pracują w Scrumie i jakim narzędziem do backlogu; czy to narzędzie ma wbudowane AI i na jakich zasadach danych?
+- [ ] Czy biblioteka materiałów otwartych (`docs/materialy-otwarte.md`) może linkować do materiałów dostawców spoza listy zatwierdzonych narzędzi (np. Anthropic Academy, OpenAI Academy), z zastrzeżeniem, że to nauka nawyków, nie zgoda na narzędzie?

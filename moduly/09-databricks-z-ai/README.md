@@ -97,6 +97,18 @@ Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](..
 - [platforma chmurowa](../../docs/slownik.md#4-sposoby-dostępu-do-modeli)
 - [Agent Bricks](../../docs/slownik.md#6-agenci-i-narzędzia-do-budowy-agentów)
 
+## Dalej na własną rękę
+
+Wędka dla zainteresowanych (kryterium T9). Nie powtarzamy na szkoleniu tego, co te materiały robią dobrze. Opisy, zastrzeżenia i daty sprawdzenia: [biblioteka materiałów otwartych](../../docs/materialy-otwarte.md).
+
+| Kategoria | Pozycja | Język | Po co |
+| --- | --- | --- | --- |
+| Oficjalne materiały dostawców | [Databricks Free Edition](https://docs.databricks.com/aws/getting-started/free-edition) (MO-D10) | EN | bezpłatny workspace do ćwiczeń po szkoleniu |
+| Kursy i szkolenia | EN: poza MO-D10 brak sprawdzonego otwartego kursu; PL: brak (stan 2026-12-13) | EN/PL | — |
+| Podcasty | [Latent Space: The AI Engineer Podcast](https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast-codegen-agents/id1674008350) (MO-P5)<br>[Bliskie Spotkania z AI](https://rephonic.com/podcasts/bliskie-spotkania-z-ai) (MO-P2) | EN, PL | inżynierowie o platformach danych i agentach; po polsku: infrastruktura AI |
+| Wywiady i rozmowy | [Terence Tao: Kepler, Newton, and the true nature of mathematical discovery](https://dwarkesh.com/p/terence-tao) (MO-W2) | EN | weryfikacja wyników: tło ewaluacji w MLflow |
+| Debaty | [Open to Debate](https://podcasts.apple.com/lr/podcast/open-to-debate/id216713308) (MO-B3)<br>[Czy sztuczna inteligencja pomoże Polsce? (A. Dragan, A. Przegalińska, A. Suchwałko)](https://www.youtube.com/watch?v=xioRP0tHigU) (MO-B2) | EN, PL | zaufanie do agentów z dostępem do danych; po polsku: panel o AI i danych |
+
 ## Powiązania w cyklu
 
 - Korzysta z: 08: wzorce pracy z AI w analizie; 07: agenci i ewaluacja (zalecane)
@@ -137,3 +149,4 @@ Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](..
 
 | Data | Grupa | Osób | Ankieta (śr. 1–5) | Wniosek | Zmiana na następną edycję |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-13 | (zmiana cyklu) |  |  |  | Dodana sekcja „Dalej na własną rękę” (kryterium T9): bezpłatne materiały PL i EN z biblioteki cyklu |

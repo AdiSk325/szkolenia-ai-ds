@@ -2,7 +2,7 @@
 
 | | |
 | --- | --- |
-| Moduł | [05. Lider zespołu, który pracuje z AI](../README.md) |
+| Moduł | [05. Chapter Leader z AI](../README.md) |
 | Czas | 15 min |
 | Forma | w grupach |
 | Sprawdza cel | 4: wskazać 3 umiejętności, których junior w zespole musi nauczyć się bez AI |

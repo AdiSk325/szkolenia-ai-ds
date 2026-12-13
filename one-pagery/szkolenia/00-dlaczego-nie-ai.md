@@ -1,49 +1,56 @@
 # 00. Dlaczego (nie) AI?
 
-**Godzina, po której masz własne zadanie kotwicę, pierwszą próbę z AI i plan dla zespołu.**
+**Pół godziny, po którym spróbujesz AI w jednym prostym zadaniu i wiesz, gdzie szukać dalej.**
 
 | | |
 | --- | --- |
-| Dla kogo | B. Lider |
-| Czas i forma | 60 min, online (Teams) |
-| Wymagania | nic |
+| Dla kogo | Wszyscy zainteresowani pracownicy; kick-off otwarty, bez zapisu na ścieżkę |
+| Czas i forma | 30 min online (Teams), jedno ćwiczenie przy własnym komputerze |
+| Wymagania | Nic; firmowe konto w Copilot Chat |
 
 ## Główny cel
 
-Po tym szkoleniu uczestnik ma wybrane swoje zadanie kotwicę, zrobił na nim pierwszą próbę w Copilot Chat i ocenił ją według reguły „Spróbuj z AI. Zostań, jeśli wygrywa”, a w tym tygodniu wie, którą ścieżką cyklu wysłać swój zespół i od jakiego pytania zacząć z nim rozmowę o AI.
+Po tym szkoleniu uczestnik spróbował AI w jednym prostym zadaniu ze swojego dnia co najmniej trzy razy, za trzecim razem z zasadami, kontekstem, formą i oczekiwaniem, ocenił, czy AI w tym zadaniu wygrywa, i ma trzy bezpłatne materiały, od których zacznie szukać dalej.
 
 ## Tematyka
 
-- Zwykły poniedziałek lidera: notatka po spotkaniu zrobiona w Copilot Chat w 90 sekund
-- Reguła cyklu „Spróbuj z AI. Zostań, jeśli wygrywa” i dlaczego w tytule jest nawias
-- Gdzie AI działa, a gdzie nie: co mówią badania, a czego nie mówią
-- Co ma Twój Copilot Chat bez dodatkowej licencji, a czego nie ma
-- Pierwsza próba na Twoim własnym zadaniu
-- Cykl szkoleń: co dostanie Twój zespół i którą ścieżką pójdzie
-- Trzy rozmowy z zespołem na start
+- AI trzeba doświadczyć w najprostszych zadaniach dnia: mail, agenda, skrót dokumentu
+- Świadomie sprawdzać, gdzie pomaga, a gdzie odpuszczam
+- Iterować: oceniać po trzeciej próbie, nie po pierwszej
+- Zasady, kontekst, forma i oczekiwanie: czego uczy historia dowodu hipotezy Riemanna z AI
+- Gdzie szukać dalej: pięć rodzajów bezpłatnych materiałów, po polsku i po angielsku
 
 ## Jak to wygląda
 
-Zaczynamy od pokazu na typowym zadaniu lidera, w środku godziny robisz jedną próbę na swoim zadaniu (ćwiczenie: 1). Teza, którą sprawdzamy: „Przy większości powtarzalnych zadań lidera AI daje co najmniej remis już przy pierwszej próbie.”
+Zaczynamy od nagrania: ta sama prośba w trzech próbach. Potem 12 minut ćwiczenia na Twoim zadaniu i dwie anonimowe ankiety. Teza, którą sprawdzamy: „W prostym codziennym zadaniu trzecia próba, z zasadami, kontekstem, formą i oczekiwaniem, wygrywa częściej niż pierwsza.”
 
 ## Gdzie AI nie pomaga
 
-Relacje i zaufanie, decyzje o ludziach, nauka od zera, dane czerwone.
+Trudna rozmowa i feedback, decyzje o ludziach, nauka od zera, dane, których nie wolno wklejać.
 
 ## Miejsce w cyklu
 
-- Korzysta z: nic, to otwarcie cyklu
-- Przygotowuje do: 01 AI 101 (z gotowym zadaniem kotwicą), 05 Lider zespołu z AI
+- Korzysta z: nic, to wejście do cyklu
+- Przygotowuje do: 01 AI 101 i ścieżek A Każdy, B Chapter Leader, E Product Owner, C Twórca, D Dane
 
 ## Co wynosisz
 
-- Swoje zadanie kotwicę i ocenę pierwszej próby
-- Trzy kroki przed modułem 01: pomiar zadania, jedno pytanie do zespołu, zapisy na 01
-- Mapę cyklu i ścieżek dla swojego zespołu
+- Jedno swoje zadanie zrobione z AI w trzech próbach i ocenę, czy AI w nim wygrywa
+- Przepis na trzecią prośbę: oczekiwanie, kontekst, forma, zasady
+- Ściągę z listą bezpłatnych materiałów na dalej
 
 ## Przygotuj przed szkoleniem
 
-- Copilot Chat otwarty w drugim oknie (przeglądarka, aplikacja Microsoft 365 Copilot albo Teams)
-- Jedno zadanie, które robisz co tydzień, i materiał do niego bez nazwisk i danych klientów
+- Jedno proste zadanie z dnia (mail, agenda, skrót dokumentu) bez nazwisk i danych klientów
+
+## Dalej na własną rękę
+
+Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: [biblioteka materiałów otwartych](../../docs/materialy-otwarte.md).
+
+- **PL/EN** [Microsoft Learn: ścieżka o Copilot Chat](https://learn.microsoft.com/pl-pl/training/paths/explore-microsoft-365-copilot-business-chat): oficjalny kurs o narzędziu, które masz
+- **PL** [Elements of AI: Podstawy sztucznej inteligencji](https://www.elementsofai.pl/): jak działa AI, we własnym tempie
+- **PL** [AI CODZIENNIE](https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig): 3–4 minuty dziennie
+- **EN** [Terence Tao u Dwarkesha Patela](https://dwarkesh.com/p/terence-tao): matematyk o tym, że sprawdzanie jest dziś wąskim gardłem
+- **EN** [Will AI Make Work Obsolete? (Open to Debate)](https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work): obie strony sporu o AI i pracę
 
 Konspekt trenera: [moduly/00-dlaczego-nie-ai](../../moduly/00-dlaczego-nie-ai/README.md)

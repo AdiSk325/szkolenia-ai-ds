@@ -1,6 +1,6 @@
 # Źródła: 00. Dlaczego (nie) AI?
 
-Oznaczenia według [docs/zrodla-i-oznaczenia.md](../../../docs/zrodla-i-oznaczenia.md). Szczegóły weryfikacji: [12.12.2026](claude-docs/weryfikacja-zrodel.md) i [13.12.2026](../przeglady/2026-12-13-weryfikacja.md).
+Oznaczenia według [docs/zrodla-i-oznaczenia.md](../../../docs/zrodla-i-oznaczenia.md). Wiersze oznaczone „appendix” są w appendixie v5 albo w archiwum v4. Materiały dla chętnych są w sekcji „Dalej na własną rękę” w konspekcie, nie tutaj. Szczegóły weryfikacji: [12.12.2026](claude-docs/weryfikacja-zrodel.md) i [13.12.2026](../przeglady/2026-12-13-weryfikacja.md).
 
 | Twierdzenie na slajdzie | Źródło | Oznaczenie | Czego NIE mówi (zastrzeżenie) | Sprawdzone |
 | --- | --- | --- | --- | --- |
@@ -23,5 +23,6 @@ Oznaczenia według [docs/zrodla-i-oznaczenia.md](../../../docs/zrodla-i-oznaczen
 ## Handouty i dane
 
 - Ściąga dla uczestnika: [sciaga-00.md](sciaga-00.md)
-- Scenariusz nagrań v4: [nagrania-v4.md](nagrania-v4.md); test #hashtagów (appendix): [protokół z 12.12](claude-docs/nagrania-demo-i-test-hashtagow.md)
+- Scenariusz nagrania v5: [nagranie-v5.md](nagranie-v5.md); mail ćwiczeniowy: [mail-cwiczeniowy.md](mail-cwiczeniowy.md)
+- Archiwum v4 (konspekt, ćwiczenie, nagrania): [archiwum-v4/](archiwum-v4/); test #hashtagów (appendix): [protokół z 12.12](claude-docs/nagrania-demo-i-test-hashtagow.md)
 - Notatka ćwiczeniowa: [notatka-cwiczeniowa.md](notatka-cwiczeniowa.md)

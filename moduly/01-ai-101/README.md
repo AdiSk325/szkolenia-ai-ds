@@ -80,6 +80,18 @@ Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](..
 - [dostawcy: OpenAI, Anthropic, Google, Microsoft i inni](../../docs/slownik.md#3-dostawcy-i-ich-produkty)
 - [zielone, żółte, czerwone; AI Act; RODO](../../docs/slownik.md#9-bezpieczeństwo-dane-i-prawo)
 
+## Dalej na własną rękę
+
+Wędka dla zainteresowanych (kryterium T9). Nie powtarzamy na szkoleniu tego, co te materiały robią dobrze. Opisy, zastrzeżenia i daty sprawdzenia: [biblioteka materiałów otwartych](../../docs/materialy-otwarte.md).
+
+| Kategoria | Pozycja | Język | Po co |
+| --- | --- | --- | --- |
+| Oficjalne materiały dostawców | [Build foundational generative AI skills (ścieżka „Explore Microsoft Copilot Chat”)](https://learn.microsoft.com/pl-pl/training/paths/explore-microsoft-365-copilot-business-chat) (MO-D1)<br>[OpenAI Academy](https://academy.openai.com) (MO-D5) | PL/EN, EN | oficjalny kurs Microsoft o Copilot Chat: utrwala to, co ćwiczyliśmy; jak inny dostawca uczy podstaw pracy z czatem |
+| Kursy i szkolenia | [Elements of AI: Podstawy sztucznej inteligencji](https://www.elementsofai.pl/) (MO-K1)<br>[How I use LLMs](https://www.youtube.com/watch?v=EWvNQjAaOHw) (MO-K2) | PL, EN | jak działa AI, po polsku i we własnym tempie; dwie godziny codziennej pracy eksperta z modelami językowymi |
+| Podcasty | [AI CODZIENNIE, czyli co słychać w sztucznej inteligencji](https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig) (MO-P1) | PL | 3 minuty dziennie, żeby wiedzieć, co się zmienia |
+| Wywiady i rozmowy | [Dokąd zmierza sztuczna inteligencja? prof. Andrzej Dragan (didaskalia #159)](https://www.youtube.com/watch?v=QalHlv3LbuY) (MO-W3) | PL | szeroka rozmowa o tym, dokąd zmierza AI |
+| Debaty | [Czy sztuczna inteligencja pomoże Polsce? (A. Dragan, A. Przegalińska, A. Suchwałko)](https://www.youtube.com/watch?v=xioRP0tHigU) (MO-B2)<br>[The Hopkins Forum: Will AI Make Work Obsolete?](https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work) (MO-B1) | PL, EN | panel z różnymi zdaniami: czy AI pomoże Polsce; debata o pracy: argumenty za i przeciw |
+
 ## Powiązania w cyklu
 
 - Korzysta z: 00 (dla liderów)
@@ -122,3 +134,4 @@ Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](..
 
 | Data | Grupa | Osób | Ankieta (śr. 1–5) | Wniosek | Zmiana na następną edycję |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-13 | (zmiana cyklu) |  |  |  | Dodana sekcja „Dalej na własną rękę” (kryterium T9): bezpłatne materiały PL i EN z biblioteki cyklu |

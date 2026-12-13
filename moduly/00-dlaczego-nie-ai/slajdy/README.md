@@ -1,40 +1,22 @@
-# Plan slajdów: 00. Dlaczego (nie) AI?
+# Plan slajdów: 00. Dlaczego (nie) AI? (v5)
 
-Prezentacja v4: [PDF](v4/prezentacja-v4.pdf), [HTML](v4/prezentacja-v4.html), [notatki prowadzącego](v4/notatki-prowadzacego-v4.md), [pliki źródłowe](v4/zrodlo/). Zasady: tekst na slajdach głównych co najmniej 40 px, pełne źródła w notatkach, oznaczenie źródła na slajdzie przy każdej liczbie.
+Kick-off 30 min dla wszystkich zainteresowanych. Jedna myśl na slajd, tekst co najmniej 40 px, oznaczenie źródła na slajdzie, notatki prowadzącego przy każdym slajdzie. Budżet: 8 slajdów głównych na 30 minut. Prezentacja: [v5/](v5/); poprzednie wersje: [v4/](v4/) (60 min dla Chapter Leaderów), [v3/](v3/), [archiwum-v1/](archiwum-v1/).
 
-| # | Blok | Myśl slajdu | Kadr | Źródło i oznaczenie | Status |
+| # | Blok | Myśl slajdu (jedno zdanie) | Kadr | Źródło i oznaczenie | Status |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Otwarcie | Wyjdziesz z zadaniem kotwicą, pierwszą próbą i planem dla zespołu | okładka z paskiem agendy | | v4, [data] |
-| 2 | Pokaz | Poniedziałek, 9:40: notatka po spotkaniu w 90 sekund | nagranie | | nagranie do zrobienia |
-| 3 | Pytanie | Kiedy ostatnio zrobiłeś to ręcznie? | kadr z pytaniem | | v4 |
-| 4 | Reguła | Spróbuj z AI. Zostań, jeśli wygrywa. | kadr z regułą | | v4 |
-| 5 | Dowód | Od kartki do fabryki dowodów | jedna oś czasu | Tao i in. [badanie], Scientific American [doniesienie], Lean FRO [raport] | v4 |
-| 6 | Nawias | W zasięgu AI lepiej, tuż za granicą gorzej | dwie liczby | Dell'Acqua i in. [badanie] | v4 |
-| 7 | Nawias | Odczucie to nie pomiar | wykres poglądowy | METR [badanie] | v4 |
-| 8 | Nawias | Gdzie odpuszczam AI świadomie | 4 sytuacje | | v4 |
-| 9 | Narzędzie | Co ma Twój Copilot Chat, a czego nie | dwie kolumny | Microsoft Learn [dokumentacja] | v4, nowy |
-| 10 | Narzędzie | Ta sama prośba, dwa wyniki | nagranie 60 s | | nagranie do zrobienia |
-| 11 | Ćwiczenie 1 | Pierwsza próba na Twoim zadaniu | 3 kroki | | v4, nowy |
-| 12 | Zespół | Drabina, po której pójdzie Twój zespół | drabina modułów | [mapa programu](../../../docs/mapa-programu.md) | v4, nowy |
-| 13 | Lider | Jedno pytanie do zespołu na każdą obawę | 3 kafle | | v4 |
-| 14 | Wezwanie | Trzy kroki przed modułem 01 | 3 kroki i pakiet startowy | | v4, [link] |
-| 15 | Klamra | Maszyna sprawdziła dowód; Ty podpisujesz wynik | zdanie | | v4 |
+| 1 | Otwarcie | Pół godziny, jedno Twoje zadanie, trzy próby i lista na dalej | tytuł, obietnica, agenda |  | gotowe |
+| 2 | Pokaz | Ta sama prośba, trzy próby: różnica jest w prośbie | nagranie 90 s, trzy dymki z prośbami |  | gotowe, nagranie do zrobienia |
+| 3 | Reguła | Spróbuj z AI. Zostań, jeśli wygrywa | kadr z regułą: doświadcz, sprawdzaj, iteruj |  | gotowe |
+| 4 | Riemann | AI zrobiło dowód, bo działało w ścisłych ramach | jedna liczba (17 374 215) i cztery ramy | Lean FRO i Mathlib 21.11.2026 [raport]; Sutherland, MIT | gotowe |
+| 5 | Granica | Gdzie odpuszczam AI świadomie | cztery pola, zasada danych na dziś |  | gotowe |
+| 6 | Ćwiczenie 1 | Trzy próby na Twoim zadaniu, dwie ankiety | instrukcja w trzech krokach | wynik grupy [własny pomiar] | gotowe |
+| 7 | Wędka | Dalej na własną rękę: pięć kategorii, po polsku i po angielsku | lista z oznaczeniem PL/EN | biblioteka materiałów otwartych | gotowe |
+| 8 | Zamknięcie | Ten tydzień: jedno zadanie dziennie, trzy próby | wezwanie do działania i klamra |  | gotowe |
 
 ## Appendix
 
-Riemann (szczegóły), #hashtag jako własny skill (moduły 03 i 04), łańcuch od notatki do decyzji, Shopify i Duolingo (moduł 05), mój przykład, pytania po Riemannie, badania w liczbach, Microsoft WTI, przestroga MIT, zielone, żółte, czerwone, galeria, plan na 30 dni, źródła.
+Kadry na pytania z sali, z v4: oś czasu matematyki (Tao, Erdős, Riemann), poszarpana granica (Harvard × BCG), odczucie a pomiar (METR), co ma Copilot Chat bez licencji, cykl i ścieżki A–E, źródła.
 
 ## Pliki
 
-- `v4/prezentacja-v4.pdf`: 29 stron 16:9 (15 głównych + appendix), bez notatek.
-- `v4/prezentacja-v4.html`: wszystkie slajdy na jednej stronie (fonty z Google Fonts, potrzebny internet).
-- `v4/notatki-prowadzacego-v4.md`: notatki z każdego slajdu, z minutami, pytaniami do sali i źródłami.
-- `v4/zrodlo/`: `deck.json` (kolejność, sekcje), `deck.css`, `slides/*.html` (jeden slajd na plik, 1920×1080, notatki w `<aside>`).
-- `v3/` i `archiwum-v1/`: poprzednie wersje do porównania. Nie używać na szkoleniu.
-
-Eksport po zmianach w `v4/zrodlo/` (skrypty w generatorze projektu, `generator/deck-export/`):
-
-```bash
-python build.py moduly/00-dlaczego-nie-ai/slajdy/v4/zrodlo v4 moduly/00-dlaczego-nie-ai/slajdy/v4
-node pdf.js $PWD/moduly/00-dlaczego-nie-ai/slajdy/v4/prezentacja-v4.html $PWD/moduly/00-dlaczego-nie-ai/slajdy/v4/prezentacja-v4.pdf
-```
+`v5/prezentacja-v5.html`, `v5/prezentacja-v5.pdf`, `v5/notatki-prowadzacego-v5.md`, źródło w `v5/zrodlo/` (deck.json, deck.css, slides/*.html). Nagranie pokazu według [scenariusza](../materialy/nagranie-v5.md).

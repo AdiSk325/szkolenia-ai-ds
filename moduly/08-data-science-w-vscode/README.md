@@ -78,6 +78,18 @@ Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](..
 - [wnioskowanie](../../docs/slownik.md#1-podstawy)
 - [plik instrukcji repo](../../docs/slownik.md#7-ai-w-kodowaniu)
 
+## Dalej na własną rękę
+
+Wędka dla zainteresowanych (kryterium T9). Nie powtarzamy na szkoleniu tego, co te materiały robią dobrze. Opisy, zastrzeżenia i daty sprawdzenia: [biblioteka materiałów otwartych](../../docs/materialy-otwarte.md).
+
+| Kategoria | Pozycja | Język | Po co |
+| --- | --- | --- | --- |
+| Oficjalne materiały dostawców | [Best practices for using GitHub Copilot](https://docs.github.com/en/enterprise-cloud@latest/copilot/get-started/best-practices) (MO-D8) | EN | dobre praktyki Copilota w VS Code |
+| Kursy i szkolenia | [How I use LLMs](https://www.youtube.com/watch?v=EWvNQjAaOHw) (MO-K2)<br>PL: brak sprawdzonego kursu o analizie danych z AI (stan 2026-12-13) | EN, PL | jak ekspert pracuje z modelami, także przy analizie danych |
+| Podcasty | [Bliskie Spotkania z AI](https://rephonic.com/podcasts/bliskie-spotkania-z-ai) (MO-P2)<br>[Latent Space: The AI Engineer Podcast](https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast-codegen-agents/id1674008350) (MO-P5) | PL, EN | po polsku: rozmowy z praktykami AI; inżynierowie o narzędziach |
+| Wywiady i rozmowy | [Terence Tao: Kepler, Newton, and the true nature of mathematical discovery](https://dwarkesh.com/p/terence-tao) (MO-W2) | EN | dlaczego wynik trzeba umieć sprawdzić |
+| Debaty | [The Hopkins Forum: Will AI Make Work Obsolete?](https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work) (MO-B1)<br>[Czy sztuczna inteligencja pomoże Polsce? (A. Dragan, A. Przegalińska, A. Suchwałko)](https://www.youtube.com/watch?v=xioRP0tHigU) (MO-B2) | EN, PL | debata o pracy: co AI zmienia w zawodach analitycznych; po polsku: panel z ekspertką od analizy danych |
+
 ## Powiązania w cyklu
 
 - Korzysta z: 06: cykl pracy z agentem i plik instrukcji
@@ -116,3 +128,4 @@ Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](..
 
 | Data | Grupa | Osób | Ankieta (śr. 1–5) | Wniosek | Zmiana na następną edycję |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-13 | (zmiana cyklu) |  |  |  | Dodana sekcja „Dalej na własną rękę” (kryterium T9): bezpłatne materiały PL i EN z biblioteki cyklu |

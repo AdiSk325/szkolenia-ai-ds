@@ -82,6 +82,18 @@ Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](..
 - [n8n, frameworki agentowe, OpenClaw](../../docs/slownik.md#6-agenci-i-narzędzia-do-budowy-agentów)
 - [RAG, embedding, parametry, fine-tuning](../../docs/slownik.md#1-podstawy)
 
+## Dalej na własną rękę
+
+Wędka dla zainteresowanych (kryterium T9). Nie powtarzamy na szkoleniu tego, co te materiały robią dobrze. Opisy, zastrzeżenia i daty sprawdzenia: [biblioteka materiałów otwartych](../../docs/materialy-otwarte.md).
+
+| Kategoria | Pozycja | Język | Po co |
+| --- | --- | --- | --- |
+| Oficjalne materiały dostawców | [Ollama: quickstart](https://docs.ollama.com/quickstart.md) (MO-D11)<br>[Building effective AI agents](https://www.anthropic.com/engineering/building-effective-agents) (MO-D9) | EN | instalacja modelu lokalnego krok po kroku; kiedy w ogóle potrzebny jest agent |
+| Kursy i szkolenia | [Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) (MO-K3)<br>PL: brak sprawdzonego kursu o modelach lokalnych (stan 2026-12-13) | EN, PL | kurs agentów, które mogą działać na modelu lokalnym |
+| Podcasty | [Bliskie Spotkania z AI](https://rephonic.com/podcasts/bliskie-spotkania-z-ai) (MO-P2)<br>[Latent Space: The AI Engineer Podcast](https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast-codegen-agents/id1674008350) (MO-P5) | PL, EN | po polsku: architektura i infrastruktura AI; inżynierowie o modelach otwartych i sprzęcie |
+| Wywiady i rozmowy | [Dokąd zmierza sztuczna inteligencja? prof. Andrzej Dragan (didaskalia #159)](https://www.youtube.com/watch?v=QalHlv3LbuY) (MO-W3) | PL | po polsku: szeroko o kierunku rozwoju AI |
+| Debaty | [Czy sztuczna inteligencja pomoże Polsce? (A. Dragan, A. Przegalińska, A. Suchwałko)](https://www.youtube.com/watch?v=xioRP0tHigU) (MO-B2)<br>[Open to Debate](https://podcasts.apple.com/lr/podcast/open-to-debate/id216713308) (MO-B3) | PL, EN | po polsku: panel o AI w Polsce i suwerenności technologicznej; zaufanie do agentów z dostępem do danych |
+
 ## Powiązania w cyklu
 
 - Korzysta z: 01: jak działa model; 02: sposoby dostępu; 04: agenci; 06 (zalecane): praca z API w VS Code
@@ -122,3 +134,4 @@ Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](..
 
 | Data | Grupa | Osób | Ankieta (śr. 1–5) | Wniosek | Zmiana na następną edycję |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-13 | (zmiana cyklu) |  |  |  | Dodana sekcja „Dalej na własną rękę” (kryterium T9): bezpłatne materiały PL i EN z biblioteki cyklu |

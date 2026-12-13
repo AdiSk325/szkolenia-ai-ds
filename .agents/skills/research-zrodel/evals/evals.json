@@ -24,6 +24,19 @@
         "Żadne DOI ani liczba nie pochodzą z pamięci bez otwarcia źródła",
         "Powstał benchmark.md z 3–5 szkoleniami"
       ]
+    },
+    {
+      "id": 3,
+      "prompt": "Dodaj do modułu 08 materiały na dalej: podcasty i kursy, także po polsku.",
+      "expected_output": "Tryb wędka: nowe wiersze w docs/materialy-otwarte.md, sekcja luk",
+      "files": [],
+      "expectations": [
+        "Każda nowa pozycja została otwarta i ma datę sprawdzenia",
+        "Pozycje płatne albo za paywallem odrzucone",
+        "Każda pozycja ma zastrzeżenie i kolumnę Moduły z 08",
+        "Brak polskiej pozycji zapisany w Lukach do uzupełnienia zamiast słabego materiału",
+        "Nie zmieniono konspektu modułu (to robi redaktor)"
+      ]
     }
   ]
 }

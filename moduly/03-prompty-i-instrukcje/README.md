@@ -77,6 +77,18 @@ Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](..
 - [prompt, instrukcja stała, pamięć, projekt, biblioteka promptów](../../docs/slownik.md#5-praca-z-modelem-prompty-instrukcje-skille)
 - [okno kontekstowe](../../docs/slownik.md#1-podstawy)
 
+## Dalej na własną rękę
+
+Wędka dla zainteresowanych (kryterium T9). Nie powtarzamy na szkoleniu tego, co te materiały robią dobrze. Opisy, zastrzeżenia i daty sprawdzenia: [biblioteka materiałów otwartych](../../docs/materialy-otwarte.md).
+
+| Kategoria | Pozycja | Język | Po co |
+| --- | --- | --- | --- |
+| Oficjalne materiały dostawców | [Gemini for Google Workspace: Prompting guide 101](https://services.google.com/fh/files/misc/gemini-for-google-workspace-prompting-guide-101.pdf) (MO-D6)<br>[Copilot Prompt Gallery](https://adoption.microsoft.com/copilot/prompt-gallery) (MO-D3)<br>[Anthropic Academy: AI Fluency: Framework & Foundations](https://anthropic.skilljar.com/) (MO-D4) | EN | schemat polecenia: rola, zadanie, kontekst, forma; przykłady poleceń do rozbioru na części; kurs o nawykach dobrej współpracy z AI |
+| Kursy i szkolenia | [How I use LLMs](https://www.youtube.com/watch?v=EWvNQjAaOHw) (MO-K2) | EN | jak ekspert formułuje polecenia i poprawia wynik |
+| Podcasty | [AI CODZIENNIE, czyli co słychać w sztucznej inteligencji](https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig) (MO-P1) | PL | po polsku, codziennie |
+| Wywiady i rozmowy | [Terence Tao: Kepler, Newton, and the true nature of mathematical discovery](https://dwarkesh.com/p/terence-tao) (MO-W2)<br>[Terence Tao: Hardest Problems in Mathematics, Physics & the Future of AI (#472)](https://lexfridman.com/terence-tao) (MO-W1) | EN | dlaczego weryfikacja jest dziś wąskim gardłem; Lean i dowody: tło reguły „co jest naszym Lean?” |
+| Debaty | [Czy sztuczna inteligencja pomoże Polsce? (A. Dragan, A. Przegalińska, A. Suchwałko)](https://www.youtube.com/watch?v=xioRP0tHigU) (MO-B2) | PL | po polsku: różne zdania o tym, czego AI nie zrobi |
+
 ## Powiązania w cyklu
 
 - Korzysta z: 02: pierwsze prompty i wynik zadania kotwicy
@@ -116,3 +128,4 @@ Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](..
 
 | Data | Grupa | Osób | Ankieta (śr. 1–5) | Wniosek | Zmiana na następną edycję |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-13 | (zmiana cyklu) |  |  |  | Dodana sekcja „Dalej na własną rękę” (kryterium T9): bezpłatne materiały PL i EN z biblioteki cyklu |
