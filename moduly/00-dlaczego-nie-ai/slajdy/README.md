@@ -1,32 +1,40 @@
-# Plan slajdów: 00. Dlaczego nie AI?
+# Plan slajdów: 00. Dlaczego (nie) AI?
 
-Prezentacja v3 jest w repo: [PDF](v3/prezentacja-v3.pdf), [HTML](v3/prezentacja-v3.html) i [notatki prowadzącego](v3/notatki-prowadzacego-v3.md). Wersja żywa: https://claude.ai/artifact/5Ljp3Yh1BdxfXBPaUR2jw9. Poniżej jej układ. Zasady v3: tekst na slajdach głównych co najmniej 40 px, źródła w notatkach prowadzącego, oznaczenia „badanie / doniesienie / źródło pierwotne” na slajdach.
+Prezentacja v4: [PDF](v4/prezentacja-v4.pdf), [HTML](v4/prezentacja-v4.html), [notatki prowadzącego](v4/notatki-prowadzacego-v4.md), [pliki źródłowe](v4/zrodlo/). Zasady: tekst na slajdach głównych co najmniej 40 px, pełne źródła w notatkach, oznaczenie źródła na slajdzie przy każdej liczbie.
 
 | # | Blok | Myśl slajdu | Kadr | Źródło i oznaczenie | Status |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Otwarcie | Cel w jednym zdaniu i agenda | okładka z paskiem agendy | | v3 |
-| 2 | Demo | Zwykły poniedziałek lidera w Copilot Chat | nagranie | | nagranie do zrobienia |
-| 3 | Pytanie | Dlaczego nie AI? | kadr z pytaniem | | v3 |
-| 4 | Teza | Spróbuj z AI. Zostań, jeśli wygrywa | kadr z tezą | | v3 |
-| 5 | Dowód | Od Erdősa do Riemanna: AI skaluje się do granic wiedzy | jedna oś czasu | weryfikacja źródeł [badanie, doniesienie] | v3 |
-| 6 | Granica | Poszarpana granica | liczby z badania | Dell'Acqua i in. [badanie] | v3 |
-| 7 | Pomiar | Czuli się szybsi, byli wolniejsi | jedna liczba: 19% | METR 2025 [badanie] | v3 |
-| 8 | Granica | Gdzie AI nie pomaga | 3 przykłady | | v3 |
-| 9 | Drabina | Drabina Copilot Chat | zrzuty ekranu | | zrzuty do zrobienia |
-| 10–11 | Demo | Dwa nagrane dema z drabiny | nagrania 30–90 s | | nagrania do zrobienia |
-| 12 | Lider | Zespół, strach, juniorzy, jawność | pytania do sali | | v3 |
-| 13 | Firmy | Shopify i Duolingo | dwa cytaty | [doniesienie] | v3 |
-| 14 | Styl | Twój styl i toolbox | lista narzędzi | | linki do uzupełnienia |
-| 15 | Zamknięcie | Jedno zadanie w tym tygodniu, ankieta | wezwanie do działania | | v3 |
+| 1 | Otwarcie | Wyjdziesz z zadaniem kotwicą, pierwszą próbą i planem dla zespołu | okładka z paskiem agendy | | v4, [data] |
+| 2 | Pokaz | Poniedziałek, 9:40: notatka po spotkaniu w 90 sekund | nagranie | | nagranie do zrobienia |
+| 3 | Pytanie | Kiedy ostatnio zrobiłeś to ręcznie? | kadr z pytaniem | | v4 |
+| 4 | Reguła | Spróbuj z AI. Zostań, jeśli wygrywa. | kadr z regułą | | v4 |
+| 5 | Dowód | Od kartki do fabryki dowodów | jedna oś czasu | Tao i in. [badanie], Scientific American [doniesienie], Lean FRO [raport] | v4 |
+| 6 | Nawias | W zasięgu AI lepiej, tuż za granicą gorzej | dwie liczby | Dell'Acqua i in. [badanie] | v4 |
+| 7 | Nawias | Odczucie to nie pomiar | wykres poglądowy | METR [badanie] | v4 |
+| 8 | Nawias | Gdzie odpuszczam AI świadomie | 4 sytuacje | | v4 |
+| 9 | Narzędzie | Co ma Twój Copilot Chat, a czego nie | dwie kolumny | Microsoft Learn [dokumentacja] | v4, nowy |
+| 10 | Narzędzie | Ta sama prośba, dwa wyniki | nagranie 60 s | | nagranie do zrobienia |
+| 11 | Ćwiczenie 1 | Pierwsza próba na Twoim zadaniu | 3 kroki | | v4, nowy |
+| 12 | Zespół | Drabina, po której pójdzie Twój zespół | drabina modułów | [mapa programu](../../../docs/mapa-programu.md) | v4, nowy |
+| 13 | Lider | Jedno pytanie do zespołu na każdą obawę | 3 kafle | | v4 |
+| 14 | Wezwanie | Trzy kroki do piątku | 3 kroki i pakiet startowy | | v4, [link] |
+| 15 | Klamra | Maszyna sprawdziła dowód; Ty podpisujesz wynik | zdanie | | v4 |
 
-Do sprawdzenia przed edycją: slajdy drabiny nie mogą pokazywać Copilota w Word, Excel ani PowerPoint jako dostępnego bez licencji (zmiana Microsoftu z 15 kwietnia 2026).
+## Appendix
+
+Riemann (szczegóły), #hashtag jako własny skill (moduły 03 i 04), łańcuch od notatki do decyzji, Shopify i Duolingo (moduł 05), mój przykład, pytania po Riemannie, badania w liczbach, Microsoft WTI, przestroga MIT, zielone, żółte, czerwone, galeria, plan na 30 dni, źródła.
 
 ## Pliki
 
-- `v3/prezentacja-v3.pdf`: 27 stron 16:9, do udostępniania i druku (bez notatek).
-- `v3/prezentacja-v3.html`: wszystkie slajdy na jednej stronie, otwierasz w przeglądarce (fonty z Google Fonts, potrzebny internet).
-- `v3/notatki-prowadzacego-v3.md`: notatki prelegenta z każdego slajdu, z minutami i źródłami.
-- `v3/zrodlo/`: pliki artefaktu Slides (`deck.json` z kolejnością i sekcjami, `deck.css`, `slides/*.html`, jeden slajd na plik, canvas 1920×1080, notatki w `<aside>`). To z nich zbudowano PDF i HTML.
-- `archiwum-v1/`: pierwsza wersja (32 slajdy) w tym samym układzie, do porównania. Nie używać na szkoleniu.
+- `v4/prezentacja-v4.pdf`: 29 stron 16:9 (15 głównych + appendix), bez notatek.
+- `v4/prezentacja-v4.html`: wszystkie slajdy na jednej stronie (fonty z Google Fonts, potrzebny internet).
+- `v4/notatki-prowadzacego-v4.md`: notatki z każdego slajdu, z minutami, pytaniami do sali i źródłami.
+- `v4/zrodlo/`: `deck.json` (kolejność, sekcje), `deck.css`, `slides/*.html` (jeden slajd na plik, 1920×1080, notatki w `<aside>`).
+- `v3/` i `archiwum-v1/`: poprzednie wersje do porównania. Nie używać na szkoleniu.
 
-Po zmianach w artefakcie eksport trzeba odświeżyć: pobrać pliki `project/` z artefaktu do `zrodlo/` i przebudować PDF (skrypt w generatorze projektu).
+Eksport po zmianach w `v4/zrodlo/` (skrypty w generatorze projektu, `generator/deck-export/`):
+
+```bash
+python build.py moduly/00-dlaczego-nie-ai/slajdy/v4/zrodlo v4 moduly/00-dlaczego-nie-ai/slajdy/v4
+node pdf.js $PWD/moduly/00-dlaczego-nie-ai/slajdy/v4/prezentacja-v4.html $PWD/moduly/00-dlaczego-nie-ai/slajdy/v4/prezentacja-v4.pdf
+```

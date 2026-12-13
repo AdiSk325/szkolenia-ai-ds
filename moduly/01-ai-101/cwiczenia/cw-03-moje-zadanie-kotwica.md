@@ -38,6 +38,7 @@
 ## Przebieg dla trenera
 
 - **Na start:** „To zadanie będzie z Wami przez cały cykl. Na końcu sprawdzimy, czy AI Wam pomogło. Jeśli nie, to też jest wynik.”
+- **Liderzy po module 00** mają już zadanie kotwicę i ocenę pierwszej próby: niech sprawdzą je według kryteriów z kroku 2 i dopiszą czas bazowy oraz 3 kryteria jakości, zamiast wybierać od nowa.
 - **W trakcie:** podejdź (lub zajrzyj do czatu) do osób, które wybrały zadanie zbyt ogólne („pisanie maili”) albo czerwone („analiza danych klientów”). Pomóż zawęzić.
 - **Omówienie:** 3–4 osoby czytają swoje zadanie. Pytanie do sali: „Kto wybrał zadanie, którego nie lubi robić?” Takie zadania dają najlepszą motywację.
 

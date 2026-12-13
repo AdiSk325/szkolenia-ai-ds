@@ -6,7 +6,7 @@ Cykl ma 12 modułów na pięciu poziomach i cztery ścieżki. Wspólny rdzeń (0
 
 ```mermaid
 flowchart LR
-    M00["00 Dlaczego nie AI?<br/>liderzy, kick-off"]
+    M00["00 Dlaczego (nie) AI?<br/>liderzy, kick-off"]
     subgraph P1["Poziom 1: Fundamenty (wszyscy)"]
         M01["01 AI 101"] --> M02["02 Chatboty w praktyce"] --> M03["03 Prompty i instrukcje"]
     end
@@ -79,6 +79,7 @@ Trzy nici przechodzą przez cały cykl. Każdy moduł dodaje do nich jedną wars
 
 | Moduł | Uczestnik wychodzi z |
 | --- | --- |
+| 00 | (liderzy) wybranym zadaniem kotwicą i oceną pierwszej próby w Copilot Chat |
 | 01 | wybranym zadaniem kotwicą i zmierzonym czasem bazowym |
 | 02 | zadaniem kotwicą zrobionym w chatbocie i porównaniem dwóch narzędzi |
 | 03 | biblioteką promptów i stałą instrukcją z checklistą weryfikacji |

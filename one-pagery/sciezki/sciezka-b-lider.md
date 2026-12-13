@@ -12,7 +12,7 @@
 
 | # | Szkolenie | Czas | W jednym zdaniu |
 | --- | --- | --- | --- |
-| 00 | [Dlaczego nie AI?](../szkolenia/00-dlaczego-nie-ai.md) | 60 min | Godzina, po której każde powtarzalne zadanie zaczynasz od pytania: dlaczego nie AI? |
+| 00 | [Dlaczego (nie) AI?](../szkolenia/00-dlaczego-nie-ai.md) | 60 min | Godzina, po której masz własne zadanie kotwicę, pierwszą próbę z AI i plan dla zespołu. |
 | 01 | [AI 101: jak to działa i gdzie się myli](../szkolenia/01-ai-101.md) | 90 min | Zrozum, jak działa AI, zanim zaczniesz mu ufać. |
 | 02 | [Chatboty w praktyce: Copilot Chat, ChatGPT i inne](../szkolenia/02-chatboty-w-praktyce.md) | 120 min | Zrób swoje zadanie w chatbocie i wybierz narzędzie świadomie. |
 | 03 | [Prompty i instrukcje](../szkolenia/03-prompty-i-instrukcje.md) | 120 min | Mniej poprawiania: prompt i instrukcja, które działają za pierwszym razem. |
@@ -28,7 +28,7 @@
 
 ## Przykładowy harmonogram
 
-- tydz. 1: 00 Dlaczego nie AI?
+- tydz. 1: 00 Dlaczego (nie) AI?
 - tydz. 3: 01 AI 101
 - tydz. 5: 02 Chatboty w praktyce
 - tydz. 7: 03 Prompty i instrukcje

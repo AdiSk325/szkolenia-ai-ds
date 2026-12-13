@@ -1,0 +1,484 @@
+<!DOCTYPE html><html lang="pl"><head><meta charset="utf-8"><title>Dlaczego (nie) AI? Otwarcie cyklu dla Chapter Leaderów (v4)</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;1,500&display=swap"><style>section { padding:128px; background:#F7F4EE; color:#18202C; font-family:'Inter', Arial, sans-serif; font-size:40px; line-height:1.3; display:flex; flex-direction:column; }
+section.dark { background:#18202C; color:#F7F4EE; }
+section.accent { background:#9C4519; color:#FBF8F3; }
+section.foot { padding:128px 128px 160px; }
+
+h1 { font-family:'Space Grotesk', Arial, sans-serif; font-size:160px; line-height:0.98; font-weight:600; letter-spacing:-4px; margin:0; }
+h2 { font-family:'Space Grotesk', Arial, sans-serif; font-size:88px; line-height:1.04; font-weight:600; letter-spacing:-2px; margin:0; }
+h3 { font-family:'Space Grotesk', Arial, sans-serif; font-size:44px; line-height:1.12; font-weight:600; margin:0; }
+
+.eyebrow { font-size:28px; font-weight:600; letter-spacing:4px; text-transform:uppercase; color:#A94C1C; margin:0 0 28px 0; }
+.dark .eyebrow { color:#F0A868; }
+.accent .eyebrow { color:#FBE3CF; }
+.lead { font-size:44px; line-height:1.25; color:#4A5260; margin:32px 0 0 0; max-width:1400px; }
+.dark .lead { color:#C3CAD4; }
+.accent .lead { color:#FBE3CF; }
+.body { font-size:40px; line-height:1.3; color:#4A5260; margin:0; }
+.dark .body { color:#C3CAD4; }
+.cap { font-size:28px; line-height:1.35; color:#4A5260; margin:0; }
+.dark .cap { color:#C3CAD4; }
+.serif { font-family:'EB Garamond', Georgia, serif; font-style:italic; font-weight:500; }
+.hl { color:#A94C1C; }
+.dark .hl { color:#F0A868; }
+.source { position:absolute; left:128px; bottom:64px; width:1664px; font-size:24px; color:#6B7280; margin:0; }
+.dark .source { color:#9AA3AF; }
+
+.badge { position:absolute; right:128px; top:88px; width:330px; box-sizing:border-box; font-size:26px; font-weight:600; text-align:center; background:#F0A868; color:#18202C; padding:10px 20px; border-radius:40px; margin:0; }
+.ev { align-self:flex-start; font-size:24px; font-weight:600; letter-spacing:2px; text-transform:uppercase; color:#A94C1C; border:2px solid #A94C1C; padding:4px 14px; border-radius:8px; margin:0; }
+.dark .ev { color:#F0A868; border:2px solid #F0A868; }
+
+.giant { font-family:'Space Grotesk', Arial, sans-serif; font-size:240px; font-weight:600; line-height:0.9; letter-spacing:-8px; color:#A94C1C; margin:0; }
+.dark .giant { color:#F0A868; }
+.num { font-family:'Space Grotesk', Arial, sans-serif; font-size:96px; font-weight:600; line-height:1; letter-spacing:-2px; color:#A94C1C; margin:0; }
+.dark .num { color:#F0A868; }
+
+.spacer { flex:1; }
+.row { display:flex; gap:48px; }
+.col { display:flex; flex-direction:column; gap:20px; }
+.tile { flex:1; display:flex; flex-direction:column; gap:16px; padding:36px 40px; background:#ECE6DA; }
+.dark .tile { background:#243042; }
+.tile-hi { flex:1; display:flex; flex-direction:column; gap:16px; padding:36px 40px; background:#F6E3D3; border-left:8px solid #A94C1C; }
+.rule { width:200px; height:8px; background:#F0A868; }
+
+.bubble { background:#FBF8F3; border:2px solid #CFC6B5; border-radius:28px; padding:28px 36px; display:flex; flex-direction:column; gap:12px; }
+.bubble-me { background:#18202C; color:#F7F4EE; border-radius:28px; padding:28px 36px; display:flex; flex-direction:column; gap:12px; }
+.lbl { font-size:26px; font-weight:600; letter-spacing:2px; text-transform:uppercase; color:#F0A868; margin:0; }
+.shot { box-sizing:border-box; border:3px dashed #CFC6B5; border-radius:16px; display:flex; align-items:center; justify-content:center; padding:24px; }
+
+.step { box-sizing:border-box; background:#ECE6DA; border-top:8px solid #A94C1C; padding:24px; display:flex; flex-direction:column; gap:10px; }
+.step-hi { box-sizing:border-box; background:#18202C; border-top:8px solid #F0A868; padding:24px; display:flex; flex-direction:column; gap:10px; }
+
+.rise { animation:rise 600ms ease-out both; animation-delay:calc(var(--i, 0) * 160ms); }
+@keyframes rise { from { opacity:0; transform:translateY(28px); } to { opacity:1; transform:translateY(0px); } }
+
+/* v3: kadry na ekran online, tekst min. 40 px */
+.eyebrow { font-size:40px; letter-spacing:1px; text-transform:none; }
+.badge { width:440px; top:44px; font-size:40px; padding:8px 24px; }
+.ev { font-size:40px; letter-spacing:0px; text-transform:none; padding:4px 18px; }
+.txt { font-size:40px; line-height:1.3; color:#4A5260; margin:0; }
+.dark .txt { color:#C3CAD4; }
+.accent .txt { color:#FBE3CF; }
+.key { font-size:40px; font-weight:600; color:#A94C1C; margin:0; }
+.dark .key { color:#F0A868; }
+.statement { font-family:'Space Grotesk', Arial, sans-serif; font-size:56px; font-weight:600; line-height:1.15; letter-spacing:-1px; margin:0; }
+.tl { flex:1; display:flex; flex-direction:column; gap:12px; border-top:8px solid #F0A868; padding-top:28px; }
+.edge { flex:1; display:flex; flex-direction:column; gap:12px; border-left:8px solid #A94C1C; padding:8px 0 8px 36px; }
+.dark .edge { border-left:8px solid #F0A868; }
+
+
+html,body{margin:0;padding:0;background:#222}
+section{width:1920px;height:1080px;box-sizing:border-box;position:relative;overflow:hidden;margin:0 auto 24px;page-break-after:always;break-after:page}
+aside{display:none!important}
+.rise{animation:none!important;opacity:1!important;transform:none!important}
+.fragment{opacity:1!important}
+@page{size:1920px 1080px;margin:0}
+@media print{body{background:none}section{margin:0}}
+</style></head><body>
+<section id="cover" class="dark" lang="pl" data-transition="fade">
+<p class="eyebrow">Otwarcie cyklu dla Chapter Leaderów · 60 minut · [data]</p>
+<div class="spacer"></div>
+<h1 class="rise" style="font-size:180px">Dlaczego<br>(nie) AI?</h1>
+<p class="lead rise" style="font-size:48px; max-width:1560px; --i:2">Wyjdziesz z własnym zadaniem kotwicą, pierwszą próbą w Copilot Chat i planem, którą ścieżką cyklu pójdzie Twój zespół.</p>
+<div class="spacer"></div>
+<p class="txt rise" style="--i:4">Pokaz · Reguła · Dowód i granice · Twój Copilot Chat · <span class="hl">Pierwsza próba</span> · Twój zespół</p>
+<aside>Minuta 0. Zanim zaczniesz, wklej do czatu link do ankiety „przed” [link] i daj 30 sekund. Bez wstępu o sobie. Przeczytaj zdanie celu, pokaż pasek agendy jednym gestem i powiedz: „Za 25 minut każdy z Was zrobi pierwszą próbę na swoim zadaniu. Zaczniemy od zwykłego poniedziałku.” Nawias w tytule jest celowy: dziś mówimy, kiedy tak i kiedy nie. Przejście: włącz nagranie.</aside>
+</section>
+
+<section id="poniedzialek" lang="pl">
+<p class="badge">dlaczego (nie) AI?</p>
+<p class="eyebrow">Pokaz · Copilot Chat · 90 sekund</p>
+<h2>Poniedziałek, 9:40.<br>Notatka po spotkaniu.</h2>
+<div class="row" style="margin-top:56px; gap:40px; align-items:center">
+<div class="bubble rise" style="flex:1; --i:1">
+<p class="key">Twoje notatki</p>
+<p class="serif" style="font-size:44px; line-height:1.25; margin:0">PO chce przesunąć wdrożenie??<br>Marek: regresja, ile?<br>ryzyko: płatności<br>ktoś pisze do klienta<br>decyzja w czw.</p>
+</div>
+<x-shape kind="arrow-right" style="background:#A94C1C; width:96px; height:48px; flex:none"></x-shape>
+<div class="rise" style="flex:1.3; --i:3">
+<table style="width:100%; font-size:40px; color:#18202C">
+<tr style="background:#ECE6DA"><th style="width:56%">Zadanie</th><th style="width:20%">Kto</th><th style="width:24%">Kiedy</th></tr>
+<tr><td>Termin wdrożenia</td><td>PO</td><td>czwartek</td></tr>
+<tr><td>Zakres regresji</td><td>Marek</td><td>środa</td></tr>
+<tr><td>Mail do klienta</td><td>[Ty]</td><td>dziś</td></tr>
+</table>
+<p class="txt" style="margin-top:20px">+ 3 pytania otwarte do PO</p>
+</div>
+</div>
+<aside>Minuta 0–3. Pokaż, nie mów. Nagranie 90 s (pewniejsze online niż pokaz na żywo): wklejona, zanonimizowana notatka i prośba w Copilot Chat: „Zamień to na tabelę: zadanie, kto, kiedy, a pod spodem pytania otwarte.” Bez komentarza o AI. Notatkę wklejamy, bo Copilot Chat bez licencji nie widzi spotkań w Teams. Ta sama notatka jest w materiałach jako notatka ćwiczeniowa. Jeśli nagranie nie ruszy: opowiedz wynik w dwóch zdaniach i pokaż tabelę na slajdzie. Przejście: „Zróbcie to w głowie: kiedy ostatnio zrobiliście to ręcznie?”</aside>
+</section>
+
+<section id="pytanie" class="accent" lang="pl" data-transition="fade">
+<p class="eyebrow">Pytanie</p>
+<div class="spacer"></div>
+<h1 class="rise" style="font-size:150px; max-width:1640px">Kiedy ostatnio zrobiłeś to ręcznie?</h1>
+<p class="statement rise" style="font-size:72px; color:#FBF8F3; margin-top:32px; --i:3">I dlaczego?</p>
+<div class="spacer"></div>
+<p class="lead" style="font-size:48px; margin:0">Nie szukaj miejsca dla AI. Szukaj powodu, dla którego go nie użyłeś.</p>
+<aside>Minuta 3–4. Pauza po pierwszym zdaniu. Poproś o odpowiedź w czacie jednym słowem: „wczoraj”, „dziś rano”. To odwrócony ciężar dowodu: AI jest pierwszym krokiem, a rezygnacja wymaga powodu. Uwaga: dobry powód istnieje, i o nim jest nawias w tytule. Przejście: „Stąd reguła, która przejdzie z nami przez cały cykl.”</aside>
+</section>
+
+<section id="regula" class="dark" lang="pl" data-transition="fade">
+<p class="eyebrow">Teza</p>
+<h1 class="rise" style="font-size:136px">Spróbuj z AI.<br><span style="color:#F0A868">Zostań, jeśli wygrywa.</span></h1>
+<div class="spacer"></div>
+<div class="row" style="gap:40px">
+<div class="tile rise" style="--i:2"><h3 style="font-size:48px">Spróbuj</h3><p class="txt">najpierw z AI, przy każdym zadaniu z informacją</p></div>
+<div class="tile rise" style="--i:3"><h3 style="font-size:48px">Porównaj</h3><p class="txt">czas i jakość, a nie odczucie</p></div>
+<div class="tile rise" style="--i:4"><h3 style="font-size:48px">Odpuść świadomie</h3><p class="txt">z powodem, który umiesz nazwać</p></div>
+</div>
+<aside>Minuta 4–6. Reguła pada najpóźniej tutaj. To reguła całego cyklu: wraca w każdym module, od AI 101 po projekt końcowy. Da się ją stosować, bo każe porównywać, a nie wierzyć: wynik może wyjść na korzyść AI albo nie. Zapowiedz: „Za 20 minut sprawdzimy ją na Waszych zadaniach.” Przejście: „Najpierw dowód, że to podejście działa aż na granicy wiedzy.”</aside>
+</section>
+
+<section id="os" class="dark" lang="pl">
+<p class="eyebrow">Dowód · czy to skaluje się aż do granic wiedzy?</p>
+<h2>Od kartki do fabryki dowodów</h2>
+<div class="row" style="margin-top:56px; gap:48px">
+<div class="tl rise" style="--i:1"><p class="key">IX 2024 – IV 2025</p><h3 style="font-size:48px">22 mln implikacji</h3><p class="txt">projekt Tao: ludzie, programy i Lean, każdy wynik sprawdzony</p><p class="ev">badanie</p></div>
+<div class="tl rise" style="--i:2"><p class="key">X 2025 – II 2026</p><h3 style="font-size:48px">~100 problemów Erdősa</h3><p class="txt">AI najczęściej odnalazło rozwiązania, które już istniały</p><p class="ev">doniesienie</p></div>
+<div class="tl rise" style="--i:3"><p class="key">XI 2026</p><h3 style="font-size:48px">Hipoteza Riemanna</h3><p class="txt">dowód z AI sprawdzony maszynowo w dobę; zrozumienie i recenzja otwarte</p><p class="ev">raport</p></div>
+</div>
+<div class="spacer"></div>
+<p class="statement rise" style="--i:5">Weryfikacja przyszła przed zrozumieniem. <span class="hl">Co jest naszym Lean?</span></p>
+<aside>Minuta 6–10, jeden slajd. Matematyka jest dowodem, nie głównym wątkiem. ETP: 22 mln implikacji, ludzie, programy i Lean, każdy wynik sprawdzony (badanie, Tao i in.). Erdős: od października 2025 około 100 problemów przeszło do rozwiązanych z pomocą AI, ale głównie dlatego, że AI odnalazło rozwiązania, które już gdzieś były (Scientific American; jedno źródło). U nas to samo: wiedza leży w Confluence, SharePoint i latach wątków w Teams. Riemann: sprawdzony formalnie przez Lean FRO i Mathlib 21.11.2026, zrozumienie i recenzja wciąż otwarte, autor pracuje w Anthropic; tydzień przed szkoleniem sprawdź, co się zmieniło. NIE mów o „250 000 stron” (autor przyznał, że to żart). Lean (weryfikacja formalna) sprawdza mechanicznie i kompletnie, w przeciwieństwie do przeglądu kodu. Pytanie do sali: gdzie mamy mechaniczne sprawdzanie (testy automatyczne), a gdzie tylko dobre chęci (przegląd, akceptacja biznesu)? To pytanie wraca w całym cyklu. Szczegóły Riemanna: appendix. Przejście: „Skoro działa na granicy wiedzy, to dlaczego nawias w tytule?”</aside>
+</section>
+
+<section id="granica" lang="pl">
+<p class="eyebrow">Gdzie AI pomaga · Harvard × BCG, 758 konsultantów</p>
+<h2>W zasięgu AI lepiej.<br>Tuż za granicą gorzej.</h2>
+<div class="row" style="margin-top:64px; gap:96px; align-items:flex-start">
+<div class="col rise" style="flex:1; --i:1"><p class="giant" style="font-size:200px">+32%</p><p class="txt" style="color:#18202C">jakości w zadaniach, które AI dobrze zna</p></div>
+<div class="col rise" style="flex:1; --i:3"><p class="giant" style="font-size:200px; color:#18202C">−19 pp</p><p class="txt" style="color:#18202C">poprawnych rozwiązań tuż za granicą, choć odpowiedzi brzmiały przekonująco</p></div>
+</div>
+<div class="spacer"></div>
+<p class="ev">badanie · GPT-4, 2023 · pokazuje mechanizm, nie wynik Copilota</p>
+<aside>Minuta 10–13. Pierwszy powód nawiasu. W zasięgu AI: +12,2% zadań, 25,1% szybciej, +32% jakości (wersja opublikowana w 2026; robocza podawała ponad 40%, trzymamy się 32%). Tuż za granicą: o 19 punktów procentowych mniej poprawnych rozwiązań, choć odpowiedzi brzmiały przekonująco. Granica jest poszarpana: nie widać jej z góry, trzeba ją sprawdzać. Powiedz pierwszy, zanim powie sala: to badanie dotyczy GPT-4 z 2023, nie Copilot Chat. Źródło: Dell’Acqua i in., Organization Science 2026. Przejście: „Drugi powód: nie wierzcie własnemu odczuciu.”</aside>
+</section>
+
+<section id="pomiar" class="dark" lang="pl">
+<p class="eyebrow">Czujesz czy mierzysz? · METR, 16 doświadczonych programistów</p>
+<h2>Odczucie to nie pomiar</h2>
+<div style="position:relative; width:1664px; height:360px; margin-top:56px">
+<div style="position:absolute; left:758px; top:0px; width:4px; height:360px; background:#F7F4EE"></div>
+<p style="position:absolute; left:0px; top:20px; width:700px; font-size:48px; font-weight:600; margin:0">Spodziewali się</p>
+<div style="position:absolute; left:762px; top:16px; width:480px; height:72px; background:#4A5260"></div>
+<p style="position:absolute; left:1262px; top:20px; width:200px; font-size:48px; font-weight:600; margin:0">+24%</p>
+<p style="position:absolute; left:0px; top:144px; width:700px; font-size:48px; font-weight:600; margin:0">Czuli po fakcie</p>
+<div style="position:absolute; left:762px; top:140px; width:400px; height:72px; background:#4A5260"></div>
+<p style="position:absolute; left:1182px; top:144px; width:200px; font-size:48px; font-weight:600; margin:0">+20%</p>
+<div style="position:absolute; left:378px; top:264px; width:380px; height:72px; background:#F0A868"></div>
+<p style="position:absolute; left:400px; top:268px; width:340px; font-size:48px; font-weight:600; color:#18202C; margin:0">−19%</p>
+<p style="position:absolute; left:790px; top:268px; width:800px; font-size:48px; font-weight:600; color:#F0A868; margin:0">Zmierzono: wolniej</p>
+</div>
+<div class="spacer"></div>
+<p class="statement" style="font-size:48px">Żadne z tych badań nie dotyczy Copilot Chat.<br><span class="hl">Dlatego zmierz jedno swoje zadanie.</span></p>
+<aside>Minuta 13–15. Drugi powód nawiasu. Doświadczeni programiści we własnych repozytoriach (246 zadań): spodziewali się przyspieszenia o 24%, po fakcie czuli 20%, a zmierzono spowolnienie o 19%. Narzędzia z początku 2025, nie Copilot Chat. Uczciwie: METR sam nazywa ten wynik migawką; aktualizacja z 24.02.2026 (narzędzia z końca 2025) wskazuje raczej na przyspieszenie, ale jest niejednoznaczna. Dlatego nie mówimy „AI spowalnia programistów”; przesłaniem jest luka między odczuciem a pomiarem. To najsilniejszy kontrargument: „żadne z tych badań nie dotyczy Copilot Chat”. Mówimy go sami i odpowiadamy: dlatego mierzymy własne zadanie. Jeśli masz własny pomiar, podaj go tu w jednym zdaniu. Źródła: Becker i in., METR, 10.07.2025; aktualizacja METR 24.02.2026. Przejście: „Trzeci powód: są miejsca, gdzie odpuszczam świadomie.”</aside>
+</section>
+
+<section id="gdzie-nie" lang="pl">
+<p class="eyebrow">Granica tezy</p>
+<h2>Gdzie odpuszczam AI świadomie</h2>
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:56px 64px; margin-top:64px">
+<div class="edge rise" style="--i:1"><h3 style="font-size:48px">Relacje i zaufanie</h3><p class="txt">trudna rozmowa, feedback, 1:1 w cztery oczy</p></div>
+<div class="edge rise" style="--i:2"><h3 style="font-size:48px">Decyzje o ludziach</h3><p class="txt">oceny i awanse: AI może przygotować, nie decyduje</p></div>
+<div class="edge rise" style="--i:3"><h3 style="font-size:48px">Nauka od zera</h3><p class="txt">gdy proces jest celem, skrót zabiera umiejętność</p></div>
+<div class="edge rise" style="--i:4"><h3 style="font-size:48px">Dane czerwone</h3><p class="txt">czego nie wklejamy: zasady w appendixie</p></div>
+</div>
+<aside>Minuta 15–18. Trzeci powód nawiasu i granica reguły. „Praca z informacją” obejmuje prawie całą pracę umysłową, więc trzeba powiedzieć, gdzie AI nie pomaga albo szkodzi. Dane czerwone: zasady zielone, żółte, czerwone są w appendixie i szczegółowo w module 01. Pytanie do sali (sprawdza cel 2): „Wpiszcie w czacie jedną sytuację, w której świadomie nie użyjecie AI, i dlaczego.” Przeczytaj 2–3 odpowiedzi. Przejście: „Teraz narzędzie, które macie: co ono naprawdę potrafi.”</aside>
+</section>
+
+<section id="copilot" lang="pl">
+<p class="eyebrow">Twoje narzędzie · Copilot Chat bez dodatkowej licencji</p>
+<h2>Co ma Twój Copilot Chat, a czego nie</h2>
+<div class="row" style="margin-top:56px; gap:48px; align-items:stretch">
+<div class="tile-hi rise" style="--i:1"><h3 style="font-size:48px">Ma</h3><p class="txt">przeglądarkę, aplikację Microsoft 365 Copilot i Edge</p><p class="txt">Outlook i Teams: to, co masz otwarte; w Outlooku też skrzynka i kalendarz</p></div>
+<div class="tile rise" style="--i:2"><h3 style="font-size:48px">Nie ma</h3><p class="txt">Copilota w Word, Excel, PowerPoint, OneNote</p><p class="txt">plików firmy bez wklejenia albo wgrania</p></div>
+</div>
+<div class="spacer"></div>
+<p class="ev">dokumentacja · Microsoft, stan na 10.12.2026</p>
+<aside>Minuta 18–20. Od 15.04.2026 Copilot Chat bez licencji Microsoft 365 Copilot nie działa w Word, Excel, PowerPoint i OneNote. Działa w przeglądarce (copilot.cloud.microsoft), w aplikacji Microsoft 365 Copilot, w Edge oraz w Outlooku i Teams, gdzie pracuje na treści, którą masz otwartą; w Outlooku Microsoft zostawił też funkcje skrzynki i kalendarza. Nie korzysta sam z danych firmy (plików w SharePoint, spotkań): trzeba je wkleić albo wgrać, i tu wracają zasady zielone, żółte, czerwone. Pytanie kontrolne do sali (cel 3): „Gdzie zrobicie notatkę z Worda: w Wordzie czy w Copilot Chat?” Odpowiedź: w Copilot Chat, wklejając tekst. Dzień przed szkoleniem sprawdź w swoim koncie, czy to aktualne; ustawienia administratora mogą się różnić. Źródła: Microsoft Learn, Copilot Chat overview (10.12.2026); komunikat MC1253858. Przejście: „Jedna rzecz robi największą różnicę: jak prosisz.”</aside>
+</section>
+
+<section id="prompt" lang="pl">
+<p class="badge">dlaczego (nie) AI?</p>
+<p class="eyebrow">Szczebel 2 · nagranie</p>
+<h2>Ta sama prośba, dwa wyniki</h2>
+<div class="row" style="margin-top:56px; gap:48px; align-items:flex-start">
+<div class="col" style="width:520px; flex:none; gap:24px">
+<div class="bubble"><p class="txt" style="color:#18202C">Przygotuj mnie do rozmowy 1:1.</p></div>
+<p class="txt">Wynik: ogólniki, które pasują do każdego.</p>
+</div>
+<div class="bubble-me rise" style="flex:1; gap:20px; --i:1">
+<p class="txt" style="color:#F7F4EE"><b style="color:#F0A868">Cel:</b> 1:1 z osobą z mojego chaptera</p>
+<p class="txt" style="color:#F7F4EE"><b style="color:#F0A868">Kontekst:</b> 8 miesięcy u nas, kwartał temu zmieniła zespół</p>
+<p class="txt" style="color:#F7F4EE"><b style="color:#F0A868">Źródła:</b> [notatki z poprzedniego 1:1]</p>
+<p class="txt" style="color:#F7F4EE"><b style="color:#F0A868">Oczekiwania:</b> 5 tematów z pytaniem otwartym, pół strony</p>
+</div>
+</div>
+<aside>Minuta 20–24. Nagranie 60 s: oba prompty w Copilot Chat obok siebie i różnica wyników. Cztery elementy: cel, kontekst, materiał (źródła), oczekiwany wynik. Tych samych czterech użyjecie za chwilę w ćwiczeniu. Nie rozwijaj technik: prompty i instrukcje to moduł 03. Zrzut ekranu wyniku wstaw po nagraniu. Przejście: „Teraz Wasza kolej.”</aside>
+</section>
+
+<section id="proba" class="accent" lang="pl">
+<p class="eyebrow">Ćwiczenie 1 · 8 minut · indywidualnie</p>
+<h2>Pierwsza próba na Twoim zadaniu</h2>
+<div class="row" style="margin-top:56px; gap:40px">
+<div class="col rise" style="flex:1; --i:1"><p class="num" style="color:#FBF8F3">1</p><p class="txt">Wybierz zadanie: co tydzień, 20+ minut, dane zielone</p></div>
+<div class="col rise" style="flex:1; --i:2"><p class="num" style="color:#FBF8F3">2</p><p class="txt">Poproś: cel, kontekst, materiał, wynik</p></div>
+<div class="col rise" style="flex:1; --i:3"><p class="num" style="color:#FBF8F3">3</p><p class="txt">Oceń w czacie i podaj powód</p></div>
+</div>
+<div class="spacer"></div>
+<p class="statement" style="color:#FBF8F3">Wygrywa · remis · przegrywa</p>
+<aside>Minuta 24–38 (14 min): 1 min wprowadzenie, 2 min wybór zadania, 5 min próba, 1 min głos, 5 min omówienie. Wklej do czatu instrukcję z pliku ćwiczenia i link do notatki ćwiczeniowej. Powiedz: „Teza: przy większości powtarzalnych zadań lidera AI daje co najmniej remis już przy pierwszej próbie. Może przegrać; jeśli przegra, powiem to na głos.” To zadanie będzie Waszym zadaniem kotwicą przez cały cykl. Ocena: lepsze, równe albo gorsze niż Twoja zwykła praca w tym samym czasie, nie „idealne”. W trakcie czytaj czat, zawężaj ogólne zadania, przypominaj o anonimizacji bez wskazywania osób. Omówienie: policz głosy na głos, powiedz, czy teza przetrwała, przeczytaj 3 powody „przegrywa” bez nazwisk i przypisz je: prośba (moduł 03), dane (moduł 01), zadanie z listy „odpuszczam świadomie”. Plan B w pliku ćwiczenia. Przejście: „To, co zrobiliście, to pierwszy szczebel drabiny. Zobaczcie, gdzie zaprowadzi Was i Wasz zespół cykl.”</aside>
+</section>
+
+<section id="cykl" lang="pl">
+<p class="eyebrow">Co dostanie Twój zespół · cykl szkoleń</p>
+<h2>Drabina, po której pójdzie Twój zespół</h2>
+<div style="position:relative; width:1664px; height:520px; margin-top:24px">
+<div class="step" style="position:absolute; left:0px; top:330px; width:310px; height:190px"><p class="key">01</p><p style="font-size:40px; font-weight:600; margin:0">Gdzie się myli</p></div>
+<div class="step" style="position:absolute; left:338px; top:250px; width:310px; height:270px"><p class="key">02 · 03</p><p style="font-size:40px; font-weight:600; margin:0">Prośba i instrukcja</p></div>
+<div class="step" style="position:absolute; left:676px; top:170px; width:310px; height:350px"><p class="key">04</p><p style="font-size:40px; font-weight:600; margin:0">Własny skill</p></div>
+<div class="step" style="position:absolute; left:1014px; top:90px; width:310px; height:430px"><p class="key">06–09</p><p style="font-size:40px; font-weight:600; margin:0">Kod, agenci, dane</p></div>
+<div class="step-hi" style="position:absolute; left:1352px; top:10px; width:312px; height:510px"><p class="key" style="color:#F0A868">05</p><p style="font-size:40px; font-weight:600; margin:0; color:#F7F4EE">Ty: zespół z AI</p></div>
+</div>
+<p class="txt" style="margin-top:28px">Wszyscy 01–04 · liderzy + 05 · twórcy + 06, 07 · dane + 06, 08, 09</p>
+<aside>Minuta 38–46. Kadr pokazuje cykl jako drabinę: każdy moduł dokłada szczebel do tego samego zadania kotwicy. 01 AI 101: jak działa i gdzie się myli, zielone, żółte, czerwone. 02 i 03: chatboty, prośby i stałe instrukcje. 04: pierwszy własny skill bez kodu. Dalej ścieżki: C Twórca (06 kodowanie z AI, 07 agenci i skille, 10 projekt), D Dane (06, 08 VS Code, 09 Databricks, 10). Lider idzie ścieżką B: to szkolenie, rdzeń 01–04 i 05 o prowadzeniu zespołu. Kadencja: co 2 tygodnie, przerwa to czas na pracę z zadaniem kotwicą. Pytanie do sali (cel 4): „Kto w Waszym zespole powinien iść dalej ścieżką C albo D? Wpiszcie w czacie liczbę osób.” Mapa: docs/mapa-programu.md; opisy ścieżek w pakiecie startowym. Przejście: „Wasz zespół pójdzie po tej drabinie szybciej, jeśli zacznie od rozmowy z Wami.”</aside>
+</section>
+
+<section id="lider" lang="pl" data-transition="fade">
+<p class="eyebrow">Ty jako lider · trzy rozmowy na start</p>
+<h2>Jedno pytanie do zespołu na każdą obawę</h2>
+<div class="row" style="margin-top:56px; gap:40px; align-items:stretch">
+<div class="tile rise" style="--i:1"><h3 style="font-size:48px">Strach</h3><p class="txt">„Które zadania chcesz oddać AI?” Mów o zadaniach, nie o etatach.</p></div>
+<div class="tile rise" style="--i:2"><h3 style="font-size:48px">Jawność</h3><p class="txt">„Zrobiłem to z AI” brzmi normalnie. Za wynik odpowiada autor.</p></div>
+<div class="tile rise" style="--i:3"><h3 style="font-size:48px">Juniorzy</h3><p class="txt">„Czego musisz umieć bez AI?”</p></div>
+</div>
+<div class="spacer"></div>
+<p class="txt">Kontrakt zespołu, ocena pracy z AI i juniorzy: moduł 05</p>
+<aside>Minuta 46–54. Słuchacze prowadzą ludzi, więc druga połowa tematu brzmi: jak prowadzę ludzi, którzy używają AI. Tu tylko otwieramy; szczegóły, kontrakt zespołu, miary adopcji oraz przykłady Shopify i Duolingo są w module 05 (Shopify i Duolingo także w appendixie). Strach: pytaj o zadania, nie o etaty; pokaż własne użycie, np. swoją próbę z ćwiczenia. Jawność: używanie AI nie jest wstydem, a za wynik odpowiada autor, tak jak bez AI. Juniorzy: czego muszą nauczyć się sami, zanim zaczną przyspieszać z AI (raport Microsoft WTI w appendixie: najlepsi użytkownicy AI najwyżej cenią krytyczne myślenie; raport dostawcy, ankieta). Dyskusja w czacie (3 min): „Która rozmowa jest u Was najpilniejsza: strach, jawność czy juniorzy?” Przejście: „Zamknijmy to trzema krokami na ten tydzień.”</aside>
+</section>
+
+<section id="piatek" lang="pl">
+<p class="eyebrow">Wezwanie do działania</p>
+<h2>Trzy kroki do piątku</h2>
+<div class="row" style="margin-top:56px; gap:48px">
+<div class="col rise" style="flex:1; --i:1"><p class="num">1</p><p class="txt">Zrób zadanie kotwicę z AI jeszcze 2 razy i zmierz czas razem ze sprawdzeniem</p></div>
+<div class="col rise" style="flex:1; --i:2"><p class="num">2</p><p class="txt">Zadaj zespołowi jedno pytanie z poprzedniego slajdu</p></div>
+<div class="col rise" style="flex:1; --i:3"><p class="num">3</p><p class="txt">Zapisz zespół na 01 i wybierz ścieżki</p></div>
+</div>
+<div class="spacer"></div>
+<div class="tile-hi" style="flex:none">
+<h3 style="font-size:48px">Pakiet startowy</h3>
+<p class="txt">ściąga · arkusz cyklu · zapisy na 01 · ankieta po 30 dniach · [link]</p>
+</div>
+<aside>Minuta 54–58. Jedno wezwanie do działania, trzy kroki. Krok 1 to pomiar: zadanie kotwica, czas bez AI i z AI, łącznie ze sprawdzeniem wyniku; wpis w arkuszu cyklu. Krok 2 to pierwsza rozmowa z zespołem. Krok 3 to decyzja o ścieżkach. Wklej link do pakietu startowego i ankiety „po” w czacie. Miara sukcesu po 30 dniach: ilu liderów zmierzyło zadanie, porozmawiało z zespołem i zapisało zespół na 01. Jeśli zostanie minuta, opowiedz własny przykład w 60 sekund (slajd „Mój przykład” w appendixie). Przejście: klamra.</aside>
+</section>
+
+<section id="finale" class="dark" lang="pl">
+<p class="eyebrow">Na koniec</p>
+<div class="spacer"></div>
+<p class="serif" style="font-size:112px; line-height:1.05; margin:0">Maszyna sprawdziła dowód.</p>
+<p class="lead" style="font-size:48px; max-width:1500px">Ty wciąż wybierasz problem, rozumiesz wynik i podpisujesz się pod nim.</p>
+<div class="spacer"></div>
+<div class="rule"></div>
+<p style="font-size:64px; font-weight:600; line-height:1.15; margin:32px 0 0 0">Jutro, przy zadaniu kotwicy:<br><span style="color:#F0A868">dlaczego (nie) AI?</span></p>
+<aside>Minuta 58–60. Klamra do Riemanna z początku: weryfikacja przyszła przed zrozumieniem, ale wybór problemu, zrozumienie i odpowiedzialność zostają przy człowieku. To samo dotyczy Waszych zespołów. Powiedz ostatnie zdanie i zostaw je na ekranie. Potem pytania z czatu; pytania o licencje i zasady firmy zapisz i odeślij do listy pytań otwartych, nie obiecuj odpowiedzi.</aside>
+</section>
+
+<section id="sep-app" class="dark" lang="pl" data-transition="fade">
+<p class="eyebrow">Appendix</p>
+<div class="spacer"></div>
+<div class="rule"></div>
+<h1 style="margin-top:48px; font-size:136px">Pogłębienia, dane i źródła</h1>
+<p class="lead">Do pytań po prezentacji i do samodzielnej lektury. Każde źródło ze streszczeniem i linkiem: dokument „Źródła szkolenia”.</p>
+<div class="spacer"></div>
+<aside>Appendix nie jest prezentowany w głównej godzinie.</aside>
+</section>
+
+<section id="riemann" class="dark foot" lang="pl">
+<p class="eyebrow">Appendix · Riemann, listopad 2026</p>
+<p class="giant rise">17 374 215</p>
+<p class="cap" style="margin-top:12px">linii dowodu w Lean, zrobionego przez matematyka razem z AI</p>
+<p class="serif rise" style="font-size:64px; line-height:1.15; margin:56px 0 0 0; --i:2">Nikt ich nie przeczytał.<br>A jednak wiemy, że są poprawne.</p>
+<p class="rise" style="font-size:56px; font-weight:600; margin:24px 0 0 0; color:#F0A868; --i:4">Nikt jeszcze nie wie, dlaczego.</p>
+<div class="spacer"></div>
+<p class="body">Co w naszej pracy <b style="color:#F7F4EE">naprawdę</b> sprawdza wyniki, a co tylko z grzeczności?</p>
+<p class="source">Lean FRO i Mathlib Initiative, 21.11.2026 · A. Sutherland, MIT, math.mit.edu/~drew/grh (17 374 215 linii). Status: sprawdzony formalnie; ludzkie zrozumienie i recenzja otwarte; jeden zarzut w dyskusji.</p>
+<aside>Mówić o statusie wprost. Fakty: 20.11.2026 Levent Alpöge (pracuje w Anthropic) opublikował bibliotekę Lean z dowodem, zrobionym z Claude. 21.11 Lean FRO i Mathlib potwierdziły poprawność według czterech kryteriów; niezależnie skompilował go m.in. Andrew Sutherland z MIT. Otwarte: czytelne wyjaśnienie, recenzja, nagroda Clay; jeden zarzut (J. L. Nielsen) nie stał się konsensusem. NIE mówić o „250 000 stron” — autor przyznał, że to był żart. Puenta: weryfikacja przyszła przed zrozumieniem. Pytanie do sali: co jest naszym Lean? Testy automatyczne są blisko; review i akceptacja biznesu to sita z dziurami.</aside>
+</section>
+
+<section id="hashtag" class="dark" lang="pl">
+<p class="eyebrow">Appendix · szczebel 4 · moduły 03 i 04</p>
+<h2>#hashtag = Twój własny skill</h2>
+<div class="row" style="margin-top:56px; gap:56px">
+<div class="col rise" style="flex:1; --i:1"><p class="key">1 · Raz: zdefiniuj</p><p class="txt">instrukcja, kroki, format wyniku, checklista</p></div>
+<div class="col rise" style="flex:1; --i:2"><p class="key">2 · Potem: jedno słowo</p><p class="txt">i wklejony materiał</p></div>
+<div class="col rise" style="flex:1; --i:3"><p class="key">3 · Zawsze: udoskonalaj</p><p class="txt">jedna poprawka po każdym słabym wyniku</p></div>
+</div>
+<div class="spacer"></div>
+<p class="rise" style="font-family:'Space Grotesk', Arial, sans-serif; font-size:120px; font-weight:600; letter-spacing:-3px; line-height:1; color:#F0A868; margin:0; --i:4">#review-testów</p>
+<p class="txt" style="margin-top:24px">+ story i przypadki testowe → tabela uwag, 3 zdania, checklista</p>
+<aside>Appendix, gdy padnie pytanie „jak to zapisać na stałe?”. Zasada: instrukcja, przykłady, checklista; hashtag w pamięci Copilot Chat to jedna z realizacji. Przykładowa definicja: „Gdy napiszę #review-testów, sprawdź dołączoną story i przypadki: pokrycie kryteriów akceptacji, brakujące ścieżki negatywne, czytelność kroków. Wynik: tabela uwag i 3 zdania podsumowania. Na końcu checklista.” Pamięć bywa zawodna: wynik testu na 10 próbach [__/10]; jeśli zawodzi, ta sama definicja w instrukcjach własnych albo w pliku wgrywanym do rozmowy. Pełne omówienie w modułach 03 (instrukcje) i 04 (skille).</aside>
+</section>
+
+<section id="lancuch" lang="pl">
+<p class="eyebrow">Appendix · szczebel 3 · nagranie</p>
+<h2>Od notatki do decyzji w pięciu krokach</h2>
+<div class="row" style="margin-top:56px; gap:24px; align-items:stretch">
+<div class="tile rise" style="--i:1; padding:28px"><p class="num" style="font-size:72px">1</p><h3>Ustalenia</h3><p class="cap">decyzje, ryzyka, kto co powiedział</p></div>
+<div class="tile rise" style="--i:2; padding:28px"><p class="num" style="font-size:72px">2</p><h3>Zadania</h3><p class="cap">tabela: kto, co, do kiedy</p></div>
+<div class="tile rise" style="--i:3; padding:28px"><p class="num" style="font-size:72px">3</p><h3>Mail</h3><p class="cap">5 zdań dla nieobecnych</p></div>
+<div class="tile rise" style="--i:4; padding:28px"><p class="num" style="font-size:72px">4</p><h3>Pytania</h3><p class="cap">3 pytania, które zamkną ryzyka</p></div>
+<div class="tile-hi rise" style="--i:5; padding:28px"><p class="num" style="font-size:72px">5</p><h3>Ty</h3><p class="cap">sprawdzasz, poprawiasz, podpisujesz</p></div>
+</div>
+<div class="spacer"></div>
+<p style="font-size:44px; font-weight:600; line-height:1.2; margin:0">Po każdym kroku: sprawdź, popraw, <span class="hl">dopiero potem dalej.</span></p>
+<p class="cap" style="margin-top:16px">Czas: [przed / po — zmierzyć na własnym przykładzie]</p>
+<aside>Łańcuch na wklejonej, zanonimizowanej notatce lub transkrypcji. Na każdym kroku człowiek sprawdza. Najlepiej nagrać to wcześniej (60–90 s) i pokazać nagranie, a na żywo zrobić tylko jeden krok. Wpisać zmierzony czas.</aside>
+</section>
+
+<section id="firmy" class="dark" lang="pl">
+<p class="eyebrow">Appendix · ta sama teza w firmach · 2025 · więcej w module 05</p>
+<h2>Różnica leży w tym,<br>jak lider ją komunikuje</h2>
+<div class="row" style="margin-top:56px; gap:64px; align-items:stretch">
+<div class="edge rise" style="--i:1"><h3 style="font-size:48px">Shopify</h3><p class="txt">AI jako podstawowe oczekiwanie. Przed nowym etatem: dlaczego nie AI?</p><p class="ev">doniesienie</p></div>
+<div class="edge rise" style="--i:2"><h3 style="font-size:48px">Duolingo</h3><p class="txt">„AI-first” bez kontekstu. Fala krytyki; prezes przyznał błąd.</p><p class="ev">doniesienie</p></div>
+</div>
+<aside>Appendix; główny wątek w module 05. Shopify: Tobi Lütke w notatce z 2025 roku uznał odruchowe używanie AI za podstawowe oczekiwanie, także wobec siebie; zanim zespół poprosi o etat, pokazuje, dlaczego nie osiągnie celu z AI; pytania o AI weszły do ocen. Duolingo: Luis von Ahn ogłosił „AI-first” (mniej kontraktorów, etaty tylko tam, gdzie nie da się zautomatyzować), wywołał falę krytyki i przyznał, że nie dał kontekstu; zapewnił, że nie zwalnia pracowników etatowych. Przekaz: nasza reguła dotyczy własnej pracy, nie etatów. Źródła: memo Lütke na X 7.04.2025, Fortune 8.04.2025, wpis von Ahna na LinkedIn 05.2025, Fortune 18.08.2025. Oznaczenie obu: doniesienie.</aside>
+</section>
+
+<section id="historia" lang="pl">
+<p class="eyebrow">Appendix · mój przykład · 60 sekund</p>
+<h2>Jak powstał mój pierwszy system</h2>
+<div class="row" style="margin-top:56px; gap:16px; align-items:stretch">
+<div class="tile rise" style="--i:1"><p class="lbl" style="color:#A94C1C">Problem</p><p class="cap" style="color:#18202C">[Co tydzień __ minut na jadłospis i listę zakupów]</p></div>
+<x-shape kind="arrow-right" style="background:#A94C1C; width:48px; height:28px; align-self:center; flex:none"></x-shape>
+<div class="tile rise" style="--i:2"><p class="lbl" style="color:#A94C1C">Pierwsza próba</p><p class="cap" style="color:#18202C">[Jeden ogólny prompt]</p></div>
+<x-shape kind="arrow-right" style="background:#A94C1C; width:48px; height:28px; align-self:center; flex:none"></x-shape>
+<div class="tile rise" style="--i:3"><p class="lbl" style="color:#A94C1C">Co nie działało</p><p class="cap" style="color:#18202C">[Co było nie tak w wyniku]</p></div>
+<x-shape kind="arrow-right" style="background:#A94C1C; width:48px; height:28px; align-self:center; flex:none"></x-shape>
+<div class="tile-hi rise" style="--i:4"><p class="lbl" style="color:#A94C1C">Co poprawiłem</p><p class="cap" style="color:#18202C">[Procedura, baza przepisów, checklista]</p></div>
+</div>
+<div class="spacer"></div>
+<p style="font-size:48px; font-weight:600; line-height:1.2; margin:0">Dziś: <span class="hl">[ile czasu i co dostaję]</span></p>
+<p class="cap" style="margin-top:16px">Więcej moich przykładów w appendixie. Szczegóły chętnie po szkoleniu.</p>
+<aside>Jedna historia zamiast galerii. Opowiedzieć w 60 sekund: problem, pierwsza nieudana próba, co nie działało, co poprawiłem, efekt dziś. Najlepiej z liczbą (czas przed i po). Jeśli historia z jadłospisem wydaje się zbyt prywatna, zamienić na przykład z pracy, np. system procedur w Data Science. Uzupełnić pola w nawiasach.</aside>
+</section>
+
+<section id="pytania-otwarte" lang="pl">
+<p class="eyebrow">Appendix · do dyskusji w chapterze</p>
+<h2>Pytania, które zostawia Riemann</h2>
+<div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:28px; margin-top:48px">
+<div class="tile"><h3 style="font-size:36px">Czy wynik sprawdzony, ale niezrozumiany, jest wiedzą?</h3><p class="cap">Gdzie akceptujemy wyniki, których nie rozumiemy?</p></div>
+<div class="tile"><h3 style="font-size:36px">Kto odpowiada za wynik zrobiony z AI?</h3><p class="cap">Autor, recenzent, czy projektant weryfikacji?</p></div>
+<div class="tile"><h3 style="font-size:36px">Co jest naszym Lean?</h3><p class="cap">Które testy i przeglądy naprawdę coś sprawdzają?</p></div>
+<div class="tile"><h3 style="font-size:36px">Gdzie produkujemy treści, których nikt nie czyta?</h3><p class="cap">Za długie, zbyt ogólne, pisane „do szuflady”</p></div>
+<div class="tile"><h3 style="font-size:36px">Kim jest ekspert, gdy AI pisze dowód?</h3><p class="cap">Tym, kto wybiera problem i ocenia wynik?</p></div>
+<div class="tile"><h3 style="font-size:36px">Jak nie oduczyć się myślenia?</h3><p class="cap">Co juniorzy muszą umieć sami?</p></div>
+</div>
+<aside>Pytania na spotkanie chaptera po szkoleniu; te same są w toolboxie.</aside>
+</section>
+
+<section id="badania" class="foot" lang="pl">
+<p class="eyebrow">Appendix · badania w liczbach</p>
+<h2>Co dokładnie pokazały badania</h2>
+<table style="margin-top:40px; width:1664px; font-size:28px; color:#18202C">
+<tr style="background:#ECE6DA"><th style="width:22%">Badanie</th><th style="width:33%">Kto i jak</th><th style="width:45%">Wynik</th></tr>
+<tr><td>Harvard × BCG</td><td>758 konsultantów, losowy przydział, GPT-4 (2023)</td><td>W zasięgu AI: +12,2% zadań, 25,1% szybciej, +32% jakości. Tuż za granicą: −19 pp poprawnych rozwiązań</td></tr>
+<tr><td>Harvard × P&amp;G</td><td>791 profesjonalistów, realne projekty produktowe</td><td>Osoba z AI = zespół bez AI; mniej silosów; lepsze emocje</td></tr>
+<tr><td>METR</td><td>16 programistów, 246 zadań we własnych repozytoriach</td><td>Oczekiwali +24%, czuli +20%, zmierzono 19% wolniej</td></tr>
+<tr><td>Anthropic Economic Index</td><td>zanonimizowane rozmowy z Claude, 2026</td><td>Nieco ponad połowa rozmów to wzmacnianie, nie oddawanie zadań</td></tr>
+</table>
+<div class="spacer"></div>
+<p class="cap">Wszystkie dotyczą innych narzędzi niż Copilot Chat: pokazują mechanizmy, nie skuteczność naszego narzędzia.</p>
+<p class="source">Organization Science 2026 (BCG, P&amp;G) · METR 10.07.2025 · Anthropic 01.2026 — linki w dokumencie „Źródła szkolenia”</p>
+<aside>Ściąga do pytań z sali. Wersja robocza BCG podawała ponad 40% jakości; opublikowana podaje 32% i tej się trzymamy.</aside>
+</section>
+
+<section id="frontier" class="foot" lang="pl">
+<p class="eyebrow">Appendix · Microsoft Work Trend Index 2026</p>
+<div class="row" style="flex:1; gap:96px; align-items:center">
+<div class="col" style="flex:1"><p class="giant">16%</p><p style="font-size:44px; font-weight:600; line-height:1.2; margin:0">użytkowników AI to „Frontier Professionals”</p><p class="ev" style="margin-top:16px">raport · dostawca, ankieta</p></div>
+<div class="col" style="flex:1; gap:28px">
+<div class="tile-hi"><h3>Nie oddają AI myślenia</h3></div>
+<div class="tile"><h3>Najwyżej cenią krytyczne myślenie i kontrolę jakości</h3></div>
+<div class="tile"><h3>Chronią własne umiejętności</h3></div>
+</div>
+</div>
+<p class="source">Microsoft, „2026 Work Trend Index Annual Report”, 5.05.2026</p>
+<aside>Najlepsi użytkownicy są najbardziej krytyczni. Uwaga: raport producenta Copilota, ankieta, nie eksperyment.</aside>
+</section>
+
+<section id="mit" class="foot" lang="pl">
+<p class="eyebrow">Appendix · przestroga</p>
+<div class="row" style="flex:1; gap:96px; align-items:center">
+<div class="col" style="flex:1"><p class="giant" style="color:#6B7280">95%</p><p style="font-size:44px; font-weight:600; line-height:1.2; margin:0">„pilotaży AI bez efektu”: najczęściej cytowana liczba 2025 roku</p></div>
+<div class="col" style="flex:1; gap:24px">
+<p class="body">Raport MIT NANDA nie był recenzowany. Krytycy pokazali, że 95% wynika ze złego odczytania własnego wykresu, a ten sam raport mówi, że pracownicy ponad 90% firm regularnie używają prywatnych narzędzi AI.</p>
+<p style="font-size:44px; font-weight:600; line-height:1.2; margin:0"><span class="hl">Mierz, zamiast wierzyć</span> dotyczy też chwytliwych statystyk.</p>
+</div>
+</div>
+<p class="source">Fortune, 18.08.2025 · 80,000 Hours (krytyka) · HPCwire/BigDATAwire, 4.09.2025 (krytyka)</p>
+<aside>Ten slajd zastępuje dawny „95% pilotaży”. Dobra lekcja higieny dowodów dla zespołów BI i DS.</aside>
+</section>
+
+<section id="bezpieczenstwo" lang="pl">
+<p class="eyebrow">Appendix · do uzgodnienia z działem bezpieczeństwa</p>
+<h2>Co wolno, co sprawdzić, czego nie robimy</h2>
+<div class="row" style="margin-top:48px; gap:32px; align-items:stretch">
+<div class="tile" style="border-top:10px solid #3E7C59"><h3>Zielone: śmiało</h3><p class="cap">[np. publiczne informacje, własne notatki bez danych osobowych, szkice tekstów]</p></div>
+<div class="tile" style="border-top:10px solid #C9A227"><h3>Żółte: sprawdź</h3><p class="cap">[np. dokumenty wewnętrzne, kod, dane projektowe — według zasad organizacji]</p></div>
+<div class="tile" style="border-top:10px solid #A94C1C"><h3>Czerwone: nie robimy</h3><p class="cap">[np. dane osobowe, oceny pracowników, dane klientów — według zasad organizacji]</p></div>
+</div>
+<div class="spacer"></div>
+<p class="cap">Treść kolumn do wypełnienia z osobami odpowiedzialnymi przed szkoleniem.</p>
+<aside>Szablon. Przykłady w nawiasach są tylko propozycją; ostateczne zasady ustala organizacja.</aside>
+</section>
+
+<section id="galeria" lang="pl">
+<p class="eyebrow">Appendix · mój warsztat</p>
+<h2>To samo podejście, różne dziedziny</h2>
+<div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:28px; margin-top:48px">
+<div class="tile"><h3>Jadłospis tygodniowy</h3><p class="cap">plan posiłków i lista zakupów</p></div>
+<div class="tile"><h3>ChoirBookAI</h3><p class="cap">nuty i śpiewnik dla chóru</p></div>
+<div class="tile"><h3>Organista</h3><p class="cap">dobór pieśni, rotacja repertuaru, rejestracje</p></div>
+<div class="tile"><h3>Korepetycje</h3><p class="cap">materiały maturalne z matematyki</p></div>
+<div class="tile"><h3>Nauka Lean</h3><p class="cap">lekcje i eksperymenty z formalizacją</p></div>
+<div class="tile"><h3>Data Science</h3><p class="cap">procedury do audytowalnego budowania modeli</p></div>
+</div>
+<div class="spacer"></div>
+<p class="cap">Część z nich zbudowałem w innych narzędziach niż Copilot Chat; zasada jest ta sama: instrukcja, przykłady, weryfikacja.</p>
+<aside>Galeria tylko w appendixie; w głównej części jedna historia.</aside>
+</section>
+
+<section id="plan30" lang="pl">
+<p class="eyebrow">Appendix · propozycja na 30 dni</p>
+<h2>Ja, para, chapter</h2>
+<div class="row" style="margin-top:56px; gap:32px; align-items:stretch">
+<div class="tile"><p class="num" style="font-size:72px">1–10</p><h3>Ja</h3><p class="cap">jedno zadanie dziennie przechodzi test „dlaczego (nie) AI?”</p></div>
+<div class="tile"><p class="num" style="font-size:72px">11–20</p><h3>Para</h3><p class="cap">wymiana najlepszego promptu tygodnia</p></div>
+<div class="tile-hi"><p class="num" style="font-size:72px">21–30</p><h3>Chapter</h3><p class="cap">3 procedury w bibliotece i lista barier dla organizacji</p></div>
+</div>
+<div class="spacer"></div>
+<p class="cap">Miara: [ankieta przed i po + liczba wpisów we wspólnym kanale po 30 dniach]</p>
+<aside>Propozycja do dopasowania z liderami.</aside>
+</section>
+
+<section id="zrodla" lang="pl">
+<p class="eyebrow">Appendix</p>
+<h2>Źródła i ich wiarygodność</h2>
+<table style="margin-top:36px; width:1664px; font-size:26px; color:#18202C">
+<tr style="background:#ECE6DA"><th style="width:40%">Źródło</th><th style="width:28%">Typ</th><th style="width:32%">Wiarygodność</th></tr>
+<tr><td>Harvard × BCG; Harvard × P&amp;G (Organization Science 2026)</td><td>badanie (recenzowane)</td><td>wysoka; starsze modele</td></tr>
+<tr><td>METR (2025); ETP Tao (arXiv); DeepMind (arXiv)</td><td>badanie (preprint)</td><td>wysoka; małe próby lub autorzy z firm</td></tr>
+<tr><td>Lean FRO i Mathlib (21.11.2026); Sutherland, MIT</td><td>raport</td><td>wysoka co do weryfikacji</td></tr>
+<tr><td>Shopify i Duolingo (2025)</td><td>doniesienie: memo autora + media</td><td>wysoka co do treści</td></tr>
+<tr><td>Microsoft WTI 2026; Anthropic Economic Index</td><td>raport</td><td>średnia; dane dostawców</td></tr>
+<tr><td>IEEE Spectrum, Quanta, Fortune, TechCrunch</td><td>doniesienie</td><td>średnia</td></tr>
+<tr><td>MIT NANDA (2025)</td><td>raport (niezrecenzowany)</td><td>niska; tylko jako przestroga</td></tr>
+</table>
+<div class="spacer"></div>
+<p class="cap">Streszczenia i linki: dokument „Źródła szkolenia: streszczenia i weryfikacja”.</p>
+<aside>Hierarchia dowodów na widoku: sceptyk z BI lub DS zobaczy, że wiemy, co jest czym.</aside>
+</section>
+
+</body></html>

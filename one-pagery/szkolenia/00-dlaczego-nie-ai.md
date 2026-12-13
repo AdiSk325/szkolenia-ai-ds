@@ -1,6 +1,6 @@
-# 00. Dlaczego nie AI?
+# 00. Dlaczego (nie) AI?
 
-**Godzina, po której każde powtarzalne zadanie zaczynasz od pytania: dlaczego nie AI?**
+**Godzina, po której masz własne zadanie kotwicę, pierwszą próbę z AI i plan dla zespołu.**
 
 | | |
 | --- | --- |
@@ -10,39 +10,40 @@
 
 ## Główny cel
 
-Po tym szkoleniu uczestnik zaczyna każde powtarzalne zadanie od pytania „dlaczego nie AI?”, sprawdza wynik i zostaje przy AI tam, gdzie wygrywa.
+Po tym szkoleniu uczestnik ma wybrane swoje zadanie kotwicę, zrobił na nim pierwszą próbę w Copilot Chat i ocenił ją według reguły „Spróbuj z AI. Zostań, jeśli wygrywa”, a w tym tygodniu wie, którą ścieżką cyklu wysłać swój zespół.
 
 ## Tematyka
 
 - Zwykły poniedziałek lidera zrobiony w Copilot Chat na Twoich oczach
-- Reguła „Spróbuj z AI. Zostań, jeśli wygrywa” i dlaczego da się ją sprawdzić
-- Gdzie AI działa, a gdzie szkodzi: co mówią badania, a czego nie mówią
-- Drabina Copilot Chat: od pytania do instrukcji z checklistą
-- Ty jako lider: strach w zespole, juniorzy, jawność używania AI
-- Shopify i Duolingo: ta sama decyzja, dwa różne odbiory
+- Reguła cyklu „Spróbuj z AI. Zostań, jeśli wygrywa” i dlaczego w tytule jest nawias
+- Gdzie AI działa, a gdzie nie: co mówią badania, a czego nie mówią
+- Co ma Twój Copilot Chat bez dodatkowej licencji, a czego nie ma
+- Pierwsza próba na Twoim własnym zadaniu
+- Cykl szkoleń: co dostanie Twój zespół i którą ścieżką pójdzie
+- Trzy rozmowy z zespołem na start
 
 ## Jak to wygląda
 
-Zaczynamy od demonstracji na prawdziwym zadaniu, potem ćwiczenia na Twoich zadaniach (liczba ćwiczeń: 1). Teza, którą sprawdzamy: „Spróbuj z AI. Zostań, jeśli wygrywa.”.
+Zaczynamy od pokazu na prawdziwym zadaniu, w środku godziny robisz jedną próbę na swoim zadaniu (ćwiczenie: 1). Teza, którą sprawdzamy: „Przy większości powtarzalnych zadań lidera AI daje co najmniej remis już przy pierwszej próbie.”
 
 ## Gdzie AI nie pomaga
 
-Decyzje personalne, rozmowy wymagające zaufania, zadania, w których sam proces jest celem (nauka, budowanie relacji).
+Relacje i zaufanie, decyzje o ludziach, nauka od zera, dane czerwone.
 
 ## Miejsce w cyklu
 
 - Korzysta z: nic, to otwarcie cyklu
-- Przygotowuje do: 01 AI 101 dla zespołów lidera; 05 Lider zespołu z AI
+- Przygotowuje do: 01 AI 101 (z gotowym zadaniem kotwicą), 05 Lider zespołu z AI
 
 ## Co wynosisz
 
-- Trzy zadania lidera, które od jutra zrobisz z Copilot Chat
-- Pomiar jednego swojego zadania: z AI i bez AI
-- Pytania do rozmowy z zespołem o zasadach używania AI
+- Swoje zadanie kotwicę i ocenę pierwszej próby
+- Trzy kroki do piątku: pomiar zadania, jedno pytanie do zespołu, zapisy na 01
+- Mapę cyklu i ścieżek dla swojego zespołu
 
 ## Przygotuj przed szkoleniem
 
-- Copilot Chat otwarty w Teams lub w przeglądarce
-- Jedno zadanie, które robisz co tydzień
+- Copilot Chat otwarty w drugim oknie (przeglądarka, aplikacja Microsoft 365 Copilot albo Teams)
+- Jedno zadanie, które robisz co tydzień, i materiał do niego bez nazwisk i danych klientów
 
 Konspekt trenera: [moduly/00-dlaczego-nie-ai](../../moduly/00-dlaczego-nie-ai/README.md)

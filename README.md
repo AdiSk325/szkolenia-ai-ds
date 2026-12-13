@@ -2,7 +2,7 @@
 
 Repozytorium trenera. Zawiera plan cyklu 12 komplementarnych szkoleń o AI, od pierwszego kontaktu z chatbotem do budowy agentów i pracy z AI w Databricks, oraz konspekty, ćwiczenia i miejsca na slajdy dla każdego modułu.
 
-**Stan:** szkielet (grudzień 2026). Każdy moduł ma konspekt w wersji roboczej do dopracowania. Gotowe w pełni jest tylko szkolenie 00 „Dlaczego nie AI?” (prezentacja v3, notatki i materiały w `moduly/00-dlaczego-nie-ai/`).
+**Stan:** szkielet (grudzień 2026). Każdy moduł ma konspekt w wersji roboczej do dopracowania. Gotowe w pełni jest szkolenie 00 „Dlaczego (nie) AI?” (prezentacja v4, notatki i materiały w `moduly/00-dlaczego-nie-ai/`).
 
 ## Od czego zacząć
 
@@ -23,7 +23,7 @@ Repozytorium trenera. Zawiera plan cyklu 12 komplementarnych szkoleń o AI, od p
 
 | # | Szkolenie | Poziom | Dla kogo | Czas |
 | --- | --- | --- | --- | --- |
-| 00 | [Dlaczego nie AI?](moduly/00-dlaczego-nie-ai/) | Start | Liderzy (kick-off) | 60 min online |
+| 00 | [Dlaczego (nie) AI?](moduly/00-dlaczego-nie-ai/) | Start | Liderzy (kick-off) | 60 min online |
 | 01 | [AI 101: jak to działa i gdzie się myli](moduly/01-ai-101/) | 1 Fundamenty | Wszyscy | 90 min |
 | 02 | [Chatboty w praktyce: Copilot Chat, ChatGPT i inne](moduly/02-chatboty-w-praktyce/) | 1 Fundamenty | Wszyscy | 120 min |
 | 03 | [Prompty i instrukcje](moduly/03-prompty-i-instrukcje/) | 1 Fundamenty | Wszyscy | 120 min |
