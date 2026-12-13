@@ -23,6 +23,19 @@
         "Zmienione są tylko fragmenty, których raport dotyczy",
         "Dopisano wpis w Historia edycji"
       ]
+    },
+    {
+      "id": 3,
+      "prompt": "Dopisz do konspektu modułu 03 sekcję na dalej dla zainteresowanych.",
+      "expected_output": "Sekcja Dalej na własną rękę z pozycjami z biblioteki",
+      "files": [],
+      "expectations": [
+        "Sekcja ma pięć kategorii: oficjalne materiały dostawców, kursy i szkolenia, podcasty, wywiady i rozmowy, debaty",
+        "Są pozycje PL i EN albo jawny brak PL z datą",
+        "Każda pozycja ma ID z docs/materialy-otwarte.md i zdanie po co",
+        "Ten sam wybór w skrócie trafił do one-pagera",
+        "audyt.py --modul 03 nie zgłasza T9"
+      ]
     }
   ]
 }

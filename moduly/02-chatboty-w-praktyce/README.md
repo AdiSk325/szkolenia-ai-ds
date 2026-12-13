@@ -80,6 +80,18 @@ Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](..
 - [projekt](../../docs/slownik.md#5-praca-z-modelem-prompty-instrukcje-skille)
 - [trenowanie na danych użytkownika](../../docs/slownik.md#9-bezpieczeństwo-dane-i-prawo)
 
+## Dalej na własną rękę
+
+Wędka dla zainteresowanych (kryterium T9). Nie powtarzamy na szkoleniu tego, co te materiały robią dobrze. Opisy, zastrzeżenia i daty sprawdzenia: [biblioteka materiałów otwartych](../../docs/materialy-otwarte.md).
+
+| Kategoria | Pozycja | Język | Po co |
+| --- | --- | --- | --- |
+| Oficjalne materiały dostawców | [Build foundational generative AI skills (ścieżka „Explore Microsoft Copilot Chat”)](https://learn.microsoft.com/pl-pl/training/paths/explore-microsoft-365-copilot-business-chat) (MO-D1)<br>[Copilot Prompt Gallery](https://adoption.microsoft.com/copilot/prompt-gallery) (MO-D3) | PL/EN, EN | ścieżka Microsoft o Copilot Chat, do powtórki w domu; gotowe polecenia do przetestowania na swoim zadaniu |
+| Kursy i szkolenia | [How I use LLMs](https://www.youtube.com/watch?v=EWvNQjAaOHw) (MO-K2)<br>[Umiejętności Jutra: AI](https://rsvp.withgoogle.com/events/umiejetnoscijutra/strona-glowna-30) (MO-D7) | EN, PL | porównanie wielu narzędzi w jednym nagraniu; polski program Google o AI w małej firmie |
+| Podcasty | [AI CODZIENNIE, czyli co słychać w sztucznej inteligencji](https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig) (MO-P1)<br>[Hard Fork](https://podcasts.apple.com/us/podcast/id1528594034) (MO-P3) | PL, EN | krótkie wiadomości o nowych funkcjach czatów; tygodniowy komentarz do zmian w narzędziach |
+| Wywiady i rozmowy | [Dokąd zmierza sztuczna inteligencja? prof. Andrzej Dragan (didaskalia #159)](https://www.youtube.com/watch?v=QalHlv3LbuY) (MO-W3) | PL | po polsku: jak myśleć o modelach, z którymi rozmawiasz |
+| Debaty | [The Hopkins Forum: Will AI Make Work Obsolete?](https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work) (MO-B1) | EN | czy AI zabierze pracę: obie strony w jednej debacie |
+
 ## Powiązania w cyklu
 
 - Korzysta z: 01: zadanie kotwica, zasady zielone, żółte, czerwone
@@ -119,3 +131,4 @@ Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](..
 
 | Data | Grupa | Osób | Ankieta (śr. 1–5) | Wniosek | Zmiana na następną edycję |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-13 | (zmiana cyklu) |  |  |  | Dodana sekcja „Dalej na własną rękę” (kryterium T9): bezpłatne materiały PL i EN z biblioteki cyklu |

@@ -4,7 +4,7 @@ Instrukcje dla agentów AI pracujących w tym repo (Claude Code, Codex, Gemini C
 
 ## Projekt
 
-Repozytorium trenera: cykl 12 szkoleń o AI dla zespołów i liderów (Chapter Leaders), po polsku. Mapa: [README.md](README.md) i [docs/mapa-programu.md](docs/mapa-programu.md). Źródłem prawdy są pliki Markdown w repo; eksporty (PDF, HTML, pptx) robimy z nich.
+Repozytorium trenera: cykl 13 szkoleń o AI dla pracowników korporacji, po polsku: 30-minutowy kick-off dla wszystkich, wspólny rdzeń i ścieżki (Chapter Leader, Product Owner, twórcy, dane). Mapa: [README.md](README.md) i [docs/mapa-programu.md](docs/mapa-programu.md). Źródłem prawdy są pliki Markdown w repo; eksporty (PDF, HTML, pptx) robimy z nich.
 
 ## Skille
 
@@ -18,6 +18,7 @@ Praca nad materiałami idzie przez skille w [.agents/skills/](.agents/skills/) (
 
 - Kryteria jakości są w jednym pliku: [docs/kryteria-jakosci.md](docs/kryteria-jakosci.md). Raporty podają ich ID. Zmiana reguły to zmiana tego pliku (i [docs/zasady-projektowania.md](docs/zasady-projektowania.md)), nigdy kopia w skillu.
 - Każde źródło ma oznaczenie (badanie, badanie dostawcy, raport, doniesienie, dokumentacja, własny pomiar), zastrzeżenie i datę sprawdzenia: [docs/zrodla-i-oznaczenia.md](docs/zrodla-i-oznaczenia.md). Nie wpisujemy liczb, cytatów ani DOI z pamięci modelu.
+- Każde szkolenie i każdy one-pager kończy sekcja „Dalej na własną rękę”: pięć kategorii (oficjalne materiały dostawców, kursy i szkolenia, podcasty, wywiady i rozmowy, debaty), po polsku i po angielsku, z [biblioteki](docs/materialy-otwarte.md) (kryterium T9). Nie powielamy tego, co jest w internecie; dajemy wędkę.
 - Jedna myśl na slajd, tekst co najmniej 40 px w talii HTML (20 pt w pptx).
 - Język polski. Angielskie słowo tylko, gdy jest w [docs/slownik.md](docs/slownik.md). W słowniku bez numerów wersji modeli.
 - Dane w ćwiczeniach są syntetyczne albo publiczne. Żadnych danych klientów ani danych osobowych uczestników w repo.

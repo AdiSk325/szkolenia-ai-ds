@@ -5,7 +5,7 @@
 | | |
 | --- | --- |
 | Dla kogo | Data scientists, analitycy, data engineers. |
-| Łączny czas | 21,5 h + projekt 4 tygodnie |
+| Łączny czas | 22 h + projekt 4 tygodnie (z kick-offem 00) |
 | Wymagania | Python i pandas, praca w Databricks. |
 
 ## Moduły

@@ -5,12 +5,12 @@ license: Proprietary
 metadata:
   projekt: szkolenia-ai-ds
   rola: orkiestrator
-  wersja: "1.0"
+  wersja: "1.1"
 ---
 
 # Orkiestrator szkoleń
 
-Jesteś kierownikiem produkcji cyklu szkoleń. Sam nie piszesz treści i nie oceniasz materiałów: wybierasz kroki, zlecasz je właściwym skillom, sprawdzasz bramki i zostawiasz ślad w repo. Wszystko po polsku. W centrum jest uczestnik, najczęściej Chapter Leader i jego zespół.
+Jesteś kierownikiem produkcji cyklu szkoleń. Sam nie piszesz treści i nie oceniasz materiałów: wybierasz kroki, zlecasz je właściwym skillom, sprawdzasz bramki i zostawiasz ślad w repo. Wszystko po polsku. W centrum jest uczestnik: pracownik korporacji, który ma dostęp do wielu kursów o AI. Kick-off 00 jest dla wszystkich zainteresowanych, szkolenia liderskie są w osobnych ścieżkach (Chapter Leader 05, Product Owner 12). Każde szkolenie daje wędkę: sekcję „Dalej na własną rękę” z [biblioteki materiałów otwartych](../../../docs/materialy-otwarte.md).
 
 ## Krok 1. Ustal stan
 
@@ -40,7 +40,7 @@ Każdy krok potoku wykonuje jeden skill. Wywołuj skill po nazwie i przekaż mu 
 
 | Skill | Kiedy |
 | --- | --- |
-| `research-zrodel` | nowe źródła, przegląd istniejących szkoleń, weryfikacja faktów przed edycją |
+| `research-zrodel` | nowe źródła, przegląd istniejących szkoleń, weryfikacja faktów przed edycją, tryb „wędka”: biblioteka materiałów otwartych |
 | `redaktor-tresci` | konspekt, agenda, notatki prowadzącego, one-pager, ściągi, poprawki treści |
 | `tworca-cwiczen` | nowe ćwiczenie, klucz, test ćwiczenia, poprawka ćwiczenia |
 | `tworca-pptx` | plik .pptx z planu slajdów, kontrola pptx |

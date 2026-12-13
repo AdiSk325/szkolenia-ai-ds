@@ -5,7 +5,7 @@ license: Proprietary
 metadata:
   projekt: szkolenia-ai-ds
   rola: bramka
-  wersja: "1.0"
+  wersja: "1.1"
 ---
 
 # Krytyk UX: perspektywa uczestnika
@@ -35,7 +35,7 @@ Dla każdego bloku agendy i każdej persony zapisz krótko:
 - **Co robię**: słucham, robię ćwiczenie, odpływam do maila, pytam na czacie.
 - **Tarcie**: czego nie rozumiem, czego mi brakuje, gdzie nie wierzę.
 
-Sprawdzaj szczególnie: pierwszą minutę (U1), każdą instrukcję ćwiczenia wykonaną dosłownie (U3), każde angielskie słowo (U4), odcinki dłuższe niż 15 minut bez zmiany formy (U5), czytelność na pół ekranu (U6), moment, w którym ktoś mógłby poczuć się ośmieszony (U7), i ostatnie 5 minut: co dokładnie zrobię w tym tygodniu (U2).
+Sprawdzaj szczególnie: pierwszą minutę (U1), każdą instrukcję ćwiczenia wykonaną dosłownie (U3), każde angielskie słowo (U4), odcinki dłuższe niż 15 minut bez zmiany formy (U5), czytelność na pół ekranu (U6), moment, w którym ktoś mógłby poczuć się ośmieszony (U7), i ostatnie 5 minut: co dokładnie zrobię w tym tygodniu (U2). Sprawdź też wędkę (T9): czy jako ta persona wiem, od czego zacząć po szkoleniu, czy dostaję coś po polsku, czy linki są w materiałach, które naprawdę dostanę (czat, one-pager, ściąga), i czy szkolenie nie opowiada mi tego, co znam z YouTube.
 
 ## Krok 4. Raport
 

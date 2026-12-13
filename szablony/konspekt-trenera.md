@@ -55,6 +55,18 @@ Granica tematu tego modułu.
 
 Odpowiedź:
 
+## Dalej na własną rękę
+
+Wędka dla zainteresowanych (kryterium T9). Pozycje z [biblioteki materiałów otwartych](../docs/materialy-otwarte.md), po polsku i po angielsku, każda z jednym zdaniem „po co”. Brak polskiej pozycji piszemy wprost.
+
+| Kategoria | Pozycja (ID z biblioteki) | Język | Po co |
+| --- | --- | --- | --- |
+| Oficjalne materiały dostawców | | | |
+| Kursy i szkolenia | | | |
+| Podcasty | | | |
+| Wywiady i rozmowy | | | |
+| Debaty | | | |
+
 ## Powiązania w cyklu
 
 - Korzysta z:

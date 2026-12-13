@@ -1,4 +1,4 @@
-# Źródła: 05. Lider zespołu, który pracuje z AI
+# Źródła: 05. Chapter Leader z AI
 
 Oznaczenia według [docs/zrodla-i-oznaczenia.md](../../../docs/zrodla-i-oznaczenia.md). Wpisy poniżej to punkt startowy: każde źródło otworzyć, sprawdzić i wpisać datę przed edycją.
 

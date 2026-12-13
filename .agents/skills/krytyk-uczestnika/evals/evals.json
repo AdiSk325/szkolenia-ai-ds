@@ -12,6 +12,17 @@
         "Raport nie cytuje notatek prowadzącego ani klucza",
         "Jest sekcja Trzy rzeczy, które działają"
       ]
+    },
+    {
+      "id": 2,
+      "prompt": "Oceń kick-off 00 oczami uczestnika.",
+      "expected_output": "Przejście z personą zainteresowanego z korporacji i oceną wędki",
+      "files": [],
+      "expectations": [
+        "Jedna z person to Paweł, zainteresowany z korporacji, albo sceptyk",
+        "Raport mówi, czy uczestnik wie, od czego zacząć po szkoleniu (T9)",
+        "Raport sprawdza, czy linki są w materiałach, które uczestnik dostaje"
+      ]
     }
   ]
 }

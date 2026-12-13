@@ -5,7 +5,7 @@
 | | |
 | --- | --- |
 | Dla kogo | Programiści, inżynierowie, osoby automatyzujące procesy. |
-| Łączny czas | 18,5 h + projekt 4 tygodnie |
+| Łączny czas | 19 h + projekt 4 tygodnie (z kick-offem 00) |
 | Wymagania | Codzienna praca z kodem, VS Code. |
 
 ## Moduły

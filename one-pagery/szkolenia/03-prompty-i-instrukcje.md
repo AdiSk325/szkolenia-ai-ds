@@ -44,4 +44,14 @@ Dobry prompt nie naprawi braku danych, których model nie ma, ani zadania, któr
 
 - Prompt i wynik zadania kotwicy z modułu 02
 
+## Dalej na własną rękę
+
+Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: [biblioteka materiałów otwartych](../../docs/materialy-otwarte.md).
+
+- **EN** [Gemini for Google Workspace: Prompting guide 101](https://services.google.com/fh/files/misc/gemini-for-google-workspace-prompting-guide-101.pdf): schemat polecenia: rola, zadanie, kontekst, forma
+- **EN** [How I use LLMs](https://www.youtube.com/watch?v=EWvNQjAaOHw): jak ekspert formułuje polecenia i poprawia wynik
+- **PL** [AI CODZIENNIE, czyli co słychać w sztucznej inteligencji](https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig): po polsku, codziennie
+- **EN** [Terence Tao: Kepler, Newton, and the true nature of mathematical discovery](https://dwarkesh.com/p/terence-tao): dlaczego weryfikacja jest dziś wąskim gardłem
+- **PL** [Czy sztuczna inteligencja pomoże Polsce? (A. Dragan, A. Przegalińska, A. Suchwałko)](https://www.youtube.com/watch?v=xioRP0tHigU): po polsku: różne zdania o tym, czego AI nie zrobi
+
 Konspekt trenera: [moduly/03-prompty-i-instrukcje](../../moduly/03-prompty-i-instrukcje/README.md)

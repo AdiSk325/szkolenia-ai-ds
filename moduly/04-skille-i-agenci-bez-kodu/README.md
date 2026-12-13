@@ -78,6 +78,18 @@ Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](..
 - [agent, narzędzie, człowiek w pętli; platformy bez kodu: Copilot Studio, n8n](../../docs/slownik.md#6-agenci-i-narzędzia-do-budowy-agentów)
 - [RAG, dedykowany chatbot](../../docs/slownik.md#4-sposoby-dostępu-do-modeli)
 
+## Dalej na własną rękę
+
+Wędka dla zainteresowanych (kryterium T9). Nie powtarzamy na szkoleniu tego, co te materiały robią dobrze. Opisy, zastrzeżenia i daty sprawdzenia: [biblioteka materiałów otwartych](../../docs/materialy-otwarte.md).
+
+| Kategoria | Pozycja | Język | Po co |
+| --- | --- | --- | --- |
+| Oficjalne materiały dostawców | [Copilot skilling center](https://adoption.microsoft.com/copilot/skilling-center) (MO-D2)<br>[Building effective AI agents](https://www.anthropic.com/engineering/building-effective-agents) (MO-D9) | EN | materiały Microsoft o agentach i automatyzacji; kiedy agent, a kiedy prosty przepis: zasada najprostszego rozwiązania |
+| Kursy i szkolenia | [Anthropic Academy: AI Fluency: Framework & Foundations](https://anthropic.skilljar.com/) (MO-D4)<br>PL: brak sprawdzonego kursu o skillach bez kodu (stan 2026-12-13) | EN, PL | Anthropic Academy ma też krótki kurs o skillach |
+| Podcasty | [Hard Fork](https://podcasts.apple.com/us/podcast/id1528594034) (MO-P3)<br>[AI CODZIENNIE, czyli co słychać w sztucznej inteligencji](https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig) (MO-P1) | EN, PL | komentarz do zmian w agentach; po polsku: krótkie wiadomości |
+| Wywiady i rozmowy | [Terence Tao: Kepler, Newton, and the true nature of mathematical discovery](https://dwarkesh.com/p/terence-tao) (MO-W2) | EN | generowanie jest tanie, sprawdzanie drogie: test skilla na 5 przypadkach |
+| Debaty | [Open to Debate](https://podcasts.apple.com/lr/podcast/open-to-debate/id216713308) (MO-B3)<br>PL: brak sprawdzonej debaty o agentach (stan 2026-12-13) | EN, PL | debata o zaufaniu do agentów |
+
 ## Powiązania w cyklu
 
 - Korzysta z: 03: instrukcja z checklistą
@@ -117,3 +129,4 @@ Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](..
 
 | Data | Grupa | Osób | Ankieta (śr. 1–5) | Wniosek | Zmiana na następną edycję |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-13 | (zmiana cyklu) |  |  |  | Dodana sekcja „Dalej na własną rękę” (kryterium T9): bezpłatne materiały PL i EN z biblioteki cyklu |

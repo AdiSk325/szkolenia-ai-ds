@@ -82,6 +82,18 @@ Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](..
 
 - [cały słownik; szczególnie ewaluacja](../../docs/slownik.md#5-praca-z-modelem-prompty-instrukcje-skille)
 
+## Dalej na własną rękę
+
+Wędka dla zainteresowanych (kryterium T9). Nie powtarzamy na szkoleniu tego, co te materiały robią dobrze. Opisy, zastrzeżenia i daty sprawdzenia: [biblioteka materiałów otwartych](../../docs/materialy-otwarte.md).
+
+| Kategoria | Pozycja | Język | Po co |
+| --- | --- | --- | --- |
+| Oficjalne materiały dostawców | [Building effective AI agents](https://www.anthropic.com/engineering/building-effective-agents) (MO-D9)<br>[Best practices for using GitHub Copilot](https://docs.github.com/en/enterprise-cloud@latest/copilot/get-started/best-practices) (MO-D8) | EN | zacznij od najprostszego rozwiązania, które działa; dobre praktyki pracy z agentem kodującym |
+| Kursy i szkolenia | [Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) (MO-K3)<br>PL: brak sprawdzonego kursu projektowego (stan 2026-12-13) | EN, PL | jeśli projekt to agent: kurs od podstaw |
+| Podcasty | [Latent Space: The AI Engineer Podcast](https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast-codegen-agents/id1674008350) (MO-P5)<br>[Bliskie Spotkania z AI](https://rephonic.com/podcasts/bliskie-spotkania-z-ai) (MO-P2) | EN, PL | jak inni budują i mierzą rozwiązania z AI; po polsku: rozmowy z praktykami |
+| Wywiady i rozmowy | [Terence Tao: Kepler, Newton, and the true nature of mathematical discovery](https://dwarkesh.com/p/terence-tao) (MO-W2) | EN | jak pokazać, że wynik jest sprawdzony |
+| Debaty | [The Hopkins Forum: Will AI Make Work Obsolete?](https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work) (MO-B1)<br>[Czy sztuczna inteligencja pomoże Polsce? (A. Dragan, A. Przegalińska, A. Suchwałko)](https://www.youtube.com/watch?v=xioRP0tHigU) (MO-B2) | EN, PL | debata o pracy: jak mówić o efekcie projektu; po polsku: panel o AI w Polsce |
+
 ## Powiązania w cyklu
 
 - Korzysta z: cały cykl
@@ -120,3 +132,4 @@ Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](..
 
 | Data | Grupa | Osób | Ankieta (śr. 1–5) | Wniosek | Zmiana na następną edycję |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-13 | (zmiana cyklu) |  |  |  | Dodana sekcja „Dalej na własną rękę” (kryterium T9): bezpłatne materiały PL i EN z biblioteki cyklu |

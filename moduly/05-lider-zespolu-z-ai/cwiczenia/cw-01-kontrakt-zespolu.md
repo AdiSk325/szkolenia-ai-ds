@@ -2,7 +2,7 @@
 
 | | |
 | --- | --- |
-| Moduł | [05. Lider zespołu, który pracuje z AI](../README.md) |
+| Moduł | [05. Chapter Leader z AI](../README.md) |
 | Czas | 20 min |
 | Forma | w grupach po 3–4 |
 | Sprawdza cel | 2: spisać kontrakt zespołu: zielone, żółte, czerwone, jawność użycia, weryfikacja |
