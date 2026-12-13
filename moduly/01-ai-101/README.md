@@ -1,6 +1,6 @@
 # 01. AI 101: jak to działa i gdzie się myli
 
-Konspekt trenera. Prezentacja v2: [PDF](slajdy/v2/prezentacja-v2.pdf), [notatki prowadzącego](slajdy/v2/notatki-prowadzacego-v2.md), wersja żywa https://claude.ai/artifact/1GWrYYje7uigtgeYGiyK9r.
+Konspekt trenera. Prezentacja v3: [PDF](slajdy/v3/prezentacja-v3.pdf), [notatki prowadzącego](slajdy/v3/notatki-prowadzacego-v3.md), wersja żywa https://claude.ai/artifact/1GWrYYje7uigtgeYGiyK9r.
 
 | | |
 | --- | --- |
@@ -11,7 +11,7 @@ Konspekt trenera. Prezentacja v2: [PDF](slajdy/v2/prezentacja-v2.pdf), [notatki 
 | Liczba osób | do 25 |
 | Wymagania wstępne | nic |
 | Narzędzia i dostępy | zatwierdzony chatbot (np. Copilot Chat) |
-| Status | materiały v2 gotowe (prezentacja, notatki, dokumenty robocze); do pierwszej edycji |
+| Status | materiały gotowe (prezentacja v3, notatki, dokumenty robocze); do pierwszej edycji |
 | Fakty o narzędziach sprawdzone | 12.12.2026, [weryfikacja](materialy/claude-docs/weryfikacja-zrodel.md); powtórzyć tydzień przed edycją |
 
 ## Po tym szkoleniu uczestnik…
@@ -135,3 +135,4 @@ Wędka dla zainteresowanych (kryterium T9). Nie powtarzamy na szkoleniu tego, co
 | Data | Grupa | Osób | Ankieta (śr. 1–5) | Wniosek | Zmiana na następną edycję |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-13 | (zmiana cyklu) |  |  |  | Dodana sekcja „Dalej na własną rękę” (kryterium T9): bezpłatne materiały PL i EN z biblioteki cyklu |
+| 2026-12-13 | uwaga właściciela |  |  | Slajdy v2 mówiły o formie (90 minut, agenda, „Jak to działa · 1 z 4”, „ćwiczenie 1 · 15 min”, „Za 20 minut sprawdzisz”) i tłumaczyły za prowadzącego | v3: ta sama treść; okładka bez agendy, bez etykiet bloków i czasów, wyjaśnienia w notatkach, wnioski na klik (zasada 12, S7, S8) |

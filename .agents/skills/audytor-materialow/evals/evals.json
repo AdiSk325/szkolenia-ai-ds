@@ -24,6 +24,17 @@
         "Ręcznie oceniono dopasowanie pozycji do poziomu modułu",
         "Nic nie poprawiono"
       ]
+    },
+    {
+      "id": 3,
+      "prompt": "Sprawdź, czy slajdy modułu 00 nie mieszają treści z formą szkolenia.",
+      "expected_output": "Raport z wynikiem automatu S7/S8 i przeglądem ręcznym",
+      "files": [],
+      "expectations": [
+        "Uruchomiono audyt.py i podano wynik S7 i S8",
+        "Przegląd ręczny sprawdza tytuły, które zdradzają wniosek, i okładkę",
+        "Przy każdej uwadze sprawdzono, czy treść jest w notatkach"
+      ]
     }
   ]
 }

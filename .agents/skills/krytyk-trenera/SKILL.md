@@ -5,7 +5,7 @@ license: Proprietary
 metadata:
   projekt: szkolenia-ai-ds
   rola: bramka
-  wersja: "1.0"
+  wersja: "1.1"
 ---
 
 # Krytyk UX: perspektywa trenera
@@ -34,6 +34,7 @@ Idź blok po bloku z agendą. Dla każdego bloku:
 2. Sprawdź, czy wiesz, **co powiedzieć**, **co pokazać** i **jak przejść dalej**. Brak któregoś to uwaga S4 albo P1.
 3. Przy ćwiczeniu: czy wiesz, jak je zacząć, na co patrzeć, jak zebrać wyniki online, co powiedzieć w omówieniu (P4)? Czy jest klucz z datą testu (C6)?
 4. Przy demo: czy jest nagranie i gdzie leży (S5)?
+5. Slajd a narracja (S6, S7, S8): czy wiem z notatek, co powiedzieć, gdy slajd pokazuje tylko kadr (obietnica i plan przy okładce, czas pracy przy ćwiczeniu, wyjaśnienie przy schemacie)? Czy wiem, kiedy klikam odsłonę? Czy slajd nie czyta się za mnie: jeśli mówię to samo, co jest napisane, to uwaga S8.
 
 Zapisz bufor albo deficyt czasu na koniec każdego bloku. Suma deficytów większa niż 5 minut na 60 to uwaga ważna.
 

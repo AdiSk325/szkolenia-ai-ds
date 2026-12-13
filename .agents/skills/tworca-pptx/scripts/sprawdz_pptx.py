@@ -34,6 +34,14 @@ TAGS = ("badanie", "raport", "doniesienie", "dokumentacja", "własny pomiar")
 HERE = Path(__file__).resolve().parent
 
 
+FORMA = [
+    r"\b(ćwiczenie|moduł)\s*\d+", r"·\s*\d+\s*min|\b\d+\s*min(ut[ay]?)?\s*·",
+    r"\b(za|po tych|przez)\s+(\d+|pół)\s*(min|minut|godzin)", r"\bpół godziny\b",
+    r"\b(teza do obalenia|granica tezy|reguła całego cyklu|co właśnie zobaczyliśmy|do następnego spotkania)\b",
+    r"\b\d\s+z\s+\d\b", r"\bdziś (nauczysz|zobaczysz|poznasz|dowiesz)", r"\bagenda\b",
+]
+
+
 def words(s: str) -> int:
     return len(re.findall(r"\w+", s))
 
@@ -84,6 +92,11 @@ def main():
         total = sum(words(t) for t in texts)
         if total > pr["max_slow_slajd"]:
             add(n, "S1", "uwaga", f"{total} słów na slajdzie (zalecane do {pr['max_slow_slajd']}); przenieś szczegóły do notatek")
+        if appendix_from is None:
+            for t in texts + [names.get("nadtytul", "")]:
+                if any(re.search(w, t, re.I) for w in FORMA):
+                    add(n, "S7", "uwaga", f"forma szkolenia na slajdzie: „{t[:50]}”; przenieś do notatek")
+                    break
         pts = names.get("punkty")
         if pts and len([x for x in pts.splitlines() if x.strip()]) > pr["max_punktow"]:
             add(n, "S1", "uwaga", f"lista ma więcej niż {pr['max_punktow']} punkty")

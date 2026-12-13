@@ -7,7 +7,7 @@ wersja: vK
 autor: "Imię"
 slajdy:
   - typ: teza                  # jeden z typów poniżej
-    sekcja: Teza               # sekcja PowerPoint i nadtytuł slajdu
+    sekcja: Teza               # sekcja PowerPoint (dla prowadzącego, nie na slajd)
     tytul: "Myśl slajdu w jednym zdaniu, **akcent** w gwiazdkach"
     tekst: "Opcjonalny podtytuł"
     zrodlo: "Autor, rok"       # stopka
@@ -15,18 +15,18 @@ slajdy:
     notatki: "Co mówię, ile to trwa, przejście"
     appendix: false            # true: slajd idzie na koniec, za slajd „Appendix”
     ciemny: true               # opcjonalnie: wymuś jasne/ciemne tło
-    nadtytul: "Inny niż sekcja" # opcjonalnie
+    nadtytul: "Treść, np. miejsce i data" # opcjonalnie; nigdy nazwa bloku ani czas (S7)
 ```
 
 | Typ | Kiedy | Pola dodatkowe | Domyślnie ciemny |
 | --- | --- | --- | --- |
-| `okladka` | pierwszy slajd: obietnica i czas | `tekst` | nie |
+| `okladka` | pierwszy slajd: tytuł (obietnicę i czas mówi prowadzący) | `tekst` (opcjonalnie, jedno zdanie-hak) | nie |
 | `sekcja` | przejście między blokami | | tak |
 | `teza` | jedno zdanie do zapamiętania | `tekst` | tak |
 | `liczba` | jedna liczba z badania lub pomiaru | `liczba` (np. "19%") | nie |
 | `lista` | 2–4 krótkie punkty | `punkty` (lista) | nie |
 | `porownanie` | 2–3 kolumny obok siebie | `kolumny`: lista `{naglowek, punkty}` | nie |
-| `cwiczenie` | instrukcja do wklejenia na czat | `punkty` (kroki), `czas` (np. "15 min") | nie |
+| `cwiczenie` | instrukcja do wklejenia na czat | `punkty` (kroki), `czas` (czas pracy uczestnika, opcjonalnie) | nie |
 | `zrzut` | zrzut ekranu narzędzia | `obraz` (ścieżka względna do talia.yaml) | nie |
 | `cytat` | wypowiedź (np. notatka prezesa) | `autor` | nie |
 | `zamkniecie` | wezwanie do działania albo klamra | `tekst` | tak |

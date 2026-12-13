@@ -5,7 +5,7 @@ license: Proprietary
 metadata:
   projekt: szkolenia-ai-ds
   rola: wykonawca
-  wersja: "1.1"
+  wersja: "1.2"
 ---
 
 # Redaktor treści szkoleń
@@ -23,9 +23,14 @@ Zawsze od góry, bo każdy poziom wynika z poprzedniego:
 3. **Agenda** w tabeli `| H:MM–H:MM | Blok | Forma | Po co |`, ciągła, sumująca się do czasu modułu (P2). Pierwszy blok to demo (T3). Zmiana formy co najwyżej co 15 minut (U5). Ćwiczenie dostaje dwa razy tyle czasu, ile się wydaje.
 4. **Sekcje konspektu** według [szablonu](../../../szablony/konspekt-trenera.md): kąt lidera, gdzie AI nie pomaga, najsilniejszy kontrargument, pojęcia ze słownika, dalej na własną rękę, powiązania w cyklu, pomiar, ryzyka i plan B.
 4a. **Dalej na własną rękę** (T9). Wybierz z [biblioteki materiałów otwartych](../../../docs/materialy-otwarte.md) pozycje w pięciu kategoriach: oficjalne materiały dostawców, kursy i szkolenia, podcasty, wywiady i rozmowy, debaty. W sekcji muszą być pozycje po polsku i po angielsku; brak polskiej napisz wprost z datą. Przy każdej jedno zdanie „po co” dla tego modułu, z ID pozycji. Brakującej pozycji nie wymyślaj: zleć `research-zrodel` w trybie „wędka”. Ten sam wybór, skrócony do 3–6 pozycji z oznaczeniem PL/EN, trafia do one-pagera i na ostatni slajd albo do ściągi. Nie przenoś na slajdy treści, które te materiały robią dobrze; szkolenie robi to, czego one nie zrobią: ćwiczenie na zadaniu uczestnika, w narzędziu i według zasad firmy.
-5. **Plan slajdów** (`slajdy/README.md`): tabela `| # | Blok | Myśl slajdu | Kadr | Źródło i oznaczenie | Status |`. Myśl slajdu to jedno zdanie, które da się powiedzieć na głos; to ono będzie tytułem slajdu (S1). Budżet: 1 slajd na 4 minuty (S3). Reszta do „## Appendix”.
-6. **Notatki prowadzącego** na każdy slajd główny: minuta, co mówię (2–4 zdania, mówione, nie czytane), pytanie do sali, przejście do następnego slajdu. Kontrargument i zastrzeżenia do źródeł idą tutaj (T5, D4).
-7. **Materiały uczestnika**: one-pager w `one-pagery/szkolenia/NN-*.md` (cel, tematy, co wynosisz, co przygotować, dalej na własną rękę) i ściąga w `materialy/sciaga-*.md` (jedna strona, do użycia w poniedziałek).
+5. **Plan slajdów** (`slajdy/README.md`): tabela `| # | Blok | Myśl slajdu | Kadr | Źródło i oznaczenie | Status |`. Myśl slajdu to jedno zdanie, które da się powiedzieć na głos; na slajd trafia jako tytuł albo jako jeden kadr (liczba, pytanie, przykład), czasem odsłaniany na klik (S1). Kolumna „Blok” jest dla prowadzącego, nie na slajd. Budżet: 1 slajd na 4 minuty (S3). Reszta do „## Appendix”.
+6. **Podział: slajd, notatki, konspekt.** Zanim napiszesz tekst slajdu, rozdziel go według [zasady 12](../../../docs/zasady-projektowania.md) i kryteriów S7, S8:
+   - **Na slajd** idzie to, na co uczestnik ma patrzeć, gdy prowadzący mówi: hasło, liczba, pytanie, przykład, kroki ćwiczenia. Mniej słów, niż się wydaje (do 30 na slajd główny).
+   - **Do notatek** idzie forma: czas bloku i minuta, nazwy bloków („Teza”, „Granica”, „Ćwiczenie 2”), obietnica i plan („Za 20 minut…”, „Dziś nauczysz się…”), czas pracy w ćwiczeniu, przejścia, wyjaśnienia, definicje i wnioski, które mówi prowadzący.
+   - **Puenta przychodzi, gdy pada.** Jeśli slajd stawia pytanie, odpowiedź jest na kliknięcie (`class="fragment"`) albo na następnym slajdzie. Nie pisz tytułu, który zdradza wniosek historii, zanim ją opowiesz.
+   - Test: zasłoń notatki i przeczytaj sam slajd. Jeśli rozumiesz z niego całą myśl bez prowadzącego, slajd mówi za dużo; jeśli widzisz na nim, w którym miejscu programu jesteś, slajd mówi o formie.
+7. **Notatki prowadzącego** na każdy slajd główny: minuta, co mówię (2–4 zdania, mówione, nie czytane), pytanie do sali, kiedy klikam odsłonę, przejście do następnego slajdu. Obietnica i plan szkolenia są w notatkach do okładki. Kontrargument i zastrzeżenia do źródeł idą tutaj (T5, D4).
+8. **Materiały uczestnika**: one-pager w `one-pagery/szkolenia/NN-*.md` (cel, tematy, co wynosisz, co przygotować, dalej na własną rękę) i ściąga w `materialy/sciaga-*.md` (jedna strona, do użycia w poniedziałek).
 
 ## Styl
 
