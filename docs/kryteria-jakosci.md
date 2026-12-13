@@ -4,6 +4,21 @@ Jedno źródło prawdy dla wszystkich skilli w `.agents/skills/` i dla ludzi. Re
 
 Kolumna „Skrypt” mówi, czy kryterium sprawdza automat: `audyt` (`audytor-materialow/scripts/audyt.py`), `pptx` (`tworca-pptx/scripts/sprawdz_pptx.py`), `ćw` (`tworca-cwiczen/scripts/sprawdz_cwiczenie.py`), `słownik` (`straznik-slownika/scripts/sprawdz_slownik.py`). Pozostałe ocenia człowiek albo skill krytyka.
 
+## A. Atrakcyjność i narracja
+
+Kryteria trenera z 2026-12-13 („szkolenie jest atrakcyjne i skuteczne, gdy…”). Ocenia je krytyk uczestnika i krytyk trenera; skrypt ich nie sprawdza.
+
+| ID | Kryterium | Skrypt |
+| --- | --- | --- |
+| A1 | Jeden wątek w czterech aktach: wstęp (hak, nazwany problem, historia z przykładem), budowanie (stare podejście, możliwości, badania, doświadczenie), kulminacja (rozwiązanie problemu, teza postawiona i obroniona, framework, zastosowanie w praktyce), zakończenie (wnioski, ograniczenia, dalsze kroki). Plan slajdów przypisuje każdy slajd główny do aktu; slajd, który nie należy do wątku, idzie do appendixu | |
+| A2 | Mówienie prowadzącego to najwyżej 15–20 minut ciągiem, potem praktyka albo dyskusja; w kick-offie 30 min mówienia jest najwyżej połowa. W bloku mówienia co około 5 minut pytanie aktywizujące (czat, ankieta, reakcja) | |
+| A3 | W pierwszych 3 minutach uczestnik rozpoznaje swój problem i słyszy obietnicę, że wyjdzie z jego rozwiązaniem (obietnica powiedziana, nie wypisana: S6) | |
+| A4 | Na wynos od jutra: uczestnik wychodzi z artefaktem, którego użyje następnego dnia (prośba do skopiowania, pytania do rozmowy w zespole lub chapterze, szablon skilla, zadania albo historyjki), dopasowanym do możliwości i ograniczeń firmy, i zaczyna go wypełniać na szkoleniu. Konspekt podaje zadanie po szkoleniu, którego wykonanie da się policzyć (miara sukcesu) | |
+| A5 | Różnorodność kadrów: plan slajdów podaje typ kadru z [katalogu](styl-wizualny.md#katalog-kadrów); dwa kolejne slajdy główne nie mają tego samego typu, w każdych czterech kolejnych są co najmniej trzy typy. Po pierwszych czterech slajdach nie da się przewidzieć następnych | |
+| A6 | Metafora prowadząca: jedna codzienna, uniwersalna metafora niesie wątek, wraca w kulminacji i w klamrze; w szkoleniach dla szerokiego grona motywy znane każdemu, w lekkim tonie i z umiarem | |
+| A7 | Dowody służą ciągłości opowieści: badanie opowiedziane jak historia (kto, co sprawdził, co wyszło, czego nie mówi), nie lista liczb; żadnej liczby „dla powagi” | |
+| A8 | Wygląd według [stylu wizualnego cyklu](styl-wizualny.md): paleta projektu, krój Inter, kadr rośnie razem z myślą; nie domyślny motyw narzędzia. Kluczowy model albo kulminacja ma kadr ruchomy (animacja lub odsłony) | |
+
 ## T. Treść i przekaz
 
 | ID | Kryterium | Skrypt |
@@ -108,5 +123,7 @@ Wagi:
 - **blokujące**: nie prowadzimy szkolenia, dopóki to nie jest poprawione (fałszywy fakt, brak planu B do dema na żywo, dane klientów w ćwiczeniu, agenda nie mieści się w czasie);
 - **ważne**: szkolenie się odbędzie, ale straci na tym cel z „Po tym szkoleniu uczestnik…”;
 - **drobne**: poprawka redakcyjna.
+
+Grupa A ocenia całość, więc w kolumnie „Gdzie” wolno podać akt albo zakres slajdów.
 
 Raporty zapisujemy w `moduly/NN-*/przeglady/RRRR-MM-DD-<skill>.md`. Nie poprawiamy materiałów w tym samym kroku, w którym je oceniamy: ocena i poprawka to osobne kroki (najczęściej osobni wykonawcy), żeby oceniający nie bronił własnej pracy.

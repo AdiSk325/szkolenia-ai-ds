@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Zamienia plan slajdów modułu (moduly/NN-*/slajdy/README.md) na szkic specyfikacji talii.
 
-Każdy wiersz tabeli planu (# | Blok | Myśl slajdu | Kadr | Źródło i oznaczenie | Status)
+Każdy wiersz tabeli planu (# | Akt albo Blok | Myśl slajdu | Typ kadru | Źródło i oznaczenie | Status)
 staje się slajdem. Typ slajdu jest zgadywany z kolumny „Kadr” i bloku; to szkic do
 redakcji, nie gotowa talia. Notatki zostają puste z dopiskiem TODO: wypełnia je
 redaktor-tresci (albo przenosi z notatek prowadzącego).
@@ -23,6 +23,12 @@ TAGS = ["badanie dostawcy", "własny pomiar", "badanie", "raport", "doniesienie"
 
 def guess(block: str, kadr: str) -> str:
     b, k = block.lower(), kadr.lower()
+    # typy z katalogu kadrów (docs/styl-wizualny.md); stary format planu obsługujemy niżej
+    katalog = {"ćwiczenie": "cwiczenie", "liczba": "liczba", "narzędzie": "zrzut",
+               "przed i po": "porownanie", "historia": "cytat", "klamra": "zamkniecie",
+               "na wynos": "lista", "mapa": "lista"}
+    if k.strip() in katalog:
+        return katalog[k.strip()]
     if "okładka" in k or (block.lower() == "otwarcie" and "agenda" in k):
         return "okladka"
     if "ćwiczenie" in b and "wynik" not in b and "klucz" not in b:

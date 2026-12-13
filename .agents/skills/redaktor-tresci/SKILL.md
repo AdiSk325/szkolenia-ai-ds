@@ -5,7 +5,7 @@ license: Proprietary
 metadata:
   projekt: szkolenia-ai-ds
   rola: wykonawca
-  wersja: "1.2"
+  wersja: "1.3"
 ---
 
 # Redaktor treści szkoleń
@@ -18,12 +18,13 @@ Reguły, których się trzymasz, są w [docs/kryteria-jakosci.md](../../../docs/
 
 Zawsze od góry, bo każdy poziom wynika z poprzedniego:
 
+0. **Szkielet fabuły**, zanim powstanie agenda i slajdy: jeden wątek w czterech aktach (A1), metafora prowadząca (A6), artefakt na wynos od jutra i zadanie po szkoleniu, które da się policzyć (A4), plan mówienia najwyżej 15–20 minut ciągiem z pytaniem co około 5 minut (A2). Jedna strona w `materialy/szkielet-fabuly-vK.md`; wzór: [szkielet kick-offu](../../../moduly/00-dlaczego-nie-ai/materialy/szkielet-fabuly-v7.md). Szkielet akceptuje trener; bez akceptacji nie budujesz slajdów.
 1. **Zdanie celu.** „Po tym szkoleniu uczestnik…” z czasownikiem, który da się zobaczyć (zrobi, zmierzy, zdecyduje), nie „będzie rozumiał”.
 2. **Teza do obalenia** (T2) i ćwiczenie, które ją sprawdzi. Jeśli nie umiesz wymyślić, jak sala mogłaby tezę obalić, teza jest za ogólna.
 3. **Agenda** w tabeli `| H:MM–H:MM | Blok | Forma | Po co |`, ciągła, sumująca się do czasu modułu (P2). Pierwszy blok to demo (T3). Zmiana formy co najwyżej co 15 minut (U5). Ćwiczenie dostaje dwa razy tyle czasu, ile się wydaje.
 4. **Sekcje konspektu** według [szablonu](../../../szablony/konspekt-trenera.md): kąt lidera, gdzie AI nie pomaga, najsilniejszy kontrargument, pojęcia ze słownika, dalej na własną rękę, powiązania w cyklu, pomiar, ryzyka i plan B.
 4a. **Dalej na własną rękę** (T9). Wybierz z [biblioteki materiałów otwartych](../../../docs/materialy-otwarte.md) pozycje w pięciu kategoriach: oficjalne materiały dostawców, kursy i szkolenia, podcasty, wywiady i rozmowy, debaty. W sekcji muszą być pozycje po polsku i po angielsku; brak polskiej napisz wprost z datą. Przy każdej jedno zdanie „po co” dla tego modułu, z ID pozycji. Brakującej pozycji nie wymyślaj: zleć `research-zrodel` w trybie „wędka”. Ten sam wybór, skrócony do 3–6 pozycji z oznaczeniem PL/EN, trafia do one-pagera i na ostatni slajd albo do ściągi. Nie przenoś na slajdy treści, które te materiały robią dobrze; szkolenie robi to, czego one nie zrobią: ćwiczenie na zadaniu uczestnika, w narzędziu i według zasad firmy.
-5. **Plan slajdów** (`slajdy/README.md`): tabela `| # | Blok | Myśl slajdu | Kadr | Źródło i oznaczenie | Status |`. Myśl slajdu to jedno zdanie, które da się powiedzieć na głos; na slajd trafia jako tytuł albo jako jeden kadr (liczba, pytanie, przykład), czasem odsłaniany na klik (S1). Kolumna „Blok” jest dla prowadzącego, nie na slajd. Budżet: 1 slajd na 4 minuty (S3). Reszta do „## Appendix”.
+5. **Plan slajdów** (`slajdy/README.md`): tabela `| # | Akt | Myśl slajdu | Typ kadru | Źródło i oznaczenie | Status |` według [szablonu](../../../szablony/plan-slajdow.md). Myśl slajdu to jedno zdanie, które da się powiedzieć na głos; na slajd trafia jako tytuł albo jako jeden kadr (liczba, pytanie, przykład), czasem odsłaniany na klik (S1). Kolumny „Akt” i „Typ kadru” są dla prowadzącego, nie na slajd. Typ kadru bierzesz z [katalogu](../../../docs/styl-wizualny.md#katalog-kadrów); dwa kolejne slajdy nie mają tego samego typu, w każdych czterech są co najmniej trzy typy (A5). Przeczytaj plan od góry: jeśli po czterech slajdach wiesz, jak wyglądają następne, przebuduj go. Budżet: 1 slajd na 4 minuty (S3). Reszta do „## Appendix”.
 6. **Podział: slajd, notatki, konspekt.** Zanim napiszesz tekst slajdu, rozdziel go według [zasady 12](../../../docs/zasady-projektowania.md) i kryteriów S7, S8:
    - **Na slajd** idzie to, na co uczestnik ma patrzeć, gdy prowadzący mówi: hasło, liczba, pytanie, przykład, kroki ćwiczenia. Mniej słów, niż się wydaje (do 30 na slajd główny).
    - **Do notatek** idzie forma: czas bloku i minuta, nazwy bloków („Teza”, „Granica”, „Ćwiczenie 2”), obietnica i plan („Za 20 minut…”, „Dziś nauczysz się…”), czas pracy w ćwiczeniu, przejścia, wyjaśnienia, definicje i wnioski, które mówi prowadzący.
@@ -34,6 +35,7 @@ Zawsze od góry, bo każdy poziom wynika z poprzedniego:
 
 ## Styl
 
+- Ton jak w dobrym wystąpieniu: lekki, z codziennymi przykładami i jedną metaforą, która wraca (A6). Badanie opowiadasz jak historię: kto, co sprawdził, co wyszło, czego nie mówi (A7). Miejsca na historie prowadzącego oznacz w notatkach, trener wpisze własne.
 - Polski, pełne zdania, krótko. Bez strzałek zamiast zdań, bez żargonu konsultingowego, bez „w dzisiejszych czasach”.
 - Angielskie słowo tylko, gdy jest w [słowniku](../../../docs/slownik.md); przy pierwszym użyciu w module krótko wyjaśnione (U4). Nowe pojęcie zgłoś `straznik-slownika`.
 - Liczby zawsze z oznaczeniem źródła w nawiasie kwadratowym, np. „19% wolniej [badanie]” (D1). Pełne źródło jest w `materialy/zrodla.md`; jeśli go tam nie ma, zleć `research-zrodel`, nie wpisuj liczby z pamięci.

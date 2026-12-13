@@ -10,3 +10,6 @@ __pycache__/
 # Filmy i nagrania (wersje pilotażowe trzymamy poza repo, żeby nie zapchać GitHuba)
 *.[mM][pP]4
 *.[wW][aA][vV]
+
+# Render animacji Manim (pliki pośrednie i filmy)
+media/

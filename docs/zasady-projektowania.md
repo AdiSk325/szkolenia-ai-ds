@@ -2,7 +2,7 @@
 
 Każde szkolenie w cyklu budujemy od strony tego, co uczestnik ma zrobić w poniedziałek, a nie od strony tego, co wie prowadzący. Zasady wynikają z przeglądu krytycznego szkolenia 00 „Dlaczego nie AI?” (grudzień 2026), w którym większość słabości miała właśnie to jedno źródło.
 
-## Dwanaście zasad
+## Czternaście zasad
 
 1. **Test jednego zdania.** Zanim powstanie slajd, dokończ zdanie: „Po tym szkoleniu uczestnik…”. Każdy slajd, który tego zdania nie wspiera, idzie do appendixu.
 2. **Uczestnik jest bohaterem.** Eksperci, geniusze i firmy z nagłówków są tylko dowodem, że metoda działa. Bohaterem jest osoba z sali i jej zwykłe zadanie.
@@ -16,6 +16,8 @@ Każde szkolenie w cyklu budujemy od strony tego, co uczestnik ma zrobić w poni
 10. **Mierz.** Każde szkolenie ma ankietę przed i po oraz miarę zmiany zachowania po 30 dniach. Zasady w [pomiar-skutecznosci.md](pomiar-skutecznosci.md).
 11. **Daj wędkę, nie powielaj internetu.** Uczestnicy mają dostęp do mnóstwa kursów, filmów i podcastów. Nasze szkolenie robi to, czego one nie zrobią: ćwiczenie na zadaniu uczestnika, w narzędziu firmy, z jej zasadami. Każde kończy się sekcją „Dalej na własną rękę” z [biblioteki materiałów otwartych](materialy-otwarte.md): oficjalne materiały dostawców, kursy, podcasty, wywiady i debaty, po polsku i po angielsku.
 12. **Slajd wspiera narrację, forma zostaje u trenera.** Slajd pokazuje to, o czym mówimy (kadr, hasło, pytanie, przykład), a nie to, jak szkolenie jest zbudowane. Czas trwania, numery ćwiczeń, agenda, nazwy bloków („Teza”, „Granica”) i zapowiedzi („za 20 minut sprawdzisz”) są założeniem formy dla prowadzącego: żyją w konspekcie i notatkach. Slajd nie tłumaczy wszystkiego od razu: wniosek mówi prowadzący, a puenta pojawia się na ekranie dopiero wtedy, gdy pada. Uczestnik, który patrzy na slajd, ma myśleć o swoim zadaniu, nie o tym, w którym miejscu programu jest.
+13. **Opowieść, nie spis treści.** Szkolenie ma jeden wątek w czterech aktach: wstęp (hak, problem, historia), budowanie (stare podejście, możliwości, badania, doświadczenie), kulminacja (teza, framework, praktyka), zakończenie (wnioski, ograniczenia, dalsze kroki). Niesie go jedna codzienna metafora. Kadry są różne, żeby po czterech slajdach nie dało się zgadnąć reszty; wygląd według [stylu wizualnego](styl-wizualny.md). Wzorem są warsztaty, na których praktyka przeplata się z zabawną metaforą, historią z badań i obrazem, który przyciąga wzrok.
+14. **Mów krótko, daj robić, wydaj na jutro.** Mówienia najwyżej 15–20 minut ciągiem, potem praktyka albo dyskusja; pytanie do sali co kilka minut. Uczestnik wychodzi z rozwiązanym własnym problemem i artefaktem na jutro (prośba, pytania do zespołu, szablon). Najtrudniejszy uczestnik jednocześnie „wie najlepiej” i „nie wie, od czego zacząć”: dostaje dowód na swoim zadaniu i pierwszy krok, nie wykład. Miarą sukcesu są zadania wykonane po szkoleniu.
 
 ## Reguły praktyczne
 
@@ -36,6 +38,8 @@ Każde szkolenie w cyklu budujemy od strony tego, co uczestnik ma zrobić w poni
 - [ ] Pierwszy blok to demo na realnym zadaniu uczestnika
 - [ ] Jest slajd granicy: gdzie AI nie pomaga
 - [ ] Slajdy główne nie mówią o formie (czas, numery ćwiczeń, agenda, nazwy bloków) i nie wykładają puenty przed czasem (S7, S8)
+- [ ] Szkielet fabuły (cztery akty, metafora, artefakt na wynos) zaakceptowany przez trenera przed budową slajdów (A1, A4, A6)
+- [ ] Plan slajdów ma akt i typ kadru przy każdym slajdzie głównym, bez dwóch takich samych typów pod rząd (A5)
 - [ ] Kontrargument i odpowiedź są w notatkach
 - [ ] Każde źródło ma oznaczenie i datę weryfikacji
 - [ ] Kąt lidera jest w agendzie albo w notatkach

@@ -5,7 +5,7 @@ license: Proprietary
 metadata:
   projekt: szkolenia-ai-ds
   rola: bramka
-  wersja: "1.2"
+  wersja: "1.3"
 ---
 
 # Audytor materiałów
@@ -28,12 +28,13 @@ Automat nie widzi sensu. Sprawdź ręcznie, w tej kolejności:
 
 1. **Spójność celu (T1).** Czy każdy blok agendy, każdy slajd główny i każde ćwiczenie wspierają zdanie „Po tym szkoleniu uczestnik…”? Wypisz te, które nie.
 2. **Teza i ćwiczenie (T2).** Czy wynik ćwiczenia mógłby obalić tezę? Jeśli nie, to błąd.
-3. **Zgodność wersji (R3).** Czy plan slajdów, prezentacja (HTML/PDF/pptx), notatki i one-pager mówią to samo: te same liczby, ta sama kolejność, ten sam czas? Porównaj liczby ze slajdów z `materialy/zrodla.md`.
-4. **Dowody (D1, D4, D5).** Każda liczba i każde nazwisko na slajdzie ma oznaczenie; liczba z jednego źródła ma dopisek; schematy są podpisane.
-5. **Dane (C5).** Żadne ćwiczenie ani demo nie używa danych klientów ani danych osobowych.
-6. **Wędka (T9, D6).** Automat sprawdza, czy sekcja „Dalej na własną rękę” jest w konspekcie i one-pagerze, ma pięć kategorii, PL i EN oraz ID z biblioteki. Ręcznie sprawdź sens: czy pozycje pasują do tematu i poziomu modułu (kurs z Pythonem nie trafia na kick-off), czy zdanie „po co” mówi coś o tym module, czy szkolenie nie powiela na slajdach tego, co wskazany materiał robi lepiej.
-7. **Forma na slajdach (S6, S7, S8).** Automat łapie typowe wzorce (czas, numery ćwiczeń, etykiety bloków, zapowiedzi, więcej niż 30 słów). Ręcznie sprawdź to, czego wzorzec nie widzi: tytuł, który zdradza wniosek przed historią, slajd, który tłumaczy to, co powie prowadzący, okładkę z agendą. Przy każdej uwadze sprawdź, czy treść zdjęta ze slajdu jest w notatkach.
-8. **Placeholdery (P6).** Każde miejsce do uzupełnienia ma właściciela: czy uzupełni je skill (np. data weryfikacji), czy tylko człowiek (link do ankiety, zasady firmy)?
+3. **Szkielet i kadry (A1, A5).** Czy moduł ma szkielet fabuły (`materialy/szkielet-fabuly-*.md`) zaakceptowany przez trenera? Czy plan slajdów podaje akt i typ kadru przy każdym slajdzie głównym i czy dwa kolejne slajdy nie mają tego samego typu? Resztę grupy A oceniają krytycy.
+4. **Zgodność wersji (R3).** Czy plan slajdów, prezentacja (HTML/PDF/pptx), notatki i one-pager mówią to samo: te same liczby, ta sama kolejność, ten sam czas? Porównaj liczby ze slajdów z `materialy/zrodla.md`.
+5. **Dowody (D1, D4, D5).** Każda liczba i każde nazwisko na slajdzie ma oznaczenie; liczba z jednego źródła ma dopisek; schematy są podpisane.
+6. **Dane (C5).** Żadne ćwiczenie ani demo nie używa danych klientów ani danych osobowych.
+7. **Wędka (T9, D6).** Automat sprawdza, czy sekcja „Dalej na własną rękę” jest w konspekcie i one-pagerze, ma pięć kategorii, PL i EN oraz ID z biblioteki. Ręcznie sprawdź sens: czy pozycje pasują do tematu i poziomu modułu (kurs z Pythonem nie trafia na kick-off), czy zdanie „po co” mówi coś o tym module, czy szkolenie nie powiela na slajdach tego, co wskazany materiał robi lepiej.
+8. **Forma na slajdach (S6, S7, S8).** Automat łapie typowe wzorce (czas, numery ćwiczeń, etykiety bloków, zapowiedzi, więcej niż 30 słów). Ręcznie sprawdź to, czego wzorzec nie widzi: tytuł, który zdradza wniosek przed historią, slajd, który tłumaczy to, co powie prowadzący, okładkę z agendą. Przy każdej uwadze sprawdź, czy treść zdjęta ze slajdu jest w notatkach.
+9. **Placeholdery (P6).** Każde miejsce do uzupełnienia ma właściciela: czy uzupełni je skill (np. data weryfikacji), czy tylko człowiek (link do ankiety, zasady firmy)?
 
 Lista kontrolna z przykładami błędów z modułów 00 i 01: [references/lista-kontrolna.md](references/lista-kontrolna.md).
 
