@@ -6,3 +6,7 @@ __pycache__/
 .venv/
 .env
 *-workspace/
+
+# Filmy i nagrania (wersje pilotażowe trzymamy poza repo, żeby nie zapchać GitHuba)
+*.[mM][pP]4
+*.[wW][aA][vV]
