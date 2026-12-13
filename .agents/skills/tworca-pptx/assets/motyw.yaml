@@ -1,0 +1,26 @@
+# Motyw prezentacji cyklu „Szkolenia AI”. Kolory z deck.css modułów 00 i 01 (talie HTML).
+# Fonty: talie HTML używają Space Grotesk / Inter. W PowerPoint domyślnie fonty systemowe
+# z Windows, żeby plik wyglądał tak samo u każdego trenera. Zmień tu, nie w skrypcie.
+nazwa: szkolenia-ai
+fonty:
+  naglowki: "Segoe UI Semibold"
+  tekst: "Segoe UI"
+kolory:
+  tlo: "F7F4EE"
+  tekst: "18202C"
+  tekst_2: "4A5260"
+  akcent: "A94C1C"
+  ciemne_tlo: "18202C"
+  jasny_tekst: "F7F4EE"
+  jasny_tekst_2: "C3CAD4"
+  akcent_na_ciemnym: "F0A868"
+  karta: "ECE6DA"
+  karta_ciemna: "2A3342"
+# Progi dla sprawdz_pptx.py (16:9, 13,33 × 7,5 cala; 40 px w talii 1920×1080 = 20 pt)
+progi:
+  min_pt_tekst: 20
+  min_pt_stopka: 12
+  stopka_nazwy: [nadtytul, zrodlo, oznaczenie, czas]
+  max_slow_tytul: 14
+  max_slow_slajd: 45
+  max_punktow: 4

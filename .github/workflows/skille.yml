@@ -1,0 +1,29 @@
+name: Skille i audyt materiałów
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  skille:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Zależności
+        run: pip install skills-ref python-pptx pyyaml
+      - name: Specyfikacja Agent Skills (agentskills validate)
+        run: for d in .agents/skills/*/; do agentskills validate "$d"; done
+      - name: Struktura, linki i evals skilli
+        run: python .github/scripts/sprawdz_skille.py
+      - name: Skrypty skilli działają (przykładowa talia pptx)
+        run: |
+          python .agents/skills/tworca-pptx/scripts/buduj_pptx.py .agents/skills/tworca-pptx/assets/przyklad-talii.yaml -o /tmp/przyklad.pptx
+          python .agents/skills/tworca-pptx/scripts/sprawdz_pptx.py /tmp/przyklad.pptx
+      - name: Stan cyklu (informacyjnie)
+        run: |
+          python .agents/skills/audytor-materialow/scripts/audyt.py --stan >> "$GITHUB_STEP_SUMMARY"
+          python .agents/skills/audytor-materialow/scripts/audyt.py --wszystkie >> "$GITHUB_STEP_SUMMARY" || echo "::warning::Audyt zgłosił błędy w materiałach (szczegóły w podsumowaniu)"

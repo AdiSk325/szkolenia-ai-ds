@@ -1,0 +1,17 @@
+{
+  "skill_name": "krytyk-trenera",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Czy inny trener poprowadzi jutro moduł 00?",
+      "expected_output": "Próba generalna z bilansem czasu",
+      "files": [],
+      "expectations": [
+        "Pracowano na pakiecie --pakiet trener",
+        "Jest bilans czasu plan kontra próba",
+        "Jest lista przygotowania z brakami",
+        "Są pytania do autora"
+      ]
+    }
+  ]
+}

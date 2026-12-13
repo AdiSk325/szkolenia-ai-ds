@@ -1,0 +1,55 @@
+# AGENTS.md
+
+Instrukcje dla agentów AI pracujących w tym repo (Claude Code, Codex, Gemini CLI, Antigravity, Copilot). Jedno źródło prawdy: `CLAUDE.md` tylko importuje ten plik, a Gemini CLI czyta go przez `.gemini/settings.json`.
+
+## Projekt
+
+Repozytorium trenera: cykl 12 szkoleń o AI dla zespołów i liderów (Chapter Leaders), po polsku. Mapa: [README.md](README.md) i [docs/mapa-programu.md](docs/mapa-programu.md). Źródłem prawdy są pliki Markdown w repo; eksporty (PDF, HTML, pptx) robimy z nich.
+
+## Skille
+
+Praca nad materiałami idzie przez skille w [.agents/skills/](.agents/skills/) (standard Agent Skills; `.claude/skills` to dowiązanie do tego samego katalogu). Architektura i to, jak skille się łączą: [.agents/skills/README.md](.agents/skills/README.md).
+
+- Prośba o cały moduł, edycję, przegląd albo „co dalej”: zacznij od skilla `orkiestrator-szkolen`.
+- Wąska czynność (jedno źródło, jedno ćwiczenie, jeden pptx): użyj skilla wykonawczego wprost.
+- Oceniające skille (`audytor-materialow`, `krytyk-uczestnika`, `krytyk-trenera`) uruchamiaj w czystym kontekście (subagent albo nowa sesja) i nie poprawiaj materiałów w tym samym kroku.
+
+## Zasady, których nie łamiemy
+
+- Kryteria jakości są w jednym pliku: [docs/kryteria-jakosci.md](docs/kryteria-jakosci.md). Raporty podają ich ID. Zmiana reguły to zmiana tego pliku (i [docs/zasady-projektowania.md](docs/zasady-projektowania.md)), nigdy kopia w skillu.
+- Każde źródło ma oznaczenie (badanie, badanie dostawcy, raport, doniesienie, dokumentacja, własny pomiar), zastrzeżenie i datę sprawdzenia: [docs/zrodla-i-oznaczenia.md](docs/zrodla-i-oznaczenia.md). Nie wpisujemy liczb, cytatów ani DOI z pamięci modelu.
+- Jedna myśl na slajd, tekst co najmniej 40 px w talii HTML (20 pt w pptx).
+- Język polski. Angielskie słowo tylko, gdy jest w [docs/slownik.md](docs/slownik.md). W słowniku bez numerów wersji modeli.
+- Dane w ćwiczeniach są syntetyczne albo publiczne. Żadnych danych klientów ani danych osobowych uczestników w repo.
+- Decyzje, których agent nie może podjąć (licencje, zasady bezpieczeństwa firmy, wybór narzędzi), trafiają do [docs/pytania-otwarte.md](docs/pytania-otwarte.md).
+
+## Struktura
+
+```
+moduly/NN-nazwa/
+├── README.md            konspekt trenera (szablon: szablony/konspekt-trenera.md)
+├── slajdy/README.md     plan slajdów; slajdy/vK/ prezentacja (HTML, PDF, pptx, notatki)
+├── cwiczenia/cw-NN-*.md jedno ćwiczenie na plik (szablon: szablony/cwiczenie.md)
+├── materialy/zrodla.md  karta źródeł; handouty, benchmark.md
+└── przeglady/           raporty audytora i krytyków (RRRR-MM-DD-<skill>.md)
+one-pagery/              opisy szkoleń i ścieżek dla uczestników
+docs/                    zasady, kryteria, słownik, pytania otwarte
+.agents/skills/          skille projektu
+```
+
+## Polecenia
+
+```bash
+python .agents/skills/audytor-materialow/scripts/audyt.py --stan          # stan wszystkich modułów
+python .agents/skills/audytor-materialow/scripts/audyt.py --modul 01      # audyt modułu
+python .agents/skills/audytor-materialow/scripts/audyt.py --zrodla        # źródła do weryfikacji
+python .github/scripts/sprawdz_skille.py                                   # kontrola skilli (też w CI)
+```
+
+Python 3.9+. Skrypt pptx potrzebuje `pip install python-pptx pyyaml`.
+
+## Git
+
+- Pracujemy na gałęziach i przez pull requesty z opisem po polsku. Nie scalamy bez zgody właściciela repo.
+- Commit opisuje, co zmieniło się dla uczestnika albo trenera, nie tylko jakie pliki.
+- Po zmianie w module: wpis w sekcji „Historia edycji” konspektu.

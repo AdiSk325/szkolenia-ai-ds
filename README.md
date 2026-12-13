@@ -16,6 +16,8 @@ Repozytorium trenera. Zawiera plan cyklu 12 komplementarnych szkoleń o AI, od p
 | [docs/slownik.md](docs/slownik.md) | Żywy słownik pojęć: modele, dostawcy, sposoby dostępu, agenci, infrastruktura, bezpieczeństwo; z oznaczeniami źródeł |
 | [docs/pytania-otwarte.md](docs/pytania-otwarte.md) | Decyzje do podjęcia przed startem cyklu (licencje, narzędzia, dane, grupy) |
 | [szablony/](szablony/) | Szablony konspektu, ćwiczenia, planu slajdów, ankiety i karty źródeł |
+| [docs/kryteria-jakosci.md](docs/kryteria-jakosci.md) | Kryteria jakości z identyfikatorami; według nich piszą i oceniają ludzie i skille |
+| [.agents/skills/](.agents/skills/) | Skille agentów AI (orkiestrator, research, redaktor, ćwiczenia, pptx, audyt, krytycy UX, słownik, wideo); instrukcje dla agentów w [AGENTS.md](AGENTS.md) |
 
 ## Moduły
 
@@ -50,3 +52,5 @@ moduly/NN-nazwa/
 2. Zacznij od zdania „Po tym szkoleniu uczestnik…” i tezy, którą da się obalić. Dopiero potem slajdy.
 3. Przed pierwszą edycją przejdź checklistę z [docs/zasady-projektowania.md](docs/zasady-projektowania.md).
 4. Po każdej edycji zapisz wyniki ankiety i wnioski w sekcji „Historia edycji” konspektu.
+
+Z agentem AI (Claude Code, Codex, Gemini CLI, Antigravity): poproś np. „przygotuj moduł 02” albo „co jest do zrobienia w cyklu?”. Skill `orkiestrator-szkolen` przeprowadzi pracę przez pozostałe skille i bramki jakości; architektura w [.agents/skills/README.md](.agents/skills/README.md).

@@ -1,0 +1,27 @@
+{
+  "skill_name": "tworca-pptx",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Zrób pptx dla modułu 01 z planu slajdów.",
+      "expected_output": "Plik pptx bez błędów kontroli",
+      "files": [],
+      "expectations": [
+        "Użyto plan_do_specyfikacji.py i buduj_pptx.py",
+        "sprawdz_pptx.py nie zgłasza błędów",
+        "Notatki przeniesiono z notatki-prowadzacego-v2.md, bez TODO",
+        "Brakujące zrzuty zostały jako ramki do wstawienia i trafiły do Pytania otwarte"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Sprawdź ten plik pptx: moduly/NN/slajdy/v1/prezentacja-v1.pptx",
+      "expected_output": "Raport kontroli z ID kryteriów",
+      "files": [],
+      "expectations": [
+        "Uruchomiono sprawdz_pptx.py z --minuty z konspektu",
+        "Każda uwaga ma ID kryterium"
+      ]
+    }
+  ]
+}

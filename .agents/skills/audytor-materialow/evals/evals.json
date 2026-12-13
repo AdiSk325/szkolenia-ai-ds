@@ -1,0 +1,17 @@
+{
+  "skill_name": "audytor-materialow",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Czy moduł 01 jest gotowy do edycji?",
+      "expected_output": "Raport audytu z werdyktem",
+      "files": [],
+      "expectations": [
+        "Uruchomiono audyt.py --modul 01",
+        "Raport ma werdykt i tabelę ID, Waga, Gdzie, Co widzę, Propozycja",
+        "Placeholdery do uzupełnienia przez człowieka są w osobnej sekcji",
+        "Nie zmieniono żadnego pliku poza raportem"
+      ]
+    }
+  ]
+}
