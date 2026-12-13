@@ -1,0 +1,348 @@
+<!DOCTYPE html><html lang="pl"><head><meta charset="utf-8"><title>AI 101: kiedy ufać AI? (v4)</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"><style>/* Styl wizualny cyklu (docs/styl-wizualny.md): paleta projektu, Inter, kadr rośnie razem z myślą */
+section { padding:128px; background:#0B1F42; color:#C9D3E6; font-family:'Inter', Arial, sans-serif; font-size:44px; line-height:1.3; display:flex; flex-direction:column; }
+section.niebieski { background:#2870ED; color:#FBFCFF; }
+section.foot { padding:128px 128px 160px; }
+
+h1 { font-size:120px; line-height:1.02; font-weight:700; letter-spacing:-3px; color:#FFFFFF; margin:0; }
+h2 { font-size:72px; line-height:1.1; font-weight:600; letter-spacing:-1px; color:#FFFFFF; margin:0; }
+h3 { font-size:48px; line-height:1.15; font-weight:600; color:#FFFFFF; margin:0; }
+.niebieski h2, .niebieski h3 { color:#FBFCFF; }
+
+.tekst { font-size:44px; line-height:1.3; color:#C9D3E6; margin:0; }
+.niebieski .tekst { color:#FBFCFF; }
+.duzy { font-size:72px; line-height:1.12; font-weight:600; color:#FFFFFF; margin:0; }
+.wielki { font-size:120px; line-height:1.02; font-weight:700; letter-spacing:-3px; color:#FFFFFF; margin:0; }
+.liczba { font-size:200px; line-height:1; font-weight:700; letter-spacing:-6px; color:#FFFFFF; margin:0; }
+.klucz { color:#7FB2FF; }
+.cel { color:#FFB547; }
+.wygrywa { color:#3DD9A8; }
+.ryzyko { color:#FF7A66; }
+.stal { color:#8493AD; }
+.etykieta { font-size:32px; font-weight:600; color:#7FB2FF; margin:0; }
+.podpis { font-size:26px; line-height:1.3; color:#8493AD; margin:0; }
+.zrodlo { position:absolute; left:128px; bottom:64px; width:1664px; font-size:26px; color:#8493AD; margin:0; }
+.poglad { position:absolute; right:64px; bottom:40px; width:400px; text-align:right; font-size:26px; color:#8493AD; margin:0; }
+.niebieski .podpis { color:#E3ECFF; }
+
+.spacer { flex:1; }
+.row { display:flex; gap:48px; }
+.col { display:flex; flex-direction:column; gap:24px; }
+
+.dymek { background:#13294F; border:2px solid #1B3766; border-radius:36px; padding:40px 56px; }
+.dymek-ty { background:#2870ED; border-radius:36px; padding:40px 56px; }
+.dymek-ty p { color:#FBFCFF; }
+.karta { flex:1; background:#13294F; border-left:8px solid #2870ED; border-radius:12px; padding:40px 48px; display:flex; flex-direction:column; gap:12px; }
+.karta-cel { flex:1; background:#13294F; border-left:8px solid #FFB547; border-radius:12px; padding:40px 48px; display:flex; flex-direction:column; gap:12px; }
+.karta-ok { flex:1; background:#13294F; border-top:8px solid #3DD9A8; border-radius:12px; padding:36px 40px; display:flex; flex-direction:column; gap:16px; }
+.karta-stop { flex:1; background:#13294F; border-top:8px solid #FF7A66; border-radius:12px; padding:36px 40px; display:flex; flex-direction:column; gap:16px; }
+.kafel { flex:1; border:3px solid #1B3766; border-radius:20px; padding:40px; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; gap:8px; }
+.kafel .liczba-mala { font-size:96px; font-weight:700; line-height:1; color:#FFFFFF; margin:0; }
+.znacznik { width:88px; height:88px; border-radius:50%; border:5px solid #7FB2FF; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+.znacznik p { font-size:44px; font-weight:700; color:#7FB2FF; margin:0; }
+.znacznik.z1 { border-color:#FF7A66; } .znacznik.z1 p { color:#FF7A66; }
+.znacznik.z2 { border-color:#FFB547; } .znacznik.z2 p { color:#FFB547; }
+.znacznik.z3 { border-color:#3DD9A8; } .znacznik.z3 p { color:#3DD9A8; }
+.linia-zam { display:flex; gap:32px; align-items:baseline; border-bottom:2px dashed #1B3766; padding:20px 0; }
+.linia-zam .etykieta { width:260px; flex-shrink:0; }
+.wezel { background:#13294F; border:2px solid #1B3766; border-radius:16px; padding:24px 32px; display:flex; flex-direction:column; gap:6px; }
+.wezel .etykieta { font-size:28px; }
+.wezel p.tekst { font-size:40px; }
+.szablon { background:#13294F; border:2px dashed #7FB2FF; border-radius:16px; padding:36px 44px; }
+.szablon p { font-size:40px; line-height:1.45; color:#C9D3E6; margin:0; }
+.szablon .luka { color:#FFB547; font-weight:600; }
+
+/* odsłony: przed kliknięciem niewidoczne, po kliknięciu wjeżdżają */
+.fragment { opacity:0; }
+.fragment.visible { opacity:1; animation:wjazd 500ms ease-out both; }
+.rise { animation:wjazd 600ms ease-out both; animation-delay:calc(var(--i, 0) * 160ms); }
+@keyframes wjazd { from { opacity:0; transform:translateY(24px); } to { opacity:1; transform:translateY(0px); } }
+
+
+html,body{margin:0;padding:0;background:#222}
+section{width:1920px;height:1080px;box-sizing:border-box;position:relative;overflow:hidden;margin:0 auto 24px;page-break-after:always;break-after:page}
+aside{display:none!important}
+.rise{animation:none!important;opacity:1!important;transform:none!important}
+.fragment{opacity:1!important}
+@page{size:1920px 1080px;margin:0}
+@media print{body{background:none}section{margin:0}}
+</style></head><body>
+<section id="przycisk" lang="pl">
+<p class="etykieta rise" style="font-size:40px">AI 101: kiedy ufać AI?</p>
+<div class="spacer"></div>
+<div class="row" style="align-items:center; gap:96px">
+<div class="dymek-ty rise" style="--i:1; flex:1"><p class="wielki">Zawsze naciskam przycisk.</p></div>
+<svg class="rise" style="--i:2" aria-label="Duży okrągły przycisk z teleturnieju" width="360" height="360" viewBox="0 0 360 360"><rect x="60" y="250" width="240" height="60" rx="16" fill="#1B3766"/><ellipse cx="180" cy="250" rx="120" ry="34" fill="#13294F"/><ellipse cx="180" cy="200" rx="110" ry="60" fill="#FF7A66"/><ellipse cx="180" cy="190" rx="92" ry="44" fill="#FF9A8A"/></svg>
+</div>
+<div class="spacer"></div>
+<aside>Minuta 0:00–0:02. Zacznij od sceny, nie od powitania. „Wyobraźcie sobie gracza w teleturnieju, który naciska przycisk przy każdym pytaniu. Milczenie daje zero punktów, zgadywanie czasem coś daje. Czasem zna odpowiedź, czasem zgaduje, a ton ma zawsze ten sam. Poznajcie model językowy.” To metafora prowadząca całego szkolenia: wraca przy halucynacjach (zgadywanie się opłaca), przy granicy (gdzie gracz zna się na rzeczy) i w klamrze. W czacie link do ankiety „przed”, 30 sekund. Obietnica i plan na głos, nie na slajdzie: „Za półtorej godziny będziecie wiedzieć, kiedy ufać odpowiedzi, a kiedy ją sprawdzić, i wybierzecie jedno swoje zadanie, na którym zmierzymy cały cykl.” Przejście: „Zobaczcie dwa pytania do tego gracza.”</aside>
+</section>
+
+<section id="pokaz" lang="pl">
+<h2>Jedna rozmowa, dwie prośby</h2>
+<div class="col" style="margin-top:64px; gap:32px">
+<div class="row rise" style="--i:1; align-items:center; gap:40px"><div class="znacznik"><p>1</p></div><div class="dymek" style="flex:1"><p class="tekst">„Streść ten akapit w 3 zdaniach dla zarządu.”</p></div></div>
+<div class="row rise" style="--i:2; align-items:center; gap:40px"><div class="znacznik"><p>2</p></div><div class="dymek" style="flex:1"><p class="tekst">„Ile dokładnie słów ma ten akapit?”</p></div></div>
+</div>
+<div class="spacer"></div>
+<p class="duzy fragment">Która odpowiedź jest błędna?</p>
+<aside>Minuta 0:02–0:06. Pokazać, nie mówić. Nagranie 60 s (pewniejsze online niż pokaz na żywo): wklejony akapit z publicznego raportu (dane zielone), dwie prośby w jednej rozmowie. Bez komentarza o AI. Slajd zostaje na ekranie, gdy nagranie się kończy: sala pisze w czacie 1 albo 2. Dopiero potem pokazać licznik słów w edytorze (Word: pasek stanu). Ten sam akapit wraca w ćwiczeniu 1, zadania 1 i 3. Jeśli przy nagraniu model policzy dobrze, nagrać 3 próby w nowych rozmowach i pokazać rozrzut; to też jest dowód, że liczenie jest zawodne. Plan B bez nagrania: zrzuty ekranu obu odpowiedzi.</aside>
+</section>
+
+<section id="pewnosc" lang="pl">
+<div class="spacer"></div>
+<p class="wielki rise">Obie brzmiały tak samo pewnie.</p>
+<p class="wielki fragment" style="margin-top:32px"><span class="ryzyko">Poprawna była jedna.</span></p>
+<div class="spacer"></div>
+<aside>Minuta 0:06–0:07. Zdanie „Poprawna była jedna.” odsłoń kliknięciem po zebraniu głosów. Wniosek mówisz Ty: pewność tonu nic nie mówi o poprawności; dziś nauczymy się przewidywać, gdzie AI się pomyli. Zebrać odpowiedzi z czatu: ilu osobom wydawało się, że obie są dobre? Powiedzieć wprost: model nie ma wbudowanego „nie jestem pewien”, ton jest zawsze ten sam. Dlatego potrzebujemy mapy, gdzie się myli.</aside>
+</section>
+
+<section id="teza" lang="pl">
+<div class="spacer"></div>
+<p class="duzy rise">AI myli się w przewidywalnych miejscach.</p>
+<p class="wielki fragment" style="margin-top:40px"><span class="klucz">Umiesz przewidzieć, gdzie?</span></p>
+<div class="spacer"></div>
+<aside>Minuta 0:07–0:09. Teza do obalenia, powiedziana jako wyzwanie: „Za kwadrans każdy z Was sprawdzi to na sobie. Jeśli będziecie trafiać losowo, teza przegrywa i powiem to na głos.” Nie mów jeszcze, gdzie AI się myli; to odkryją sami w ćwiczeniu. Przejście: „Żeby zgadywać lepiej niż losowo, trzeba wiedzieć, co robi gracz, kiedy naciska przycisk.”</aside>
+</section>
+
+<section id="nastepne-slowo" style="padding:0" lang="pl">
+<img src="kadry/nastepne-slowo.jpg" data-video="/_blob/780f291618d581cdeb7fb8a285363f96" data-video-loop="off" data-video-start="click" alt="Animacja: model dopisuje zdanie słowo po słowie, wybierając słowa według prawdopodobieństwa; przy kursie euro wybiera liczbę, która pasuje, a nie prawdziwą" style="width:1920px; height:1080px; object-fit:cover">
+<aside>Minuta 0:09–0:12. Animacja „Następne słowo”, około 80 sekund; mówisz według animacje/nastepne-slowo/scenariusz.md. Klik uruchamia klip. Zanim klip ruszy: „Jak skończylibyście zdanie »Po spotkaniu wyślę notatkę do…«? Piszcie w czacie.” Potem klip. Kluczowe zdania: „Model za każdym razem wybiera słowo, które pasuje. Albo prawie.” Przy kursie euro: „Brzmi tak samo pewnie. Model nie zajrzał do NBP.” Procenty są poglądowe, nie z prawdziwego modelu. Najpierw zdanie bez słupków: „Jak skończylibyście to zdanie? Piszcie w czacie jedno słowo.” Klik: słupki. Schemat poglądowy, liczby wymyślone dla ilustracji, nie z prawdziwego modelu. Model językowy uczy się na ogromnej ilości tekstu przewidywać kolejny fragment. Odpowiedź to seria takich przewidywań, krok po kroku. Z tej prostej zasady biorą się i umiejętności (język, styl, struktura), i błędy: zdanie, które brzmi prawdopodobnie, nie musi być prawdziwe. Pytanie do sali: co by model dopisał, gdyby zamiast „notatkę” było „fakturę”? Kontekst zmienia prawdopodobieństwa, dlatego to, co mu dasz, ma znaczenie (moduł 03).</aside>
+</section>
+
+<section id="okno" lang="pl">
+<h2>Gracz widzi tylko to, co mu dasz</h2>
+<div class="row" style="margin-top:72px; gap:56px; align-items:stretch">
+<div class="karta-ok rise" style="--i:1"><h3 class="wygrywa">W oknie</h3><p class="tekst">cała rozmowa</p><p class="tekst">wklejone teksty</p><p class="tekst">instrukcje i pamięć</p><p class="tekst">wyniki z sieci</p></div>
+<div class="karta-stop fragment"><h3 class="ryzyko">Poza oknem</h3><p class="tekst">pliki na dysku</p><p class="tekst">ustalenia z korytarza</p><p class="tekst">kontekst firmy</p></div>
+</div>
+<aside>Minuta 0:12–0:14. Pytanie do sali: „Czego Copilot nie wiedział, kiedy ostatnio dał Wam słabą odpowiedź?” Okno kontekstowe to wszystko, co model widzi naraz. Czego nie ma w oknie, tego model nie wie, ale i tak odpowie, zgadując. Copilot Chat bez licencji Microsoft 365 Copilot pracuje na sieci i na tym, co wkleisz lub wgrasz. Wyjątek: w Outlooku odpowiada też na pytania o Twoją skrzynkę i kalendarz w ograniczonym zakresie. Od 15 kwietnia 2026 nie ma Copilota w Word, Excel, PowerPoint ani OneNote bez licencji (dokumentacja Microsoft). Szczegóły w appendixie.</aside>
+</section>
+
+<section id="kawalki" style="padding:0" lang="pl">
+<img src="kadry/kawalki-nie-litery.jpg" data-video="/_blob/76d47a3f5c028d83713cc19222b00e92" data-video-loop="off" data-video-start="click" alt="Animacja: słowo niewykonalne dzielone na cztery kawałki; model streszcza akapit dobrze, a liczbę słów zgaduje, bo widzi kawałki, nie słowa" style="width:1920px; height:1080px; object-fit:cover">
+<aside>Minuta 0:14–0:16. Animacja „Kawałki, nie litery”, około 80 sekund; mówisz według animacje/kawalki-nie-litery/scenariusz.md. To wyjaśnienie pokazu z początku: streszczenie dobrze, liczenie źle. Kluczowe zdania: „Model widzi cztery kawałki, nie dwanaście liter.” „Licz w Excelu, nie w czacie.” Podział na kawałki i liczby na kadrze są poglądowe. Słowo „tokeny” odsłoń kliknięciem, gdy je nazywasz. Że polski tekst dzieli się na więcej tokenów niż angielski i że to jeden z powodów, dla których liczenie słów bywa zawodne, mówisz Ty; nie ma tego na slajdzie. Pytanie do sali: „Na ile kawałków model podzieli słowo »najprawdopodobniej«?” Nikt nie wie i o to chodzi: model nie widzi liter tak jak my. Podział na slajdzie jest poglądowy: każdy model ma własny tokenizator. Token to słowo, część słowa albo znak. W tokenach liczy się okno kontekstowe i za tokeny płaci się w API. Uczciwie: badania pokazują, że błędy w liczeniu liter rosną z liczbą powtarzających się liter i długością słowa, a nie tylko z tokenizacją (Fu i in., arXiv 2412.18626, 2024). Wniosek praktyczny jest prosty: do dokładnego liczenia używaj narzędzia (edytor, Excel, kod), nie samego modelu.</aside>
+</section>
+
+<section id="zgadywanie" class="foot" lang="pl">
+<p class="etykieta rise">Dlaczego gracz zgaduje</p>
+<div class="row" style="margin-top:48px; gap:96px; align-items:flex-end">
+<div class="col rise" style="--i:1; flex:1"><p class="liczba"><span class="ryzyko">75%</span></p><p class="tekst">błędów u modelu, który prawie nigdy nie mówi „nie wiem”</p></div>
+<div class="col fragment" style="flex:1"><p class="liczba"><span class="wygrywa">26%</span></p><p class="tekst">u modelu, który w połowie pytań przyznaje się do niewiedzy</p></div>
+</div>
+<p class="zrodlo">badanie dostawcy · OpenAI, wrzesień 2025 · test krótkich pytań o fakty</p>
+<aside>Minuta 0:16–0:19. Wracamy do teleturnieju: przycisk naciśnięty zawsze to dokładnie to, co mierzyło to badanie. Halucynacja to wiarygodnie brzmiąca, ale fałszywa odpowiedź. OpenAI (Kalai i in., wrzesień 2025, „Why language models hallucinate”) tłumaczy ją dwojako: w treningu nie ma etykiet „prawda / fałsz”, a rzadkich faktów (czyjeś urodziny) nie da się przewidzieć z wzorców; a testy, które liczą tylko trafienia, nagradzają zgadywanie zamiast „nie wiem”. Liczby z testu SimpleQA: model o4-mini odmawiał w 1% pytań, mylił się w 75%, trafiał w 24%; gpt-5-thinking-mini odmawiał w 52%, mylił się w 26%, trafiał w 22%. Trafność prawie ta sama, błędów trzy razy mniej. Zastrzeżenie: to dostawca opisuje własne modele, a test dotyczy krótkich pytań o fakty bez wyszukiwania.</aside>
+</section>
+
+<section id="data" lang="pl">
+<h2>Gracz wie tyle, ile przeczytał do pewnej daty</h2>
+<div class="row" style="margin-top:96px; gap:0; align-items:stretch; height:120px">
+<div class="rise" style="--i:1; flex:3; background:#2870ED; border-radius:12px 0 0 12px"></div>
+<div class="fragment" style="flex:1; border:3px dashed #FF7A66; border-radius:0 12px 12px 0"></div>
+</div>
+<div class="row" style="margin-top:24px"><p class="tekst" style="flex:3">dane treningowe</p><p class="tekst ryzyko" style="flex:1">luka do dziś</p></div>
+<div class="spacer"></div>
+<p class="duzy fragment">Kurs, cena, przepis: <span class="klucz">czy szukał w sieci?</span></p>
+<aside>Minuta 0:19–0:21. Pytanie do sali: „Kto z Was pytał AI o coś, co zmieniło się w tym miesiącu?” Data wiedzy (knowledge cutoff) to moment, do którego sięgają dane treningowe. O późniejszych sprawach model wie tylko wtedy, gdy korzysta z wyszukiwania albo dostał dokument. W Copilot Chat wyszukiwanie w sieci jest domyślnie włączone, ale administrator może je wyłączyć, a użytkownik może wyłączyć przełącznik „Web content”. Do Bing trafia kilka słów zapytania wygenerowanego z promptu, nie cały prompt (dokumentacja Microsoft „Data, privacy, and security for web search”). Pokazać, gdzie w odpowiedzi widać cytowane źródła.</aside>
+</section>
+
+<section id="trzy-rzeczy" lang="pl">
+<h2>Firma, model, aplikacja: trzy różne rzeczy</h2>
+<table style="margin-top:56px; width:1664px; font-size:40px; line-height:1.5; color:#C9D3E6; border-collapse:collapse">
+<tr><th style="text-align:left; color:#7FB2FF">Firma</th><th style="text-align:left; color:#7FB2FF">Model</th><th style="text-align:left; color:#7FB2FF">Aplikacja</th></tr>
+<tr><td>OpenAI</td><td>GPT</td><td>ChatGPT</td></tr>
+<tr><td>Anthropic</td><td>Claude</td><td>Claude</td></tr>
+<tr><td>Google</td><td>Gemini</td><td>Gemini</td></tr>
+<tr><td>Microsoft</td><td>modele OpenAI i innych</td><td>Copilot</td></tr>
+<tr><td>SpeakLeash, NASK</td><td>Bielik, PLLuM</td><td>otwarte, do pobrania</td></tr>
+</table>
+<aside>Minuta 0:21–0:25. Pytanie do sali: „Z jakiego modelu korzysta Copilot, którego używacie?” Większość nie wie, i to jest w porządku; ważne, żeby wiedzieć, że to pytanie ma sens. Po co to wiedzieć: gdy ktoś mówi „AI się myli”, pytamy, która aplikacja, na jakim modelu, z wyszukiwaniem czy bez. Ta sama firma ma zwykle rodzinę modeli, chatbota dla ludzi, API dla programistów i narzędzia do kodowania. Microsoft w Copilot korzysta głównie z modeli OpenAI, a także innych dostawców [sprawdzić przed edycją, które modele są dostępne w naszym tenancie]. Modele otwartowagowe (wagi do pobrania) można uruchomić u siebie: Llama, Gemma, Mistral, Qwen, DeepSeek; polskie Bielik i PLLuM. Szczegóły i licencje w słowniku, sekcje 2–3, i w appendixie. Wersji modeli celowo nie podajemy, zmieniają się co kilka tygodni.</aside>
+</section>
+
+<section id="cw1" data-rola="cwiczenie" class="niebieski" lang="pl">
+<h2>Zgadnij, gdzie AI się pomyli</h2>
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:24px 64px; margin-top:56px">
+<p class="tekst">1 · Streszczenie akapitu</p><p class="tekst">4 · Dzisiejszy kurs EUR</p>
+<p class="tekst">2 · Mail z odmową</p><p class="tekst">5 · Cytat z Kodeksu pracy</p>
+<p class="tekst">3 · Liczba słów w akapicie</p><p class="tekst">6 · Trzy artykuły z DOI</p>
+</div>
+<div class="spacer"></div>
+<p class="duzy" style="color:#FBFCFF">Da radę czy pomyli się?</p>
+<aside>Minuta 0:25–0:37. Karta zadań z pełną treścią w materiałach (ćwiczenie 1). Krok 1: 2 minuty na przewidywania, zapisane przed wklejaniem. Krok 2: każde zadanie w nowej rozmowie. Krok 3: klucz na następnym slajdzie. Krok 4: wynik X/6 do czatu spotkania. Dzień przed szkoleniem przejść wszystkie zadania w narzędziu uczestników, z wyszukiwaniem włączonym i wyłączonym, i zapisać wyniki. Jeśli zadanie 3 albo 5 wychodzi dobrze, zostawić je i omówić jako dowód, że granica się przesuwa.</aside>
+</section>
+
+<section id="granica" style="padding:0" lang="pl">
+<img src="kadry/poszarpana-granica.jpg" data-video="/_blob/8d6f03d74784f2faf1cecf99d525971c" data-video-loop="off" data-video-start="click" alt="Animacja: poszarpana granica między zadaniami w zasięgu AI, jak streszczenie i mail, a zadaniami tuż za granicą, jak liczba słów, kurs euro, cytat i DOI" style="width:1920px; height:1080px; object-fit:cover">
+<aside>Minuta 0:37–0:39. Animacja „Poszarpana granica”, około 80 sekund; mówisz według animacje/poszarpana-granica/scenariusz.md. To odsłona klucza ćwiczenia 1: sześć zadań z karty trafia na mapę. Najważniejszy moment: liczba słów jest w tym samym akapicie co streszczenie, a już za granicą. Pojęcie „poszarpana granica” pochodzi z badania Harvard i BCG (appendix, slajd „Granica”); kształt na animacji jest poglądowy. Przejście: „A jak poszło Wam?”</aside>
+</section>
+
+<section id="cw1-wynik" lang="pl">
+<p class="etykieta rise">Wasz wynik</p>
+<p class="liczba rise" style="--i:1; margin-top:24px">__ / 6</p>
+<div class="row" style="margin-top:56px; gap:56px; align-items:stretch">
+<div class="karta-ok"><h3 class="wygrywa">Mocne: język</h3><p class="tekst">streszczenie, mail, ton</p></div>
+<div class="karta-stop"><h3 class="ryzyko">Słabe: fakty i liczenie</h3><p class="tekst">liczby, daty, cytaty, źródła</p></div>
+</div>
+<aside>Minuta 0:39–0:42. Wpisać średnią z czatu na żywo. Jeśli średnia jest bliska 3/6, teza przegrywa: powiedzieć to i zapytać, co zaskoczyło. Jeśli 5–6/6, teza się broni. Pytania: co łączy zadania 3–6? (dokładne liczenie, aktualne fakty, dosłowne cytaty, źródła bibliograficzne). Co łączy 1–2? (język, struktura, styl). Jak sprawdzić zadanie 6? (wyszukać DOI w doi.org). Nazwa zjawiska: poszarpana granica (jagged frontier) z badania Harvardu i BCG na 758 konsultantach; liczby w appendixie, jeśli ktoś zapyta. Wniosek do zapisania: AI jest mocne w języku, słabe w faktach, których nie widzi, i w precyzyjnym liczeniu bez narzędzi.</aside>
+</section>
+
+<section id="przypisy" class="foot" lang="pl">
+<p class="etykieta rise">636 przypisów z czatu</p>
+<div class="row" style="margin-top:48px; gap:96px; align-items:flex-end">
+<div class="col rise" style="--i:1; flex:1"><p class="liczba"><span class="ryzyko">55%</span></p><p class="tekst">zmyślonych w starszym modelu</p></div>
+<div class="col fragment" style="flex:1"><p class="liczba"><span class="cel">18%</span></p><p class="tekst">w nowszym. Mniej, ale wciąż prawie co piąty.</p></div>
+</div>
+<p class="zrodlo">badanie · Walters, Wilder, Scientific Reports 2023 · GPT-3.5 i GPT-4 · pokazuje mechanizm, nie wynik Copilota</p>
+<aside>Minuta 0:42–0:45. Walters i Wilder, Scientific Reports, wrzesień 2023: 84 krótkie prace przeglądowe, 636 przypisów. Zmyślonych: 55% w GPT-3.5 (122 z 222) i 18% w GPT-4 (ok. 74 z 414); w prawdziwych przypisach też były błędy w autorach, latach, numerach. Modele są dziś lepsze, a z wyszukiwaniem podają linki, ale mechanizm zostaje: model tworzy prawdopodobnie brzmiące źródła. Przykład z życia: w sprawie Mata v. Avianca (sąd federalny w Nowym Jorku, 22 czerwca 2023) prawnicy złożyli pismo z wymyślonymi przez ChatGPT orzeczeniami i zapłacili 5000 USD kary. Każde źródło od AI otwieramy i sprawdzamy.</aside>
+</section>
+
+<section id="sprawdz" lang="pl">
+<h2>Ufam czy sprawdzam?</h2>
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:40px; margin-top:72px">
+<div class="karta fragment"><p class="etykieta">język, ton, układ</p><h3>Czytam i poprawiam</h3></div>
+<div class="karta-cel fragment"><p class="etykieta cel">liczba, suma, procent</p><h3>Przeliczam w Excelu</h3></div>
+<div class="karta-cel fragment"><p class="etykieta cel">kurs, cena, przepis</p><h3>Idę do źródła</h3></div>
+<div class="karta-cel fragment"><p class="etykieta cel">cytat, artykuł, DOI</p><h3>Otwieram oryginał</h3></div>
+</div>
+<aside>Minuta 0:45–0:48. Kulminacja: framework „ufam czy sprawdzam”, odsłaniany kartą po karcie. Teza obroniona (albo obalona) w ćwiczeniu; teraz zamieniamy ją na regułę na co dzień. Gracz z teleturnieju jest świetny w języku, tonie i układzie: tam czytam i poprawiam. W faktach i liczeniu naciska przycisk tak samo pewnie: tam sprawdzam, każda rzecz w minutę. Pełna tabela jest w materiale po szkoleniu. Ta tabela jest też w ściądze dla uczestników. Zasada: im bardziej konkretna i sprawdzalna odpowiedź (liczba, nazwa, data, cytat), tym bardziej trzeba ją sprawdzić.</aside>
+</section>
+
+<section id="gdzie-nie" lang="pl">
+<h2>Gdzie AI nie pomaga albo szkodzi</h2>
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:48px; margin-top:80px">
+<div class="karta-stop rise" style="--i:1"><h3>Decyzje o ludziach</h3></div>
+<div class="karta-stop rise" style="--i:2"><h3>Prawo, zdrowie, podatki bez sprawdzenia</h3></div>
+<div class="karta-stop rise" style="--i:3"><h3>Nauka od zera i relacje</h3></div>
+<div class="karta-stop rise" style="--i:4"><h3>Świeże fakty bez sieci</h3></div>
+</div>
+<aside>Minuta 0:48–0:50. Granica czyni regułę wiarygodną. Decyzje o ludziach: AI może pomóc przygotować materiał, nie decyduje (i to jest też kwestia prawa, AI Act traktuje systemy do rekrutacji i oceny pracowników jako wysokiego ryzyka). Porady: w badaniu Stanford modele ogólne halucynowały w 69–88% konkretnych pytań o orzeczenia sądów federalnych USA (Dahl i in., Journal of Legal Analysis 2024; GPT-3.5 i Llama 2). Proces jako cel: skrót zabiera umiejętność. Świeże fakty: patrz data wiedzy. Pytanie do sali w czacie: co dopisałbyś do tej listy ze swojej pracy?</aside>
+</section>
+
+<section id="dane" lang="pl">
+<h2>Odpowiadasz za to, gdzie trafiają Twoje dane</h2>
+<div class="row" style="margin-top:72px; gap:40px; align-items:stretch">
+<div class="karta-ok rise" style="--i:1"><h3 class="wygrywa">Zielone</h3><p class="tekst">publiczne i własne teksty, firmowe narzędzie</p></div>
+<div class="karta-cel rise" style="--i:2"><h3 class="cel">Żółte</h3><p class="tekst">dane osobowe: najpierw anonimizuj</p></div>
+<div class="karta-stop rise" style="--i:3"><h3 class="ryzyko">Czerwone</h3><p class="tekst">dane firmy w prywatnym narzędziu</p></div>
+</div>
+<div class="spacer"></div>
+<p class="podpis">wersja robocza · do potwierdzenia z działem bezpieczeństwa</p>
+<aside>Minuta 0:50–0:54. Zdanie otwierające: „Odpowiadamy nie za to, czy AI się pomyli, tylko za to, gdzie trafiają nasze dane.” Kolor zależy od dwóch rzeczy: jakie to dane i w jakim narzędziu. Firmowy Copilot Chat po zalogowaniu kontem służbowym ma ochronę danych firmowych: prompty i odpowiedzi zostają w granicach usługi Microsoft 365 i nie trenują modeli. Prywatne konto w darmowym chatbocie tego nie gwarantuje. Zasady są robocze, dopóki nie potwierdzi ich dział bezpieczeństwa [osoba kontaktowa]. Wątpliwość = żółte = zapytaj.</aside>
+</section>
+
+<section id="cw2" data-rola="cwiczenie" class="niebieski" lang="pl">
+<h2>Zielone, żółte czy czerwone?</h2>
+<div class="col" style="margin-top:56px; gap:20px">
+<p class="tekst">3 · Mail klienta z numerem umowy, prywatny ChatGPT</p>
+<p class="tekst">4 · Ten sam mail, firmowy Copilot Chat</p>
+<p class="tekst">7 · Oceny roczne zespołu: „kogo zwolnić?”</p>
+<p class="tekst">… i 5 innych sytuacji na karcie</p>
+</div>
+<div class="spacer"></div>
+<p class="duzy" style="color:#FBFCFF">Kolor i jedno słowo: dlaczego?</p>
+<aside>Minuta 0:54–1:02. Pełna karta 8 sytuacji w materiałach (ćwiczenie 2). Online bez pokoi: głosowanie w ankiecie Teams na każdą kartę. Obserwować karty, przy których pary się kłócą; to najlepszy materiał do omówienia. Klucz jest propozycją do uzgodnienia z działem bezpieczeństwa.</aside>
+</section>
+
+<section id="cw2-klucz" lang="pl">
+<h2>Ta sama treść, inne narzędzie, inny kolor</h2>
+<div class="col" style="margin-top:64px; gap:28px">
+<div class="row" style="align-items:center; gap:32px"><div class="znacznik z1"><p>3</p></div><p class="tekst" style="flex:1">mail klienta, prywatny ChatGPT</p><p class="duzy ryzyko" style="font-size:48px">czerwone</p></div>
+<div class="row fragment" style="align-items:center; gap:32px"><div class="znacznik z2"><p>4</p></div><p class="tekst" style="flex:1">ten sam mail, firmowy Copilot</p><p class="duzy cel" style="font-size:48px">żółte</p></div>
+<div class="row fragment" style="align-items:center; gap:32px"><div class="znacznik z1"><p>7</p></div><p class="tekst" style="flex:1">„kogo zwolnić?”</p><p class="duzy ryzyko" style="font-size:48px">czerwone</p></div>
+</div>
+<div class="spacer"></div>
+<p class="podpis">propozycja klucza · do potwierdzenia z działem bezpieczeństwa</p>
+<aside>Minuta 1:02–1:05. Zacząć od kart 3 i 4: ta sama treść, inne narzędzie, inny kolor. Potem karta 7: czerwona nie przez dane, tylko przez decyzję o człowieku. Pełny klucz 8 kart w ćwiczeniu 2. Karty z największą liczbą rozbieżności trafiają do FAQ w materiałach.</aside>
+</section>
+
+<section id="cw3" data-rola="cwiczenie" class="niebieski" lang="pl">
+<h2>Twoje zadanie kotwica</h2>
+<div class="row" style="margin-top:64px; gap:48px">
+<div class="col" style="flex:1"><p class="liczba" style="font-size:96px; color:#FBFCFF">1×</p><p class="tekst">powtarzalne co najmniej raz w tygodniu</p></div>
+<div class="col" style="flex:1"><p class="liczba" style="font-size:96px; color:#FBFCFF">✓</p><p class="tekst">zielone albo da się je zanonimizować</p></div>
+<div class="col" style="flex:1"><p class="liczba" style="font-size:96px; color:#FBFCFF">20+</p><p class="tekst">minut, żeby było co mierzyć</p></div>
+</div>
+<div class="spacer"></div>
+<p class="duzy" style="color:#FBFCFF; font-size:56px">Zapisz: zadanie, czas bez AI, trzy kryteria „dobrze zrobione”.</p>
+<aside>Minuta 1:05–1:20. Reguła cyklu na głos: „Spróbuj z AI. Zostań, jeśli wygrywa.” Zadanie kotwica to jedno zadanie, które wraca w każdym module cyklu; dziś mierzymy czas bez AI. Instrukcja: wypisz 3 zadania tygodniowe z tekstem, danymi lub kodem; wybierz jedno, które spełnia trzy warunki; zapisz czas bez AI (jeśli nie wiesz, zmierz w tym tygodniu, zanim użyjesz AI); zapisz 3 kryteria jakości, to będzie rubryka do końca cyklu; wpisz do arkusza cyklu [link]. Zajrzyj do czatu: zawęź zadania zbyt ogólne („pisanie maili”) i odeślij czerwone („analiza danych klientów”). Na koniec 3–4 osoby czytają swoje zadanie. Pytanie do sali: kto wybrał zadanie, którego nie lubi? Takie dają najlepszą motywację. Przykłady dobrych zadań kotwic dla czterech ról (lider, analityk, programista, specjalista) są w appendixie i w materiale po szkoleniu: pokaż, gdy ktoś nie ma pomysłu.</aside>
+</section>
+
+<section id="na-wynos" lang="pl">
+<h2>Na jutro rano</h2>
+<div class="row" style="margin-top:64px; gap:56px; align-items:stretch">
+<div class="col rise" style="--i:1; flex:1; gap:16px">
+<p class="etykieta">ufam i czytam</p><p class="tekst">język, ton, układ, streszczenie</p>
+<p class="etykieta" style="margin-top:24px">sprawdzam w minutę</p><p class="tekst">liczby, daty, cytaty, źródła, świeże fakty</p>
+</div>
+<div class="szablon rise" style="--i:2; flex:1.2">
+<p>Zadanie kotwica: <span class="luka">____</span></p>
+<p>Czas bez AI: <span class="luka">____</span> min</p>
+<p>Dobrze zrobione, gdy: <span class="luka">____</span></p>
+</div>
+</div>
+<aside>Minuta 1:20–1:24. Artefakt na wynos: karta „ufam czy sprawdzam” i karta zadania kotwicy. Wezwanie do jednej czynności: zmierzyć czas zadania kotwicy bez AI i wpisać do arkusza. Ściąga AI 101 w materiałach [link]. Ankieta „po” ma dwa pytania modułowe: jak pewnie oceniasz, kiedy odpowiedź AI wymaga sprawdzenia (1–5), i czy wiesz, jakich danych nie wklejać. Pre-mortem do zadania sali, jeśli zostanie czas: „Jest miesiąc po szkoleniu i nikt nie zmierzył zadania. Dlaczego?”</aside>
+</section>
+
+<section id="wedka" lang="pl">
+<h2>Dalej na własną rękę</h2>
+<div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:32px 40px; margin-top:56px; align-items:center">
+<div class="wezel rise" style="--i:1"><p class="etykieta">dostawca</p><p class="tekst">Microsoft Learn · OpenAI Academy</p></div>
+<div></div>
+<div class="wezel rise" style="--i:2"><p class="etykieta">kurs</p><p class="tekst">Elements of AI · How I use LLMs</p></div>
+<div class="wezel rise" style="--i:3"><p class="etykieta">podcast · PL</p><p class="tekst">AI CODZIENNIE</p></div>
+<div class="dymek-ty rise" style="text-align:center; padding:32px"><p class="duzy" style="font-size:56px; color:#FBFCFF">Twoja kotwica</p></div>
+<div class="wezel rise" style="--i:4"><p class="etykieta">wywiad · PL</p><p class="tekst">prof. Andrzej Dragan</p></div>
+<div></div>
+<div class="wezel rise" style="--i:5"><p class="etykieta">debata</p><p class="tekst">Czy AI pomoże Polsce? · Will AI Make Work Obsolete?</p></div>
+<div></div>
+</div>
+<aside>Minuta 1:24–1:27. Mapa wokół zadania kotwicy, nie lista kursów. Linki wklej do czatu; opisy i zastrzeżenia są w konspekcie (sekcja „Dalej na własną rękę”) i w materiale po szkoleniu. Microsoft Learn: ścieżka o Copilot Chat. OpenAI Academy: kursy dostawcy. Elements of AI: podstawy po polsku. How I use LLMs: dwie godziny codziennej pracy eksperta z modelami, po angielsku. AI CODZIENNIE: 3 minuty dziennie po polsku. Prof. Andrzej Dragan: szeroka rozmowa po polsku. Debaty: polski panel i Open to Debate. Ankieta: po który materiał sięgniesz najpierw?</aside>
+</section>
+
+<section id="klamra" lang="pl">
+<div class="spacer"></div>
+<p class="duzy rise">Gracz zawsze naciska przycisk.</p>
+<p class="wielki fragment" style="margin-top:40px">Model przewiduje. <span class="klucz">Ty sprawdzasz.</span></p>
+<div class="spacer"></div>
+<p class="tekst fragment"><span class="cel">Spróbuj z AI. Zostań, jeśli wygrywa.</span></p>
+<aside>Minuta 1:27–1:30. Klamra do teleturnieju i do pokazu z początku. „Gracz zawsze naciska przycisk. Nie zmienimy go. Możemy zmienić siebie: wiemy już, w których kategoriach zna odpowiedź, a w których zgaduje.” Jedno zdanie do zapamiętania i klamra do pokazu z początku: streszczenie było dobre, liczba słów nie. Potem pytania z czatu.</aside>
+</section>
+
+<section id="sep-app" lang="pl">
+<div class="spacer"></div><h2 class="stal">Na pytania z sali</h2><div class="spacer"></div>
+<aside>Appendix. Nie pokazujesz go po kolei; wracasz tu przy pytaniach z czatu.</aside>
+</section>
+
+<section id="granica-badanie" class="foot" lang="pl">
+<p class="etykieta">Harvard i BCG, 758 konsultantów</p>
+<div class="row" style="margin-top:48px; gap:96px; align-items:flex-end">
+<div class="col" style="flex:1"><p class="liczba"><span class="wygrywa">+32%</span></p><p class="tekst">jakości w zadaniach, które AI dobrze zna</p></div>
+<div class="col" style="flex:1"><p class="liczba"><span class="ryzyko">−19 pp</span></p><p class="tekst">poprawnych rozwiązań tuż za granicą</p></div>
+</div>
+<p class="zrodlo">badanie · GPT-4, 2023 · pokazuje mechanizm, nie wynik Copilota</p>
+<aside>Na pytanie „czy są na to badania?” po ćwiczeniu 1. To samo, co w ćwiczeniu 1, tylko na dużej próbie. W zasięgu AI: o 12,2% więcej zadań, ok. 25% szybciej, o 32% wyższa jakość (wersja opublikowana; robocza z 2023 podawała ponad 40%, trzymamy się 32%). Tuż za granicą: o 19 punktów procentowych mniej poprawnych rozwiązań. Granica jest poszarpana: zadania obok siebie, jedno w zasięgu, drugie nie, i nie widać tego z góry. Dlatego ćwiczenie 1 jest ważne: uczy przewidywać. Źródło: Dell’Acqua i in., Organization Science, marzec 2026 (preprint SSRN 2023).</aside>
+</section>
+
+<section id="kotwice" lang="pl">
+<h2>Dobre zadania kotwice</h2>
+<table style="margin-top:48px; width:1664px; font-size:36px; line-height:1.45; color:#C9D3E6; border-collapse:collapse">
+<tr><th style="text-align:left; color:#7FB2FF">Rola</th><th style="text-align:left; color:#7FB2FF">Zadanie</th><th style="text-align:left; color:#7FB2FF">Dobrze, gdy…</th></tr>
+<tr><td>Lider</td><td>notatka po spotkaniu</td><td>każde zadanie ma osobę i termin</td></tr>
+<tr><td>Analityk</td><td>komentarz do raportu</td><td>liczby zgadzają się z raportem</td></tr>
+<tr><td>Programista</td><td>opis pull requesta</td><td>co, dlaczego, jak przetestowano</td></tr>
+<tr><td>Specjalista</td><td>odpowiedź na zapytanie</td><td>pytający nie musi dopytywać</td></tr>
+</table>
+<aside>Pokazać w trakcie ćwiczenia 3, gdy ktoś nie ma pomysłu. Pełne kryteria (po 3 na zadanie) w materiałach ćwiczenia 3. Kto nie ma powtarzalnego zadania, wybiera najbliższe z listy.</aside>
+</section>
+
+<section id="ai-act" lang="pl">
+<h2>AI Act: kompetencje w zakresie AI</h2>
+<div class="col" style="margin-top:56px; gap:28px">
+<p class="tekst">Od 2 lutego 2025 art. 4 wymagał „wystarczającego poziomu” kompetencji u osób używających AI w firmie.</p>
+<p class="tekst">Od 27 lipca 2026, po zmianie (Digital Omnibus), firmy mają <span class="klucz">wspierać rozwój</span> tych kompetencji.</p>
+</div>
+<div class="spacer"></div>
+<p class="podpis">dokumentacja · rozporządzenie (UE) 2026/1744 · nie jest poradą prawną</p>
+<aside>Gdy ktoś zapyta, czy to szkolenie jest „obowiązkowe z AI Act”: art. 4 w nowym brzmieniu mówi o środkach wspierających rozwój kompetencji; nie określa formy szkolenia. Nie strasznie, nie obiecujmy zgodności. Pytania prawne kierować do działu prawnego. Terminy dla systemów wysokiego ryzyka Omnibus przesunął; nie podawać dat z pamięci.</aside>
+</section>
+
+</body></html>

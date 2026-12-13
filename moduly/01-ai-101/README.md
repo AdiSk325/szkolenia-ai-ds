@@ -1,6 +1,6 @@
 # 01. AI 101: jak to działa i gdzie się myli
 
-Konspekt trenera. Prezentacja v3: [PDF](slajdy/v3/prezentacja-v3.pdf), [notatki prowadzącego](slajdy/v3/notatki-prowadzacego-v3.md), wersja żywa https://claude.ai/artifact/1GWrYYje7uigtgeYGiyK9r.
+Konspekt trenera. Prezentacja v4 (opowieść o teleturnieju, trzy animacje): [PDF](slajdy/v4/prezentacja-v4.pdf), [notatki prowadzącego](slajdy/v4/notatki-prowadzacego-v4.md), wersja żywa https://claude.ai/artifact/1Y2Txrak5hR6cncGhevgGa. Materiał dla uczestnika po szkoleniu: [po-szkoleniu.md](materialy/po-szkoleniu.md) ([PDF](materialy/po-szkoleniu.pdf)). Poprzednia wersja: [v3](slajdy/v3/).
 
 | | |
 | --- | --- |
@@ -11,7 +11,7 @@ Konspekt trenera. Prezentacja v3: [PDF](slajdy/v3/prezentacja-v3.pdf), [notatki 
 | Liczba osób | do 25 |
 | Wymagania wstępne | nic |
 | Narzędzia i dostępy | zatwierdzony chatbot (np. Copilot Chat) |
-| Status | materiały gotowe (prezentacja v3, notatki, dokumenty robocze); do pierwszej edycji |
+| Status | wersja alternatywna v4 do akceptacji trenera (13.12.2026); v3 zostaje jako wersja zapasowa |
 | Fakty o narzędziach sprawdzone | 12.12.2026, [weryfikacja](materialy/claude-docs/weryfikacja-zrodel.md); powtórzyć tydzień przed edycją |
 
 ## Po tym szkoleniu uczestnik…
@@ -35,19 +35,36 @@ Uczestnik potrafi:
 3. zaklasyfikować 5 przypadków danych jako zielone, żółte lub czerwone
 4. wybrać swoje zadanie kotwicę i zmierzyć jego czas bez AI
 
+## Opowieść
+
+Jeden wątek (kryteria A1–A8): AI odpowiada zawsze tym samym pewnym tonem, czy zna odpowiedź, czy zgaduje, więc to my musimy wiedzieć, gdzie sprawdzać. Metafora prowadząca: **gracz w teleturnieju, który zawsze naciska przycisk**. Milczenie daje zero punktów, zgadywanie czasem coś daje, więc gracz naciska zawsze. Wraca przy halucynacjach (zgadywanie się opłaca, badanie OpenAI), przy granicy (w których kategoriach gracz zna się na rzeczy) i w klamrze („Gracz zawsze naciska przycisk. Model przewiduje. Ty sprawdzasz.”).
+
+| Akt | Co się dzieje | Kadry |
+| --- | --- | --- |
+| Wstęp (0:00–0:09) | Hak „Zawsze naciskam przycisk.”, pokaz: jedna rozmowa, dwie prośby; obie odpowiedzi tak samo pewne; teza jako wyzwanie | scena, pytanie, przed i po, pytanie |
+| Budowanie (0:09–0:25) | Animacja „Następne słowo”, okno kontekstowe, animacja „Kawałki, nie litery”, zgadywanie się opłaca (75% i 26%), data wiedzy, firma, model i aplikacja | animacja, schemat, animacja, liczba, schemat, narzędzie |
+| Kulminacja (0:25–0:48) | Ćwiczenie 1 „Zgadnij, gdzie AI się pomyli”, animacja „Poszarpana granica” jako odsłona klucza, wynik sali (teza może przegrać), zmyślone przypisy, karta „ufam czy sprawdzam” | ćwiczenie, animacja, wynik sali, liczba, schemat odsłaniany |
+| Zakończenie (0:48–1:30) | Gdzie AI nie pomaga, dane zielone, żółte, czerwone (ćwiczenie 2), zadanie kotwica (ćwiczenie 3), na jutro, wędka jako mapa, klamra do teleturnieju | przed i po, ćwiczenie, na wynos, mapa, klamra |
+
+**Animacje** (Manim, schematy poglądowe, bez dźwięku; prowadzący mówi według scenariusza): [Następne słowo](animacje/nastepne-slowo/), [Kawałki, nie litery](animacje/kawalki-nie-litery/), [Poszarpana granica](animacje/poszarpana-granica/). Pliki MP4 są poza repo, w plikach projektu `szkolenia-ai/animacje/01-ai-101/`.
+
+**Na wynos:** karta „Ufam czy sprawdzam” (język, ton, układ: czytam i poprawiam; liczby i suma: przeliczam w Excelu; kurs, cena, przepis: idę do źródła; cytat, artykuł, DOI: otwieram oryginał) i karta zadania kotwicy z czasem bez AI. **Miara sukcesu:** liczba osób, które w ciągu tygodnia zapiszą czas zadania kotwicy bez AI.
+
 ## Agenda
 
 | Czas | Blok | Forma | Po co |
 | --- | --- | --- | --- |
-| 0:00–0:05 | Pokaz: jedna rozmowa, dwie prośby o ten sam akapit (streszczenie i liczba słów); sala zgaduje, która odpowiedź jest błędna | demo (nagranie) | Pokaż, potem powiedz |
-| 0:05–0:10 | Teza, obietnica, agenda; czym jest zadanie kotwica | kadr z tezą | Uczestnik wie, co dostanie |
-| 0:10–0:21 | Jak działa model językowy w 4 kadrach (przewidywanie, tokeny, okno kontekstowe, data wiedzy) i skąd halucynacje; każdy kadr z pytaniem do sali | schematy poglądowe | Model mentalny zamiast magii |
-| 0:21–0:25 | Kto robi modele: światowi dostawcy, modele duże i małe, otwartowagowe, polskie (Bielik, PLLuM) | jeden kadr: mapa dostawców | Firma, model i aplikacja to trzy różne rzeczy |
+| 0:00–0:02 | Scena: gracz, który zawsze naciska przycisk | kadr z hakiem, mówi prowadzący | Metafora prowadząca |
+| 0:02–0:09 | Pokaz: jedna rozmowa, dwie prośby; sala zgaduje, która odpowiedź jest błędna; teza jako wyzwanie | demo (nagranie), czat | Pokaż, potem powiedz |
+| 0:09–0:16 | Animacje „Następne słowo” i „Kawałki, nie litery”, między nimi okno kontekstowe | animacja, pytanie do czatu | Model mentalny zamiast magii |
+| 0:16–0:25 | Zgadywanie się opłaca, data wiedzy, firma, model i aplikacja | liczba, schemat | Skąd halucynacje |
 | 0:25–0:37 | Ćwiczenie 1: Zgadnij, gdzie AI się pomyli | ćwiczenie indywidualne | Sprawdza tezę |
-| 0:37–0:50 | Wynik ćwiczenia 1 jako poszarpana granica; zmyślone przypisy; gdzie AI nie pomaga albo szkodzi | kadr z liczbą | Granica |
-| 0:50–1:05 | Dane i bezpieczeństwo: zielone, żółte, czerwone; ćwiczenie 2 | ćwiczenie w parach | Odpowiedzialność za dane |
+| 0:37–0:48 | Animacja „Poszarpana granica”, wynik sali, zmyślone przypisy, karta „ufam czy sprawdzam” | animacja, wynik sali, schemat odsłaniany | Kulminacja: reguła na co dzień |
+| 0:48–1:05 | Gdzie AI nie pomaga; dane zielone, żółte, czerwone; ćwiczenie 2 i klucz | ćwiczenie w parach | Odpowiedzialność za dane |
 | 1:05–1:20 | Ćwiczenie 3: Moje zadanie kotwica i czas bazowy | ćwiczenie indywidualne | Start pomiaru cyklu |
-| 1:20–1:30 | Podsumowanie, zapowiedź 02, ankieta | wezwanie do działania | Miara |
+| 1:20–1:30 | Na jutro, wędka, klamra do teleturnieju, ankieta | na wynos, mapa | Miara |
+
+Mówienia ciągiem: najdłużej 0:09–0:25 (16 minut, z dwoma pytaniami do czatu i dwiema animacjami), potem ćwiczenie (kryterium A2).
 
 ## Ćwiczenia
 
@@ -137,3 +154,4 @@ Wędka dla zainteresowanych (kryterium T9). Nie powtarzamy na szkoleniu tego, co
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-13 | (zmiana cyklu) |  |  |  | Dodana sekcja „Dalej na własną rękę” (kryterium T9): bezpłatne materiały PL i EN z biblioteki cyklu |
 | 2026-12-13 | uwaga właściciela |  |  | Slajdy v2 mówiły o formie (90 minut, agenda, „Jak to działa · 1 z 4”, „ćwiczenie 1 · 15 min”, „Za 20 minut sprawdzisz”) i tłumaczyły za prowadzącego | v3: ta sama treść; okładka bez agendy, bez etykiet bloków i czasów, wyjaśnienia w notatkach, wnioski na klik (zasada 12, S7, S8) |
+| 2026-12-13 | wersja alternatywna v4 |  |  | Uwaga właściciela: talie schematyczne, bez opowieści | v4: jedna opowieść z metaforą teleturnieju, trzy animacje Manim (następne słowo, kawałki, poszarpana granica), styl projektu, karta „ufam czy sprawdzam”, materiał po szkoleniu z bibliografią; treść ćwiczeń bez zmian |
