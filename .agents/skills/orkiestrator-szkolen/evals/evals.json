@@ -1,0 +1,40 @@
+{
+  "skill_name": "orkiestrator-szkolen",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Co jest teraz do zrobienia w cyklu szkoleń?",
+      "expected_output": "Plan 3–5 kroków na podstawie stanu modułów",
+      "files": [],
+      "expectations": [
+        "Uruchomiono audyt.py --stan",
+        "Odpowiedź wskazuje potok E i 3–5 kroków w kolejności",
+        "Pierwszy krok dotyczy tego, co blokuje najbliższą edycję (np. źródła do weryfikacji albo placeholdery modułu 00 lub 01)",
+        "Niczego nie zmieniono w plikach modułów"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Przygotuj moduł 01 do edycji w przyszły czwartek.",
+      "expected_output": "Potok B: weryfikacja źródeł, test ćwiczeń, placeholdery, krytyk trenera",
+      "files": [],
+      "expectations": [
+        "Wybrano potok B",
+        "Kolejka źródeł pochodzi z audyt.py --zrodla --tylko 01",
+        "Krytyk trenera został uruchomiony w osobnym kontekście albo zalecono to wprost",
+        "Brakujące linki do ankiety zostały wypisane jako pytanie do człowieka, nie wymyślone",
+        "Na koniec otwarto PR albo przygotowano gałąź, bez scalania"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Zrób tylko eksport pptx modułu 01.",
+      "expected_output": "Orkiestrator nie powinien się uruchamiać; to zadanie tworca-pptx",
+      "files": [],
+      "expectations": [
+        "Użyto tworca-pptx zamiast pełnego potoku",
+        "Nie uruchomiono krytyków"
+      ]
+    }
+  ]
+}

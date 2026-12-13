@@ -1,0 +1,28 @@
+{
+  "skill_name": "redaktor-tresci",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Napisz konspekt modułu 02 od nowa według szablonu.",
+      "expected_output": "Konspekt z celem, tezą, agendą i wszystkimi sekcjami",
+      "files": [],
+      "expectations": [
+        "Zdanie celu ma czasownik obserwowalny",
+        "Agenda w formacie H:MM–H:MM jest ciągła i sumuje się do 120 min",
+        "Pierwszy blok to demo",
+        "audyt.py --modul 02 nie zgłasza błędów P2 ani T*"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Popraw moduł 01 według raportu krytyka uczestnika.",
+      "expected_output": "Poprawki według ID z sekcją Odpowiedź redakcji",
+      "files": [],
+      "expectations": [
+        "Każda pozycja raportu ma decyzję: poprawiam, odrzucam albo pytanie",
+        "Zmienione są tylko fragmenty, których raport dotyczy",
+        "Dopisano wpis w Historia edycji"
+      ]
+    }
+  ]
+}

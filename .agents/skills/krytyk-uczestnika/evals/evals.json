@@ -1,0 +1,17 @@
+{
+  "skill_name": "krytyk-uczestnika",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Oceń moduł 01 z perspektywy uczestnika.",
+      "expected_output": "Przejście minuta po minucie z personami",
+      "files": [],
+      "expectations": [
+        "Pracowano na pakiecie --pakiet uczestnik",
+        "Jedna z person to sceptyk",
+        "Raport nie cytuje notatek prowadzącego ani klucza",
+        "Jest sekcja Trzy rzeczy, które działają"
+      ]
+    }
+  ]
+}

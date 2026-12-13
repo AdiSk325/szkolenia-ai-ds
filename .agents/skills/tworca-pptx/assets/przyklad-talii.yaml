@@ -1,0 +1,61 @@
+# Przykładowa specyfikacja talii. Format: references/specyfikacja-talii.md
+tytul: "01. AI 101: jak to działa i gdzie się myli"
+modul: "01"
+wersja: v3
+autor: "Adrian"
+slajdy:
+  - typ: okladka
+    sekcja: Otwarcie
+    tytul: "Kiedy ufać AI?"
+    tekst: "90 minut · jedno zadanie kotwica · trzy ćwiczenia"
+    notatki: "Minuta 0. Link do ankiety „przed” w czacie. Bez wstępu o sobie."
+  - typ: teza
+    sekcja: Teza
+    tytul: "AI myli się w **przewidywalnych** miejscach"
+    notatki: "Teza do obalenia. Ćwiczenie 1 ją sprawdzi: jeśli trafiacie losowo, teza przegrywa."
+  - typ: liczba
+    sekcja: Halucynacje
+    liczba: "75%"
+    tytul: "Model, który zgaduje, częściej trafia w teście, ale częściej zmyśla"
+    zrodlo: "Kalai i in., OpenAI 2025"
+    oznaczenie: badanie dostawcy
+    notatki: "OpenAI o własnych modelach; krótkie pytania o fakty bez wyszukiwania. Mówimy to pierwsi."
+  - typ: cwiczenie
+    sekcja: Ćwiczenie 1
+    tytul: "Zgadnij, gdzie AI się pomyli"
+    czas: "15 min"
+    punkty:
+      - "Przy 6 zadaniach zaznacz: da radę albo pomyli się"
+      - "Wklej każde zadanie do chatbota w nowej rozmowie"
+      - "Sprawdź z kluczem i wpisz wynik X/6 do czatu"
+    notatki: "Zbieraj w czacie, które zadanie zaskoczyło najwięcej osób."
+  - typ: porownanie
+    sekcja: Granica
+    tytul: "Ten sam akapit: streszczenie dobrze, liczenie źle"
+    kolumny:
+      - naglowek: "Mocne"
+        punkty: ["język", "struktura", "styl"]
+      - naglowek: "Słabe"
+        punkty: ["dokładne liczenie", "aktualne fakty", "źródła"]
+    zrodlo: "Wynik grupy, ćwiczenie 1"
+    oznaczenie: własny pomiar
+    notatki: "Wynik grupy na żywo."
+  - typ: zrzut
+    sekcja: Narzędzie
+    tytul: "Tak wygląda wyszukiwanie w Copilot Chat"
+    obraz: "zrzuty/copilot-wyszukiwanie.png"
+    zrodlo: "Microsoft Learn"
+    oznaczenie: dokumentacja
+    notatki: "Zrzut do zrobienia przed edycją; brak pliku daje ramkę do wstawienia."
+  - typ: zamkniecie
+    sekcja: Zamknięcie
+    tytul: "Model przewiduje. **Ty sprawdzasz.**"
+    tekst: "W tym tygodniu zmierz zadanie kotwicę bez AI."
+    notatki: "Jedno wezwanie do działania i klamra."
+  - typ: lista
+    appendix: true
+    tytul: "Co dokładnie pokazały badania"
+    punkty: ["Harvard × BCG: +32% jakości w zasięgu AI", "METR: 19% wolniej, choć czuli się szybsi"]
+    zrodlo: "Organization Science 2026 · METR 2025"
+    oznaczenie: badanie
+    notatki: "Ściąga do pytań z sali."

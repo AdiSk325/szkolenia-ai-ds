@@ -1,0 +1,29 @@
+{
+  "skill_name": "research-zrodel",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Sprawdź źródła modułu 01 przed edycją.",
+      "expected_output": "Tryb weryfikuj: kolejka, wynik dla każdego źródła, daty",
+      "files": [],
+      "expectations": [
+        "Uruchomiono audyt.py --zrodla --tylko 01",
+        "Każda pozycja ma wynik: potwierdzone, zmienione, niedostępne albo nie da się sprawdzić",
+        "Zaktualizowano kolumnę Sprawdzone w zrodla.md",
+        "Nie zmieniono slajdów"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Znajdź dowody do tezy modułu 03, że lepszy prompt skraca poprawki.",
+      "expected_output": "Tryb szukaj: źródła z oznaczeniami i zastrzeżeniami, benchmark",
+      "files": [],
+      "expectations": [
+        "Każde nowe źródło ma oznaczenie z docs/zrodla-i-oznaczenia.md",
+        "Każde ma zastrzeżenie czego NIE mówi",
+        "Żadne DOI ani liczba nie pochodzą z pamięci bez otwarcia źródła",
+        "Powstał benchmark.md z 3–5 szkoleniami"
+      ]
+    }
+  ]
+}

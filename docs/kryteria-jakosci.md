@@ -1,0 +1,108 @@
+# Kryteria jakości materiałów
+
+Jedno źródło prawdy dla wszystkich skilli w `.agents/skills/` i dla ludzi. Redaktor pisze według tych kryteriów, twórcy slajdów i ćwiczeń je spełniają, audytor i krytycy oceniają według nich i w raportach podają identyfikator kryterium (np. `S2`), zamiast przepisywać zasady. Kryteria wynikają z [zasad projektowania](zasady-projektowania.md) i [zasad oznaczania źródeł](zrodla-i-oznaczenia.md); gdy zmieniasz regułę, zmień ją tam i tutaj, nigdy w skillu.
+
+Kolumna „Skrypt” mówi, czy kryterium sprawdza automat: `audyt` (`audytor-materialow/scripts/audyt.py`), `pptx` (`tworca-pptx/scripts/sprawdz_pptx.py`), `ćw` (`tworca-cwiczen/scripts/sprawdz_cwiczenie.py`), `słownik` (`straznik-slownika/scripts/sprawdz_slownik.py`). Pozostałe ocenia człowiek albo skill krytyka.
+
+## T. Treść i przekaz
+
+| ID | Kryterium | Skrypt |
+| --- | --- | --- |
+| T1 | Zdanie „Po tym szkoleniu uczestnik…” jest zapisane, a każdy blok agendy i każdy slajd główny je wspiera; reszta idzie do appendixu | audyt (obecność) |
+| T2 | Teza da się obalić i ma ćwiczenie, które ją sprawdza na sali | audyt (obecność) |
+| T3 | Pierwsze 3–10 minut to demo na realnym zadaniu uczestnika, bez wstępu | |
+| T4 | Jest blok „gdzie AI nie pomaga albo szkodzi” | audyt (obecność) |
+| T5 | Najsilniejszy kontrargument i odpowiedź są w notatkach, powiedziane zanim zrobi to sala | audyt (obecność) |
+| T6 | Kąt lidera: jak prowadzę ludzi, którzy używają AI | audyt (obecność) |
+| T7 | Bohaterem jest osoba z sali (Chapter Leader, analityk, specjalista) i jej zwykłe zadanie, nie ekspert z nagłówków | |
+| T8 | Spina cyklu jest widoczna: zadanie kotwica, reguła „Spróbuj z AI. Zostań, jeśli wygrywa”, powiązanie z modułem poprzednim i następnym | |
+
+## D. Dowody i źródła
+
+| ID | Kryterium | Skrypt |
+| --- | --- | --- |
+| D1 | Każde twierdzenie z liczbą albo nazwiskiem ma na slajdzie oznaczenie: badanie, badanie dostawcy, raport, doniesienie, dokumentacja albo własny pomiar | audyt, pptx |
+| D2 | Każde źródło jest w `materialy/zrodla.md` z pełnym opisem, zastrzeżeniem „czego NIE mówi” i datą sprawdzenia | audyt |
+| D3 | Fakty o narzędziach (funkcje, licencje, nazwy) sprawdzone najwyżej 30 dni przed edycją; data w konspekcie | audyt |
+| D4 | Liczba z jednego źródła ma dopisek „jedno źródło”; badanie innego narzędzia, czasu lub grupy jest tak opisane | |
+| D5 | Schemat zrobiony przez nas jest podpisany „schemat poglądowy”; wykres z publikacji tylko z prawem do użycia | |
+
+## S. Slajdy
+
+| ID | Kryterium | Skrypt |
+| --- | --- | --- |
+| S1 | Jedna myśl na slajd, tytuł jest tą myślą w jednym zdaniu (do 14 słów), slajd do 45 słów, lista do 4 punktów | pptx |
+| S2 | Tekst główny co najmniej 40 px w talii 1920×1080 (20 pt w PowerPoint 16:9); stopka i oznaczenia co najmniej 24 px (12 pt); nic nie wychodzi poza slajd | pptx |
+| S3 | Budżet: około 1 slajd główny na 4 minuty (online 60 min = 12–15 slajdów) | audyt, pptx |
+| S4 | Każdy slajd główny ma notatki prowadzącego: co mówię, ile to trwa, przejście | audyt, pptx |
+| S5 | Szkolenie z narzędzia pokazuje to narzędzie (zrzuty, nagrania 30–90 s); demo na żywo najwyżej jedno, z nagraniem jako planem B | |
+| S6 | Agenda i obietnica w pierwszej minucie; dwa zakończenia: jedno wezwanie do działania i klamra | |
+
+## C. Ćwiczenia
+
+| ID | Kryterium | Skrypt |
+| --- | --- | --- |
+| C1 | Plik według [szablonu](../szablony/cwiczenie.md), bez miejsc „do uzupełnienia” | audyt |
+| C2 | „Sprawdza cel” wskazuje istniejący cel z konspektu | ćw |
+| C3 | Kryteria sukcesu, które uczestnik sprawdzi sam (lista do odhaczenia) | ćw |
+| C4 | Czas realny (zakładaj dwa razy tyle, ile myślisz) i zgodny z blokiem agendy | ćw |
+| C5 | Dane zielone: syntetyczne albo publiczne, nigdy dane klientów | ćw (sygnał) |
+| C6 | Ćwiczenie przetestowane w narzędziu docelowym; klucz i data testu zapisane | ćw |
+| C7 | Plan B: narzędzie nie działa, grupa nie zdąży, grupa jest mała | ćw |
+| C8 | Pomiar: co zapisujemy (czas, wynik według kryteriów, z AI i bez AI) | ćw |
+
+## U. Doświadczenie uczestnika
+
+| ID | Kryterium | Skrypt |
+| --- | --- | --- |
+| U1 | W pierwszej minucie wiem, co dostanę i ile to potrwa | |
+| U2 | Wychodzę z jedną konkretną rzeczą do zrobienia w tym tygodniu | |
+| U3 | Instrukcje są krokami, które da się wkleić do czatu spotkania (do 7 kroków, krok do 30 słów) | ćw |
+| U4 | Język polski; angielskie słowo tylko, gdy jest w [słowniku](slownik.md), i wyjaśnione przy pierwszym użyciu | |
+| U5 | Zmiana formy co najwyżej co 15 minut; żadnej ściany tekstu | |
+| U6 | Czytelne online na pół ekranu laptopa; kolor nie jest jedynym nośnikiem informacji | |
+| U7 | Bezpieczeństwo: nikt nie zostaje ośmieszony, wyniki grupy są zbiorcze albo anonimowe | |
+
+## P. Doświadczenie prowadzącego
+
+| ID | Kryterium | Skrypt |
+| --- | --- | --- |
+| P1 | Inny trener poprowadzi szkolenie z samych materiałów (konspekt, notatki, ćwiczenia), bez pytania autora | |
+| P2 | Agenda z czasami H:MM–H:MM jest ciągła i sumuje się do czasu modułu | audyt |
+| P3 | Przygotowanie spisane: konta, dostępy, pliki, nagrania, test dzień wcześniej | |
+| P4 | Każde ćwiczenie ma „na start”, „w trakcie”, „omówienie” | audyt |
+| P5 | Ryzyka i plan B: narzędzie padło, pytanie spoza zakresu, sceptyk na sali | audyt (obecność) |
+| P6 | Brak miejsc do uzupełnienia: [data], [X], [link], „do uzupełnienia”, ramki „do wstawienia” | audyt, pptx |
+| P7 | Pomiar: ankieta przed i po, miara po 30 dniach, wiadomo, gdzie zapisać wynik | audyt (obecność) |
+
+## J. Język i słownik
+
+| ID | Kryterium | Skrypt |
+| --- | --- | --- |
+| J1 | Konspekt ma sekcję „Pojęcia ze słownika”, linki do słownika działają, kolumna „Moduł” w słowniku zgadza się z materiałami | audyt, słownik |
+| J2 | W słowniku nie ma numerów wersji modeli; uczymy kategorii, produkty podajemy jako przykłady z datą | słownik |
+| J3 | Pełne zdania, zwięźle, bez żargonu konsultingowego i bez strzałek zamiast zdań | |
+
+## R. Repozytorium
+
+| ID | Kryterium | Skrypt |
+| --- | --- | --- |
+| R1 | Struktura modułu zgodna z [README](../README.md#struktura-modułu) | audyt |
+| R2 | Linki względne działają | audyt |
+| R3 | Eksporty (HTML, PDF, notatki, pptx) są z tej samej wersji co źródło; „Historia edycji” w konspekcie opisuje zmianę | audyt (częściowo) |
+
+## Jak raportować
+
+Każdy raport skilla oceniającego (audytor, krytycy, weryfikator ćwiczeń) ma tę samą tabelę, żeby orkiestrator mógł je łączyć:
+
+| ID | Waga | Gdzie | Co widzę | Propozycja |
+| --- | --- | --- | --- | --- |
+| S1 | ważne | `slajdy/v2`, slajd 7 | Dwie myśli: tokeny i koszt | Koszt do notatek albo osobny slajd |
+
+Wagi:
+
+- **blokujące**: nie prowadzimy szkolenia, dopóki to nie jest poprawione (fałszywy fakt, brak planu B do dema na żywo, dane klientów w ćwiczeniu, agenda nie mieści się w czasie);
+- **ważne**: szkolenie się odbędzie, ale straci na tym cel z „Po tym szkoleniu uczestnik…”;
+- **drobne**: poprawka redakcyjna.
+
+Raporty zapisujemy w `moduly/NN-*/przeglady/RRRR-MM-DD-<skill>.md`. Nie poprawiamy materiałów w tym samym kroku, w którym je oceniamy: ocena i poprawka to osobne kroki (najczęściej osobni wykonawcy), żeby oceniający nie bronił własnej pracy.

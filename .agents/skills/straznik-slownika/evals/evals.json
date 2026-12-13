@@ -1,0 +1,26 @@
+{
+  "skill_name": "straznik-slownika",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Sprawdź słownik.",
+      "expected_output": "Raport kontroli słownika",
+      "files": [],
+      "expectations": [
+        "Uruchomiono sprawdz_slownik.py",
+        "Zgłoszono numer wersji modelu w sekcji 2 (Llama 3.1)"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Dodaj do słownika pojęcie 'guardrails'.",
+      "expected_output": "Nowy wiersz z polską nazwą, definicją i modułami",
+      "files": [],
+      "expectations": [
+        "Polska nazwa jest pierwsza",
+        "Wiersz ma numery modułów",
+        "Sekcje Pojęcia ze słownika odpowiednich konspektów zostały uzupełnione"
+      ]
+    }
+  ]
+}

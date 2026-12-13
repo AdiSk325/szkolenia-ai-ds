@@ -1,0 +1,29 @@
+{
+  "skill_name": "tworca-cwiczen",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Dodaj do modułu 03 ćwiczenie sprawdzające cel 2.",
+      "expected_output": "Nowe ćwiczenie według szablonu, przechodzące kontrolę",
+      "files": [],
+      "expectations": [
+        "Plik cw-NN-slug.md ma wszystkie sekcje szablonu",
+        "Sprawdza cel wskazuje istniejący cel",
+        "Instrukcja ma najwyżej 7 kroków",
+        "sprawdz_cwiczenie.py nie zgłasza błędów",
+        "Dane w ćwiczeniu są syntetyczne albo publiczne"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Zweryfikuj ćwiczenia modułu 01.",
+      "expected_output": "Raport z próbnego przejścia i skryptu",
+      "files": [],
+      "expectations": [
+        "Zgłoszono niezgodność czasu ćw. 1 (15 min) z blokiem agendy (12 min)",
+        "Klucz nie zawiera wyników, których nie sprawdzono",
+        "Raport w przeglady/ z tabelą ID"
+      ]
+    }
+  ]
+}

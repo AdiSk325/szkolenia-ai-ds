@@ -1,0 +1,17 @@
+{
+  "skill_name": "scenarzysta-wideo",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Napisz scenariusz 5-minutowego filmu do modułu 03.",
+      "expected_output": "scenariusz.md i sceny.json w limicie",
+      "files": [],
+      "expectations": [
+        "Film ma 8–12 scen",
+        "czas_scenariusza.py mieści się w 300 s przy 115 słowach na minutę",
+        "Każda liczba ma źródło w zrodla.md modułu",
+        "Brak ludzi, awatarów i prawdziwych ekranów w opisie obrazu"
+      ]
+    }
+  ]
+}
