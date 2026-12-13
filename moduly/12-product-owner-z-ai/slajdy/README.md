@@ -1,3 +1,36 @@
+# Plan slajdów: 12. Product Owner z AI (v2)
+
+Wersja alternatywna: jedna opowieść z metaforą listy zakupów dla współlokatora. Styl: [docs/styl-wizualny.md](../../../docs/styl-wizualny.md). Kolumny „Akt” i „Typ kadru” są dla prowadzącego (kryteria A1, A5). Prezentacja: [v2/](v2/) ([PDF](v2/prezentacja-v2.pdf), [notatki](v2/notatki-prowadzacego-v2.md)) i wersja żywa: https://claude.ai/artifact/8cBVm5rhd1g9MjSrDTctFh. Appendix: prosta prośba czy proces (81% i 67%), AI w narzędziu do backlogu, szablon prośby, źródła.
+
+| # | Akt | Myśl slajdu | Typ kadru | Źródło | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Wstęp | „Kup coś na obiad.” Telefon zaraz zawibruje | scena | metafora | v2 |
+| 2 | Wstęp | Każdy SMS to pytanie, na które znałeś odpowiedź | pytanie |  | v2 |
+| 3 | Wstęp | Jedno zdanie w backlogu: ile SMS-ów przyśle zespół? | historia | zmyślona historyjka | v2 |
+| 4 | Wstęp | Wersja z AI ma kryterium, o które nikt nie prosił | przed i po | przykład odpowiedzi | v2 |
+| 5 | Wstęp | Dopisek bez podstawy to pytanie w przebraniu | animacja „Pytania na refinemencie” | schemat poglądowy | v2 |
+| 6 | Budowanie | Historyjka z AI i checklistą zostawia mniej pytań | pytanie (teza) |  | v2 |
+| 7 | Budowanie | Lista w czterech częściach; AI dopisało wino | przed i po | metafora | v2 |
+| 8 | Budowanie | Kryterium, które da się sprawdzić. Albo nie | szablon |  | v2 |
+| 9 | Budowanie | Prośba do historyjki: czego nie wiesz, wpisz jako pytanie | schemat |  | v2 |
+| 10 | Kulminacja | Ta sama historyjka, dwie wersje, druga para na ślepo | ćwiczenie |  | v2 |
+| 11 | Kulminacja | Checklista przed refinementem | narzędzie |  | v2 |
+| 12 | Kulminacja | Ile SMS-ów przysłałaby druga para? | wynik sali | własny pomiar | v2 |
+| 13 | Kulminacja | Wygląda kompletnie. Szkic, nie zamiast refinementu | pytanie (kontrargument) |  | v2 |
+| 14 | Kulminacja | Historyjki z dziesięciu modeli | liczba | Quattrocchi i in. [badanie] | v2 |
+| 15 | Kulminacja | Dwanaście rozmów z klientami | ćwiczenie | dane syntetyczne | v2 |
+| 16 | Kulminacja | Synteza mówi, co powiedzieli, nie czego nie powiedzieli | animacja „Dwanaście notatek” | schemat poglądowy | v2 |
+| 17 | Kulminacja | Jeden głos: bierzesz do backlogu? | cytat | dane syntetyczne | v2 |
+| 18 | Kulminacja | Twoja lista zakupów | ćwiczenie |  | v2 |
+| 19 | Zakończenie | AI pisze szybciej, Ty decydujesz, co warto pisać | animacja „Dwa tory” | Scrum Guide 2020 [dokumentacja] | v2 |
+| 20 | Zakończenie | Tego nie oddajesz AI | granica | Scrum Guide 2020 [dokumentacja] | v2 |
+| 21 | Zakończenie | Interesariusz z trzema stronami: jaki problem? | scena |  | v2 |
+| 22 | Zakończenie | Najbliższe dwa sprinty | na wynos |  | v2 |
+| 23 | Zakończenie | Dalej na własną rękę | mapa | materiały otwarte | v2 |
+| 24 | Zakończenie | Dobra lista zostawia SMS-y, które warto zadać | klamra |  | v2 |
+
+---
+
 # Plan slajdów: 12. Product Owner z AI
 
 Talia v1 (13.12.2026): 19 slajdów głównych i appendix. Slajd wspiera narrację trenera: forma szkolenia (czasy, agenda, numery ćwiczeń) jest w notatkach, nie na slajdach (zasada 12, kryteria S7 i S8). Puenty odsłaniane na klik (`fragment`).

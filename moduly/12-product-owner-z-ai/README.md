@@ -1,6 +1,6 @@
 # 12. Product Owner z AI: backlog, głos klienta, decyzje
 
-Konspekt trenera. Prezentacja v1: [PDF](slajdy/v1/prezentacja-v1.pdf), [HTML](slajdy/v1/prezentacja-v1.html), [notatki prowadzącego](slajdy/v1/notatki-prowadzacego-v1.md), wersja żywa: link w [planie slajdów](slajdy/README.md). Ścieżka E powstała 13.12.2026, po zmianie odbiorcy kick-offu; Chapter Leaderzy mają osobny moduł [05](../05-lider-zespolu-z-ai/README.md).
+Konspekt trenera. Prezentacja v2 (opowieść o liście zakupów dla współlokatora, trzy animacje): [PDF](slajdy/v2/prezentacja-v2.pdf), [notatki prowadzącego](slajdy/v2/notatki-prowadzacego-v2.md), wersja żywa https://claude.ai/artifact/8cBVm5rhd1g9MjSrDTctFh. Materiał dla uczestnika po szkoleniu: [po-szkoleniu.md](materialy/po-szkoleniu.md) ([PDF](materialy/po-szkoleniu.pdf)). Poprzednia wersja: [v1](slajdy/v1/). Ścieżka E powstała 13.12.2026, po zmianie odbiorcy kick-offu; Chapter Leaderzy mają osobny moduł [05](../05-lider-zespolu-z-ai/README.md).
 
 | | |
 | --- | --- |
@@ -11,7 +11,7 @@ Konspekt trenera. Prezentacja v1: [PDF](slajdy/v1/prezentacja-v1.pdf), [HTML](sl
 | Liczba osób | 6–16 (parzysta liczba par do wymiany wersji) |
 | Wymagania wstępne | 03 (zalecane 04) |
 | Narzędzia i dostępy | Copilot Chat na koncie firmowym (albo inny zatwierdzony chatbot); własny backlog tylko do podglądu (ćwiczenie 3) |
-| Status | v1 gotowa do pilotażu po nagraniu pokazu i teście ćwiczeń w Copilot Chat |
+| Status | wersja alternatywna v2 do akceptacji trenera (13.12.2026); v1 zostaje jako wersja zapasowa; przed pilotażem nagranie pokazu, test w Copilot Chat i pytania otwarte |
 | Fakty o narzędziach sprawdzone | 2026-12-13 (źródła w [materialy/zrodla.md](materialy/zrodla.md)); powtórzyć przed edycją, jeśli minęło 30 dni |
 
 ## Po tym szkoleniu uczestnik…
@@ -36,19 +36,34 @@ Uczestnik potrafi:
 4. wskazać, czego nie oddaje AI: trzy decyzje (kolejność backlogu, cel produktu, „nie” dla interesariusza) i rozmowę z klientem
 5. zaplanować zadanie kotwicę PO na dwa najbliższe sprinty z pomiarem z AI i bez AI
 
+## Opowieść
+
+Jeden wątek (kryteria A1–A8): Product Owner ma refinement w czwartek, a w backlogu leżą historyjki w jednym zdaniu. Metafora prowadząca: **lista zakupów dla współlokatora**. „Kup coś na obiad” przynosi serię SMS-ów ze sklepu, tak jak historyjka w jednym zdaniu przynosi serię pytań na refinemencie. Lista w czterech częściach (oczekiwanie, kontekst, forma, zasady) zostawia jeden SMS, i to dobry. Lista dopisana przez AI ma wino, o które nikt nie prosił: kryterium bez podstawy. Metafora wraca w ćwiczeniu 1 (druga para „wysyła SMS-y”), w wyniku („butelki wina”), w ćwiczeniu 3 („Twoja lista zakupów”) i w klamrze.
+
+| Akt | Co się dzieje | Kadry |
+| --- | --- | --- |
+| Wstęp (0:00–0:09) | „Kup coś na obiad”, SMS-y ze sklepu, jedno zdanie w backlogu, wersja z AI z kryterium o 14 dniach, animacja „Pytania na refinemencie” | scena, pytanie, historia, przed i po, animacja |
+| Budowanie (0:09–0:20) | Teza, lista w czterech częściach z winem od AI, sprawdzalne kryterium, prośba do historyjki | pytanie (teza), przed i po, szablon, schemat |
+| Kulminacja (0:20–1:40) | Ćwiczenie 1 na ślepo, checklista, wynik sali (teza może przegrać), kontrargument, badanie, ćwiczenie 2 z animacją „Dwanaście notatek”, pojedynczy głos, ćwiczenie 3 | ćwiczenie, narzędzie, wynik sali, pytanie, liczba, ćwiczenie, animacja, cytat, ćwiczenie |
+| Zakończenie (1:40–2:00) | Animacja „Dwa tory”, czego nie oddajesz AI, interesariusz, dwa sprinty, wędka, klamra | animacja, granica, scena, na wynos, mapa, klamra |
+
+**Animacje** (Manim, schematy poglądowe, bez dźwięku; prowadzący mówi według scenariusza): [Pytania na refinemencie](animacje/pytania-na-refinemencie/), [Dwanaście notatek](animacje/dwanascie-notatek/) (tylko po ćwiczeniu 2, bo odsłania klucz), [Dwa tory](animacje/dwa-tory/). Pliki MP4 są poza repo, w plikach projektu `szkolenia-ai/animacje/12-product-owner/`.
+
+**Na wynos:** szablon prośby do historyjki, checklista przed refinementem z punktem „co AI dopisało bez podstawy”, zadanie na dwa sprinty z pomiarem pytań. **Miara sukcesu:** ile osób po 30 dniach użyło szablonu w co najmniej jednym refinemencie i zmierzyło pytania z AI i bez AI.
+
 ## Agenda
 
 | Czas | Blok | Forma | Po co |
 | --- | --- | --- | --- |
-| 0:00–0:06 | Pokaz: historyjka w jednym zdaniu (inna niż w ćwiczeniu), wersja z AI w 60 sekund i jedno kryterium, o które nikt nie prosił | nagranie, odsłona na klik | Pokaż, potem powiedz |
-| 0:06–0:12 | Teza; testowalne kryterium akceptacji jako niezależny sposób sprawdzenia wyniku (jak program sprawdzający dowód w historii z kick-offu) | 2 kadry | Weryfikacja |
-| 0:12–0:18 | Prośba do historyjki w czterech częściach: oczekiwanie, kontekst, forma, zasady; „nie zgaduj, wpisz jako pytanie” | kadr z szablonem | Cel 1 |
-| 0:18–0:48 | Ćwiczenie 1: Historyjka z AI i bez AI; omówienie przy kadrze z wynikiem (0:41–0:48) | pokoje po dwie pary, wymiana na ślepo, odsłona, ankieta, kadr z wynikiem | Cele 1, 2; sprawdza tezę |
-| 0:48–0:58 | Co znaczy wynik grupy: kontrargument „wygląda kompletnie, więc nikt nie pyta”; co mówią badania | 2 kadry | Wynik i jego granice |
-| 0:58–1:23 | Ćwiczenie 2: Głos klienta z 12 notatek | indywidualnie, ankieta | Cel 3 |
-| 1:23–1:40 | Ćwiczenie 3: Twoja historyjka (własny backlog albo historyjka zapasowa); zapis szablonu | indywidualnie | Cele 1, 2 na własnym zadaniu |
-| 1:40–1:50 | Czego nie oddajesz AI; kąt lidera: interesariusz z wymaganiami napisanymi przez AI | kadr, pytanie do sali | Cel 4, granica |
-| 1:50–2:00 | Zadanie kotwica PO na dwa sprinty z ankietą „po”, dalej na własną rękę, klamra | wezwanie do działania, ankieta | Cel 5, pomiar |
+| 0:00–0:02 | Hak: „Kup coś na obiad.” i SMS-y ze sklepu | scena, pytanie do czatu | Metafora prowadząca |
+| 0:02–0:09 | Jedno zdanie w backlogu (historyjka pokazu, inna niż w ćwiczeniu), wersja z AI w minutę i kryterium, o które nikt nie prosił; animacja „Pytania na refinemencie” | nagranie lub pokaz na żywo, animacja | Pokaż, potem powiedz |
+| 0:09–0:20 | Teza; lista zakupów w czterech częściach i wino od AI; kryterium, które da się sprawdzić; prośba do historyjki („czego nie wiesz, wpisz jako pytanie”) | 4 kadry, pytanie do sali | Cel 1, weryfikacja |
+| 0:20–0:48 | Ćwiczenie 1: Historyjka z AI i bez AI, pomiar na ślepo; checklista; omówienie przy kadrze z wynikiem (0:41–0:48) | pokoje po dwie pary, ankieta, wynik sali | Cele 1, 2; sprawdza tezę |
+| 0:48–0:58 | Kontrargument „wygląda kompletnie”; co mówią badania | 2 kadry | Wynik i jego granice |
+| 0:58–1:23 | Ćwiczenie 2: Głos klienta z 12 notatek; omówienie z animacją „Dwanaście notatek” i pytaniem o pojedynczy głos (1:16–1:23) | indywidualnie, ankieta, animacja | Cel 3 |
+| 1:23–1:40 | Ćwiczenie 3: Twoja lista zakupów (własny backlog albo historyjka zapasowa); zapis szablonu | indywidualnie | Cele 1, 2 na własnym zadaniu |
+| 1:40–1:50 | Animacja „Dwa tory”; czego nie oddajesz AI; interesariusz z wymaganiami z AI | animacja, kadr, pytanie do sali | Cel 4, granica |
+| 1:50–2:00 | Dwa sprinty z pomiarem, ankieta „po”, wędka, klamra („Parmezan był tylko tarty”) | wezwanie do działania, ankieta | Cel 5, pomiar |
 
 ## Ćwiczenia
 
@@ -112,7 +127,9 @@ Wędka dla zainteresowanych (kryterium T9). Nie powtarzamy na szkoleniu tego, co
 ## Materiały
 
 - Plan slajdów: [slajdy/README.md](slajdy/README.md)
-- Prezentacja: [slajdy/v1/](slajdy/v1/) (HTML, PDF, notatki prowadzącego, źródło w `zrodlo/`)
+- Prezentacja v2: [slajdy/v2/](slajdy/v2/) (HTML, PDF, notatki prowadzącego, kadry animacji, źródło w `zrodlo/`); v1 zapasowa: [slajdy/v1/](slajdy/v1/)
+- Animacje: [animacje/](animacje/) (scena Manim i scenariusz narracji dla każdej)
+- Materiał po szkoleniu: [materialy/po-szkoleniu.md](materialy/po-szkoleniu.md) ([PDF](materialy/po-szkoleniu.pdf))
 - Ćwiczenia: [cwiczenia/](cwiczenia/)
 - Historyjka ćwiczeniowa, checklista i historyjka zapasowa: [materialy/historyjka-cwiczeniowa.md](materialy/historyjka-cwiczeniowa.md)
 - Notatki klientów: [materialy/notatki-klientow.md](materialy/notatki-klientow.md)
@@ -131,7 +148,7 @@ Wędka dla zainteresowanych (kryterium T9). Nie powtarzamy na szkoleniu tego, co
 - Dzień wcześniej: ankieta „przed” z zaproszeniem (rdzeń i dwa pytania modułowe); w spotkaniu trzy ankiety: „Wynik ćwiczenia 1” (trzy liczby na parę, anonimowa), „Czy AI dobrze policzyło?” (tak, nie), „po” (rdzeń, pytania modułowe, pole „zadanie kotwica”); pokoje dla par w Teams; [teksty do czatu](materialy/teksty-do-czatu.md) w kolejności.
 - W zaproszeniu: prośba, żeby każdy miał pod ręką jedną pozycję z własnego backlogu w jednym zdaniu, bez nazw klientów, z dopiskiem „jeśli zasady danych firmy na to pozwolą; jeśli nie, dostaniesz historyjkę zapasową”. Przed szkoleniem ustal z organizatorem, który wariant bloku 4 wklejasz.
 - Zasada danych na dziś, dopóki firma nie zatwierdzi zasad zielone, żółte, czerwone: bez nazw klientów, danych osobowych i umów; w razie wątpliwości historyjka zapasowa.
-- Po szkoleniu: wiadomość ze [ściągą](materialy/sciaga-12.md) i wynikiem grupy z ćwiczenia 1.
+- Po szkoleniu: wiadomość z [materiałem po szkoleniu](materialy/po-szkoleniu.pdf), [ściągą](materialy/sciaga-12.md) i wynikiem grupy z ćwiczenia 1.
 
 ## Ryzyka i plan B
 
@@ -163,3 +180,4 @@ Wędka dla zainteresowanych (kryterium T9). Nie powtarzamy na szkoleniu tego, co
 | 2026-12-13 | (szkic) | | | Moduł powstał po decyzji, że szkolenia liderskie są osobne dla Chapter Leaderów i Product Ownerów | Pilotaż w grupie 4–6 PO |
 | 2026-12-13 | (v1, przed pilotażem) | | | Pełny potok skilli: research i benchmark, konspekt, ćwiczenia (nowe ćwiczenie 3 na własnej historyjce), prezentacja v1, audyt, krytyk uczestnika, krytyk trenera; raporty w [przeglady/](przeglady/) | Pomiar tezy na ślepo (wersje X i Y), szablon prośby w czterech częściach, historyjka zapasowa z syntezy notatek, dwa badania z zastrzeżeniami, polska pozycja dostawcy w wędce |
 | 2026-12-13 | (v1 po bramkach) | | | Bramki przeszły: audytor 0 blokujących, krytyk uczestnika 0, krytyk trenera 1 blokująca w rundzie 1 i 0 w rundzie 2; decyzje w [przeglady/2026-12-13-odpowiedz-redakcji.md](przeglady/2026-12-13-odpowiedz-redakcji.md) | Ślepa próba z odsłoną, pokoje w Teams, klucze tylko dla trenera, osobna historyjka pokazu, notatki klientów w czacie; przed pilotażem nagranie i test w Copilot Chat |
+| 2026-12-13 | (v2, alternatywa) | | | Wersja alternatywna według kryteriów A: jedna opowieść z metaforą listy zakupów dla współlokatora, trzy animacje Manim (pytania na refinemencie, dwanaście notatek, dwa tory), prezentacja v2 w stylu cyklu, materiał po szkoleniu z bibliografią | Akceptacja trenera; wybór v1 albo v2 przed pilotażem; nagranie pokazu i test w Copilot Chat bez zmian |
