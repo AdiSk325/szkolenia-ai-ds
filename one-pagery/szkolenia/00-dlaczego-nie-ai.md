@@ -38,7 +38,7 @@ Relacje i zaufanie, decyzje o ludziach, nauka od zera, dane czerwone.
 ## Co wynosisz
 
 - Swoje zadanie kotwicę i ocenę pierwszej próby
-- Trzy kroki do piątku: pomiar zadania, jedno pytanie do zespołu, zapisy na 01
+- Trzy kroki przed modułem 01: pomiar zadania, jedno pytanie do zespołu, zapisy na 01
 - Mapę cyklu i ścieżek dla swojego zespołu
 
 ## Przygotuj przed szkoleniem

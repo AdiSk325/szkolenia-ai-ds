@@ -44,10 +44,10 @@ Uczestnik potrafi:
 | 0:06–0:10 | Dowód: jedna oś czasu (Tao, Erdős, Riemann) i pytanie „co jest naszym Lean?” | jeden kadr | Metoda skaluje się do granic wiedzy |
 | 0:10–0:18 | Dlaczego „(nie)”: granica (BCG), odczucie a pomiar (METR), gdzie odpuszczam świadomie | 3 kadry, pytanie w czacie | Granica czyni regułę wiarygodną |
 | 0:18–0:24 | Twój Copilot Chat: co ma, czego nie ma; nagranie „ta sama prośba, dwa wyniki” | kadr i nagranie 60 s | Uczestnik widzi swoje narzędzie |
-| 0:24–0:40 | Ćwiczenie 1: Pierwsza próba na zadaniu kotwicy (7 min próby) | indywidualnie, anonimowa ankieta | Sprawdza tezę |
+| 0:24–0:40 | Ćwiczenie 1: Pierwsza próba na zadaniu kotwicy (9 min na wybór i próbę) | indywidualnie, anonimowa ankieta | Sprawdza tezę |
 | 0:40–0:46 | Co dostanie Twój zespół: drabina jako mapa cyklu, ścieżki A–D | kadr, ankieta Teams | Lider kieruje ludzi na ścieżki |
 | 0:46–0:54 | Ty jako lider: trzy rozmowy na start (strach, jawność, juniorzy), zapowiedź 05 | dyskusja w czacie | Kąt lidera |
-| 0:54–1:00 | Trzy kroki do piątku, ankieta „po” (0:57–0:58), klamra | wezwanie do działania | Miara |
+| 0:54–1:00 | Trzy kroki przed modułem 01, ankieta „po” (0:57–0:58), klamra | wezwanie do działania | Miara |
 
 ## Ćwiczenia
 
@@ -100,11 +100,12 @@ Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](..
 
 - Tydzień przed: sprawdzić fakty o Copilot Chat (slajd „Co ma Twój Copilot Chat”) i status Riemanna; jeśli edycja wypada po 12.01.2027, powtórzyć weryfikację źródeł.
 - Dzień wcześniej: ankieta „przed” wysłana z zaproszeniem; test nagrań w udostępnianiu ekranu Teams z dźwiękiem; Copilot Chat zalogowany w przeglądarce (plan B do pokazu na żywo).
-- Ustawienia spotkania: współprowadzący, który czyta czat i wkleja linki; trzy ankiety Teams przygotowane wcześniej (ćwiczenie 1: wygrywa, remis, przegrywa i jeden powód, anonimowa; ścieżki: 0, 1–2, 3+, nie wiem; rozmowy: strach, jawność, juniorzy).
+- Zaproszenie: prośba, żeby każdy przyniósł jedno cotygodniowe zadanie i materiał bez nazwisk.
+- Ustawienia spotkania: współprowadzący, który czyta czat i wkleja linki (bez współprowadzącego: wszystkie teksty do czatu w jednym pliku, po kolei, a czat czytasz tylko w omówieniach); trzy ankiety Teams przygotowane wcześniej (ćwiczenie 1: wygrywa, remis, przegrywa i jeden powód, anonimowa; ścieżki: 0, 1–2, 3+, nie wiem; rozmowy: strach, jawność, juniorzy).
 - Dwa nagrania według [scenariusza nagrań v4](materialy/nagrania-v4.md): notatka po spotkaniu (90 s) i „ta sama prośba, dwa wyniki” (60 s).
 - Teksty gotowe do wklejenia w czacie: instrukcja ćwiczenia 1, zasada danych na dziś, link do [notatki ćwiczeniowej](materialy/notatka-cwiczeniowa.md), pakiet startowy, ankieta „po”.
 - Pakiet startowy (jeden link): [ściąga](materialy/sciaga-00.md), opisy ścieżek A–D z [one-pagerów](../../one-pagery/README.md), arkusz cyklu, zapisy na 01.
-- Zasada danych na dziś, dopóki dział bezpieczeństwa nie zatwierdzi zasad zielone, żółte, czerwone: wklejamy tylko to, co bez szkody mogłoby trafić do maila do całej firmy; bez nazwisk, danych klientów, ocen pracowników i umów; w razie wątpliwości notatka ćwiczeniowa.
+- Zasada danych na dziś, dopóki dział bezpieczeństwa nie zatwierdzi zasad zielone, żółte, czerwone: bez nazwisk, danych klientów, ocen pracowników i umów; w razie wątpliwości notatka ćwiczeniowa.
 
 ## Materiały
 
@@ -126,9 +127,10 @@ To szkolenie otwiera cykl dla liderów. Lider wychodzi z trzema rzeczami, które
 | Ryzyko | Plan B |
 | --- | --- |
 | Nagranie nie istnieje albo nie odtwarza się w Teams | Slajd 2: pokaz na żywo na notatce ćwiczeniowej (jedyny pokaz na żywo, przebieg w notatkach slajdu); slajd 10: przeczytać obie prośby ze slajdu i opowiedzieć różnicę w dwóch zdaniach |
-| Start opóźniony o 10 minut | Oś czasu (slajd 5) do jednego zdania, granica i pomiar razem w 4 minutach, cykl bez ankiety; ćwiczenie zostaje w całości |
+| Start opóźniony o 10 minut | Oś czasu (slajd 5) do jednego zdania, granica i pomiar razem w 4 minutach, slajd 10 opowiedziany w 30 sekund, cykl bez ankiety, dyskusja przy slajdzie 13 skrócona do jednego pytania; ćwiczenie, ankieta „po” i klamra zostają |
+| Nie ma linków do pakietu i ankiet | Pakiet startowy mailem w ciągu 24 godzin; ankieta „po” jako jedno pytanie w ankiecie Teams |
 | Cisza w czacie przy pytaniach do sali | Pytanie zamienić na przygotowaną ankietę Teams; współprowadzący wpisuje pierwszą odpowiedź jako przykład |
-| Część osób nie ma dostępu do Copilot Chat w ćwiczeniu | Notatka ćwiczeniowa i ocena wyniku z pokazu; głos w ankiecie jak pozostali |
+| Część osób nie ma dostępu do Copilot Chat w ćwiczeniu | Ocena wyniku z pokazu (slajd 2); głos w ankiecie jak pozostali |
 | Ponad połowa głosuje „przegrywa” | Teza przegrywa, mówimy to wprost. Pytamy o powody: zła prośba (03), dane, których nie można wkleić (01), zadanie z listy „odpuszczam świadomie” |
 | Ekspert na sali podważa wątek Riemanna | Status powiedziany wprost: sprawdzony formalnie, zrozumienie i recenzja otwarte; slajd w appendixie |
 | Pytanie spoza zakresu (licencje, zasady firmy) | Zapisać w czacie i odesłać do [docs/pytania-otwarte.md](../../docs/pytania-otwarte.md); nie obiecywać |
@@ -136,7 +138,8 @@ To szkolenie otwiera cykl dla liderów. Lider wychodzi z trzema rzeczami, które
 ## Pytania otwarte
 
 - [ ] Nagrania: notatka po spotkaniu (90 s) i „ta sama prośba, dwa wyniki” (60 s), zrzuty do appendixu
-- [ ] Linki: ankieta przed i po 30 dniach, pakiet startowy, arkusz cyklu, zapisy na 01
+- [ ] **Przed pierwszą edycją (blokujące według obu krytyków w rundzie 2):** linki do ankiet „przed”, „po” i po 30 dniach, pakietu startowego, arkusza cyklu (zakładka „00”) i zapisów na 01; do tego czasu działa wariant „pakiet mailem w 24 godziny”
+- [ ] Kto współprowadzi (czyta czat, wkleja linki)
 - [ ] Data pierwszej edycji na okładce
 - [ ] Wynik testu #hashtagów na 10 próbach (slajd w appendixie, nie blokuje głównej godziny)
 - [ ] Zasady zielone, żółte, czerwone od działu bezpieczeństwa (slajd w appendixie)
@@ -148,4 +151,4 @@ To szkolenie otwiera cykl dla liderów. Lider wychodzi z trzema rzeczami, które
 
 | Data | Grupa | Osób | Ankieta (śr. 1–5) | Wniosek | Zmiana na następną edycję |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-13 | rewizja przed pierwszą edycją | | | v3 nie pokazywała cyklu, nie zaczynała zadania kotwicy i powtarzała treści 02–05; drabina podawała nieaktualne fakty o Copilot Chat | v4: tytuł „Dlaczego (nie) AI?”, ćwiczenie „Pierwsza próba” na zadaniu kotwicy, slajd „Co dostanie Twój zespół”, nowy slajd o Copilot Chat (Outlook i Teams tak, Word nie), Shopify i Duolingo oraz #hashtag w appendixie; bramki: weryfikacja, audytor (0 blokujących), krytyk uczestnika i krytyk trenera (po 1 blokującej w rundzie 1: dane zielone bez definicji, brak planu B bez nagrań; poprawione), raporty i odpowiedź redakcji w `przeglady/` |
+| 2026-12-13 | rewizja przed pierwszą edycją | | | v3 nie pokazywała cyklu, nie zaczynała zadania kotwicy i powtarzała treści 02–05; drabina podawała nieaktualne fakty o Copilot Chat | v4: tytuł „Dlaczego (nie) AI?”, ćwiczenie „Pierwsza próba” na zadaniu kotwicy, slajd „Co dostanie Twój zespół”, nowy slajd o Copilot Chat (Outlook i Teams tak, Word nie), Shopify i Duolingo oraz #hashtag w appendixie; bramki: weryfikacja, audytor (0 blokujących), krytyk uczestnika i krytyk trenera (runda 1: dane zielone bez definicji, brak planu B bez nagrań, poprawione; runda 2: czas ćwiczenia poprawiony, zostały linki do ankiet i pakietu, w „Pytania otwarte”), raporty i odpowiedź redakcji w `przeglady/`; uwagi do skilli w `przeglady/2026-12-13-uwagi-do-skilli.md` |

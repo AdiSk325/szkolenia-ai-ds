@@ -4,7 +4,7 @@ Dla osób, które w ćwiczeniu 1 nie mają własnego materiału albo dostępu. N
 
 ```
 spotkanie chaptera, pon 9:00
-- PO chce przesunąć wdrożenie o tydzień?? czeka na decyzję klienta
+- Ania (produkt) chce przesunąć wdrożenie o tydzień?? czeka na decyzję klienta
 - Marek: testy regresji, ile zajmą – do środy da znać
 - ryzyko: moduł płatności, ostatnio 2 błędy po wdrożeniu
 - ktoś musi napisać do klienta, że termin może się przesunąć

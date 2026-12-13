@@ -15,7 +15,7 @@ Jedna strona na poniedziałek po szkoleniu.
 | Materiał | Notatki z 3 ostatnich spotkań (bez nazwisk) |
 | Wynik | 45 minut, 4 punkty, pytanie do każdego |
 
-Co wklejać, dopóki nie ma firmowych zasad: tylko to, co bez szkody mogłoby trafić do maila do całej firmy. Bez nazwisk, danych klientów, ocen pracowników i umów.
+Co wklejać, dopóki nie ma firmowych zasad: materiał bez nazwisk, danych klientów, ocen pracowników i umów.
 
 ## Twój Copilot Chat bez dodatkowej licencji (stan na 13.12.2026)
 
@@ -26,11 +26,11 @@ Co wklejać, dopóki nie ma firmowych zasad: tylko to, co bez szkody mogłoby tr
 
 Trudna rozmowa i feedback · decyzje o ludziach · nauka od zera · dane czerwone.
 
-## Trzy kroki do piątku
+## Trzy kroki przed modułem 01
 
-1. Zmierz zadanie kotwicę raz bez AI i dwa razy z AI, razem ze sprawdzeniem wyniku. Wpisz czasy w arkuszu cyklu.
-2. Zadaj zespołowi jedno pytanie: „Które zadania chcesz oddać AI?”, „Jak mówimy o pracy zrobionej z AI?” albo „Czego musisz umieć bez AI?”.
-3. Zapisz zespół na moduł 01 i zdecyduj, kto pójdzie dalej ścieżką C (Twórca) albo D (Dane).
+1. W ciągu 2 tygodni zmierz zadanie kotwicę raz bez AI i dwa razy z AI, razem ze sprawdzeniem wyniku. Wpisz czasy w arkuszu cyklu.
+2. W tym tygodniu zadaj zespołowi jedno pytanie: „Które zadania chcesz oddać AI?”, „Jak mówimy o pracy zrobionej z AI?” albo „Czego musisz umieć bez AI?”.
+3. Do piątku zapisz zespół na moduł 01 i zdecyduj, kto pójdzie dalej ścieżką C (Twórca) albo D (Dane).
 
 ## Co dalej w cyklu
 

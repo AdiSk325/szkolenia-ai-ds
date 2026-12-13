@@ -17,7 +17,7 @@ Prezentacja v4: [PDF](v4/prezentacja-v4.pdf), [HTML](v4/prezentacja-v4.html), [n
 | 11 | Ćwiczenie 1 | Pierwsza próba na Twoim zadaniu | 3 kroki | | v4, nowy |
 | 12 | Zespół | Drabina, po której pójdzie Twój zespół | drabina modułów | [mapa programu](../../../docs/mapa-programu.md) | v4, nowy |
 | 13 | Lider | Jedno pytanie do zespołu na każdą obawę | 3 kafle | | v4 |
-| 14 | Wezwanie | Trzy kroki do piątku | 3 kroki i pakiet startowy | | v4, [link] |
+| 14 | Wezwanie | Trzy kroki przed modułem 01 | 3 kroki i pakiet startowy | | v4, [link] |
 | 15 | Klamra | Maszyna sprawdziła dowód; Ty podpisujesz wynik | zdanie | | v4 |
 
 ## Appendix
