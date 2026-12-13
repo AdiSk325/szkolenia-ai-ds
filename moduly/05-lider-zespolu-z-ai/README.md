@@ -1,6 +1,6 @@
 # 05. Chapter Leader z AI: zespół, który pracuje z AI
 
-Konspekt trenera. Prezentacja v1: [PDF](slajdy/v1/prezentacja-v1.pdf), [HTML](slajdy/v1/prezentacja-v1.html), [notatki prowadzącego](slajdy/v1/notatki-prowadzacego-v1.md), wersja żywa https://claude.ai/artifact/QnfE5hDSJVezPGTm9qtRT9. Szkolenie ścieżki B dla Chapter Leaderów; Product Ownerzy mają osobny moduł [12](../12-product-owner-z-ai/README.md). Treści liderskie z kick-offu v4 (trzy rozmowy na start, wybór ścieżek dla zespołu) przeniesiono tutaj; archiwum: [00/slajdy/v4](../00-dlaczego-nie-ai/slajdy/v4/).
+Konspekt trenera. Prezentacja v2 (opowieść o kartce na lodówce, trzy animacje): [PDF](slajdy/v2/prezentacja-v2.pdf), [notatki prowadzącego](slajdy/v2/notatki-prowadzacego-v2.md), wersja żywa https://claude.ai/artifact/EwHHLmDV4BMFZa3VPivm8Q. Materiał dla uczestnika po szkoleniu: [po-szkoleniu.md](materialy/po-szkoleniu.md) ([PDF](materialy/po-szkoleniu.pdf)). Poprzednia wersja: [v1](slajdy/v1/). Szkolenie ścieżki B dla Chapter Leaderów; Product Ownerzy mają osobny moduł [12](../12-product-owner-z-ai/README.md).
 
 | | |
 | --- | --- |
@@ -11,7 +11,7 @@ Konspekt trenera. Prezentacja v1: [PDF](slajdy/v1/prezentacja-v1.pdf), [HTML](sl
 | Liczba osób | 8–16 (grupy po 3–4) |
 | Wymagania wstępne | 01 (zasady zielone, żółte, czerwone), zalecane 00 i 02 |
 | Narzędzia i dostępy | Teams z pokojami podgrupowymi i ankietami; wspólny dokument na grupę (Word online albo Loop); Copilot Chat tylko u prowadzącego (pokaz własnego użycia) |
-| Status | v1 gotowa do pilotażu po uzupełnieniu pytań otwartych |
+| Status | wersja alternatywna v2 do akceptacji trenera (13.12.2026); v1 zostaje jako wersja zapasowa; przed pilotażem pytania otwarte |
 | Fakty o narzędziach sprawdzone | 2026-12-13 (źródła w [materialy/zrodla.md](materialy/zrodla.md)); powtórzyć przed edycją, jeśli minęło 30 dni |
 
 ## Po tym szkoleniu uczestnik…
@@ -37,6 +37,21 @@ Uczestnik potrafi:
 3. ocenić pracę zrobioną z AI według tych samych kryteriów co bez AI, trzema pytaniami o drogę do wyniku
 4. wskazać 3 umiejętności, których junior w jego zespole uczy się bez AI, i sposób sprawdzania ich w ocenie pracy
 5. ustalić 2 miary adopcji AI w zespole, które mierzą zadania, a nie ludzi
+
+## Opowieść
+
+Jeden wątek (kryteria A1–A8): zespół już używa AI, ale po cichu, bo nikt nie powiedział, co wolno; lider zmienia to jedną stroną zasad. Metafora prowadząca: **wspólna kuchnia bez kartki na lodówce**. Każdy gotuje, nikt nie pyta, czy wolno wziąć mleko. Kartka na lodówce (kontrakt zespołu) niczego nie zabrania, tylko pozwala mówić na głos. Wraca w animacji „Po cichu”, w ćwiczeniu 1 („napiszcie kartkę na lodówkę”), w teście sześciu pytań i w klamrze (zdanie Oli, „gdy na lodówce wisi kartka”). Juniorzy mają drugą, krótką metaforę: schody i winda.
+
+| Akt | Co się dzieje | Kadry |
+| --- | --- | --- |
+| Wstęp (0:00–0:07) | Hak „Wspólna kuchnia”, raport Oli i odsłona błędu | scena, narzędzie, przed i po |
+| Budowanie (0:07–0:22) | Animacja „Po cichu” (31%), wsparcie lidera (15% i 55%), teza, moje użycie, trzy pytania przy stole | animacja, liczba, pytanie, przed i po, schemat |
+| Kulminacja (0:22–1:13) | Ćwiczenie 1 „kartka na lodówkę”, animacja „Sześć pytań”, test i wynik sali (teza może przegrać), ocena pracy z AI, animacja „Schody i winda” (67% i 50%), ćwiczenie 2 „Junior bez AI” | ćwiczenie, animacja, ćwiczenie, wynik sali, schemat, animacja, ćwiczenie |
+| Zakończenie (1:13–1:30) | Gdzie lider nie używa AI, miary, ścieżki, dwie firmy, 30 dni z szablonem kartki, wędka, klamra do Oli | przed i po, schemat, narzędzie, historia, na wynos, mapa, klamra |
+
+**Animacje** (Manim, schematy poglądowe, bez dźwięku; prowadzący mówi według scenariusza): [Po cichu](animacje/po-cichu/), [Sześć pytań](animacje/szesc-pytan/), [Schody i winda](animacje/schody-i-winda/). Pliki MP4 są poza repo, w plikach projektu `szkolenia-ai/animacje/05-chapter-leader/`.
+
+**Na wynos:** szablon kartki na lodówkę (kontrakt na jedną stronę z sześcioma pytaniami testu), trzy kroki na 30 dni i dwie miary. **Miara sukcesu:** ile osób po 30 dniach ma kontrakt spisany z zespołem i zmierzone dwie miary.
 
 ## Agenda
 
@@ -168,3 +183,4 @@ Brak polskiej pozycji wśród oficjalnych materiałów dostawców (stan 13.12.20
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-13 | (szkic) | | | Kick-off 00 jest teraz dla wszystkich; szkolenia liderskie osobno dla Chapter Leaderów (05) i Product Ownerów (12) | Przejęte z 00 v4: trzy rozmowy na start, wybór ścieżek dla zespołu; dodana sekcja „Dalej na własną rękę” |
 | 2026-12-13 | (v1, przed pilotażem) | | | Pełny potok skilli: research i benchmark, konspekt, ćwiczenia, materiały, prezentacja v1; bramki: audytor, krytyk uczestnika i krytyk trenera bez pozycji blokujących; raporty i odpowiedź redakcji w [przeglady/](przeglady/) | Nowa teza sprawdzana na sali (test sześciu pytań), scenka z raportem Oli, dowód o juniorach (badanie dostawcy), dwie miary bez rankingu. Po bramkach: dokładniejsze podpisy liczb BCG i puenta Shopify i Duolingo bez oceny, której źródła nie mówią; ćwiczenie 1 ma 27 min, pusty szablon dla grup i minutę na zmianę dla własnego zespołu; minuta na zapis dwóch miar; ankieta „przed” dzień wcześniej, „po” ma 3 minuty; z czego prezentować i plan B bez odsłon; próg skróconego testu |
+| 2026-12-13 | wersja alternatywna v2 |  |  | Uwaga właściciela: talie schematyczne, bez opowieści | v2: jedna opowieść z metaforą kartki na lodówce we wspólnej kuchni, trzy animacje Manim (po cichu, sześć pytań, schody i winda), styl projektu, materiał po szkoleniu z bibliografią; ćwiczenia i agenda bez zmian |
