@@ -1,6 +1,6 @@
 # 00. Dlaczego (nie) AI?
 
-Konspekt trenera. Prezentacja v4: [PDF](slajdy/v4/prezentacja-v4.pdf), [HTML](slajdy/v4/prezentacja-v4.html), [notatki prowadzącego](slajdy/v4/notatki-prowadzacego-v4.md).
+Konspekt trenera. Prezentacja v4: [PDF](slajdy/v4/prezentacja-v4.pdf), [HTML](slajdy/v4/prezentacja-v4.html), [notatki prowadzącego](slajdy/v4/notatki-prowadzacego-v4.md), wersja żywa https://claude.ai/artifact/BihSJ4pvzk3Ye53gnkyQrM.
 
 | | |
 | --- | --- |
