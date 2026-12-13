@@ -1,196 +1,1374 @@
-<!DOCTYPE html><html lang="pl"><head><meta charset="utf-8"><title>One-pagery: cykl szkoleń AI</title><style>
-@page { size: A4; margin: 0; }
+<!DOCTYPE html><html lang="pl"><head><meta charset="utf-8"><title>One-pagery: cykl szkoleń AI</title><style>@page { size: A4; margin: 0; }
 * { box-sizing: border-box; }
-body { margin: 0; font-family: 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; color: #1d1d1b; }
-.page { width: 210mm; height: 297mm; padding: 16mm 17mm 14mm; page-break-after: always; position: relative; overflow: hidden; }
-.band { position: absolute; top: 0; left: 0; right: 0; height: 7mm; background: var(--c); }
-.kicker { font-size: 9.5pt; letter-spacing: .08em; text-transform: uppercase; color: var(--c); font-weight: 700; margin-top: 4mm; }
-h1 { font-size: 25pt; line-height: 1.1; margin: 2mm 0 3mm; letter-spacing: -.01em; }
-.haslo { font-size: 13pt; line-height: 1.35; margin: 0 0 5mm; color: #333; }
-.meta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; margin-bottom: 6mm; }
-.meta div { background: #f4f1ea; border-radius: 2mm; padding: 3mm 3.5mm; font-size: 9.5pt; line-height: 1.35; }
-.meta b { display: block; font-size: 8pt; text-transform: uppercase; letter-spacing: .06em; color: #6b6b66; margin-bottom: 1mm; }
-h2 { font-size: 10.5pt; text-transform: uppercase; letter-spacing: .06em; color: var(--c); margin: 4mm 0 1.5mm; }
-.cel { font-size: 12pt; line-height: 1.4; border-left: 1.5mm solid var(--c); padding: 1mm 0 1mm 4mm; margin: 0 0 2mm; }
-ul { margin: 0; padding-left: 5mm; font-size: 10pt; line-height: 1.38; }
-li { margin-bottom: 1mm; }
-.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; }
-p { font-size: 10pt; line-height: 1.4; margin: 0 0 2mm; }
-table { width: 100%; border-collapse: collapse; font-size: 10pt; }
-td, th { text-align: left; padding: 1.6mm 2mm; border-bottom: .3mm solid #ddd; vertical-align: top; }
-th { font-size: 8pt; text-transform: uppercase; letter-spacing: .06em; color: #6b6b66; }
-td.nr { font-weight: 700; color: var(--c); width: 10mm; }
-.foot { position: absolute; bottom: 9mm; left: 17mm; right: 17mm; font-size: 8pt; color: #8a8a84; display: flex; justify-content: space-between; }
-code { font-size: 9pt; background: #f4f1ea; padding: 0 1mm; border-radius: 1mm; }
-.cover h1 { font-size: 30pt; margin-top: 6mm; }
-.cover td { padding: 1.3mm 2mm; font-size: 9pt; line-height: 1.3; }
-.cover .card { min-height: 24mm; }
-.list { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm 6mm; }
-.it { display: flex; gap: 3mm; font-size: 9.5pt; line-height: 1.3; border-bottom: .3mm solid #ddd; padding: 1.5mm 0; }
-.it .n { font-weight: 700; color: var(--c); min-width: 7mm; }
-.it small { color: #6b6b66; font-size: 8.5pt; }
-.granica { background: #f4f1ea; border-radius: 2mm; padding: 3mm 4mm; font-size: 10pt; line-height: 1.45; }
-.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; margin-top: 4mm; }
-.card { border-radius: 2mm; padding: 3.5mm; color: #fff; font-size: 9.5pt; line-height: 1.35; min-height: 30mm; }
-.card b { display: block; font-size: 12pt; margin-bottom: 1mm; }
-</style></head><body><section class="page cover" style="--c:#c4602d"><div class="band"></div>
-<div class="kicker">Cykl szkoleń AI</div><h1>Od pierwszego promptu do własnych agentów</h1>
-<p class="haslo">12 komplementarnych szkoleń, 4 ścieżki. Każdy uczestnik pracuje przez cały cykl na jednym własnym zadaniu i mierzy, czy AI naprawdę pomaga. Reguła cyklu: <b>spróbuj z AI, zostań, jeśli wygrywa</b>.</p>
-<div class="grid"><div class="card" style="background:#c4602d"><b>A. Każdy</b>Wszyscy pracownicy i współpracownicy, niezależnie od roli i poziomu technicznego.<br><br>7,5 h (4 spotkania co 2 tygodnie, ok. 2 miesiące)</div><div class="card" style="background:#2d6a8c"><b>B. Lider</b>Chapter Leaderzy, kierownicy zespołów, osoby, które prowadzą ludzi lub projekty.<br><br>10 h (kick-off, rdzeń A, moduł 05)</div><div class="card" style="background:#4a7a3d"><b>C. Twórca</b>Programiści, inżynierowie, osoby automatyzujące procesy.<br><br>18,5 h + projekt 4 tygodnie</div><div class="card" style="background:#7a4a8c"><b>D. Dane</b>Data scientists, analitycy, data engineers.<br><br>21,5 h + projekt 4 tygodnie</div></div>
-<h2>Szkolenia</h2><div class="list"><div class="it"><span class="n">00</span><span><b>Dlaczego nie AI?</b><br><small>60 min · ścieżki: B. Lider</small></span></div><div class="it"><span class="n">01</span><span><b>AI 101: jak to działa i gdzie się myli</b><br><small>90 min · ścieżki: A, B, C, D (wszyscy)</small></span></div><div class="it"><span class="n">02</span><span><b>Chatboty w praktyce: Copilot Chat, ChatGPT i inne</b><br><small>120 min · ścieżki: A, B, C, D (wszyscy)</small></span></div><div class="it"><span class="n">03</span><span><b>Prompty i instrukcje</b><br><small>120 min · ścieżki: A, B, C, D (wszyscy)</small></span></div><div class="it"><span class="n">04</span><span><b>Skille i agenci bez kodu</b><br><small>120 min · ścieżki: A, B, C, D (wszyscy)</small></span></div><div class="it"><span class="n">05</span><span><b>Lider zespołu, który pracuje z AI</b><br><small>90 min · ścieżki: B. Lider</small></span></div><div class="it"><span class="n">06</span><span><b>AI w kodowaniu i projektach</b><br><small>180 min · ścieżki: C. Twórca, D. Dane</small></span></div><div class="it"><span class="n">07</span><span><b>Budowa własnych agentów i zestawów skilli</b><br><small>2 × 180 min · ścieżki: C. Twórca (zalecane dla D)</small></span></div><div class="it"><span class="n">08</span><span><b>Data science w VS Code z AI</b><br><small>180 min · ścieżki: D. Dane</small></span></div><div class="it"><span class="n">09</span><span><b>Databricks z AI</b><br><small>2 × 180 min · ścieżki: D. Dane</small></span></div><div class="it"><span class="n">10</span><span><b>Projekt końcowy i demo day</b><br><small>kick-off 60 min + 4 tygodnie pracy + demo day 120 min · ścieżki: C. Twórca, D. Dane</small></span></div><div class="it"><span class="n">11</span><span><b>Modele otwarte, lokalnie i on-prem: własna infrastruktura AI</b><br><small>180 min · ścieżki: C. Twórca, D. Dane (do wyboru)</small></span></div></div><h2>Jak czytać</h2><p>Rdzeń 01–04 przechodzą wszyscy. Ścieżki B, C i D dokładają moduły dla liderów, twórców i zespołu danych. Moduł 11 jest do wyboru. Szczegóły ścieżek i każdego szkolenia na kolejnych stronach.</p>
-<div class="foot"><span>Stan: grudzień 2026</span><span>szkolenia-ai-ds</span></div></section><section class="page" style="--c:#c4602d"><div class="band"></div>
-<div class="kicker">Ścieżka szkoleniowa</div><h1>Ścieżka A: Każdy</h1><p class="haslo">Każdy robi swoje powtarzalne zadanie z AI szybciej lub lepiej, wie, jak sprawdzić wynik, i ma pierwszy skill.</p>
-<div class="meta"><div><b>Dla kogo</b>Wszyscy pracownicy i współpracownicy, niezależnie od roli i poziomu technicznego.</div><div><b>Łączny czas</b>7,5 h (4 spotkania co 2 tygodnie, ok. 2 miesiące)</div><div><b>Wymagania</b>Brak. Wystarczy dostęp do zatwierdzonego chatbota.</div></div>
-<h2>Moduły</h2><table><tr><th>#</th><th>Szkolenie</th><th>Czas</th></tr><tr><td class="nr">01</td><td><b>AI 101: jak to działa i gdzie się myli</b><br>Zrozum, jak działa AI, zanim zaczniesz mu ufać.</td><td>90 min</td></tr><tr><td class="nr">02</td><td><b>Chatboty w praktyce: Copilot Chat, ChatGPT i inne</b><br>Zrób swoje zadanie w chatbocie i wybierz narzędzie świadomie.</td><td>120 min</td></tr><tr><td class="nr">03</td><td><b>Prompty i instrukcje</b><br>Mniej poprawiania: prompt i instrukcja, które działają za pierwszym razem.</td><td>120 min</td></tr><tr><td class="nr">04</td><td><b>Skille i agenci bez kodu</b><br>Robisz coś trzeci raz? Zamień to w skill.</td><td>120 min</td></tr></table>
-<div class="cols"><div><h2>Na koniec ścieżki masz</h2><ul><li>Zadanie kotwica zmierzone przed i po</li><li>Biblioteka promptów i stała instrukcja z checklistą</li><li>Pierwszy skill lub agent zbudowany bez kodu</li><li>Zasady danych: zielone, żółte, czerwone</li></ul></div>
-<div><h2>Jak to się łączy</h2><p>Przez całą ścieżkę pracujesz na jednym własnym zadaniu (zadanie kotwica). W każdym module robisz je na wyższym poziomie i mierzysz czas łącznie ze sprawdzeniem wyniku.</p><h2>Co dalej</h2><p>Liderzy idą w ścieżkę B, osoby techniczne w C, zespół danych w D.</p></div></div>
-<h2>Przykładowy harmonogram (co 2 tygodnie)</h2><p>tydz. 1: 01 AI 101 · tydz. 3: 02 Chatboty w praktyce · tydz. 5: 03 Prompty i instrukcje · tydz. 7: 04 Skille i agenci bez kodu</p>
-<div class="foot"><span>Cykl szkoleń AI · grudzień 2026</span><span>Ścieżka A</span></div></section><section class="page" style="--c:#2d6a8c"><div class="band"></div>
-<div class="kicker">Ścieżka szkoleniowa</div><h1>Ścieżka B: Lider</h1><p class="haslo">Lider sam używa AI, ustala z zespołem zasady i mierzy, czy zespół na tym zyskuje.</p>
-<div class="meta"><div><b>Dla kogo</b>Chapter Leaderzy, kierownicy zespołów, osoby, które prowadzą ludzi lub projekty.</div><div><b>Łączny czas</b>10 h (kick-off, rdzeń A, moduł 05)</div><div><b>Wymagania</b>Brak. Moduł 00 otwiera cykl i warto go przejść przed zespołem.</div></div>
-<h2>Moduły</h2><table><tr><th>#</th><th>Szkolenie</th><th>Czas</th></tr><tr><td class="nr">00</td><td><b>Dlaczego nie AI?</b><br>Godzina, po której każde powtarzalne zadanie zaczynasz od pytania: dlaczego nie AI?</td><td>60 min</td></tr><tr><td class="nr">01</td><td><b>AI 101: jak to działa i gdzie się myli</b><br>Zrozum, jak działa AI, zanim zaczniesz mu ufać.</td><td>90 min</td></tr><tr><td class="nr">02</td><td><b>Chatboty w praktyce: Copilot Chat, ChatGPT i inne</b><br>Zrób swoje zadanie w chatbocie i wybierz narzędzie świadomie.</td><td>120 min</td></tr><tr><td class="nr">03</td><td><b>Prompty i instrukcje</b><br>Mniej poprawiania: prompt i instrukcja, które działają za pierwszym razem.</td><td>120 min</td></tr><tr><td class="nr">04</td><td><b>Skille i agenci bez kodu</b><br>Robisz coś trzeci raz? Zamień to w skill.</td><td>120 min</td></tr><tr><td class="nr">05</td><td><b>Lider zespołu, który pracuje z AI</b><br>Prowadź zespół, który pracuje z AI, zamiast udawać, że tego nie robi.</td><td>90 min</td></tr></table>
-<div class="cols"><div><h2>Na koniec ścieżki masz</h2><ul><li>Własne zadania lidera robione z AI i zmierzone</li><li>Kontrakt używania AI spisany z zespołem</li><li>Plan rozwoju juniorów: co bez AI, co z AI</li><li>Dwie miary adopcji w zespole</li></ul></div>
-<div><h2>Jak to się łączy</h2><p>Przez całą ścieżkę pracujesz na jednym własnym zadaniu (zadanie kotwica). W każdym module robisz je na wyższym poziomie i mierzysz czas łącznie ze sprawdzeniem wyniku.</p><h2>Co dalej</h2><p>Lider z zespołu technicznego może dołożyć ścieżkę C; każdy lider jest odbiorcą na demo day (10).</p></div></div>
-<h2>Przykładowy harmonogram (co 2 tygodnie)</h2><p>tydz. 1: 00 Dlaczego nie AI? · tydz. 3: 01 AI 101 · tydz. 5: 02 Chatboty w praktyce · tydz. 7: 03 Prompty i instrukcje · tydz. 9: 04 Skille i agenci bez kodu · tydz. 11: 05 Lider zespołu, który pracuje z AI</p>
-<div class="foot"><span>Cykl szkoleń AI · grudzień 2026</span><span>Ścieżka B</span></div></section><section class="page" style="--c:#4a7a3d"><div class="band"></div>
-<div class="kicker">Ścieżka szkoleniowa</div><h1>Ścieżka C: Twórca</h1><p class="haslo">Twórca prowadzi zadania programistyczne z agentem, buduje dla zespołu skille, agentów i serwery MCP i sprawdza je ewaluacją.</p>
-<div class="meta"><div><b>Dla kogo</b>Programiści, inżynierowie, osoby automatyzujące procesy.</div><div><b>Łączny czas</b>18,5 h + projekt 4 tygodnie</div><div><b>Wymagania</b>Codzienna praca z kodem, VS Code.</div></div>
-<h2>Moduły</h2><table><tr><th>#</th><th>Szkolenie</th><th>Czas</th></tr><tr><td class="nr">01</td><td><b>AI 101: jak to działa i gdzie się myli</b><br>Zrozum, jak działa AI, zanim zaczniesz mu ufać.</td><td>90 min</td></tr><tr><td class="nr">02</td><td><b>Chatboty w praktyce: Copilot Chat, ChatGPT i inne</b><br>Zrób swoje zadanie w chatbocie i wybierz narzędzie świadomie.</td><td>120 min</td></tr><tr><td class="nr">03</td><td><b>Prompty i instrukcje</b><br>Mniej poprawiania: prompt i instrukcja, które działają za pierwszym razem.</td><td>120 min</td></tr><tr><td class="nr">04</td><td><b>Skille i agenci bez kodu</b><br>Robisz coś trzeci raz? Zamień to w skill.</td><td>120 min</td></tr><tr><td class="nr">06</td><td><b>AI w kodowaniu i projektach</b><br>Agent pisze szybciej. Ty odpowiadasz za to, że działa.</td><td>180 min</td></tr><tr><td class="nr">07</td><td><b>Budowa własnych agentów i zestawów skilli</b><br>Zbuduj agenta, któremu zespół może zaufać, bo sprawdziłeś go na liczbach.</td><td>2 × 180 min</td></tr><tr><td class="nr">10</td><td><b>Projekt końcowy i demo day</b><br>Jeden prawdziwy problem zespołu, rozwiązany z AI i zmierzony.</td><td>kick-off 60 min + 4 tygodnie pracy + demo day 120 min</td></tr></table>
-<div class="cols"><div><h2>Na koniec ścieżki masz</h2><ul><li>Plik instrukcji agenta w swoim repo</li><li>Pakiet zespołowy: skill, agent, MCP, z ewaluacją i README</li><li>Projekt rozwiązujący problem zespołu, zaprezentowany na demo day</li></ul></div>
-<div><h2>Jak to się łączy</h2><p>Przez całą ścieżkę pracujesz na jednym własnym zadaniu (zadanie kotwica). W każdym module robisz je na wyższym poziomie i mierzysz czas łącznie ze sprawdzeniem wyniku.</p><h2>Co dalej</h2><p>Do wyboru moduł 11, jeśli agenci mają działać na modelu lokalnym lub na danych, które nie mogą wyjść z firmy.</p></div></div>
-<h2>Przykładowy harmonogram (co 2 tygodnie)</h2><p>tydz. 1: 01 AI 101 · tydz. 3: 02 Chatboty w praktyce · tydz. 5: 03 Prompty i instrukcje · tydz. 7: 04 Skille i agenci bez kodu · tydz. 9: 06 AI w kodowaniu i projektach · tydz. 11: 07 Budowa własnych agentów i zestawów skilli · tydz. 13: kick-off projektu 10, tydz. 13–16: praca w zespołach, tydz. 17: demo day</p>
-<div class="foot"><span>Cykl szkoleń AI · grudzień 2026</span><span>Ścieżka C</span></div></section><section class="page" style="--c:#7a4a8c"><div class="band"></div>
-<div class="kicker">Ścieżka szkoleniowa</div><h1>Ścieżka D: Dane</h1><p class="haslo">Zespół danych przyspiesza analizy i pipeline&#x27;y z AI w VS Code i Databricks, nie tracąc kontroli nad poprawnością wyników.</p>
-<div class="meta"><div><b>Dla kogo</b>Data scientists, analitycy, data engineers.</div><div><b>Łączny czas</b>21,5 h + projekt 4 tygodnie</div><div><b>Wymagania</b>Python i pandas, praca w Databricks.</div></div>
-<h2>Moduły</h2><table><tr><th>#</th><th>Szkolenie</th><th>Czas</th></tr><tr><td class="nr">01</td><td><b>AI 101: jak to działa i gdzie się myli</b></td><td>90 min</td></tr><tr><td class="nr">02</td><td><b>Chatboty w praktyce: Copilot Chat, ChatGPT i inne</b></td><td>120 min</td></tr><tr><td class="nr">03</td><td><b>Prompty i instrukcje</b></td><td>120 min</td></tr><tr><td class="nr">04</td><td><b>Skille i agenci bez kodu</b></td><td>120 min</td></tr><tr><td class="nr">06</td><td><b>AI w kodowaniu i projektach</b></td><td>180 min</td></tr><tr><td class="nr">08</td><td><b>Data science w VS Code z AI</b></td><td>180 min</td></tr><tr><td class="nr">09</td><td><b>Databricks z AI</b></td><td>2 × 180 min</td></tr><tr><td class="nr">10</td><td><b>Projekt końcowy i demo day</b></td><td>kick-off 60 min + 4 tygodnie pracy + demo day 120 min</td></tr></table>
-<div class="cols"><div><h2>Na koniec ścieżki masz</h2><ul><li>Checklista weryfikacji analizy i skill „raport EDA”</li><li>Opisane tabele w Unity Catalog i przestrzeń Genie dla biznesu</li><li>Agent z ewaluacją w MLflow</li><li>Projekt na demo day</li></ul></div>
-<div><h2>Jak to się łączy</h2><p>Przez całą ścieżkę pracujesz na jednym własnym zadaniu (zadanie kotwica). W każdym module robisz je na wyższym poziomie i mierzysz czas łącznie ze sprawdzeniem wyniku.</p><h2>Co dalej</h2><p>Do wyboru moduł 11 (modele lokalne, on-prem) i moduł 07 (agenci), zalecany przed drugą sesją 09.</p></div></div>
-<h2>Przykładowy harmonogram (co 2 tygodnie)</h2><p>tydz. 1: 01 AI 101 · tydz. 3: 02 Chatboty w praktyce · tydz. 5: 03 Prompty i instrukcje · tydz. 7: 04 Skille i agenci bez kodu · tydz. 9: 06 AI w kodowaniu i projektach · tydz. 11: 08 Data science w VS Code z AI · tydz. 13: 09 Databricks z AI · tydz. 15: kick-off projektu 10, tydz. 15–18: praca w zespołach, tydz. 19: demo day</p>
-<div class="foot"><span>Cykl szkoleń AI · grudzień 2026</span><span>Ścieżka D</span></div></section><section class="page" style="--c:#8c6d2d"><div class="band"></div>
-<div class="kicker">Ścieżka szkoleniowa</div><h1>Moduł do wyboru: własna infrastruktura AI</h1><p class="haslo">Uczestnik potrafi uzasadnić wybór chmura / on-prem / hybryda i sprawdził model otwartowagowy na własnych zadaniach.</p>
-<div class="meta"><div><b>Dla kogo</b>Uczestnicy ścieżek C i D, IT, architekci, osoby decydujące o narzędziach i bezpieczeństwie.</div><div><b>Łączny czas</b>3 h</div><div><b>Wymagania</b>Moduł 04, zalecany 06.</div></div>
-<h2>Moduły</h2><table><tr><th>#</th><th>Szkolenie</th><th>Czas</th></tr><tr><td class="nr">11</td><td><b>Modele otwarte, lokalnie i on-prem: własna infrastruktura AI</b><br>Dane nie mogą wyjść z firmy? To nie znaczy, że AI odpada.</td><td>180 min</td></tr></table>
-<div class="cols"><div><h2>Na koniec ścieżki masz</h2><ul><li>Model otwartowagowy na własnym komputerze</li><li>Porównanie modelu lokalnego i chmurowego</li><li>Karta decyzji dla procesu firmy</li></ul></div>
-<div><h2>Jak to się łączy</h2><p>Przez całą ścieżkę pracujesz na jednym własnym zadaniu (zadanie kotwica). W każdym module robisz je na wyższym poziomie i mierzysz czas łącznie ze sprawdzeniem wyniku.</p><h2>Co dalej</h2><p>Wyniki karty decyzji zasilają decyzje IT i projekt końcowy (10).</p></div></div>
-<h2>Przykładowy harmonogram (co 2 tygodnie)</h2><p>tydz. 1: 11 Modele otwarte, lokalnie i on-prem</p>
-<div class="foot"><span>Cykl szkoleń AI · grudzień 2026</span><span>Ścieżka +</span></div></section><section class="page" style="--c:#2d6a8c"><div class="band"></div>
-<div class="kicker">Szkolenie 00 · Start (kick-off cyklu)</div><h1>Dlaczego nie AI?</h1><p class="haslo">Godzina, po której każde powtarzalne zadanie zaczynasz od pytania: dlaczego nie AI?</p>
-<div class="meta"><div><b>Ścieżki</b>B. Lider</div><div><b>Czas i forma</b>60 min<br>online (Teams)</div><div><b>Wymagania</b>nic</div></div>
-<h2>Główny cel</h2><p class="cel">Po tym szkoleniu uczestnik zaczyna każde powtarzalne zadanie od pytania „dlaczego nie AI?”, sprawdza wynik i zostaje przy AI tam, gdzie wygrywa.</p>
-<div class="cols"><div><h2>Tematyka</h2><ul><li>Zwykły poniedziałek lidera zrobiony w Copilot Chat na Twoich oczach</li><li>Reguła „Spróbuj z AI. Zostań, jeśli wygrywa” i dlaczego da się ją sprawdzić</li><li>Gdzie AI działa, a gdzie szkodzi: co mówią badania, a czego nie mówią</li><li>Drabina Copilot Chat: od pytania do instrukcji z checklistą</li><li>Ty jako lider: strach w zespole, juniorzy, jawność używania AI</li><li>Shopify i Duolingo: ta sama decyzja, dwa różne odbiory</li></ul></div>
-<div><h2>Co wynosisz</h2><ul><li>Trzy zadania lidera, które od jutra zrobisz z Copilot Chat</li><li>Pomiar jednego swojego zadania: z AI i bez AI</li><li>Pytania do rozmowy z zespołem o zasadach używania AI</li></ul>
-<h2>Przygotuj</h2><ul><li>Copilot Chat otwarty w Teams lub w przeglądarce</li><li>Jedno zadanie, które robisz co tydzień</li></ul></div></div>
-<h2>Jak to wygląda</h2><p>Zaczynamy od demonstracji na prawdziwym zadaniu, potem ćwiczenia na Twoich zadaniach (liczba ćwiczeń: 1). Teza, którą sprawdzamy na sali: <b>„Spróbuj z AI. Zostań, jeśli wygrywa.”</b></p>
-<h2>Gdzie AI nie pomaga</h2><p class="granica">Decyzje personalne, rozmowy wymagające zaufania, zadania, w których sam proces jest celem (nauka, budowanie relacji).</p>
-<h2>Miejsce w cyklu</h2><p>Korzysta z: nic, to otwarcie cyklu.<br>Przygotowuje do: 01 AI 101 dla zespołów lidera; 05 Lider zespołu z AI.</p>
-<div class="foot"><span>Cykl szkoleń AI · grudzień 2026</span><span>Szkolenie 00</span></div></section><section class="page" style="--c:#c4602d"><div class="band"></div>
-<div class="kicker">Szkolenie 01 · 1 Fundamenty</div><h1>AI 101: jak to działa i gdzie się myli</h1><p class="haslo">Zrozum, jak działa AI, zanim zaczniesz mu ufać.</p>
-<div class="meta"><div><b>Ścieżki</b>A, B, C, D (wszyscy)</div><div><b>Czas i forma</b>90 min<br>online lub stacjonarnie</div><div><b>Wymagania</b>nic</div></div>
-<h2>Główny cel</h2><p class="cel">Po tym szkoleniu uczestnik wie, kiedy odpowiedzi AI można ufać, a kiedy trzeba ją sprawdzić, i ma wybrane jedno swoje zadanie, na którym zmierzy efekt całego cyklu.</p>
-<div class="cols"><div><h2>Tematyka</h2><ul><li>Jak model językowy tworzy odpowiedź: tokeny, kontekst, wiedza do określonej daty</li><li>Kto robi modele: światowi dostawcy, modele duże i małe, otwarte, polskie (Bielik, PLLuM)</li><li>Gdzie AI myli się przewidywalnie: halucynacje i poszarpana granica</li><li>Gdzie AI nie pomaga albo szkodzi</li><li>Dane i bezpieczeństwo: zielone, żółte, czerwone</li><li>Twoje zadanie kotwica: od niego zaczyna się cały cykl</li></ul></div>
-<div><h2>Co wynosisz</h2><ul><li>Model w głowie: kiedy odpowiedź trzeba sprawdzić</li><li>Zasady, jakich danych nie wklejać do AI</li><li>Wybrane zadanie kotwica i zmierzony czas bez AI</li></ul>
-<h2>Przygotuj</h2><ul><li>Dostęp do zatwierdzonego chatbota (np. Copilot Chat)</li><li>Lista 3 zadań, które robisz co tydzień</li></ul></div></div>
-<h2>Jak to wygląda</h2><p>Zaczynamy od demonstracji na prawdziwym zadaniu, potem ćwiczenia na Twoich zadaniach (liczba ćwiczeń: 3). Teza, którą sprawdzamy na sali: <b>„AI myli się w przewidywalnych miejscach.”</b></p>
-<h2>Gdzie AI nie pomaga</h2><p class="granica">Fakty po dacie wiedzy modelu bez wyszukiwania, dokładne obliczenia bez narzędzi, decyzje o ludziach, porady prawne i medyczne bez weryfikacji.</p>
-<h2>Miejsce w cyklu</h2><p>Korzysta z: 00 (dla liderów).<br>Przygotowuje do: 02 Chatboty w praktyce: zadanie kotwica wraca jako pierwsze zadanie w chatbocie.</p>
-<div class="foot"><span>Cykl szkoleń AI · grudzień 2026</span><span>Szkolenie 01</span></div></section><section class="page" style="--c:#c4602d"><div class="band"></div>
-<div class="kicker">Szkolenie 02 · 1 Fundamenty</div><h1>Chatboty w praktyce: Copilot Chat, ChatGPT i inne</h1><p class="haslo">Zrób swoje zadanie w chatbocie i wybierz narzędzie świadomie.</p>
-<div class="meta"><div><b>Ścieżki</b>A, B, C, D (wszyscy)</div><div><b>Czas i forma</b>120 min<br>warsztat online lub stacjonarnie</div><div><b>Wymagania</b>01</div></div>
-<h2>Główny cel</h2><p class="cel">Po tym szkoleniu uczestnik robi swoje zadanie kotwicę w zatwierdzonym chatbocie, z plikiem i wyszukiwaniem, i wie, które narzędzie wybrać do którego zadania.</p>
-<div class="cols"><div><h2>Tematyka</h2><ul><li>Mapa narzędzi: Copilot Chat, ChatGPT, Claude, Gemini; co jest u nas zatwierdzone</li><li>Sposoby dostępu: konto prywatne, subskrypcja firmowa, asystent wbudowany, dedykowany chatbot, API</li><li>Copilot Chat z licencją i bez: co widzi, a czego nie</li><li>Funkcje, które zmieniają wynik: pliki, wyszukiwanie w sieci, pamięć, projekty, głos</li><li>Jak sprawdzać odpowiedzi: źródła, drugie pytanie, prośba o niepewność</li><li>Porównanie dwóch narzędzi na jednym zadaniu</li></ul></div>
-<div><h2>Co wynosisz</h2><ul><li>Zadanie kotwica zrobione w chatbocie, z czasem przed i po</li><li>Własne porównanie dwóch narzędzi według rubryki</li><li>Wiedzę, którego narzędzia użyć do danych firmowych</li></ul>
-<h2>Przygotuj</h2><ul><li>Zadanie kotwica i jego czas z modułu 01</li><li>Copilot Chat w Teams i w przeglądarce</li></ul></div></div>
-<h2>Jak to wygląda</h2><p>Zaczynamy od demonstracji na prawdziwym zadaniu, potem ćwiczenia na Twoich zadaniach (liczba ćwiczeń: 2). Teza, którą sprawdzamy na sali: <b>„Do danych firmowych używasz narzędzia zatwierdzonego, do reszty tego, które wygrywa w Twoim teście.”</b></p>
-<h2>Gdzie AI nie pomaga</h2><p class="granica">Chatbot nie zna dokumentów, których mu nie dałeś, i nie zna faktów po dacie wiedzy, jeśli nie używa wyszukiwania. Bez licencji M365 Copilot nie widzi Twojej poczty ani plików w firmie (tylko pliki, które wgrasz), a od kwietnia 2026 nie działa wewnątrz Word, Excel i PowerPoint.</p>
-<h2>Miejsce w cyklu</h2><p>Korzysta z: 01: zadanie kotwica, zasady zielone, żółte, czerwone.<br>Przygotowuje do: 03 Prompty i instrukcje: pierwsze prompty z ćwiczenia 2 to materiał do poprawy.</p>
-<div class="foot"><span>Cykl szkoleń AI · grudzień 2026</span><span>Szkolenie 02</span></div></section><section class="page" style="--c:#c4602d"><div class="band"></div>
-<div class="kicker">Szkolenie 03 · 1 Fundamenty</div><h1>Prompty i instrukcje</h1><p class="haslo">Mniej poprawiania: prompt i instrukcja, które działają za pierwszym razem.</p>
-<div class="meta"><div><b>Ścieżki</b>A, B, C, D (wszyscy)</div><div><b>Czas i forma</b>120 min<br>warsztat</div><div><b>Wymagania</b>02</div></div>
-<h2>Główny cel</h2><p class="cel">Po tym szkoleniu uczestnik pisze prompt z celem, kontekstem, przykładem i kryteriami, ma stałą instrukcję z checklistą weryfikacji i trzy prompty w bibliotece zespołu.</p>
-<div class="cols"><div><h2>Tematyka</h2><ul><li>Anatomia promptu: cel, kontekst, przykład, format, kryteria</li><li>Iteracja jako rozmowa i prośba, żeby AI zadało pytania</li><li>Test A/B na Twoim zadaniu</li><li>Stałe instrukcje i pamięć: jak nie pisać tego samego od nowa</li><li>Checklista weryfikacji, którą AI sprawdza przed oddaniem wyniku</li><li>Biblioteka promptów zespołu</li></ul></div>
-<div><h2>Co wynosisz</h2><ul><li>Prompt do zadania kotwicy oceniony rubryką</li><li>Stałą instrukcję przetestowaną na 5 próbach</li><li>Trzy prompty w bibliotece zespołu</li></ul>
-<h2>Przygotuj</h2><ul><li>Prompt i wynik zadania kotwicy z modułu 02</li></ul></div></div>
-<h2>Jak to wygląda</h2><p>Zaczynamy od demonstracji na prawdziwym zadaniu, potem ćwiczenia na Twoich zadaniach (liczba ćwiczeń: 2). Teza, którą sprawdzamy na sali: <b>„Wynik zależy bardziej od kontekstu i kryteriów niż od magicznych słów.”</b></p>
-<h2>Gdzie AI nie pomaga</h2><p class="granica">Dobry prompt nie naprawi braku danych, których model nie ma, ani zadania, którego nie umiesz ocenić. Długi prompt nie jest lepszy od krótkiego z dobrym przykładem.</p>
-<h2>Miejsce w cyklu</h2><p>Korzysta z: 02: pierwsze prompty i wynik zadania kotwicy.<br>Przygotowuje do: 04 Skille i agenci: instrukcja z checklistą staje się rdzeniem pierwszego skilla.</p>
-<div class="foot"><span>Cykl szkoleń AI · grudzień 2026</span><span>Szkolenie 03</span></div></section><section class="page" style="--c:#b0432d"><div class="band"></div>
-<div class="kicker">Szkolenie 04 · 2 Praca z AI</div><h1>Skille i agenci bez kodu</h1><p class="haslo">Robisz coś trzeci raz? Zamień to w skill.</p>
-<div class="meta"><div><b>Ścieżki</b>A, B, C, D (wszyscy)</div><div><b>Czas i forma</b>120 min<br>warsztat przy komputerach</div><div><b>Wymagania</b>03</div></div>
-<h2>Główny cel</h2><p class="cel">Po tym szkoleniu uczestnik zamienia zadanie, które robi trzeci raz, w skill lub prostego agenta, testuje go na 5 przypadkach i wie, kiedy agent potrzebuje człowieka w pętli.</p>
-<div class="cols"><div><h2>Tematyka</h2><ul><li>Drabina autonomii: prompt, instrukcja, skill, agent, automatyzacja</li><li>Gdzie budować bez kodu: narzędzia dostępne w firmie, Copilot Studio, n8n</li><li>Karta skilla: wejście, kroki, wyjście, kryteria, przypadki brzegowe</li><li>Budowa i test skilla na 5 przypadkach</li><li>Ryzyka agentów: uprawnienia, dane, kaskada błędów, człowiek w pętli</li></ul></div>
-<div><h2>Co wynosisz</h2><ul><li>Pierwszy skill lub agent dla Twojego zadania kotwicy</li><li>Wynik testu X/5 i czas zadania ze skillem</li><li>Wiedzę, kiedy agent musi poczekać na Twoją zgodę</li></ul>
-<h2>Przygotuj</h2><ul><li>Instrukcja z checklistą z modułu 03</li></ul></div></div>
-<h2>Jak to wygląda</h2><p>Zaczynamy od demonstracji na prawdziwym zadaniu, potem ćwiczenia na Twoich zadaniach (liczba ćwiczeń: 2). Teza, którą sprawdzamy na sali: <b>„Jeśli robisz coś trzeci raz, zamień to w skill.”</b></p>
-<h2>Gdzie AI nie pomaga</h2><p class="granica">Agent nie powinien sam wysyłać wiadomości na zewnątrz, zmieniać danych produkcyjnych ani podejmować decyzji o ludziach. Zadanie robione raz nie potrzebuje skilla.</p>
-<h2>Miejsce w cyklu</h2><p>Korzysta z: 03: instrukcja z checklistą.<br>Przygotowuje do: 05 (liderzy), 06 (techniczni), 07: skille w kodzie zamiast w interfejsie.</p>
-<div class="foot"><span>Cykl szkoleń AI · grudzień 2026</span><span>Szkolenie 04</span></div></section><section class="page" style="--c:#b0432d"><div class="band"></div>
-<div class="kicker">Szkolenie 05 · 2 Praca z AI</div><h1>Lider zespołu, który pracuje z AI</h1><p class="haslo">Prowadź zespół, który pracuje z AI, zamiast udawać, że tego nie robi.</p>
-<div class="meta"><div><b>Ścieżki</b>B. Lider</div><div><b>Czas i forma</b>90 min<br>warsztat stacjonarny lub online z pracą w grupach</div><div><b>Wymagania</b>02 (zalecane 00)</div></div>
-<h2>Główny cel</h2><p class="cel">Po tym szkoleniu uczestnik ma spisany z zespołem kontrakt używania AI, wie, jak oceniać pracę zrobioną z AI i czego junior musi nauczyć się bez AI, i mierzy adopcję w zespole.</p>
-<div class="cols"><div><h2>Tematyka</h2><ul><li>Rozmowa z zespołem o obawach: zastępowalność, jawność, własny przykład lidera</li><li>Kontrakt zespołu: zielone, żółte, czerwone, jawność, weryfikacja</li><li>Jak oceniać pracę zrobioną z AI</li><li>Czego junior musi nauczyć się bez AI</li><li>Mierzenie adopcji bez rankingu ludzi</li><li>Shadow AI: co się dzieje, gdy zasad nie ma</li></ul></div>
-<div><h2>Co wynosisz</h2><ul><li>Szkic kontraktu używania AI dla swojego zespołu</li><li>Listę umiejętności, które juniorzy budują bez AI</li><li>Dwie miary adopcji i zobowiązanie na 30 dni</li></ul>
-<h2>Przygotuj</h2><ul><li>Lista obaw zespołu wobec AI (z rozmów lub ankiety)</li></ul></div></div>
-<h2>Jak to wygląda</h2><p>Zaczynamy od demonstracji na prawdziwym zadaniu, potem ćwiczenia na Twoich zadaniach (liczba ćwiczeń: 2). Teza, którą sprawdzamy na sali: <b>„Zespół przyjmuje AI tak szybko, jak lider pokazuje własne użycie i ustala zasady.”</b></p>
-<h2>Gdzie AI nie pomaga</h2><p class="granica">AI nie zastąpi rozmowy o ocenie, feedbacku trudnej sprawy ani decyzji o ludziach. Nie mierzymy adopcji rankingiem osób.</p>
-<h2>Miejsce w cyklu</h2><p>Korzysta z: 00, 02.<br>Przygotowuje do: kierowanie zespołu na ścieżki C i D; rozmowy z zespołem po module 01.</p>
-<div class="foot"><span>Cykl szkoleń AI · grudzień 2026</span><span>Szkolenie 05</span></div></section><section class="page" style="--c:#b0432d"><div class="band"></div>
-<div class="kicker">Szkolenie 06 · 2 Praca z AI</div><h1>AI w kodowaniu i projektach</h1><p class="haslo">Agent pisze szybciej. Ty odpowiadasz za to, że działa.</p>
-<div class="meta"><div><b>Ścieżki</b>C. Twórca, D. Dane</div><div><b>Czas i forma</b>180 min<br>warsztat przy komputerach</div><div><b>Wymagania</b>03 + codzienna praca z kodem</div></div>
-<h2>Główny cel</h2><p class="cel">Po tym szkoleniu uczestnik prowadzi zadanie od opisu do zmiany w kodzie z agentem w VS Code w cyklu: zbadaj, zaplanuj, zaimplementuj, zweryfikuj, i ma w repo plik instrukcji dla agenta.</p>
-<div class="cols"><div><h2>Tematyka</h2><ul><li>Agenci kodujący: GitHub Copilot, Claude Code, OpenAI Codex, Google Antigravity, Cursor</li><li>Tryby pracy: podpowiedzi, chat, edycje, agent lokalny i w chmurze</li><li>Cykl: zbadaj, zaplanuj, zaimplementuj, zweryfikuj</li><li>Plik instrukcji repo (<code>AGENTS.md</code>, <code>copilot-instructions.md</code>)</li><li>Weryfikacja: testy, typy, lint, CI, przegląd przez AI i człowieka</li><li>Ryzyka: sekrety, zmyślone pakiety, licencje, deskilling</li></ul></div>
-<div><h2>Co wynosisz</h2><ul><li>Feature zrobiony z agentem i doprowadzony do zielonych testów</li><li>Własny pomiar: zadanie z agentem i bez</li><li>Plik instrukcji dla swojego repo</li></ul>
-<h2>Przygotuj</h2><ul><li>VS Code z GitHub Copilot</li><li>Dostęp do repo ćwiczeniowego</li></ul></div></div>
-<h2>Jak to wygląda</h2><p>Zaczynamy od demonstracji na prawdziwym zadaniu, potem ćwiczenia na Twoich zadaniach (liczba ćwiczeń: 3). Teza, którą sprawdzamy na sali: <b>„Agent pisze szybciej, ale bez testów nie przyspieszasz.”</b></p>
-<h2>Gdzie AI nie pomaga</h2><p class="granica">Agent słabo radzi sobie z decyzjami architektonicznymi bez kontekstu, kodem bez testów i domeną, której nie opisano. W znanym sobie kodzie doświadczony programista może być z AI wolniejszy (METR).</p>
-<h2>Miejsce w cyklu</h2><p>Korzysta z: 03: struktura promptu; 04: drabina autonomii.<br>Przygotowuje do: 07: skille i agenci w repo; 08: kodowanie z AI w analizie danych.</p>
-<div class="foot"><span>Cykl szkoleń AI · grudzień 2026</span><span>Szkolenie 06</span></div></section><section class="page" style="--c:#4a7a3d"><div class="band"></div>
-<div class="kicker">Szkolenie 07 · 3 Budowanie</div><h1>Budowa własnych agentów i zestawów skilli</h1><p class="haslo">Zbuduj agenta, któremu zespół może zaufać, bo sprawdziłeś go na liczbach.</p>
-<div class="meta"><div><b>Ścieżki</b>C. Twórca (zalecane dla D)</div><div><b>Czas i forma</b>2 × 180 min (dwie sesje w odstępie 1–2 tygodni)<br>warsztat przy komputerach</div><div><b>Wymagania</b>04, 06</div></div>
-<h2>Główny cel</h2><p class="cel">Po tym szkoleniu uczestnik buduje w repo zespołu skill, wyspecjalizowanego agenta i serwer MCP, sprawdza je zestawem przypadków testowych i udostępnia zespołowi jako pakiet.</p>
-<div class="cols"><div><h2>Tematyka</h2><ul><li>Architektura: instrukcje, skille, agenci, narzędzia, MCP, hooki, pluginy</li><li>Frameworki i platformy: LangGraph, CrewAI, Microsoft Agent Framework, SDK dostawców, n8n</li><li>Skill w repo (<code>SKILL.md</code>) i agent z ograniczonymi narzędziami</li><li>Własny serwer MCP podłączony do agenta</li><li>Ewaluacja na zestawie przypadków przed i po poprawkach</li><li>Bezpieczeństwo: prompt injection, uprawnienia, sekrety; przypadek OpenClaw</li></ul></div>
-<div><h2>Co wynosisz</h2><ul><li>Skill, agent i serwer MCP w repo zespołu</li><li>Pakiet zespołowy z README i wynikiem ewaluacji</li><li>Checklistę bezpieczeństwa agenta</li></ul>
-<h2>Przygotuj</h2><ul><li>Plik instrukcji repo z modułu 06</li><li>Python lub Node w VS Code</li></ul></div></div>
-<h2>Jak to wygląda</h2><p>Zaczynamy od demonstracji na prawdziwym zadaniu, potem ćwiczenia na Twoich zadaniach (liczba ćwiczeń: 4). Teza, którą sprawdzamy na sali: <b>„Dobry agent to instrukcje, narzędzia i ewaluacja. Bez ewaluacji to tylko demo.”</b></p>
-<h2>Gdzie AI nie pomaga</h2><p class="granica">Agent z szerokimi uprawnieniami i niezaufanym wejściem (maile, strony, zgłoszenia od klientów) to ryzyko prompt injection. Nie każda procedura potrzebuje agenta: skrypt bywa prostszy i pewniejszy.</p>
-<h2>Miejsce w cyklu</h2><p>Korzysta z: 04: karta skilla; 06: plik instrukcji repo i cykl pracy z agentem.<br>Przygotowuje do: 09 (agenci w Databricks), 10 (projekt końcowy).</p>
-<div class="foot"><span>Cykl szkoleń AI · grudzień 2026</span><span>Szkolenie 07</span></div></section><section class="page" style="--c:#4a7a3d"><div class="band"></div>
-<div class="kicker">Szkolenie 08 · 3 Budowanie</div><h1>Data science w VS Code z AI</h1><p class="haslo">Analiza z AI jest szybka. Dobra jest dopiero wtedy, gdy umiesz ją sprawdzić.</p>
-<div class="meta"><div><b>Ścieżki</b>D. Dane</div><div><b>Czas i forma</b>180 min<br>warsztat przy komputerach</div><div><b>Wymagania</b>06 + Python i pandas</div></div>
-<h2>Główny cel</h2><p class="cel">Po tym szkoleniu uczestnik robi analizę i model bazowy z agentem w notebooku w VS Code, łapie błędy metodologiczne, których AI nie widzi, i ma skill „raport EDA” z checklistą weryfikacji.</p>
-<div class="cols"><div><h2>Tematyka</h2><ul><li>Środowisko DS w VS Code: Python, Jupyter, Data Wrangler, Copilot w notebookach</li><li>EDA z agentem i checklista weryfikacji</li><li>Model bazowy i zasadzony błąd metodologiczny do znalezienia</li><li>Instrukcje i skill „raport EDA” dla zespołu, testy danych</li><li>Komunikacja wyników z zastrzeżeniami dla biznesu</li></ul></div>
-<div><h2>Co wynosisz</h2><ul><li>Checklistę weryfikacji analizy</li><li>Skill „raport EDA”</li><li>Doświadczenie znalezienia błędu, którego AI nie widzi</li></ul>
-<h2>Przygotuj</h2><ul><li>Środowisko Python w VS Code</li><li>Znajomość pandas</li></ul></div></div>
-<h2>Jak to wygląda</h2><p>Zaczynamy od demonstracji na prawdziwym zadaniu, potem ćwiczenia na Twoich zadaniach (liczba ćwiczeń: 2). Teza, którą sprawdzamy na sali: <b>„AI przyspiesza analizę tylko wtedy, gdy umiesz sprawdzić jej wynik.”</b></p>
-<h2>Gdzie AI nie pomaga</h2><p class="granica">AI nie zna kontekstu biznesowego danych ani sposobu ich zbierania. Statystyczne pułapki (wycieki, przeuczenie, paradoks Simpsona) przechodzą przez agenta niezauważone, jeśli ich nie sprawdzisz.</p>
-<h2>Miejsce w cyklu</h2><p>Korzysta z: 06: cykl pracy z agentem i plik instrukcji.<br>Przygotowuje do: 09 Databricks z AI: te same wzorce w notebookach Databricks.</p>
-<div class="foot"><span>Cykl szkoleń AI · grudzień 2026</span><span>Szkolenie 08</span></div></section><section class="page" style="--c:#7a4a8c"><div class="band"></div>
-<div class="kicker">Szkolenie 09 · 4 Platforma</div><h1>Databricks z AI</h1><p class="haslo">W Databricks AI jest tak dobre jak Twoje metadane.</p>
-<div class="meta"><div><b>Ścieżki</b>D. Dane</div><div><b>Czas i forma</b>2 × 180 min (dwie sesje)<br>warsztat przy komputerach w workspace ćwiczeniowym</div><div><b>Wymagania</b>08 (zalecane 07)</div></div>
-<h2>Główny cel</h2><p class="cel">Po tym szkoleniu uczestnik używa asystenta AI w notebookach i SQL Databricks, poprawia metadane w Unity Catalog tak, żeby AI odpowiadało trafniej, buduje przestrzeń Genie dla biznesu i prostego agenta z ewaluacją w MLflow.</p>
-<div class="cols"><div><h2>Tematyka</h2><ul><li>Mapa AI w Databricks: Genie Code, Genie i Genie One, AI Functions, Model Serving, Agent Bricks, MLflow</li><li>Asystent w notebookach i SQL</li><li>Opisy w Unity Catalog i ich wpływ na trafność odpowiedzi (test A/B)</li><li>Przestrzeń Genie dla zespołu biznesowego</li><li>AI Functions w SQL: jakość na próbce i koszt</li><li>Agent z narzędziem i ewaluacja w MLflow; VS Code i Databricks</li></ul></div>
-<div><h2>Co wynosisz</h2><ul><li>Przestrzeń Genie przetestowaną na 10 pytaniach</li><li>Wynik A/B: trafność przed i po opisaniu tabel</li><li>Prostego agenta z ewaluacją w MLflow</li></ul>
-<h2>Przygotuj</h2><ul><li>Dostęp do workspace&#x27;u Databricks ćwiczeniowego</li><li>Ukończony moduł 08</li></ul></div></div>
-<h2>Jak to wygląda</h2><p>Zaczynamy od demonstracji na prawdziwym zadaniu, potem ćwiczenia na Twoich zadaniach (liczba ćwiczeń: 5). Teza, którą sprawdzamy na sali: <b>„W Databricks AI jest tak dobre jak metadane w Unity Catalog.”</b></p>
-<h2>Gdzie AI nie pomaga</h2><p class="granica">Genie nie naprawi niejasnych definicji biznesowych ani złej jakości danych. AI Functions na dużych tabelach kosztują: bez oceny próbki i szacunku kosztu nie uruchamiamy ich w produkcji.</p>
-<h2>Miejsce w cyklu</h2><p>Korzysta z: 08: wzorce pracy z AI w analizie; 07: agenci i ewaluacja (zalecane).<br>Przygotowuje do: 10 Projekt końcowy.</p>
-<div class="foot"><span>Cykl szkoleń AI · grudzień 2026</span><span>Szkolenie 09</span></div></section><section class="page" style="--c:#7a4a8c"><div class="band"></div>
-<div class="kicker">Szkolenie 10 · 4 Platforma</div><h1>Projekt końcowy i demo day</h1><p class="haslo">Jeden prawdziwy problem zespołu, rozwiązany z AI i zmierzony.</p>
-<div class="meta"><div><b>Ścieżki</b>C. Twórca, D. Dane</div><div><b>Czas i forma</b>kick-off 60 min + 4 tygodnie pracy + demo day 120 min<br>projekt w zespołach 2–3 osób z konsultacjami</div><div><b>Wymagania</b>07 lub 09</div></div>
-<h2>Główny cel</h2><p class="cel">Po tym szkoleniu uczestnik rozwiązał z AI jeden prawdziwy problem swojego zespołu, zmierzył efekt i przekazał rozwiązanie do użytku innym.</p>
-<div class="cols"><div><h2>Tematyka</h2><ul><li>Wybór problemu z mierzalnym kosztem przed</li><li>Rozwiązanie: skill, agent, pakiet, przestrzeń Genie lub pipeline z AI</li><li>Ewaluacja i pomiar przed i po</li><li>Przekazanie rozwiązania: README i właściciel</li><li>Demo day: 7 minut na zespół</li></ul></div>
-<div><h2>Co wynosisz</h2><ul><li>Działające rozwiązanie dla swojego zespołu</li><li>Zmierzony efekt (także gdy AI przegrało)</li><li>Wpis w bibliotece zespołu</li></ul>
-<h2>Przygotuj</h2><ul><li>Pomysł na problem zespołu</li><li>Zgoda lidera na 2–4 h tygodniowo przez 4 tygodnie</li></ul></div></div>
-<h2>Jak to wygląda</h2><p>Zaczynamy od demonstracji na prawdziwym zadaniu, potem ćwiczenia na Twoich zadaniach (liczba ćwiczeń: 2). Teza, którą sprawdzamy na sali: <b>„Spróbuj z AI. Zostań, jeśli wygrywa”</b></p>
-<h2>Gdzie AI nie pomaga</h2><p class="granica">Projekt bez pomiaru przed nie wchodzi. Projekty na danych czerwonych nie wchodzą.</p>
-<h2>Miejsce w cyklu</h2><p>Korzysta z: cały cykl.<br>Przygotowuje do: następną edycję cyklu: rozwiązania i pomiary stają się przykładami na slajdach.</p>
-<div class="foot"><span>Cykl szkoleń AI · grudzień 2026</span><span>Szkolenie 10</span></div></section><section class="page" style="--c:#4a7a3d"><div class="band"></div>
-<div class="kicker">Szkolenie 11 · 3 Budowanie (moduł do wyboru)</div><h1>Modele otwarte, lokalnie i on-prem: własna infrastruktura AI</h1><p class="haslo">Dane nie mogą wyjść z firmy? To nie znaczy, że AI odpada.</p>
-<div class="meta"><div><b>Ścieżki</b>C. Twórca, D. Dane (do wyboru); także IT, architekci i osoby decydujące o narzędziach</div><div><b>Czas i forma</b>180 min<br>warsztat przy komputerach</div><div><b>Wymagania</b>04 (zalecane 06)</div></div>
-<h2>Główny cel</h2><p class="cel">Po tym szkoleniu uczestnik uruchamia model otwartowagowy na własnym komputerze, porównuje go uczciwie z modelem w chmurze na swoich zadaniach i potrafi uzasadnić wybór: chmura, on-prem czy hybryda.</p>
-<div class="cols"><div><h2>Tematyka</h2><ul><li>Chmura, on-prem i hybryda: kiedy który wariant</li><li>Modele frontierowe, małe i otwartowagowe; open weights a open source; licencje</li><li>Polskie modele: Bielik i PLLuM</li><li>Model na laptopie: LM Studio i Ollama, lokalne API</li><li>Model lokalny czy chmurowy: porównanie na trzech typach zadań</li><li>Architektura agentowa on-prem: vLLM, n8n lub framework, MCP, RAG, monitoring</li></ul></div>
-<div><h2>Co wynosisz</h2><ul><li>Model otwartowagowy działający na Twoim komputerze</li><li>Własne porównanie: gdzie model lokalny wystarcza</li><li>Kartę decyzji chmura / on-prem / hybryda dla procesu firmy</li></ul>
-<h2>Przygotuj</h2><ul><li>Laptop z min. 16 GB RAM</li><li>Zainstalowane LM Studio lub Ollama i pobrane modele (instrukcja tydzień wcześniej)</li></ul></div></div>
-<h2>Jak to wygląda</h2><p>Zaczynamy od demonstracji na prawdziwym zadaniu, potem ćwiczenia na Twoich zadaniach (liczba ćwiczeń: 3). Teza, którą sprawdzamy na sali: <b>„Dane, które nie mogą wyjść z firmy, nie wykluczają AI: mały model otwartowagowy uruchomiony lokalnie wygrywa w prostych, powtarzalnych zadaniach, a przegrywa w trudnym rozumowaniu.”</b></p>
-<h2>Gdzie AI nie pomaga</h2><p class="granica">Małe modele lokalne słabo radzą sobie z trudnym rozumowaniem, długim kodem i rzadką wiedzą. On-prem to koszt sprzętu i ludzi do utrzymania: dla kilku osób i danych zielonych zwykle się nie opłaca.</p>
-<h2>Miejsce w cyklu</h2><p>Korzysta z: 01: jak działa model; 02: sposoby dostępu; 04: agenci; 06 (zalecane): praca z API w VS Code.<br>Przygotowuje do: 07: agenci z lokalnym modelem przez API zgodne z OpenAI; 09: Model Serving w Databricks; 10: projekt na danych wrażliwych.</p>
-<div class="foot"><span>Cykl szkoleń AI · grudzień 2026</span><span>Szkolenie 11</span></div></section></body></html>
+body { margin: 0; font-family: 'Inter','Segoe UI',Helvetica,Arial,sans-serif; color:#1d1d1b; }
+.page { width:210mm; min-height:297mm; padding:12mm 14mm 10mm; page-break-after:always; position:relative; }
+.band { position:absolute; top:0; left:0; right:0; height:6mm; background:var(--c); }
+.kicker { font-size:9pt; letter-spacing:.08em; text-transform:uppercase; color:var(--c); font-weight:700; margin-top:3mm; }
+h1 { font-size:20pt; line-height:1.1; margin:2mm 0 2mm; }
+h1 + p strong { font-size:12.5pt; font-weight:600; color:#333; }
+h2 { font-size:10pt; text-transform:uppercase; letter-spacing:.06em; color:var(--c); margin:3.5mm 0 1.2mm; }
+p, li { font-size:9pt; line-height:1.33; } p { margin:0 0 1.6mm; }
+ul { margin:0; padding-left:5mm; } li { margin-bottom:.7mm; }
+table { width:100%; border-collapse:collapse; font-size:8.6pt; margin:1mm 0 2mm; }
+td, th { border-bottom:.3mm solid #e4dfd4; padding:1.2mm 1.5mm; text-align:left; vertical-align:top; }
+th { background:#f4f1ea; } table:first-of-type td:first-child { font-weight:600; width:30%; }
+a { color:inherit; } code { font-size:8.5pt; }
+</style></head><body><section class="page" style="--c:#2E6F95"><div class="band"></div><p class="kicker">Cykl szkoleń AI · Ścieżka</p><h1>Ścieżka A: Każdy</h1>
+<p><strong>Każdy robi swoje powtarzalne zadanie z AI szybciej lub lepiej, wie, jak sprawdzić wynik, i ma pierwszy skill.</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dla kogo</td>
+<td>Wszyscy pracownicy i współpracownicy, niezależnie od roli i poziomu technicznego.</td>
+</tr>
+<tr>
+<td>Łączny czas</td>
+<td>8 h (kick-off 30 min i 4 spotkania co 2 tygodnie, ok. 2 miesiące)</td>
+</tr>
+<tr>
+<td>Wymagania</td>
+<td>Brak. Wystarczy dostęp do zatwierdzonego chatbota.</td>
+</tr>
+</tbody>
+</table>
+<h2>Moduły</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Szkolenie</th>
+<th>Czas</th>
+<th>W jednym zdaniu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00</td>
+<td>Dlaczego (nie) AI?</td>
+<td>30 min</td>
+<td>Pół godziny, po którym spróbujesz AI w jednym prostym zadaniu i wiesz, gdzie szukać dalej.</td>
+</tr>
+<tr>
+<td>01</td>
+<td>AI 101: jak to działa i gdzie się myli</td>
+<td>90 min</td>
+<td>Zrozum, jak działa AI, zanim zaczniesz mu ufać.</td>
+</tr>
+<tr>
+<td>02</td>
+<td>Chatboty w praktyce: Copilot Chat, ChatGPT i inne</td>
+<td>120 min</td>
+<td>Zrób swoje zadanie w chatbocie i wybierz narzędzie świadomie.</td>
+</tr>
+<tr>
+<td>03</td>
+<td>Prompty i instrukcje</td>
+<td>120 min</td>
+<td>Mniej poprawiania: prompt i instrukcja, które działają za pierwszym razem.</td>
+</tr>
+<tr>
+<td>04</td>
+<td>Skille i agenci bez kodu</td>
+<td>120 min</td>
+<td>Robisz coś trzeci raz? Zamień to w skill.</td>
+</tr>
+</tbody>
+</table>
+<h2>Na koniec ścieżki masz</h2>
+<ul>
+<li>Zadanie kotwica zmierzone przed i po</li>
+<li>Biblioteka promptów i stała instrukcja z checklistą</li>
+<li>Pierwszy skill lub agent zbudowany bez kodu</li>
+<li>Zasady danych: zielone, żółte, czerwone</li>
+</ul>
+<h2>Przykładowy harmonogram</h2>
+<ul>
+<li>tydz. 1: 01 AI 101</li>
+<li>tydz. 3: 02 Chatboty w praktyce</li>
+<li>tydz. 5: 03 Prompty i instrukcje</li>
+<li>tydz. 7: 04 Skille i agenci bez kodu</li>
+</ul>
+<p>Kadencja co 2 tygodnie to propozycja; przerwa między modułami to czas na pracę z zadaniem kotwicą.</p>
+<h2>Jak to się łączy</h2>
+<p>Przez całą ścieżkę pracujesz na jednym własnym zadaniu (zadanie kotwica): w każdym module robisz je na wyższym poziomie i mierzysz czas łącznie ze sprawdzeniem wyniku.</p>
+<h2>Co dalej</h2>
+<p>Liderzy idą w ścieżkę B, osoby techniczne w C, zespół danych w D.</p></section><section class="page" style="--c:#A94C1C"><div class="band"></div><p class="kicker">Cykl szkoleń AI · Ścieżka</p><h1>Ścieżka B: Chapter Leader</h1>
+<p><strong>Chapter Leader sam używa AI, ustala z zespołem zasady i mierzy, czy zespół na tym zyskuje.</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dla kogo</td>
+<td>Chapter Leaderzy i kierownicy zespołów kompetencyjnych: osoby, które prowadzą ludzi i ich rozwój. Product Ownerzy mają ścieżkę E.</td>
+</tr>
+<tr>
+<td>Łączny czas</td>
+<td>9,5 h (kick-off, rdzeń 01–04, moduł 05)</td>
+</tr>
+<tr>
+<td>Wymagania</td>
+<td>Brak. Kick-off 00 jest otwarty dla wszystkich i warto go przejść razem z zespołem.</td>
+</tr>
+</tbody>
+</table>
+<h2>Moduły</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Szkolenie</th>
+<th>Czas</th>
+<th>W jednym zdaniu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00</td>
+<td>Dlaczego (nie) AI?</td>
+<td>30 min</td>
+<td>Pół godziny, po którym spróbujesz AI w jednym prostym zadaniu i wiesz, gdzie szukać dalej.</td>
+</tr>
+<tr>
+<td>01</td>
+<td>AI 101: jak to działa i gdzie się myli</td>
+<td>90 min</td>
+<td>Zrozum, jak działa AI, zanim zaczniesz mu ufać.</td>
+</tr>
+<tr>
+<td>02</td>
+<td>Chatboty w praktyce: Copilot Chat, ChatGPT i inne</td>
+<td>120 min</td>
+<td>Zrób swoje zadanie w chatbocie i wybierz narzędzie świadomie.</td>
+</tr>
+<tr>
+<td>03</td>
+<td>Prompty i instrukcje</td>
+<td>120 min</td>
+<td>Mniej poprawiania: prompt i instrukcja, które działają za pierwszym razem.</td>
+</tr>
+<tr>
+<td>04</td>
+<td>Skille i agenci bez kodu</td>
+<td>120 min</td>
+<td>Robisz coś trzeci raz? Zamień to w skill.</td>
+</tr>
+<tr>
+<td>05</td>
+<td>Chapter Leader z AI</td>
+<td>90 min</td>
+<td>Prowadź zespół, który pracuje z AI, zamiast udawać, że tego nie robi.</td>
+</tr>
+</tbody>
+</table>
+<h2>Na koniec ścieżki masz</h2>
+<ul>
+<li>Własne zadania lidera robione z AI i zmierzone</li>
+<li>Kontrakt używania AI spisany z zespołem</li>
+<li>Plan rozwoju juniorów: co bez AI, co z AI</li>
+<li>Dwie miary adopcji w zespole i decyzję, kogo wysłać na ścieżki C i D</li>
+</ul>
+<h2>Przykładowy harmonogram</h2>
+<ul>
+<li>tydz. 1: 00 Dlaczego (nie) AI? (kick-off otwarty dla wszystkich)</li>
+<li>tydz. 3: 01 AI 101</li>
+<li>tydz. 5: 02 Chatboty w praktyce</li>
+<li>tydz. 7: 03 Prompty i instrukcje</li>
+<li>tydz. 9: 04 Skille i agenci bez kodu</li>
+<li>tydz. 11: 05 Chapter Leader z AI</li>
+</ul>
+<p>Kadencja co 2 tygodnie to propozycja; przerwa między modułami to czas na pracę z zadaniem kotwicą.</p>
+<h2>Jak to się łączy</h2>
+<p>Przez całą ścieżkę pracujesz na jednym własnym zadaniu (zadanie kotwica): w każdym module robisz je na wyższym poziomie i mierzysz czas łącznie ze sprawdzeniem wyniku. Każde szkolenie kończy się listą bezpłatnych materiałów po polsku i po angielsku do dalszej nauki.</p>
+<h2>Co dalej</h2>
+<p>Lider z zespołu technicznego może dołożyć ścieżkę C; każdy lider jest odbiorcą na demo day (10).</p></section><section class="page" style="--c:#7A4E9C"><div class="band"></div><p class="kicker">Cykl szkoleń AI · Ścieżka</p><h1>Ścieżka E: Product Owner</h1>
+<p><strong>Product Owner doprecyzowuje backlog i słucha klientów z AI, a decyzje o produkcie zostawia sobie.</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dla kogo</td>
+<td>Product Ownerzy i product managerowie. Chapter Leaderzy mają ścieżkę B.</td>
+</tr>
+<tr>
+<td>Łączny czas</td>
+<td>10 h (kick-off, rdzeń 01–04, moduł 12)</td>
+</tr>
+<tr>
+<td>Wymagania</td>
+<td>Brak. Kick-off 00 jest otwarty dla wszystkich.</td>
+</tr>
+</tbody>
+</table>
+<h2>Moduły</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Szkolenie</th>
+<th>Czas</th>
+<th>W jednym zdaniu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00</td>
+<td>Dlaczego (nie) AI?</td>
+<td>30 min</td>
+<td>Pół godziny, po którym spróbujesz AI w jednym prostym zadaniu i wiesz, gdzie szukać dalej.</td>
+</tr>
+<tr>
+<td>01</td>
+<td>AI 101: jak to działa i gdzie się myli</td>
+<td>90 min</td>
+<td>Zrozum, jak działa AI, zanim zaczniesz mu ufać.</td>
+</tr>
+<tr>
+<td>02</td>
+<td>Chatboty w praktyce: Copilot Chat, ChatGPT i inne</td>
+<td>120 min</td>
+<td>Zrób swoje zadanie w chatbocie i wybierz narzędzie świadomie.</td>
+</tr>
+<tr>
+<td>03</td>
+<td>Prompty i instrukcje</td>
+<td>120 min</td>
+<td>Mniej poprawiania: prompt i instrukcja, które działają za pierwszym razem.</td>
+</tr>
+<tr>
+<td>04</td>
+<td>Skille i agenci bez kodu</td>
+<td>120 min</td>
+<td>Robisz coś trzeci raz? Zamień to w skill.</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Product Owner z AI</td>
+<td>120 min</td>
+<td>Mniej pytań „a co, jeśli…” na refinemencie, decyzje dalej Twoje.</td>
+</tr>
+</tbody>
+</table>
+<h2>Na koniec ścieżki masz</h2>
+<ul>
+<li>Szablon doprecyzowania historyjki z kryteriami akceptacji i checklistą</li>
+<li>Sposób na syntezę notatek z rozmów z klientami, który da się sprawdzić</li>
+<li>Listę decyzji produktowych, których nie oddajesz AI</li>
+<li>Zadanie kotwica PO zmierzone z AI i bez AI</li>
+</ul>
+<h2>Przykładowy harmonogram</h2>
+<ul>
+<li>tydz. 1: 00 Dlaczego (nie) AI?</li>
+<li>tydz. 3–9: 01–04 co 2 tygodnie</li>
+<li>tydz. 11: 12 Product Owner z AI</li>
+</ul>
+<h2>Jak to się łączy</h2>
+<p>Moduł 12 bierze z rdzenia prompt i stałą instrukcję (03) oraz skill (04): szablon historyjki możesz zamienić w skill zespołu. Każde szkolenie kończy się listą bezpłatnych materiałów po polsku i po angielsku do dalszej nauki.</p>
+<h2>Co dalej</h2>
+<p>PO jest odbiorcą na demo day (10) i często współautorem projektu końcowego zespołu technicznego.</p></section><section class="page" style="--c:#2F7D5B"><div class="band"></div><p class="kicker">Cykl szkoleń AI · Ścieżka</p><h1>Ścieżka C: Twórca</h1>
+<p><strong>Twórca prowadzi zadania programistyczne z agentem, buduje dla zespołu skille, agentów i serwery MCP i sprawdza je ewaluacją.</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dla kogo</td>
+<td>Programiści, inżynierowie, osoby automatyzujące procesy.</td>
+</tr>
+<tr>
+<td>Łączny czas</td>
+<td>19 h + projekt 4 tygodnie (z kick-offem 00)</td>
+</tr>
+<tr>
+<td>Wymagania</td>
+<td>Codzienna praca z kodem, VS Code.</td>
+</tr>
+</tbody>
+</table>
+<h2>Moduły</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Szkolenie</th>
+<th>Czas</th>
+<th>W jednym zdaniu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01</td>
+<td>AI 101: jak to działa i gdzie się myli</td>
+<td>90 min</td>
+<td>Zrozum, jak działa AI, zanim zaczniesz mu ufać.</td>
+</tr>
+<tr>
+<td>02</td>
+<td>Chatboty w praktyce: Copilot Chat, ChatGPT i inne</td>
+<td>120 min</td>
+<td>Zrób swoje zadanie w chatbocie i wybierz narzędzie świadomie.</td>
+</tr>
+<tr>
+<td>03</td>
+<td>Prompty i instrukcje</td>
+<td>120 min</td>
+<td>Mniej poprawiania: prompt i instrukcja, które działają za pierwszym razem.</td>
+</tr>
+<tr>
+<td>04</td>
+<td>Skille i agenci bez kodu</td>
+<td>120 min</td>
+<td>Robisz coś trzeci raz? Zamień to w skill.</td>
+</tr>
+<tr>
+<td>06</td>
+<td>AI w kodowaniu i projektach</td>
+<td>180 min</td>
+<td>Agent pisze szybciej. Ty odpowiadasz za to, że działa.</td>
+</tr>
+<tr>
+<td>07</td>
+<td>Budowa własnych agentów i zestawów skilli</td>
+<td>2 × 180 min (dwie sesje w odstępie 1–2 tygodni)</td>
+<td>Zbuduj agenta, któremu zespół może zaufać, bo sprawdziłeś go na liczbach.</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Projekt końcowy i demo day</td>
+<td>kick-off 60 min + 4 tygodnie pracy + demo day 120 min</td>
+<td>Jeden prawdziwy problem zespołu, rozwiązany z AI i zmierzony.</td>
+</tr>
+</tbody>
+</table>
+<h2>Na koniec ścieżki masz</h2>
+<ul>
+<li>Plik instrukcji agenta w swoim repo</li>
+<li>Pakiet zespołowy: skill, agent, MCP, z ewaluacją i README</li>
+<li>Projekt rozwiązujący problem zespołu, zaprezentowany na demo day</li>
+</ul>
+<h2>Przykładowy harmonogram</h2>
+<ul>
+<li>tydz. 1: 01 AI 101</li>
+<li>tydz. 3: 02 Chatboty w praktyce</li>
+<li>tydz. 5: 03 Prompty i instrukcje</li>
+<li>tydz. 7: 04 Skille i agenci bez kodu</li>
+<li>tydz. 9: 06 AI w kodowaniu i projektach</li>
+<li>tydz. 11: 07 Budowa własnych agentów i zestawów skilli</li>
+<li>tydz. 13: kick-off projektu 10, tydz. 13–16: praca w zespołach, tydz. 17: demo day</li>
+</ul>
+<p>Kadencja co 2 tygodnie to propozycja; przerwa między modułami to czas na pracę z zadaniem kotwicą.</p>
+<h2>Jak to się łączy</h2>
+<p>Przez całą ścieżkę pracujesz na jednym własnym zadaniu (zadanie kotwica): w każdym module robisz je na wyższym poziomie i mierzysz czas łącznie ze sprawdzeniem wyniku.</p>
+<h2>Co dalej</h2>
+<p>Do wyboru moduł 11, jeśli agenci mają działać na modelu lokalnym lub na danych, które nie mogą wyjść z firmy.</p></section><section class="page" style="--c:#B08A1E"><div class="band"></div><p class="kicker">Cykl szkoleń AI · Ścieżka</p><h1>Ścieżka D: Dane</h1>
+<p><strong>Zespół danych przyspiesza analizy i pipeline'y z AI w VS Code i Databricks, nie tracąc kontroli nad poprawnością wyników.</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dla kogo</td>
+<td>Data scientists, analitycy, data engineers.</td>
+</tr>
+<tr>
+<td>Łączny czas</td>
+<td>22 h + projekt 4 tygodnie (z kick-offem 00)</td>
+</tr>
+<tr>
+<td>Wymagania</td>
+<td>Python i pandas, praca w Databricks.</td>
+</tr>
+</tbody>
+</table>
+<h2>Moduły</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Szkolenie</th>
+<th>Czas</th>
+<th>W jednym zdaniu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01</td>
+<td>AI 101: jak to działa i gdzie się myli</td>
+<td>90 min</td>
+<td>Zrozum, jak działa AI, zanim zaczniesz mu ufać.</td>
+</tr>
+<tr>
+<td>02</td>
+<td>Chatboty w praktyce: Copilot Chat, ChatGPT i inne</td>
+<td>120 min</td>
+<td>Zrób swoje zadanie w chatbocie i wybierz narzędzie świadomie.</td>
+</tr>
+<tr>
+<td>03</td>
+<td>Prompty i instrukcje</td>
+<td>120 min</td>
+<td>Mniej poprawiania: prompt i instrukcja, które działają za pierwszym razem.</td>
+</tr>
+<tr>
+<td>04</td>
+<td>Skille i agenci bez kodu</td>
+<td>120 min</td>
+<td>Robisz coś trzeci raz? Zamień to w skill.</td>
+</tr>
+<tr>
+<td>06</td>
+<td>AI w kodowaniu i projektach</td>
+<td>180 min</td>
+<td>Agent pisze szybciej. Ty odpowiadasz za to, że działa.</td>
+</tr>
+<tr>
+<td>08</td>
+<td>Data science w VS Code z AI</td>
+<td>180 min</td>
+<td>Analiza z AI jest szybka. Dobra jest dopiero wtedy, gdy umiesz ją sprawdzić.</td>
+</tr>
+<tr>
+<td>09</td>
+<td>Databricks z AI</td>
+<td>2 × 180 min (dwie sesje)</td>
+<td>W Databricks AI jest tak dobre jak Twoje metadane.</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Projekt końcowy i demo day</td>
+<td>kick-off 60 min + 4 tygodnie pracy + demo day 120 min</td>
+<td>Jeden prawdziwy problem zespołu, rozwiązany z AI i zmierzony.</td>
+</tr>
+</tbody>
+</table>
+<h2>Na koniec ścieżki masz</h2>
+<ul>
+<li>Checklista weryfikacji analizy i skill „raport EDA”</li>
+<li>Opisane tabele w Unity Catalog i przestrzeń Genie dla biznesu</li>
+<li>Agent z ewaluacją w MLflow</li>
+<li>Projekt na demo day</li>
+</ul>
+<h2>Przykładowy harmonogram</h2>
+<ul>
+<li>tydz. 1: 01 AI 101</li>
+<li>tydz. 3: 02 Chatboty w praktyce</li>
+<li>tydz. 5: 03 Prompty i instrukcje</li>
+<li>tydz. 7: 04 Skille i agenci bez kodu</li>
+<li>tydz. 9: 06 AI w kodowaniu i projektach</li>
+<li>tydz. 11: 08 Data science w VS Code z AI</li>
+<li>tydz. 13: 09 Databricks z AI</li>
+<li>tydz. 15: kick-off projektu 10, tydz. 15–18: praca w zespołach, tydz. 19: demo day</li>
+</ul>
+<p>Kadencja co 2 tygodnie to propozycja; przerwa między modułami to czas na pracę z zadaniem kotwicą.</p>
+<h2>Jak to się łączy</h2>
+<p>Przez całą ścieżkę pracujesz na jednym własnym zadaniu (zadanie kotwica): w każdym module robisz je na wyższym poziomie i mierzysz czas łącznie ze sprawdzeniem wyniku.</p>
+<h2>Co dalej</h2>
+<p>Do wyboru moduł 11 (modele lokalne, on-prem) i moduł 07 (agenci), zalecany przed drugą sesją 09.</p></section><section class="page" style="--c:#555"><div class="band"></div><p class="kicker">Cykl szkoleń AI · Ścieżka</p><h1>Moduł do wyboru: własna infrastruktura AI</h1>
+<p><strong>Uczestnik potrafi uzasadnić wybór chmura / on-prem / hybryda i sprawdził model otwartowagowy na własnych zadaniach.</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dla kogo</td>
+<td>Uczestnicy ścieżek C i D, IT, architekci, osoby decydujące o narzędziach i bezpieczeństwie.</td>
+</tr>
+<tr>
+<td>Łączny czas</td>
+<td>3 h</td>
+</tr>
+<tr>
+<td>Wymagania</td>
+<td>Moduł 04, zalecany 06.</td>
+</tr>
+</tbody>
+</table>
+<h2>Moduły</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Szkolenie</th>
+<th>Czas</th>
+<th>W jednym zdaniu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>11</td>
+<td>Modele otwarte, lokalnie i on-prem: własna infrastruktura AI</td>
+<td>180 min</td>
+<td>Dane nie mogą wyjść z firmy? To nie znaczy, że AI odpada.</td>
+</tr>
+</tbody>
+</table>
+<h2>Na koniec ścieżki masz</h2>
+<ul>
+<li>Model otwartowagowy na własnym komputerze</li>
+<li>Porównanie modelu lokalnego i chmurowego</li>
+<li>Karta decyzji dla procesu firmy</li>
+</ul>
+<h2>Przykładowy harmonogram</h2>
+<ul>
+<li>tydz. 1: 11 Modele otwarte, lokalnie i on-prem</li>
+</ul>
+<p>Kadencja co 2 tygodnie to propozycja; przerwa między modułami to czas na pracę z zadaniem kotwicą.</p>
+<h2>Jak to się łączy</h2>
+<p>Przez całą ścieżkę pracujesz na jednym własnym zadaniu (zadanie kotwica): w każdym module robisz je na wyższym poziomie i mierzysz czas łącznie ze sprawdzeniem wyniku.</p>
+<h2>Co dalej</h2>
+<p>Wyniki karty decyzji zasilają decyzje IT i projekt końcowy (10).</p></section><section class="page" style="--c:#2E6F95"><div class="band"></div><p class="kicker">Cykl szkoleń AI · Szkolenie</p><h1>00. Dlaczego (nie) AI?</h1>
+<p><strong>Pół godziny, po którym spróbujesz AI w jednym prostym zadaniu i wiesz, gdzie szukać dalej.</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dla kogo</td>
+<td>Wszyscy zainteresowani pracownicy; kick-off otwarty, bez zapisu na ścieżkę</td>
+</tr>
+<tr>
+<td>Czas i forma</td>
+<td>30 min online (Teams), jedno ćwiczenie przy własnym komputerze</td>
+</tr>
+<tr>
+<td>Wymagania</td>
+<td>Nic; firmowe konto w Copilot Chat</td>
+</tr>
+</tbody>
+</table>
+<h2>Główny cel</h2>
+<p>Po tym szkoleniu uczestnik spróbował AI w jednym prostym zadaniu ze swojego dnia co najmniej trzy razy, za trzecim razem z zasadami, kontekstem, formą i oczekiwaniem, ocenił, czy AI w tym zadaniu wygrywa, i wybrał z listy bezpłatnych materiałów jeden, od którego zacznie szukać dalej.</p>
+<h2>Tematyka</h2>
+<ul>
+<li>AI trzeba doświadczyć w najprostszych zadaniach dnia: mail, agenda, skrót dokumentu</li>
+<li>Świadomie sprawdzać, gdzie pomaga, a gdzie odpuszczam</li>
+<li>Iterować: oceniać po trzeciej próbie, nie po pierwszej</li>
+<li>Zasady, kontekst, forma i oczekiwanie: czego uczy historia dowodu hipotezy Riemanna z AI</li>
+<li>Gdzie szukać dalej: pięć rodzajów bezpłatnych materiałów, po polsku i po angielsku</li>
+</ul>
+<h2>Jak to wygląda</h2>
+<p>Zaczynamy od nagrania: ta sama prośba w trzech próbach. Potem 14 minut ćwiczenia na Twoim zadaniu i dwie anonimowe ankiety. Teza, którą sprawdzamy: „W prostym codziennym zadaniu trzecia próba, z zasadami, kontekstem, formą i oczekiwaniem, wygrywa częściej niż pierwsza.”</p>
+<h2>Gdzie AI nie pomaga</h2>
+<p>Trudna rozmowa i feedback, decyzje o ludziach, nauka od zera, dane, których nie wolno wklejać.</p>
+<h2>Miejsce w cyklu</h2>
+<ul>
+<li>Korzysta z: nic, to wejście do cyklu</li>
+<li>Przygotowuje do: 01 AI 101 i ścieżek A Każdy, B Chapter Leader, E Product Owner, C Twórca, D Dane</li>
+</ul>
+<h2>Co wynosisz</h2>
+<ul>
+<li>Jedno swoje zadanie zrobione z AI w trzech próbach i ocenę, czy AI w nim wygrywa</li>
+<li>Przepis na trzecią prośbę: oczekiwanie, kontekst, forma, zasady</li>
+<li>Ściągę z listą bezpłatnych materiałów na dalej</li>
+</ul>
+<h2>Przygotuj przed szkoleniem</h2>
+<ul>
+<li>Jedno proste zadanie z dnia (mail, agenda, skrót dokumentu) bez nazwisk i danych klientów</li>
+</ul>
+<h2>Dalej na własną rękę</h2>
+<p>Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: biblioteka materiałów otwartych.</p>
+<ul>
+<li><strong>PL/EN</strong> <a href="https://learn.microsoft.com/pl-pl/training/paths/explore-microsoft-365-copilot-business-chat">Microsoft Learn: ścieżka o Copilot Chat</a>: oficjalny kurs o narzędziu, które masz</li>
+<li><strong>PL</strong> <a href="https://www.elementsofai.pl/">Elements of AI: Podstawy sztucznej inteligencji</a>: jak działa AI, we własnym tempie</li>
+<li><strong>PL</strong> <a href="https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig">AI CODZIENNIE</a>: 3–4 minuty dziennie</li>
+<li><strong>EN</strong> <a href="https://dwarkesh.com/p/terence-tao">Terence Tao u Dwarkesha Patela</a>: matematyk o tym, że sprawdzanie jest dziś wąskim gardłem</li>
+<li><strong>EN</strong> <a href="https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work">Will AI Make Work Obsolete? (Open to Debate)</a>: obie strony sporu o AI i pracę</li>
+</ul>
+<p>Konspekt trenera: moduly/00-dlaczego-nie-ai</p></section><section class="page" style="--c:#2E6F95"><div class="band"></div><p class="kicker">Cykl szkoleń AI · Szkolenie</p><h1>01. AI 101: jak to działa i gdzie się myli</h1>
+<p><strong>Zrozum, jak działa AI, zanim zaczniesz mu ufać.</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dla kogo</td>
+<td>A, B, C, D (wszyscy)</td>
+</tr>
+<tr>
+<td>Czas i forma</td>
+<td>90 min, online lub stacjonarnie</td>
+</tr>
+<tr>
+<td>Wymagania</td>
+<td>nic</td>
+</tr>
+</tbody>
+</table>
+<h2>Główny cel</h2>
+<p>Po tym szkoleniu uczestnik wie, kiedy odpowiedzi AI można ufać, a kiedy trzeba ją sprawdzić, i ma wybrane jedno swoje zadanie, na którym zmierzy efekt całego cyklu.</p>
+<h2>Tematyka</h2>
+<ul>
+<li>Jak model językowy tworzy odpowiedź: tokeny, kontekst, wiedza do określonej daty</li>
+<li>Kto robi modele: światowi dostawcy, modele duże i małe, otwarte, polskie (Bielik, PLLuM)</li>
+<li>Gdzie AI myli się przewidywalnie: halucynacje i poszarpana granica</li>
+<li>Gdzie AI nie pomaga albo szkodzi</li>
+<li>Dane i bezpieczeństwo: zielone, żółte, czerwone</li>
+<li>Twoje zadanie kotwica: od niego zaczyna się cały cykl</li>
+</ul>
+<h2>Jak to wygląda</h2>
+<p>Zaczynamy od demonstracji na prawdziwym zadaniu, potem ćwiczenia na Twoich zadaniach (liczba ćwiczeń: 3). Teza, którą sprawdzamy: „AI myli się w przewidywalnych miejscach.”.</p>
+<h2>Gdzie AI nie pomaga</h2>
+<p>Fakty po dacie wiedzy modelu bez wyszukiwania, dokładne obliczenia bez narzędzi, decyzje o ludziach, porady prawne i medyczne bez weryfikacji.</p>
+<h2>Miejsce w cyklu</h2>
+<ul>
+<li>Korzysta z: 00 (dla liderów)</li>
+<li>Przygotowuje do: 02 Chatboty w praktyce: zadanie kotwica wraca jako pierwsze zadanie w chatbocie</li>
+</ul>
+<h2>Co wynosisz</h2>
+<ul>
+<li>Model w głowie: kiedy odpowiedź trzeba sprawdzić</li>
+<li>Zasady, jakich danych nie wklejać do AI</li>
+<li>Wybrane zadanie kotwica i zmierzony czas bez AI</li>
+</ul>
+<h2>Przygotuj przed szkoleniem</h2>
+<ul>
+<li>Dostęp do zatwierdzonego chatbota (np. Copilot Chat)</li>
+<li>Lista 3 zadań, które robisz co tydzień</li>
+</ul>
+<h2>Dalej na własną rękę</h2>
+<p>Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: biblioteka materiałów otwartych.</p>
+<ul>
+<li><strong>PL/EN</strong> <a href="https://learn.microsoft.com/pl-pl/training/paths/explore-microsoft-365-copilot-business-chat">Build foundational generative AI skills (ścieżka „Explore Microsoft Copilot Chat”)</a>: oficjalny kurs Microsoft o Copilot Chat: utrwala to, co ćwiczyliśmy</li>
+<li><strong>PL</strong> <a href="https://www.elementsofai.pl/">Elements of AI: Podstawy sztucznej inteligencji</a>: jak działa AI, po polsku i we własnym tempie</li>
+<li><strong>PL</strong> <a href="https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig">AI CODZIENNIE, czyli co słychać w sztucznej inteligencji</a>: 3 minuty dziennie, żeby wiedzieć, co się zmienia</li>
+<li><strong>PL</strong> <a href="https://www.youtube.com/watch?v=QalHlv3LbuY">Dokąd zmierza sztuczna inteligencja? prof. Andrzej Dragan (didaskalia #159)</a>: szeroka rozmowa o tym, dokąd zmierza AI</li>
+<li><strong>PL</strong> <a href="https://www.youtube.com/watch?v=xioRP0tHigU">Czy sztuczna inteligencja pomoże Polsce? (A. Dragan, A. Przegalińska, A. Suchwałko)</a>: panel z różnymi zdaniami: czy AI pomoże Polsce</li>
+</ul>
+<p>Konspekt trenera: moduly/01-ai-101</p></section><section class="page" style="--c:#2E6F95"><div class="band"></div><p class="kicker">Cykl szkoleń AI · Szkolenie</p><h1>02. Chatboty w praktyce: Copilot Chat, ChatGPT i inne</h1>
+<p><strong>Zrób swoje zadanie w chatbocie i wybierz narzędzie świadomie.</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dla kogo</td>
+<td>A, B, C, D (wszyscy)</td>
+</tr>
+<tr>
+<td>Czas i forma</td>
+<td>120 min, warsztat online lub stacjonarnie</td>
+</tr>
+<tr>
+<td>Wymagania</td>
+<td>01</td>
+</tr>
+</tbody>
+</table>
+<h2>Główny cel</h2>
+<p>Po tym szkoleniu uczestnik robi swoje zadanie kotwicę w zatwierdzonym chatbocie, z plikiem i wyszukiwaniem, i wie, które narzędzie wybrać do którego zadania.</p>
+<h2>Tematyka</h2>
+<ul>
+<li>Mapa narzędzi: Copilot Chat, ChatGPT, Claude, Gemini; co jest u nas zatwierdzone</li>
+<li>Sposoby dostępu: konto prywatne, subskrypcja firmowa, asystent wbudowany, dedykowany chatbot, API</li>
+<li>Copilot Chat z licencją i bez: co widzi, a czego nie</li>
+<li>Funkcje, które zmieniają wynik: pliki, wyszukiwanie w sieci, pamięć, projekty, głos</li>
+<li>Jak sprawdzać odpowiedzi: źródła, drugie pytanie, prośba o niepewność</li>
+<li>Porównanie dwóch narzędzi na jednym zadaniu</li>
+</ul>
+<h2>Jak to wygląda</h2>
+<p>Zaczynamy od demonstracji na prawdziwym zadaniu, potem ćwiczenia na Twoich zadaniach (liczba ćwiczeń: 2). Teza, którą sprawdzamy: „Do danych firmowych używasz narzędzia zatwierdzonego, do reszty tego, które wygrywa w Twoim teście.”.</p>
+<h2>Gdzie AI nie pomaga</h2>
+<p>Chatbot nie zna dokumentów, których mu nie dałeś, i nie zna faktów po dacie wiedzy, jeśli nie używa wyszukiwania. Bez licencji M365 Copilot nie widzi Twojej poczty ani plików w firmie (tylko pliki, które wgrasz), a od kwietnia 2026 nie działa wewnątrz Word, Excel i PowerPoint.</p>
+<h2>Miejsce w cyklu</h2>
+<ul>
+<li>Korzysta z: 01: zadanie kotwica, zasady zielone, żółte, czerwone</li>
+<li>Przygotowuje do: 03 Prompty i instrukcje: pierwsze prompty z ćwiczenia 2 to materiał do poprawy</li>
+</ul>
+<h2>Co wynosisz</h2>
+<ul>
+<li>Zadanie kotwica zrobione w chatbocie, z czasem przed i po</li>
+<li>Własne porównanie dwóch narzędzi według rubryki</li>
+<li>Wiedzę, którego narzędzia użyć do danych firmowych</li>
+</ul>
+<h2>Przygotuj przed szkoleniem</h2>
+<ul>
+<li>Zadanie kotwica i jego czas z modułu 01</li>
+<li>Copilot Chat w Teams i w przeglądarce</li>
+</ul>
+<h2>Dalej na własną rękę</h2>
+<p>Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: biblioteka materiałów otwartych.</p>
+<ul>
+<li><strong>PL/EN</strong> <a href="https://learn.microsoft.com/pl-pl/training/paths/explore-microsoft-365-copilot-business-chat">Build foundational generative AI skills (ścieżka „Explore Microsoft Copilot Chat”)</a>: ścieżka Microsoft o Copilot Chat, do powtórki w domu</li>
+<li><strong>EN</strong> <a href="https://www.youtube.com/watch?v=EWvNQjAaOHw">How I use LLMs</a>: porównanie wielu narzędzi w jednym nagraniu</li>
+<li><strong>PL</strong> <a href="https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig">AI CODZIENNIE, czyli co słychać w sztucznej inteligencji</a>: krótkie wiadomości o nowych funkcjach czatów</li>
+<li><strong>PL</strong> <a href="https://www.youtube.com/watch?v=QalHlv3LbuY">Dokąd zmierza sztuczna inteligencja? prof. Andrzej Dragan (didaskalia #159)</a>: po polsku: jak myśleć o modelach, z którymi rozmawiasz</li>
+<li><strong>EN</strong> <a href="https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work">The Hopkins Forum: Will AI Make Work Obsolete?</a>: czy AI zabierze pracę: obie strony w jednej debacie</li>
+</ul>
+<p>Konspekt trenera: moduly/02-chatboty-w-praktyce</p></section><section class="page" style="--c:#2E6F95"><div class="band"></div><p class="kicker">Cykl szkoleń AI · Szkolenie</p><h1>03. Prompty i instrukcje</h1>
+<p><strong>Mniej poprawiania: prompt i instrukcja, które działają za pierwszym razem.</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dla kogo</td>
+<td>A, B, C, D (wszyscy)</td>
+</tr>
+<tr>
+<td>Czas i forma</td>
+<td>120 min, warsztat</td>
+</tr>
+<tr>
+<td>Wymagania</td>
+<td>02</td>
+</tr>
+</tbody>
+</table>
+<h2>Główny cel</h2>
+<p>Po tym szkoleniu uczestnik pisze prompt z celem, kontekstem, przykładem i kryteriami, ma stałą instrukcję z checklistą weryfikacji i trzy prompty w bibliotece zespołu.</p>
+<h2>Tematyka</h2>
+<ul>
+<li>Anatomia promptu: cel, kontekst, przykład, format, kryteria</li>
+<li>Iteracja jako rozmowa i prośba, żeby AI zadało pytania</li>
+<li>Test A/B na Twoim zadaniu</li>
+<li>Stałe instrukcje i pamięć: jak nie pisać tego samego od nowa</li>
+<li>Checklista weryfikacji, którą AI sprawdza przed oddaniem wyniku</li>
+<li>Biblioteka promptów zespołu</li>
+</ul>
+<h2>Jak to wygląda</h2>
+<p>Zaczynamy od demonstracji na prawdziwym zadaniu, potem ćwiczenia na Twoich zadaniach (liczba ćwiczeń: 2). Teza, którą sprawdzamy: „Wynik zależy bardziej od kontekstu i kryteriów niż od magicznych słów.”.</p>
+<h2>Gdzie AI nie pomaga</h2>
+<p>Dobry prompt nie naprawi braku danych, których model nie ma, ani zadania, którego nie umiesz ocenić. Długi prompt nie jest lepszy od krótkiego z dobrym przykładem.</p>
+<h2>Miejsce w cyklu</h2>
+<ul>
+<li>Korzysta z: 02: pierwsze prompty i wynik zadania kotwicy</li>
+<li>Przygotowuje do: 04 Skille i agenci: instrukcja z checklistą staje się rdzeniem pierwszego skilla</li>
+</ul>
+<h2>Co wynosisz</h2>
+<ul>
+<li>Prompt do zadania kotwicy oceniony rubryką</li>
+<li>Stałą instrukcję przetestowaną na 5 próbach</li>
+<li>Trzy prompty w bibliotece zespołu</li>
+</ul>
+<h2>Przygotuj przed szkoleniem</h2>
+<ul>
+<li>Prompt i wynik zadania kotwicy z modułu 02</li>
+</ul>
+<h2>Dalej na własną rękę</h2>
+<p>Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: biblioteka materiałów otwartych.</p>
+<ul>
+<li><strong>EN</strong> <a href="https://services.google.com/fh/files/misc/gemini-for-google-workspace-prompting-guide-101.pdf">Gemini for Google Workspace: Prompting guide 101</a>: schemat polecenia: rola, zadanie, kontekst, forma</li>
+<li><strong>EN</strong> <a href="https://www.youtube.com/watch?v=EWvNQjAaOHw">How I use LLMs</a>: jak ekspert formułuje polecenia i poprawia wynik</li>
+<li><strong>PL</strong> <a href="https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig">AI CODZIENNIE, czyli co słychać w sztucznej inteligencji</a>: po polsku, codziennie</li>
+<li><strong>EN</strong> <a href="https://dwarkesh.com/p/terence-tao">Terence Tao: Kepler, Newton, and the true nature of mathematical discovery</a>: dlaczego weryfikacja jest dziś wąskim gardłem</li>
+<li><strong>PL</strong> <a href="https://www.youtube.com/watch?v=xioRP0tHigU">Czy sztuczna inteligencja pomoże Polsce? (A. Dragan, A. Przegalińska, A. Suchwałko)</a>: po polsku: różne zdania o tym, czego AI nie zrobi</li>
+</ul>
+<p>Konspekt trenera: moduly/03-prompty-i-instrukcje</p></section><section class="page" style="--c:#2E6F95"><div class="band"></div><p class="kicker">Cykl szkoleń AI · Szkolenie</p><h1>04. Skille i agenci bez kodu</h1>
+<p><strong>Robisz coś trzeci raz? Zamień to w skill.</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dla kogo</td>
+<td>A, B, C, D (wszyscy)</td>
+</tr>
+<tr>
+<td>Czas i forma</td>
+<td>120 min, warsztat przy komputerach</td>
+</tr>
+<tr>
+<td>Wymagania</td>
+<td>03</td>
+</tr>
+</tbody>
+</table>
+<h2>Główny cel</h2>
+<p>Po tym szkoleniu uczestnik zamienia zadanie, które robi trzeci raz, w skill lub prostego agenta, testuje go na 5 przypadkach i wie, kiedy agent potrzebuje człowieka w pętli.</p>
+<h2>Tematyka</h2>
+<ul>
+<li>Drabina autonomii: prompt, instrukcja, skill, agent, automatyzacja</li>
+<li>Gdzie budować bez kodu: narzędzia dostępne w firmie, Copilot Studio, n8n</li>
+<li>Karta skilla: wejście, kroki, wyjście, kryteria, przypadki brzegowe</li>
+<li>Budowa i test skilla na 5 przypadkach</li>
+<li>Ryzyka agentów: uprawnienia, dane, kaskada błędów, człowiek w pętli</li>
+</ul>
+<h2>Jak to wygląda</h2>
+<p>Zaczynamy od demonstracji na prawdziwym zadaniu, potem ćwiczenia na Twoich zadaniach (liczba ćwiczeń: 2). Teza, którą sprawdzamy: „Jeśli robisz coś trzeci raz, zamień to w skill.”.</p>
+<h2>Gdzie AI nie pomaga</h2>
+<p>Agent nie powinien sam wysyłać wiadomości na zewnątrz, zmieniać danych produkcyjnych ani podejmować decyzji o ludziach. Zadanie robione raz nie potrzebuje skilla.</p>
+<h2>Miejsce w cyklu</h2>
+<ul>
+<li>Korzysta z: 03: instrukcja z checklistą</li>
+<li>Przygotowuje do: 05 (liderzy), 06 (techniczni), 07: skille w kodzie zamiast w interfejsie</li>
+</ul>
+<h2>Co wynosisz</h2>
+<ul>
+<li>Pierwszy skill lub agent dla Twojego zadania kotwicy</li>
+<li>Wynik testu X/5 i czas zadania ze skillem</li>
+<li>Wiedzę, kiedy agent musi poczekać na Twoją zgodę</li>
+</ul>
+<h2>Przygotuj przed szkoleniem</h2>
+<ul>
+<li>Instrukcja z checklistą z modułu 03</li>
+</ul>
+<h2>Dalej na własną rękę</h2>
+<p>Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: biblioteka materiałów otwartych.</p>
+<ul>
+<li><strong>EN</strong> <a href="https://adoption.microsoft.com/copilot/skilling-center">Copilot skilling center</a>: materiały Microsoft o agentach i automatyzacji</li>
+<li><strong>EN</strong> <a href="https://anthropic.skilljar.com/">Anthropic Academy: AI Fluency: Framework &amp; Foundations</a>: Anthropic Academy ma też krótki kurs o skillach</li>
+<li><strong>EN</strong> <a href="https://podcasts.apple.com/us/podcast/id1528594034">Hard Fork</a>: komentarz do zmian w agentach</li>
+<li><strong>EN</strong> <a href="https://dwarkesh.com/p/terence-tao">Terence Tao: Kepler, Newton, and the true nature of mathematical discovery</a>: generowanie jest tanie, sprawdzanie drogie: test skilla na 5 przypadkach</li>
+<li><strong>EN</strong> <a href="https://podcasts.apple.com/lr/podcast/open-to-debate/id216713308">Open to Debate</a>: debata o zaufaniu do agentów</li>
+<li><strong>PL</strong> <a href="https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig">AI CODZIENNIE, czyli co słychać w sztucznej inteligencji</a>: po polsku: krótkie wiadomości</li>
+</ul>
+<p>Konspekt trenera: moduly/04-skille-i-agenci-bez-kodu</p></section><section class="page" style="--c:#A94C1C"><div class="band"></div><p class="kicker">Cykl szkoleń AI · Szkolenie</p><h1>05. Chapter Leader z AI</h1>
+<p><strong>Prowadź zespół, który pracuje z AI, zamiast udawać, że tego nie robi.</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dla kogo</td>
+<td>B. Chapter Leader (Product Ownerzy: moduł 12)</td>
+</tr>
+<tr>
+<td>Czas i forma</td>
+<td>90 min, warsztat stacjonarny lub online z pracą w grupach</td>
+</tr>
+<tr>
+<td>Wymagania</td>
+<td>02, zalecany kick-off 00</td>
+</tr>
+</tbody>
+</table>
+<h2>Główny cel</h2>
+<p>Po tym szkoleniu uczestnik ma spisany z zespołem kontrakt używania AI, wie, jak oceniać pracę zrobioną z AI i czego junior musi nauczyć się bez AI, i mierzy adopcję w zespole.</p>
+<h2>Tematyka</h2>
+<ul>
+<li>Trzy rozmowy na start: strach, jawność, juniorzy; własny przykład lidera</li>
+<li>Kontrakt zespołu: zielone, żółte, czerwone, jawność, weryfikacja</li>
+<li>Jak oceniać pracę zrobioną z AI</li>
+<li>Czego junior musi nauczyć się bez AI</li>
+<li>Mierzenie adopcji bez rankingu ludzi</li>
+<li>Shadow AI: co się dzieje, gdy zasad nie ma</li>
+<li>Kogo z zespołu wysłać na którą ścieżkę</li>
+</ul>
+<h2>Jak to wygląda</h2>
+<p>Zaczynamy od demonstracji na prawdziwym zadaniu, potem ćwiczenia na Twoich zadaniach (liczba ćwiczeń: 2). Teza, którą sprawdzamy: „Zespół przyjmuje AI tak szybko, jak lider pokazuje własne użycie i ustala zasady.”.</p>
+<h2>Gdzie AI nie pomaga</h2>
+<p>AI nie zastąpi rozmowy o ocenie, feedbacku trudnej sprawy ani decyzji o ludziach. Nie mierzymy adopcji rankingiem osób.</p>
+<h2>Miejsce w cyklu</h2>
+<ul>
+<li>Korzysta z: 00, 01, 02</li>
+<li>Przygotowuje do: kierowanie zespołu na ścieżki A, C i D; rozmowy z zespołem po module 01</li>
+</ul>
+<h2>Co wynosisz</h2>
+<ul>
+<li>Szkic kontraktu używania AI dla swojego zespołu</li>
+<li>Listę umiejętności, które juniorzy budują bez AI</li>
+<li>Dwie miary adopcji i zobowiązanie na 30 dni</li>
+</ul>
+<h2>Przygotuj przed szkoleniem</h2>
+<ul>
+<li>Lista obaw zespołu wobec AI (z rozmów lub ankiety)</li>
+</ul>
+<h2>Dalej na własną rękę</h2>
+<p>Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: biblioteka materiałów otwartych.</p>
+<ul>
+<li><strong>EN</strong> <a href="https://adoption.microsoft.com/copilot/skilling-center">Copilot skilling center</a>: sekcja dla liderów: jak prowadzić wdrożenie Copilota</li>
+<li><strong>PL</strong> <a href="https://www.elementsofai.pl/">Elements of AI: Podstawy sztucznej inteligencji</a>: kurs, który możesz polecić zespołowi po polsku</li>
+<li><strong>EN</strong> <a href="https://podcasts.apple.com/us/podcast/id1528594034">Hard Fork</a>: tygodniowy komentarz: co mówią firmy o AI i pracy</li>
+<li><strong>PL</strong> <a href="https://www.youtube.com/watch?v=QalHlv3LbuY">Dokąd zmierza sztuczna inteligencja? prof. Andrzej Dragan (didaskalia #159)</a>: po polsku: rozmowa o przyszłości AI, materiał na dyskusję w zespole</li>
+<li><strong>EN</strong> <a href="https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work">The Hopkins Forum: Will AI Make Work Obsolete?</a>: debata o tym, czy AI zabierze pracę: argumenty na rozmowę z zespołem</li>
+</ul>
+<p>Konspekt trenera: moduly/05-lider-zespolu-z-ai</p></section><section class="page" style="--c:#2F7D5B"><div class="band"></div><p class="kicker">Cykl szkoleń AI · Szkolenie</p><h1>06. AI w kodowaniu i projektach</h1>
+<p><strong>Agent pisze szybciej. Ty odpowiadasz za to, że działa.</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dla kogo</td>
+<td>C. Twórca, D. Dane</td>
+</tr>
+<tr>
+<td>Czas i forma</td>
+<td>180 min, warsztat przy komputerach</td>
+</tr>
+<tr>
+<td>Wymagania</td>
+<td>03 + codzienna praca z kodem</td>
+</tr>
+</tbody>
+</table>
+<h2>Główny cel</h2>
+<p>Po tym szkoleniu uczestnik prowadzi zadanie od opisu do zmiany w kodzie z agentem w VS Code w cyklu: zbadaj, zaplanuj, zaimplementuj, zweryfikuj, i ma w repo plik instrukcji dla agenta.</p>
+<h2>Tematyka</h2>
+<ul>
+<li>Agenci kodujący: GitHub Copilot, Claude Code, OpenAI Codex, Google Antigravity, Cursor</li>
+<li>Tryby pracy: podpowiedzi, chat, edycje, agent lokalny i w chmurze</li>
+<li>Cykl: zbadaj, zaplanuj, zaimplementuj, zweryfikuj</li>
+<li>Plik instrukcji repo (<code>AGENTS.md</code>, <code>copilot-instructions.md</code>)</li>
+<li>Weryfikacja: testy, typy, lint, CI, przegląd przez AI i człowieka</li>
+<li>Ryzyka: sekrety, zmyślone pakiety, licencje, deskilling</li>
+</ul>
+<h2>Jak to wygląda</h2>
+<p>Zaczynamy od demonstracji na prawdziwym zadaniu, potem ćwiczenia na Twoich zadaniach (liczba ćwiczeń: 3). Teza, którą sprawdzamy: „Agent pisze szybciej, ale bez testów nie przyspieszasz.”.</p>
+<h2>Gdzie AI nie pomaga</h2>
+<p>Agent słabo radzi sobie z decyzjami architektonicznymi bez kontekstu, kodem bez testów i domeną, której nie opisano. W znanym sobie kodzie doświadczony programista może być z AI wolniejszy (METR).</p>
+<h2>Miejsce w cyklu</h2>
+<ul>
+<li>Korzysta z: 03: struktura promptu; 04: drabina autonomii</li>
+<li>Przygotowuje do: 07: skille i agenci w repo; 08: kodowanie z AI w analizie danych</li>
+</ul>
+<h2>Co wynosisz</h2>
+<ul>
+<li>Feature zrobiony z agentem i doprowadzony do zielonych testów</li>
+<li>Własny pomiar: zadanie z agentem i bez</li>
+<li>Plik instrukcji dla swojego repo</li>
+</ul>
+<h2>Przygotuj przed szkoleniem</h2>
+<ul>
+<li>VS Code z GitHub Copilot</li>
+<li>Dostęp do repo ćwiczeniowego</li>
+</ul>
+<h2>Dalej na własną rękę</h2>
+<p>Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: biblioteka materiałów otwartych.</p>
+<ul>
+<li><strong>EN</strong> <a href="https://docs.github.com/en/enterprise-cloud@latest/copilot/get-started/best-practices">Best practices for using GitHub Copilot</a>: oficjalne dobre praktyki GitHub Copilot</li>
+<li><strong>EN</strong> <a href="https://huggingface.co/learn/agents-course/unit0/introduction">Agents Course</a>: agenci od podstaw, z certyfikatem</li>
+<li><strong>EN</strong> <a href="https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast-codegen-agents/id1674008350">Latent Space: The AI Engineer Podcast</a>: inżynierowie o agentach kodujących</li>
+<li><strong>EN</strong> <a href="https://dwarkesh.com/p/terence-tao">Terence Tao: Kepler, Newton, and the true nature of mathematical discovery</a>: weryfikacja jako wąskie gardło: to samo dotyczy przeglądu kodu</li>
+<li><strong>EN</strong> <a href="https://podcasts.apple.com/lr/podcast/open-to-debate/id216713308">Open to Debate</a>: debata o zaufaniu do agentów</li>
+<li><strong>PL</strong> <a href="https://rephonic.com/podcasts/bliskie-spotkania-z-ai">Bliskie Spotkania z AI</a>: po polsku: rozmowy techniczne</li>
+</ul>
+<p>Konspekt trenera: moduly/06-ai-w-kodowaniu</p></section><section class="page" style="--c:#2F7D5B"><div class="band"></div><p class="kicker">Cykl szkoleń AI · Szkolenie</p><h1>07. Budowa własnych agentów i zestawów skilli</h1>
+<p><strong>Zbuduj agenta, któremu zespół może zaufać, bo sprawdziłeś go na liczbach.</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dla kogo</td>
+<td>C. Twórca (zalecane dla D)</td>
+</tr>
+<tr>
+<td>Czas i forma</td>
+<td>2 × 180 min (dwie sesje w odstępie 1–2 tygodni), warsztat przy komputerach</td>
+</tr>
+<tr>
+<td>Wymagania</td>
+<td>04, 06</td>
+</tr>
+</tbody>
+</table>
+<h2>Główny cel</h2>
+<p>Po tym szkoleniu uczestnik buduje w repo zespołu skill, wyspecjalizowanego agenta i serwer MCP, sprawdza je zestawem przypadków testowych i udostępnia zespołowi jako pakiet.</p>
+<h2>Tematyka</h2>
+<ul>
+<li>Architektura: instrukcje, skille, agenci, narzędzia, MCP, hooki, pluginy</li>
+<li>Frameworki i platformy: LangGraph, CrewAI, Microsoft Agent Framework, SDK dostawców, n8n</li>
+<li>Skill w repo (<code>SKILL.md</code>) i agent z ograniczonymi narzędziami</li>
+<li>Własny serwer MCP podłączony do agenta</li>
+<li>Ewaluacja na zestawie przypadków przed i po poprawkach</li>
+<li>Bezpieczeństwo: prompt injection, uprawnienia, sekrety; przypadek OpenClaw</li>
+</ul>
+<h2>Jak to wygląda</h2>
+<p>Zaczynamy od demonstracji na prawdziwym zadaniu, potem ćwiczenia na Twoich zadaniach (liczba ćwiczeń: 4). Teza, którą sprawdzamy: „Dobry agent to instrukcje, narzędzia i ewaluacja. Bez ewaluacji to tylko demo.”.</p>
+<h2>Gdzie AI nie pomaga</h2>
+<p>Agent z szerokimi uprawnieniami i niezaufanym wejściem (maile, strony, zgłoszenia od klientów) to ryzyko prompt injection. Nie każda procedura potrzebuje agenta: skrypt bywa prostszy i pewniejszy.</p>
+<h2>Miejsce w cyklu</h2>
+<ul>
+<li>Korzysta z: 04: karta skilla; 06: plik instrukcji repo i cykl pracy z agentem</li>
+<li>Przygotowuje do: 09 (agenci w Databricks), 10 (projekt końcowy)</li>
+</ul>
+<h2>Co wynosisz</h2>
+<ul>
+<li>Skill, agent i serwer MCP w repo zespołu</li>
+<li>Pakiet zespołowy z README i wynikiem ewaluacji</li>
+<li>Checklistę bezpieczeństwa agenta</li>
+</ul>
+<h2>Przygotuj przed szkoleniem</h2>
+<ul>
+<li>Plik instrukcji repo z modułu 06</li>
+<li>Python lub Node w VS Code</li>
+</ul>
+<h2>Dalej na własną rękę</h2>
+<p>Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: biblioteka materiałów otwartych.</p>
+<ul>
+<li><strong>EN</strong> <a href="https://www.anthropic.com/engineering/building-effective-agents">Building effective AI agents</a>: wzorce budowy agentów od dostawcy</li>
+<li><strong>EN</strong> <a href="https://huggingface.co/learn/agents-course/unit0/introduction">Agents Course</a>: kurs budowy agentów w trzech bibliotekach</li>
+<li><strong>EN</strong> <a href="https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast-codegen-agents/id1674008350">Latent Space: The AI Engineer Podcast</a>: praktycy o ewaluacji i agentach</li>
+<li><strong>EN</strong> <a href="https://dwarkesh.com/p/terence-tao">Terence Tao: Kepler, Newton, and the true nature of mathematical discovery</a>: jak sprawdzać to, co wygenerował model</li>
+<li><strong>EN</strong> <a href="https://podcasts.apple.com/lr/podcast/open-to-debate/id216713308">Open to Debate</a>: debata o zaufaniu do agentów z dostępem do danych</li>
+<li><strong>PL</strong> <a href="https://rephonic.com/podcasts/bliskie-spotkania-z-ai">Bliskie Spotkania z AI</a>: po polsku: architektura i infrastruktura AI</li>
+</ul>
+<p>Konspekt trenera: moduly/07-budowa-agentow-i-skilli</p></section><section class="page" style="--c:#B08A1E"><div class="band"></div><p class="kicker">Cykl szkoleń AI · Szkolenie</p><h1>08. Data science w VS Code z AI</h1>
+<p><strong>Analiza z AI jest szybka. Dobra jest dopiero wtedy, gdy umiesz ją sprawdzić.</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dla kogo</td>
+<td>D. Dane</td>
+</tr>
+<tr>
+<td>Czas i forma</td>
+<td>180 min, warsztat przy komputerach</td>
+</tr>
+<tr>
+<td>Wymagania</td>
+<td>06 + Python i pandas</td>
+</tr>
+</tbody>
+</table>
+<h2>Główny cel</h2>
+<p>Po tym szkoleniu uczestnik robi analizę i model bazowy z agentem w notebooku w VS Code, łapie błędy metodologiczne, których AI nie widzi, i ma skill „raport EDA” z checklistą weryfikacji.</p>
+<h2>Tematyka</h2>
+<ul>
+<li>Środowisko DS w VS Code: Python, Jupyter, Data Wrangler, Copilot w notebookach</li>
+<li>EDA z agentem i checklista weryfikacji</li>
+<li>Model bazowy i zasadzony błąd metodologiczny do znalezienia</li>
+<li>Instrukcje i skill „raport EDA” dla zespołu, testy danych</li>
+<li>Komunikacja wyników z zastrzeżeniami dla biznesu</li>
+</ul>
+<h2>Jak to wygląda</h2>
+<p>Zaczynamy od demonstracji na prawdziwym zadaniu, potem ćwiczenia na Twoich zadaniach (liczba ćwiczeń: 2). Teza, którą sprawdzamy: „AI przyspiesza analizę tylko wtedy, gdy umiesz sprawdzić jej wynik.”.</p>
+<h2>Gdzie AI nie pomaga</h2>
+<p>AI nie zna kontekstu biznesowego danych ani sposobu ich zbierania. Statystyczne pułapki (wycieki, przeuczenie, paradoks Simpsona) przechodzą przez agenta niezauważone, jeśli ich nie sprawdzisz.</p>
+<h2>Miejsce w cyklu</h2>
+<ul>
+<li>Korzysta z: 06: cykl pracy z agentem i plik instrukcji</li>
+<li>Przygotowuje do: 09 Databricks z AI: te same wzorce w notebookach Databricks</li>
+</ul>
+<h2>Co wynosisz</h2>
+<ul>
+<li>Checklistę weryfikacji analizy</li>
+<li>Skill „raport EDA”</li>
+<li>Doświadczenie znalezienia błędu, którego AI nie widzi</li>
+</ul>
+<h2>Przygotuj przed szkoleniem</h2>
+<ul>
+<li>Środowisko Python w VS Code</li>
+<li>Znajomość pandas</li>
+</ul>
+<h2>Dalej na własną rękę</h2>
+<p>Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: biblioteka materiałów otwartych.</p>
+<ul>
+<li><strong>EN</strong> <a href="https://docs.github.com/en/enterprise-cloud@latest/copilot/get-started/best-practices">Best practices for using GitHub Copilot</a>: dobre praktyki Copilota w VS Code</li>
+<li><strong>EN</strong> <a href="https://www.youtube.com/watch?v=EWvNQjAaOHw">How I use LLMs</a>: jak ekspert pracuje z modelami, także przy analizie danych</li>
+<li><strong>PL</strong> <a href="https://rephonic.com/podcasts/bliskie-spotkania-z-ai">Bliskie Spotkania z AI</a>: po polsku: rozmowy z praktykami AI</li>
+<li><strong>EN</strong> <a href="https://dwarkesh.com/p/terence-tao">Terence Tao: Kepler, Newton, and the true nature of mathematical discovery</a>: dlaczego wynik trzeba umieć sprawdzić</li>
+<li><strong>EN</strong> <a href="https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work">The Hopkins Forum: Will AI Make Work Obsolete?</a>: debata o pracy: co AI zmienia w zawodach analitycznych</li>
+</ul>
+<p>Konspekt trenera: moduly/08-data-science-w-vscode</p></section><section class="page" style="--c:#B08A1E"><div class="band"></div><p class="kicker">Cykl szkoleń AI · Szkolenie</p><h1>09. Databricks z AI</h1>
+<p><strong>W Databricks AI jest tak dobre jak Twoje metadane.</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dla kogo</td>
+<td>D. Dane</td>
+</tr>
+<tr>
+<td>Czas i forma</td>
+<td>2 × 180 min (dwie sesje), warsztat przy komputerach w workspace ćwiczeniowym</td>
+</tr>
+<tr>
+<td>Wymagania</td>
+<td>08 (zalecane 07)</td>
+</tr>
+</tbody>
+</table>
+<h2>Główny cel</h2>
+<p>Po tym szkoleniu uczestnik używa asystenta AI w notebookach i SQL Databricks, poprawia metadane w Unity Catalog tak, żeby AI odpowiadało trafniej, buduje przestrzeń Genie dla biznesu i prostego agenta z ewaluacją w MLflow.</p>
+<h2>Tematyka</h2>
+<ul>
+<li>Mapa AI w Databricks: Genie Code, Genie i Genie One, AI Functions, Model Serving, Agent Bricks, MLflow</li>
+<li>Asystent w notebookach i SQL</li>
+<li>Opisy w Unity Catalog i ich wpływ na trafność odpowiedzi (test A/B)</li>
+<li>Przestrzeń Genie dla zespołu biznesowego</li>
+<li>AI Functions w SQL: jakość na próbce i koszt</li>
+<li>Agent z narzędziem i ewaluacja w MLflow; VS Code i Databricks</li>
+</ul>
+<h2>Jak to wygląda</h2>
+<p>Zaczynamy od demonstracji na prawdziwym zadaniu, potem ćwiczenia na Twoich zadaniach (liczba ćwiczeń: 5). Teza, którą sprawdzamy: „W Databricks AI jest tak dobre jak metadane w Unity Catalog.”.</p>
+<h2>Gdzie AI nie pomaga</h2>
+<p>Genie nie naprawi niejasnych definicji biznesowych ani złej jakości danych. AI Functions na dużych tabelach kosztują: bez oceny próbki i szacunku kosztu nie uruchamiamy ich w produkcji.</p>
+<h2>Miejsce w cyklu</h2>
+<ul>
+<li>Korzysta z: 08: wzorce pracy z AI w analizie; 07: agenci i ewaluacja (zalecane)</li>
+<li>Przygotowuje do: 10 Projekt końcowy</li>
+</ul>
+<h2>Co wynosisz</h2>
+<ul>
+<li>Przestrzeń Genie przetestowaną na 10 pytaniach</li>
+<li>Wynik A/B: trafność przed i po opisaniu tabel</li>
+<li>Prostego agenta z ewaluacją w MLflow</li>
+</ul>
+<h2>Przygotuj przed szkoleniem</h2>
+<ul>
+<li>Dostęp do workspace'u Databricks ćwiczeniowego</li>
+<li>Ukończony moduł 08</li>
+</ul>
+<h2>Dalej na własną rękę</h2>
+<p>Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: biblioteka materiałów otwartych.</p>
+<ul>
+<li><strong>EN</strong> <a href="https://docs.databricks.com/aws/getting-started/free-edition">Databricks Free Edition</a>: bezpłatny workspace do ćwiczeń po szkoleniu</li>
+<li><strong>EN</strong> <a href="https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast-codegen-agents/id1674008350">Latent Space: The AI Engineer Podcast</a>: inżynierowie o platformach danych i agentach</li>
+<li><strong>EN</strong> <a href="https://dwarkesh.com/p/terence-tao">Terence Tao: Kepler, Newton, and the true nature of mathematical discovery</a>: weryfikacja wyników: tło ewaluacji w MLflow</li>
+<li><strong>EN</strong> <a href="https://podcasts.apple.com/lr/podcast/open-to-debate/id216713308">Open to Debate</a>: zaufanie do agentów z dostępem do danych</li>
+<li><strong>PL</strong> <a href="https://rephonic.com/podcasts/bliskie-spotkania-z-ai">Bliskie Spotkania z AI</a>: po polsku: infrastruktura AI</li>
+</ul>
+<p>Konspekt trenera: moduly/09-databricks-z-ai</p></section><section class="page" style="--c:#2F7D5B"><div class="band"></div><p class="kicker">Cykl szkoleń AI · Szkolenie</p><h1>10. Projekt końcowy i demo day</h1>
+<p><strong>Jeden prawdziwy problem zespołu, rozwiązany z AI i zmierzony.</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dla kogo</td>
+<td>C. Twórca, D. Dane</td>
+</tr>
+<tr>
+<td>Czas i forma</td>
+<td>kick-off 60 min + 4 tygodnie pracy + demo day 120 min, projekt w zespołach 2–3 osób z konsultacjami</td>
+</tr>
+<tr>
+<td>Wymagania</td>
+<td>07 lub 09</td>
+</tr>
+</tbody>
+</table>
+<h2>Główny cel</h2>
+<p>Po tym szkoleniu uczestnik rozwiązał z AI jeden prawdziwy problem swojego zespołu, zmierzył efekt i przekazał rozwiązanie do użytku innym.</p>
+<h2>Tematyka</h2>
+<ul>
+<li>Wybór problemu z mierzalnym kosztem przed</li>
+<li>Rozwiązanie: skill, agent, pakiet, przestrzeń Genie lub pipeline z AI</li>
+<li>Ewaluacja i pomiar przed i po</li>
+<li>Przekazanie rozwiązania: README i właściciel</li>
+<li>Demo day: 7 minut na zespół</li>
+</ul>
+<h2>Jak to wygląda</h2>
+<p>Zaczynamy od demonstracji na prawdziwym zadaniu, potem ćwiczenia na Twoich zadaniach (liczba ćwiczeń: 2). Teza, którą sprawdzamy: „Spróbuj z AI. Zostań, jeśli wygrywa”.</p>
+<h2>Gdzie AI nie pomaga</h2>
+<p>Projekt bez pomiaru przed nie wchodzi. Projekty na danych czerwonych nie wchodzą.</p>
+<h2>Miejsce w cyklu</h2>
+<ul>
+<li>Korzysta z: cały cykl</li>
+<li>Przygotowuje do: następną edycję cyklu: rozwiązania i pomiary stają się przykładami na slajdach</li>
+</ul>
+<h2>Co wynosisz</h2>
+<ul>
+<li>Działające rozwiązanie dla swojego zespołu</li>
+<li>Zmierzony efekt (także gdy AI przegrało)</li>
+<li>Wpis w bibliotece zespołu</li>
+</ul>
+<h2>Przygotuj przed szkoleniem</h2>
+<ul>
+<li>Pomysł na problem zespołu</li>
+<li>Zgoda lidera na 2–4 h tygodniowo przez 4 tygodnie</li>
+</ul>
+<h2>Dalej na własną rękę</h2>
+<p>Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: biblioteka materiałów otwartych.</p>
+<ul>
+<li><strong>EN</strong> <a href="https://www.anthropic.com/engineering/building-effective-agents">Building effective AI agents</a>: zacznij od najprostszego rozwiązania, które działa</li>
+<li><strong>EN</strong> <a href="https://huggingface.co/learn/agents-course/unit0/introduction">Agents Course</a>: jeśli projekt to agent: kurs od podstaw</li>
+<li><strong>EN</strong> <a href="https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast-codegen-agents/id1674008350">Latent Space: The AI Engineer Podcast</a>: jak inni budują i mierzą rozwiązania z AI</li>
+<li><strong>EN</strong> <a href="https://dwarkesh.com/p/terence-tao">Terence Tao: Kepler, Newton, and the true nature of mathematical discovery</a>: jak pokazać, że wynik jest sprawdzony</li>
+<li><strong>EN</strong> <a href="https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work">The Hopkins Forum: Will AI Make Work Obsolete?</a>: debata o pracy: jak mówić o efekcie projektu</li>
+<li><strong>PL</strong> <a href="https://rephonic.com/podcasts/bliskie-spotkania-z-ai">Bliskie Spotkania z AI</a>: po polsku: rozmowy z praktykami</li>
+</ul>
+<p>Konspekt trenera: moduly/10-projekt-koncowy</p></section><section class="page" style="--c:#2F7D5B"><div class="band"></div><p class="kicker">Cykl szkoleń AI · Szkolenie</p><h1>11. Modele otwarte, lokalnie i on-prem: własna infrastruktura AI</h1>
+<p><strong>Dane nie mogą wyjść z firmy? To nie znaczy, że AI odpada.</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dla kogo</td>
+<td>C. Twórca, D. Dane (do wyboru); także IT, architekci i osoby decydujące o narzędziach</td>
+</tr>
+<tr>
+<td>Czas i forma</td>
+<td>180 min, warsztat przy komputerach</td>
+</tr>
+<tr>
+<td>Wymagania</td>
+<td>04 (zalecane 06)</td>
+</tr>
+</tbody>
+</table>
+<h2>Główny cel</h2>
+<p>Po tym szkoleniu uczestnik uruchamia model otwartowagowy na własnym komputerze, porównuje go uczciwie z modelem w chmurze na swoich zadaniach i potrafi uzasadnić wybór: chmura, on-prem czy hybryda.</p>
+<h2>Tematyka</h2>
+<ul>
+<li>Chmura, on-prem i hybryda: kiedy który wariant</li>
+<li>Modele frontierowe, małe i otwartowagowe; open weights a open source; licencje</li>
+<li>Polskie modele: Bielik i PLLuM</li>
+<li>Model na laptopie: LM Studio i Ollama, lokalne API</li>
+<li>Model lokalny czy chmurowy: porównanie na trzech typach zadań</li>
+<li>Architektura agentowa on-prem: vLLM, n8n lub framework, MCP, RAG, monitoring</li>
+</ul>
+<h2>Jak to wygląda</h2>
+<p>Zaczynamy od demonstracji na prawdziwym zadaniu, potem ćwiczenia na Twoich zadaniach (liczba ćwiczeń: 3). Teza, którą sprawdzamy: „Dane, które nie mogą wyjść z firmy, nie wykluczają AI: mały model otwartowagowy uruchomiony lokalnie wygrywa w prostych, powtarzalnych zadaniach, a przegrywa w trudnym rozumowaniu.”.</p>
+<h2>Gdzie AI nie pomaga</h2>
+<p>Małe modele lokalne słabo radzą sobie z trudnym rozumowaniem, długim kodem i rzadką wiedzą. On-prem to koszt sprzętu i ludzi do utrzymania: dla kilku osób i danych zielonych zwykle się nie opłaca.</p>
+<h2>Miejsce w cyklu</h2>
+<ul>
+<li>Korzysta z: 01: jak działa model; 02: sposoby dostępu; 04: agenci; 06 (zalecane): praca z API w VS Code</li>
+<li>Przygotowuje do: 07: agenci z lokalnym modelem przez API zgodne z OpenAI; 09: Model Serving w Databricks; 10: projekt na danych wrażliwych</li>
+</ul>
+<h2>Co wynosisz</h2>
+<ul>
+<li>Model otwartowagowy działający na Twoim komputerze</li>
+<li>Własne porównanie: gdzie model lokalny wystarcza</li>
+<li>Kartę decyzji chmura / on-prem / hybryda dla procesu firmy</li>
+</ul>
+<h2>Przygotuj przed szkoleniem</h2>
+<ul>
+<li>Laptop z min. 16 GB RAM</li>
+<li>Zainstalowane LM Studio lub Ollama i pobrane modele (instrukcja tydzień wcześniej)</li>
+</ul>
+<h2>Dalej na własną rękę</h2>
+<p>Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: biblioteka materiałów otwartych.</p>
+<ul>
+<li><strong>EN</strong> <a href="https://docs.ollama.com/quickstart.md">Ollama: quickstart</a>: instalacja modelu lokalnego krok po kroku</li>
+<li><strong>EN</strong> <a href="https://huggingface.co/learn/agents-course/unit0/introduction">Agents Course</a>: kurs agentów, które mogą działać na modelu lokalnym</li>
+<li><strong>PL</strong> <a href="https://rephonic.com/podcasts/bliskie-spotkania-z-ai">Bliskie Spotkania z AI</a>: po polsku: architektura i infrastruktura AI</li>
+<li><strong>PL</strong> <a href="https://www.youtube.com/watch?v=QalHlv3LbuY">Dokąd zmierza sztuczna inteligencja? prof. Andrzej Dragan (didaskalia #159)</a>: po polsku: szeroko o kierunku rozwoju AI</li>
+<li><strong>PL</strong> <a href="https://www.youtube.com/watch?v=xioRP0tHigU">Czy sztuczna inteligencja pomoże Polsce? (A. Dragan, A. Przegalińska, A. Suchwałko)</a>: po polsku: panel o AI w Polsce i suwerenności technologicznej</li>
+</ul>
+<p>Konspekt trenera: moduly/11-modele-otwarte-i-infrastruktura</p></section><section class="page" style="--c:#7A4E9C"><div class="band"></div><p class="kicker">Cykl szkoleń AI · Szkolenie</p><h1>12. Product Owner z AI</h1>
+<p><strong>Mniej pytań „a co, jeśli…” na refinemencie, decyzje dalej Twoje.</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dla kogo</td>
+<td>E. Product Owner</td>
+</tr>
+<tr>
+<td>Czas i forma</td>
+<td>120 min, warsztat online lub stacjonarnie, praca w parach</td>
+</tr>
+<tr>
+<td>Wymagania</td>
+<td>03 (zalecane 04)</td>
+</tr>
+</tbody>
+</table>
+<h2>Główny cel</h2>
+<p>Po tym szkoleniu uczestnik ma swój szablon doprecyzowania historyjki z kryteriami akceptacji i checklistą weryfikacji, sprawdzony na jednej prawdziwej pozycji backlogu, i wie, których decyzji produktowych nie oddaje AI.</p>
+<h2>Tematyka</h2>
+<ul>
+<li>Historyjka z AI: kontekst, kryteria akceptacji, przypadki brzegowe</li>
+<li>Testowalne kryterium akceptacji jako sposób sprawdzenia wyniku</li>
+<li>Synteza notatek z rozmów z klientami: wzorzec czy pojedynczy głos</li>
+<li>Czego AI nie zdecyduje: kolejność backlogu, cel produktu, „nie” dla interesariusza</li>
+<li>Interesariusz z wymaganiami „napisanymi przez AI”</li>
+</ul>
+<h2>Jak to wygląda</h2>
+<p>Zaczynamy od nagrania: jednozdaniowa historyjka zamienia się w historyjkę z kryteriami akceptacji. Potem dwa ćwiczenia na danych syntetycznych. Teza, którą sprawdzamy: „Historyjka doprecyzowana z AI i sprawdzona checklistą zostawia zespołowi mniej otwartych pytań niż historyjka pisana bez AI w tym samym czasie.”</p>
+<h2>Gdzie AI nie pomaga</h2>
+<p>Kolejność backlogu i cel produktu to decyzje PO. AI nie zastąpi rozmowy z klientem i nie powie „nie” interesariuszowi za Ciebie.</p>
+<h2>Miejsce w cyklu</h2>
+<ul>
+<li>Korzysta z: 00, 03, zalecane 04</li>
+<li>Przygotowuje do: szablon historyjki jako skill zespołu (04), odbiór projektów na demo day (10)</li>
+</ul>
+<h2>Co wynosisz</h2>
+<ul>
+<li>Szablon doprecyzowania historyjki i checklistę przed refinementem</li>
+<li>Sprawdzalną syntezę notatek z rozmów z klientami</li>
+<li>Zadanie kotwica PO na 2 tygodnie z pomiarem</li>
+</ul>
+<h2>Przygotuj przed szkoleniem</h2>
+<ul>
+<li>Jedna pozycja backlogu bez nazw klientów i danych poufnych</li>
+</ul>
+<h2>Dalej na własną rękę</h2>
+<p>Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: biblioteka materiałów otwartych.</p>
+<ul>
+<li><strong>EN</strong> <a href="https://anthropic.skilljar.com/">Anthropic Academy: AI Fluency: Framework &amp; Foundations</a>: kurs o nawykach dobrej pracy z AI</li>
+<li><strong>EN</strong> <a href="https://www.youtube.com/watch?v=EWvNQjAaOHw">How I use LLMs</a>: jak ekspert pracuje z modelami: dobre do własnych notatek z discovery</li>
+<li><strong>EN</strong> <a href="https://www.scrum.org/resources/ai-and-future-product-ownership">AI and the Future of Product Ownership</a>: 40 minut o tym, jak AI zmienia rolę PO</li>
+<li><strong>EN</strong> <a href="https://podcasts.apple.com/us/podcast/lennys-podcast-product-career-growth/id1627920305">Lenny's Podcast</a>: odcinki z gośćmi, np. o roli product managera w erze AI</li>
+<li><strong>EN</strong> <a href="https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work">The Hopkins Forum: Will AI Make Work Obsolete?</a>: debata o pracy: argumenty do rozmów z interesariuszami</li>
+<li><strong>PL</strong> <a href="https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig">AI CODZIENNIE, czyli co słychać w sztucznej inteligencji</a>: po polsku, ogólnie o AI</li>
+</ul>
+<p>Konspekt trenera: moduly/12-product-owner-z-ai</p></section></body></html>

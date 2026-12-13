@@ -17,6 +17,7 @@ Wejście: numer modułu w stanie „szkic”. Wyjście: konspekt, plan slajdów,
 1. Benchmark i źródła (`research-zrodel`, tryb „szukaj”): jak inni uczą tego tematu, 5–10 źródeł z oznaczeniami do `materialy/zrodla.md`.
 2. Konspekt (`redaktor-tresci`): zdanie „Po tym szkoleniu uczestnik…”, teza, agenda z czasami, kąt lidera, granica, kontrargument.
 3. Pojęcia (`straznik-slownika`): nowe pojęcia do słownika, sekcja „Pojęcia ze słownika” w konspekcie.
+3a. Wędka (`research-zrodel`, tryb „wędka”, potem `redaktor-tresci`): brakujące pozycje do [biblioteki](../../../../docs/materialy-otwarte.md), sekcja „Dalej na własną rękę” w konspekcie (pięć kategorii, PL i EN). Benchmark z kroku 1 mówi, czego nie powielać.
 4. Ćwiczenia (`tworca-cwiczen`): po jednym na każdy cel, który da się sprawdzić na sali; test i klucz.
 5. Plan slajdów i notatki (`redaktor-tresci`): `slajdy/README.md`, notatki prowadzącego.
 6. **Bramka 1** (`audytor-materialow`): brak blokujących.
@@ -24,7 +25,7 @@ Wejście: numer modułu w stanie „szkic”. Wyjście: konspekt, plan slajdów,
 8. **Bramka 2** (`krytyk-uczestnika` i `krytyk-trenera`, równolegle, każdy w czystym kontekście).
 9. Poprawki (`redaktor-tresci`, `tworca-cwiczen`, `tworca-pptx`) według raportów; powtórz tylko bramkę, która zgłosiła blokujące.
 10. Opcjonalnie film (`scenarzysta-wideo`), jeśli moduł ma krótki film pomocniczy.
-11. One-pager (`redaktor-tresci`): `one-pagery/szkolenia/NN-*.md` zgodny z konspektem.
+11. One-pager (`redaktor-tresci`): `one-pagery/szkolenia/NN-*.md` zgodny z konspektem, z sekcją „Dalej na własną rękę”.
 12. Historia edycji, PR.
 
 ## B. Przygotowanie edycji
@@ -32,7 +33,7 @@ Wejście: numer modułu w stanie „szkic”. Wyjście: konspekt, plan slajdów,
 Wejście: moduł gotowy, data szkolenia. Cel: nic się nie zestarzało i nic nie zostało do uzupełnienia.
 
 1. Kolejka źródeł: `audyt.py --zrodla --tylko NN --dni 30`.
-2. Weryfikacja (`research-zrodel`, tryb „weryfikuj”): każde źródło z kolejki i każdy fakt o narzędziu w notatkach; data w `zrodla.md` i w konspekcie.
+2. Weryfikacja (`research-zrodel`, tryb „weryfikuj”): każde źródło z kolejki i każdy fakt o narzędziu w notatkach; data w `zrodla.md` i w konspekcie. Pozycje wędki starsze niż 90 dni (D6) sprawdza tryb „wędka”.
 3. Jeśli fakt się zmienił: poprawka slajdu, notatki i ćwiczenia (`redaktor-tresci`, `tworca-cwiczen`, `tworca-pptx`).
 4. Test ćwiczeń w narzędziu, którego użyją uczestnicy (`tworca-cwiczen`, tryb „weryfikuj”); klucz z datą.
 5. Miejsca do uzupełnienia (`audyt.py --modul NN`, kryterium P6): data, linki do ankiet, wyniki. Czego nie znasz, wypisz jako pytanie do człowieka.

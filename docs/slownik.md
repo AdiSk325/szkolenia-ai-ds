@@ -1,6 +1,6 @@
 # Słownik pojęć AI
 
-Żywy słownik cyklu. Rośnie razem ze szkoleniami: każde nowe pojęcie, które pada na sali, trafia tutaj, a konspekty modułów odsyłają do odpowiednich sekcji. Stan na 12 grudnia 2026 r.
+Żywy słownik cyklu. Rośnie razem ze szkoleniami: każde nowe pojęcie, które pada na sali, trafia tutaj, a konspekty modułów odsyłają do odpowiednich sekcji. Stan na 13 grudnia 2026 r.
 
 Nazwy produktów i wersji modeli zmieniają się co kilka tygodni. Słownik uczy kategorii (czym jest model otwartowagowy, czym jest agent kodujący), a nazwy produktów podaje jako przykłady z datą sprawdzenia. Wersji modeli (np. numerów GPT czy Gemini) celowo nie wpisujemy.
 
@@ -39,6 +39,7 @@ Kolumna „Moduł” mówi, gdzie pojęcie pada po raz pierwszy i gdzie wraca.
 | Embedding | Zamiana tekstu na wektor liczb tak, żeby teksty o podobnym znaczeniu miały podobne wektory. Podstawa wyszukiwania semantycznego | 07, 11 |
 | RAG | Retrieval-Augmented Generation: przed odpowiedzią system wyszukuje pasujące fragmenty dokumentów i dokleja je do kontekstu. Tak działa większość „chatbotów na firmowych dokumentach” | 04, 11 |
 | Poszarpana granica, jagged frontier | Obraz z badania BCG i Harvardu: AI świetnie radzi sobie z jednymi zadaniami i zawodzi w podobnych obok, a granicy nie widać z zewnątrz | 00, 01 |
+| Weryfikacja formalna, Lean | Sprawdzenie dowodu albo programu przez program, mechanicznie i w całości, a nie przez czytanie. Lean to język i narzędzie do takich dowodów w matematyce. W cyklu pytanie „co jest naszym Lean?” znaczy: co w naszej pracy sprawdza wynik mechanicznie (np. testy automatyczne) | 00 |
 
 ## 2. Modele: duże, małe, otwarte, polskie
 
@@ -63,7 +64,7 @@ Firma, model i aplikacja to trzy różne rzeczy. Ta sama firma ma zwykle rodzin�
 | OpenAI (USA) | GPT, otwartowagowe gpt-oss | ChatGPT | API, Codex (agent kodujący: CLI, rozszerzenie IDE, chmura, aplikacja) | 02, 06 |
 | Anthropic (USA) | Claude | Claude (web, desktop, mobile; od września 2026 z wbudowanymi funkcjami dawnego Cowork, plus Claude Docs i Claude Slides w becie) | API, Claude Code (agent kodujący w terminalu i IDE) | 02, 06 |
 | Google (USA) | Gemini, otwartowagowe Gemma | Gemini | API (AI Studio, Vertex AI), Google Antigravity (agentowa platforma programistyczna: aplikacja, CLI, SDK) | 02, 06 |
-| Microsoft (USA) | korzysta głównie z modeli OpenAI i innych dostawców | Microsoft 365 Copilot (licencja płatna, widzi dane z pracy) i Copilot Chat (bez licencji: web, wgrane pliki; od kwietnia 2026 bez Copilota w Word, Excel, PowerPoint) | GitHub Copilot, Microsoft Foundry (dawniej Azure AI Foundry), Copilot Studio | 02, 04, 06 |
+| Microsoft (USA) | korzysta głównie z modeli OpenAI i innych dostawców | Microsoft 365 Copilot (licencja płatna, widzi dane z pracy) i Copilot Chat (bez licencji: web, aplikacja Microsoft 365 Copilot, Edge, Outlook i Teams na otwartej treści, wgrane pliki; od 15.04.2026 bez Copilota w Word, Excel, PowerPoint, OneNote; stan na 13.12.2026) | GitHub Copilot, Microsoft Foundry (dawniej Azure AI Foundry), Copilot Studio | 00, 02, 04, 06 |
 | Meta (USA) | Llama (otwartowagowe) | Meta AI | wagi do pobrania | 11 |
 | Mistral AI (Francja) | Mistral (część otwartowagowa) | Le Chat | API, wagi do pobrania | 11 |
 | DeepSeek, Alibaba (Qwen), Moonshot (Kimi), Z.ai (GLM) (Chiny) | otwartowagowe | własne chatboty | API, wagi do pobrania | 11 |
@@ -155,7 +156,7 @@ Ten sam model może być dostępny na kilka sposobów, a od sposobu dostępu zal
 | Zielone, żółte, czerwone | Wspólne zasady cyklu: co wolno wkleić do AI, co trzeba najpierw sprawdzić, czego nie robimy | 01 |
 | Trenowanie na danych użytkownika | Czy dostawca używa rozmów do ulepszania modeli. Zależy od rodzaju konta i ustawień; w kontach firmowych i API zwykle wyłączone | 02 |
 | Shadow AI | Używanie AI w pracy na prywatnych kontach, bez wiedzy i zasad firmy. W badaniu Deloitte w Wielkiej Brytanii (2026) dotyczyło 31% użytkowników AI | 05 |
-| AI Act | Rozporządzenie UE 2024/1689 o sztucznej inteligencji. Art. 4 zobowiązuje firmy do zapewnienia pracownikom odpowiednich kompetencji w zakresie AI | 01, 05 |
+| AI Act | Rozporządzenie UE 2024/1689 o sztucznej inteligencji. Art. 4 od 27.07.2026 (po zmianie rozporządzeniem 2026/1744) zobowiązuje firmy do podejmowania środków, które wspierają rozwój kompetencji pracowników w zakresie AI; nie trzeba gwarantować poziomu każdej osoby | 01, 05 |
 | RODO a AI | Dane osobowe w promptach i plikach podlegają RODO tak samo jak w innych narzędziach | 01 |
 
 ## 10. Decyzje językowe

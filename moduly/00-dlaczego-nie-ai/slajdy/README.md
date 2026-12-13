@@ -1,32 +1,22 @@
-# Plan slajdów: 00. Dlaczego nie AI?
+# Plan slajdów: 00. Dlaczego (nie) AI? (v5)
 
-Prezentacja v3 jest w repo: [PDF](v3/prezentacja-v3.pdf), [HTML](v3/prezentacja-v3.html) i [notatki prowadzącego](v3/notatki-prowadzacego-v3.md). Wersja żywa: https://claude.ai/artifact/5Ljp3Yh1BdxfXBPaUR2jw9. Poniżej jej układ. Zasady v3: tekst na slajdach głównych co najmniej 40 px, źródła w notatkach prowadzącego, oznaczenia „badanie / doniesienie / źródło pierwotne” na slajdach.
+Kick-off 30 min dla wszystkich zainteresowanych. Jedna myśl na slajd, tekst co najmniej 40 px, oznaczenie źródła na slajdzie, notatki prowadzącego przy każdym slajdzie. Budżet: 8 slajdów głównych na 30 minut. Prezentacja: [v5/](v5/); poprzednie wersje: [v4/](v4/) (60 min dla Chapter Leaderów), [v3/](v3/), [archiwum-v1/](archiwum-v1/).
 
-| # | Blok | Myśl slajdu | Kadr | Źródło i oznaczenie | Status |
+| # | Blok | Myśl slajdu (jedno zdanie) | Kadr | Źródło i oznaczenie | Status |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Otwarcie | Cel w jednym zdaniu i agenda | okładka z paskiem agendy | | v3 |
-| 2 | Demo | Zwykły poniedziałek lidera w Copilot Chat | nagranie | | nagranie do zrobienia |
-| 3 | Pytanie | Dlaczego nie AI? | kadr z pytaniem | | v3 |
-| 4 | Teza | Spróbuj z AI. Zostań, jeśli wygrywa | kadr z tezą | | v3 |
-| 5 | Dowód | Od Erdősa do Riemanna: AI skaluje się do granic wiedzy | jedna oś czasu | weryfikacja źródeł [badanie, doniesienie] | v3 |
-| 6 | Granica | Poszarpana granica | liczby z badania | Dell'Acqua i in. [badanie] | v3 |
-| 7 | Pomiar | Czuli się szybsi, byli wolniejsi | jedna liczba: 19% | METR 2025 [badanie] | v3 |
-| 8 | Granica | Gdzie AI nie pomaga | 3 przykłady | | v3 |
-| 9 | Drabina | Drabina Copilot Chat | zrzuty ekranu | | zrzuty do zrobienia |
-| 10–11 | Demo | Dwa nagrane dema z drabiny | nagrania 30–90 s | | nagrania do zrobienia |
-| 12 | Lider | Zespół, strach, juniorzy, jawność | pytania do sali | | v3 |
-| 13 | Firmy | Shopify i Duolingo | dwa cytaty | [doniesienie] | v3 |
-| 14 | Styl | Twój styl i toolbox | lista narzędzi | | linki do uzupełnienia |
-| 15 | Zamknięcie | Jedno zadanie w tym tygodniu, ankieta | wezwanie do działania | | v3 |
+| 1 | Otwarcie | Pół godziny, jedno Twoje zadanie, trzy próby i lista na dalej | tytuł, obietnica, agenda |  | gotowe |
+| 2 | Pokaz | Ta sama prośba, trzy próby: różnica jest w prośbie | nagranie 90 s, trzy dymki z prośbami |  | gotowe, nagranie do zrobienia |
+| 3 | Reguła | Spróbuj z AI. Zostań, jeśli wygrywa | kadr z regułą: doświadcz, sprawdzaj, iteruj |  | gotowe |
+| 4 | Riemann | AI zrobiło dowód, bo działało w ścisłych ramach | jedna liczba (17 374 215) i cztery ramy | Lean FRO i Mathlib 21.11.2026 [raport]; Sutherland, MIT | gotowe |
+| 5 | Granica | Gdzie odpuszczam AI świadomie | cztery pola, zasada danych na dziś |  | gotowe |
+| 6 | Ćwiczenie 1 | Trzy próby na Twoim zadaniu, dwie ankiety | instrukcja w trzech krokach | wynik grupy [własny pomiar] | gotowe |
+| 7 | Wędka | Dalej na własną rękę: pięć kategorii, po polsku i po angielsku | lista z oznaczeniem PL/EN | biblioteka materiałów otwartych | gotowe |
+| 8 | Zamknięcie | Ten tydzień: jedno zadanie dziennie, trzy próby | wezwanie do działania i klamra |  | gotowe |
 
-Do sprawdzenia przed edycją: slajdy drabiny nie mogą pokazywać Copilota w Word, Excel ani PowerPoint jako dostępnego bez licencji (zmiana Microsoftu z 15 kwietnia 2026).
+## Appendix
+
+Kadry na pytania z sali, z v4: oś czasu matematyki (Tao, Erdős, Riemann), poszarpana granica (Harvard × BCG), odczucie a pomiar (METR), co ma Copilot Chat bez licencji, cykl i ścieżki A–E, źródła.
 
 ## Pliki
 
-- `v3/prezentacja-v3.pdf`: 27 stron 16:9, do udostępniania i druku (bez notatek).
-- `v3/prezentacja-v3.html`: wszystkie slajdy na jednej stronie, otwierasz w przeglądarce (fonty z Google Fonts, potrzebny internet).
-- `v3/notatki-prowadzacego-v3.md`: notatki prelegenta z każdego slajdu, z minutami i źródłami.
-- `v3/zrodlo/`: pliki artefaktu Slides (`deck.json` z kolejnością i sekcjami, `deck.css`, `slides/*.html`, jeden slajd na plik, canvas 1920×1080, notatki w `<aside>`). To z nich zbudowano PDF i HTML.
-- `archiwum-v1/`: pierwsza wersja (32 slajdy) w tym samym układzie, do porównania. Nie używać na szkoleniu.
-
-Po zmianach w artefakcie eksport trzeba odświeżyć: pobrać pliki `project/` z artefaktu do `zrodlo/` i przebudować PDF (skrypt w generatorze projektu).
+`v5/prezentacja-v5.html`, `v5/prezentacja-v5.pdf`, `v5/notatki-prowadzacego-v5.md`, źródło w `v5/zrodlo/` (deck.json, deck.css, slides/*.html). Nagranie pokazu według [scenariusza](../materialy/nagranie-v5.md).

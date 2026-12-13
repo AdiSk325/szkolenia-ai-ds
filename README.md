@@ -1,8 +1,8 @@
 # Szkolenia AI: cykl dla zespołu i współpracowników
 
-Repozytorium trenera. Zawiera plan cyklu 12 komplementarnych szkoleń o AI, od pierwszego kontaktu z chatbotem do budowy agentów i pracy z AI w Databricks, oraz konspekty, ćwiczenia i miejsca na slajdy dla każdego modułu.
+Repozytorium trenera. Zawiera plan cyklu 13 komplementarnych szkoleń o AI, od 30-minutowego kick-offu dla wszystkich i pierwszego kontaktu z chatbotem do budowy agentów i pracy z AI w Databricks, oraz konspekty, ćwiczenia i miejsca na slajdy dla każdego modułu.
 
-**Stan:** szkielet (grudzień 2026). Każdy moduł ma konspekt w wersji roboczej do dopracowania. Gotowe w pełni jest tylko szkolenie 00 „Dlaczego nie AI?” (prezentacja v3, notatki i materiały w `moduly/00-dlaczego-nie-ai/`).
+**Stan:** szkielet (grudzień 2026). Każdy moduł ma konspekt w wersji roboczej do dopracowania. Gotowe w pełni jest szkolenie 00 „Dlaczego (nie) AI?”: 30-minutowy kick-off dla wszystkich (prezentacja v5, notatki i materiały w `moduly/00-dlaczego-nie-ai/`). Każde szkolenie kończy się sekcją „Dalej na własną rękę” z [biblioteki materiałów otwartych](docs/materialy-otwarte.md).
 
 ## Od czego zacząć
 
@@ -13,6 +13,7 @@ Repozytorium trenera. Zawiera plan cyklu 12 komplementarnych szkoleń o AI, od p
 | [docs/zasady-projektowania.md](docs/zasady-projektowania.md) | Reguły, według których budujemy każde szkolenie (wnioski z przeglądu krytycznego szkolenia 00) |
 | [docs/pomiar-skutecznosci.md](docs/pomiar-skutecznosci.md) | Jak mierzymy, czy szkolenie zmieniło sposób pracy |
 | [docs/zrodla-i-oznaczenia.md](docs/zrodla-i-oznaczenia.md) | Jak oznaczamy źródła: badanie, raport, doniesienie, dokumentacja, własny pomiar |
+| [docs/materialy-otwarte.md](docs/materialy-otwarte.md) | Biblioteka „wędki”: bezpłatne kursy, materiały dostawców, podcasty, wywiady i debaty po polsku i po angielsku, sprawdzone z datą |
 | [docs/slownik.md](docs/slownik.md) | Żywy słownik pojęć: modele, dostawcy, sposoby dostępu, agenci, infrastruktura, bezpieczeństwo; z oznaczeniami źródeł |
 | [docs/pytania-otwarte.md](docs/pytania-otwarte.md) | Decyzje do podjęcia przed startem cyklu (licencje, narzędzia, dane, grupy) |
 | [szablony/](szablony/) | Szablony konspektu, ćwiczenia, planu slajdów, ankiety i karty źródeł |
@@ -23,18 +24,19 @@ Repozytorium trenera. Zawiera plan cyklu 12 komplementarnych szkoleń o AI, od p
 
 | # | Szkolenie | Poziom | Dla kogo | Czas |
 | --- | --- | --- | --- | --- |
-| 00 | [Dlaczego nie AI?](moduly/00-dlaczego-nie-ai/) | Start | Liderzy (kick-off) | 60 min online |
+| 00 | [Dlaczego (nie) AI?](moduly/00-dlaczego-nie-ai/) | Start | Wszyscy zainteresowani (kick-off) | 30 min online |
 | 01 | [AI 101: jak to działa i gdzie się myli](moduly/01-ai-101/) | 1 Fundamenty | Wszyscy | 90 min |
 | 02 | [Chatboty w praktyce: Copilot Chat, ChatGPT i inne](moduly/02-chatboty-w-praktyce/) | 1 Fundamenty | Wszyscy | 120 min |
 | 03 | [Prompty i instrukcje](moduly/03-prompty-i-instrukcje/) | 1 Fundamenty | Wszyscy | 120 min |
 | 04 | [Skille i agenci bez kodu](moduly/04-skille-i-agenci-bez-kodu/) | 2 Praca z AI | Wszyscy | 120 min |
-| 05 | [Lider zespołu, który pracuje z AI](moduly/05-lider-zespolu-z-ai/) | 2 Praca z AI | Liderzy | 90 min |
+| 05 | [Chapter Leader z AI: zespół, który pracuje z AI](moduly/05-lider-zespolu-z-ai/) | 2 Praca z AI | Chapter Leaderzy | 90 min |
 | 06 | [AI w kodowaniu i projektach](moduly/06-ai-w-kodowaniu/) | 2 Praca z AI | Techniczni | 180 min |
 | 07 | [Budowa własnych agentów i zestawów skilli](moduly/07-budowa-agentow-i-skilli/) | 3 Budowanie | Techniczni | 2 × 180 min |
 | 08 | [Data science w VS Code z AI](moduly/08-data-science-w-vscode/) | 3 Budowanie | DS, analitycy | 180 min |
 | 09 | [Databricks z AI](moduly/09-databricks-z-ai/) | 4 Platforma | DS, DE | 2 × 180 min |
 | 10 | [Projekt końcowy i demo day](moduly/10-projekt-koncowy/) | 4 Platforma | Ścieżki techniczne | 4 tyg. + 120 min |
 | 11 | [Modele otwarte, lokalnie i on-prem](moduly/11-modele-otwarte-i-infrastruktura/) | 3 Budowanie (do wyboru) | C, D, IT, decydujący o narzędziach | 180 min |
+| 12 | [Product Owner z AI: backlog, odkrywanie potrzeb, decyzje](moduly/12-product-owner-z-ai/) | 2 Praca z AI | Product Ownerzy | 120 min |
 
 ## Struktura modułu
 

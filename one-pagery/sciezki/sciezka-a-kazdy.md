@@ -5,13 +5,14 @@
 | | |
 | --- | --- |
 | Dla kogo | Wszyscy pracownicy i współpracownicy, niezależnie od roli i poziomu technicznego. |
-| Łączny czas | 7,5 h (4 spotkania co 2 tygodnie, ok. 2 miesiące) |
+| Łączny czas | 8 h (kick-off 30 min i 4 spotkania co 2 tygodnie, ok. 2 miesiące) |
 | Wymagania | Brak. Wystarczy dostęp do zatwierdzonego chatbota. |
 
 ## Moduły
 
 | # | Szkolenie | Czas | W jednym zdaniu |
 | --- | --- | --- | --- |
+| 00 | [Dlaczego (nie) AI?](../szkolenia/00-dlaczego-nie-ai.md) | 30 min | Pół godziny, po którym spróbujesz AI w jednym prostym zadaniu i wiesz, gdzie szukać dalej. |
 | 01 | [AI 101: jak to działa i gdzie się myli](../szkolenia/01-ai-101.md) | 90 min | Zrozum, jak działa AI, zanim zaczniesz mu ufać. |
 | 02 | [Chatboty w praktyce: Copilot Chat, ChatGPT i inne](../szkolenia/02-chatboty-w-praktyce.md) | 120 min | Zrób swoje zadanie w chatbocie i wybierz narzędzie świadomie. |
 | 03 | [Prompty i instrukcje](../szkolenia/03-prompty-i-instrukcje.md) | 120 min | Mniej poprawiania: prompt i instrukcja, które działają za pierwszym razem. |

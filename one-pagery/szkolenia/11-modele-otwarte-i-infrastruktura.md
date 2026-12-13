@@ -45,4 +45,14 @@ Małe modele lokalne słabo radzą sobie z trudnym rozumowaniem, długim kodem i
 - Laptop z min. 16 GB RAM
 - Zainstalowane LM Studio lub Ollama i pobrane modele (instrukcja tydzień wcześniej)
 
+## Dalej na własną rękę
+
+Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: [biblioteka materiałów otwartych](../../docs/materialy-otwarte.md).
+
+- **EN** [Ollama: quickstart](https://docs.ollama.com/quickstart.md): instalacja modelu lokalnego krok po kroku
+- **EN** [Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction): kurs agentów, które mogą działać na modelu lokalnym
+- **PL** [Bliskie Spotkania z AI](https://rephonic.com/podcasts/bliskie-spotkania-z-ai): po polsku: architektura i infrastruktura AI
+- **PL** [Dokąd zmierza sztuczna inteligencja? prof. Andrzej Dragan (didaskalia #159)](https://www.youtube.com/watch?v=QalHlv3LbuY): po polsku: szeroko o kierunku rozwoju AI
+- **PL** [Czy sztuczna inteligencja pomoże Polsce? (A. Dragan, A. Przegalińska, A. Suchwałko)](https://www.youtube.com/watch?v=xioRP0tHigU): po polsku: panel o AI w Polsce i suwerenności technologicznej
+
 Konspekt trenera: [moduly/11-modele-otwarte-i-infrastruktura](../../moduly/11-modele-otwarte-i-infrastruktura/README.md)

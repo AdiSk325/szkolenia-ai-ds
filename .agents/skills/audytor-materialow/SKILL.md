@@ -5,7 +5,7 @@ license: Proprietary
 metadata:
   projekt: szkolenia-ai-ds
   rola: bramka
-  wersja: "1.0"
+  wersja: "1.1"
 ---
 
 # Audytor materiałów
@@ -31,7 +31,8 @@ Automat nie widzi sensu. Sprawdź ręcznie, w tej kolejności:
 3. **Zgodność wersji (R3).** Czy plan slajdów, prezentacja (HTML/PDF/pptx), notatki i one-pager mówią to samo: te same liczby, ta sama kolejność, ten sam czas? Porównaj liczby ze slajdów z `materialy/zrodla.md`.
 4. **Dowody (D1, D4, D5).** Każda liczba i każde nazwisko na slajdzie ma oznaczenie; liczba z jednego źródła ma dopisek; schematy są podpisane.
 5. **Dane (C5).** Żadne ćwiczenie ani demo nie używa danych klientów ani danych osobowych.
-6. **Placeholdery (P6).** Każde miejsce do uzupełnienia ma właściciela: czy uzupełni je skill (np. data weryfikacji), czy tylko człowiek (link do ankiety, zasady firmy)?
+6. **Wędka (T9, D6).** Automat sprawdza, czy sekcja „Dalej na własną rękę” jest w konspekcie i one-pagerze, ma pięć kategorii, PL i EN oraz ID z biblioteki. Ręcznie sprawdź sens: czy pozycje pasują do tematu i poziomu modułu (kurs z Pythonem nie trafia na kick-off), czy zdanie „po co” mówi coś o tym module, czy szkolenie nie powiela na slajdach tego, co wskazany materiał robi lepiej.
+7. **Placeholdery (P6).** Każde miejsce do uzupełnienia ma właściciela: czy uzupełni je skill (np. data weryfikacji), czy tylko człowiek (link do ankiety, zasady firmy)?
 
 Lista kontrolna z przykładami błędów z modułów 00 i 01: [references/lista-kontrolna.md](references/lista-kontrolna.md).
 

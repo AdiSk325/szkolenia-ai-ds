@@ -1,138 +1,161 @@
-# 00. Dlaczego nie AI?
+# 00. Dlaczego (nie) AI?
 
-Konspekt trenera. Wersja robocza do dopracowania.
+Konspekt trenera. Wersja 5: 30-minutowy kick-off dla wszystkich zainteresowanych pracowników. Prezentacja: [slajdy/v5](slajdy/v5/) i wersja żywa w Claude: https://claude.ai/artifact/BihSJ4pvzk3Ye53gnkyQrM. Poprzednia wersja (60 min dla Chapter Leaderów) jest w [slajdy/v4](slajdy/v4/) i [materialy/archiwum-v4](materialy/archiwum-v4/); jej treści liderskie przeszły do modułów [05](../05-lider-zespolu-z-ai/README.md) i [12](../12-product-owner-z-ai/README.md).
 
 | | |
 | --- | --- |
-| Poziom | Start (kick-off cyklu) |
-| Ścieżki | B. Lider |
-| Czas | 60 min |
-| Forma | online (Teams) |
-| Liczba osób | do 40 |
-| Wymagania wstępne | nic |
-| Narzędzia i dostępy | Copilot Chat bez licencji M365 Copilot |
-| Status | gotowe w wersji v3 (PDF, HTML i notatki w `slajdy/v3/`) |
-| Fakty o narzędziach sprawdzone | do zrobienia przed pierwszą edycją |
+| Poziom | Start |
+| Ścieżki | wejście do wszystkich ścieżek (A, B, C, D, E); otwarte także dla osób, które nie zapiszą się na cykl |
+| Czas | 30 min |
+| Forma | online (Teams), prezentacja, jedno ćwiczenie przy własnym komputerze, dwie anonimowe ankiety |
+| Liczba osób | bez limitu; powyżej 40 osób ze współprowadzącym, który czyta czat |
+| Wymagania wstępne | nic; firmowe konto w Copilot Chat |
+| Narzędzia i dostępy | Copilot Chat (bez dodatkowej licencji), Teams z ankietami |
+| Status | v5 gotowa do pierwszej edycji po nagraniu pokazu i uzupełnieniu linków (lista w „Pytania otwarte”) |
+| Fakty o narzędziach sprawdzone | 2026-12-13; powtórzyć tydzień przed edycją |
 
 ## Po tym szkoleniu uczestnik…
 
-…zaczyna każde powtarzalne zadanie od pytania „dlaczego nie AI?”, sprawdza wynik i zostaje przy AI tam, gdzie wygrywa.
+…spróbował AI w jednym prostym zadaniu ze swojego dnia co najmniej trzy razy, za trzecim razem z zasadami, kontekstem, formą i oczekiwaniem, ocenił, czy AI w tym zadaniu wygrywa, i wybrał z listy bezpłatnych materiałów jeden, od którego zacznie szukać dalej.
 
 ## Teza do obalenia
 
-„Spróbuj z AI. Zostań, jeśli wygrywa.” Uczestnik sprawdza ją na jednym swoim zadaniu w tygodniu po szkoleniu i zapisuje czas z AI i bez AI.
+„W prostym codziennym zadaniu trzecia próba, z zasadami, kontekstem, formą i oczekiwaniem, wygrywa częściej niż pierwsza.” Sprawdzamy w ćwiczeniu 1 dwiema anonimowymi ankietami: ocena pierwszej próby i ocena trzeciej (wygrywa, remis, przegrywa). Teza upada, jeśli odsetek „wygrywa” po trzeciej próbie nie jest wyższy niż po pierwszej. Wtedy mówimy to na głos.
 
 ## Bohater i jego poniedziałek
 
-Chapter Leader, który w poniedziałek pisze notatkę po spotkaniu, przygotowuje feedback albo planuje kwartał, a do tego prowadzi ludzi, którzy pytają, czy AI ich zastąpi.
+Osoba z dowolnego działu, która widziała kilka filmów o AI, ma firmowe konto w Copilot Chat i raz czy dwa coś z nim zrobiła. Pierwsza odpowiedź była ogólnikowa, więc uznała, że „to nie dla mnie”. Po kick-offie przy następnym mailu, agendzie albo skrócie dokumentu robi trzy próby, zanim oceni, i wie, gdzie się dalej uczyć bez zapisywania się na kolejne szkolenie.
 
 ## Cele
 
 Uczestnik potrafi:
 
-1. zrobić w Copilot Chat 3 zadania lidera z drabiny (od prostego pytania do instrukcji z checklistą)
-2. wskazać 2 zadania, w których AI pomaga, i 1, w którym nie powinno być używane
-3. przeprowadzić z zespołem rozmowę o zasadach używania AI (jawność, dane, juniorzy)
-4. zmierzyć jedno swoje zadanie z AI i bez AI
+1. zrobić jedno proste zadanie z dnia w Copilot Chat w trzech próbach: prośba, poprawka, prośba z zasadami, kontekstem, formą i oczekiwaniem
+2. ocenić wynik według reguły „Spróbuj z AI. Zostań, jeśli wygrywa” i nazwać jedną sytuację, w której świadomie nie użyje AI
+3. wybrać z pięciu kategorii (dostawcy, kursy, podcasty, wywiady, debaty) jeden bezpłatny materiał, od którego zacznie szukać dalej
 
 ## Agenda
 
 | Czas | Blok | Forma | Po co |
 | --- | --- | --- | --- |
-| 0:00–0:03 | Demo: zwykły poniedziałek, notatka po spotkaniu w Copilot Chat w 90 sekund | demo (nagranie) | Pokaż, potem powiedz |
-| 0:03–0:05 | Pytanie i teza: „Spróbuj z AI. Zostań, jeśli wygrywa.” | kadr z tezą | Teza w 5. minucie |
-| 0:05–0:10 | Dowód, że to skaluje się do granic wiedzy: jedna oś czasu Erdős, ETP, Riemann | jedna oś czasu | Matematyka jako dowód, nie główny wątek |
-| 0:10–0:18 | Gdzie działa, gdzie nie: poszarpana granica (BCG), pomiar (METR), gdzie AI nie pomaga | 3 kadry z liczbą | Granica czyni tezę wiarygodną |
-| 0:18–0:40 | Drabina Copilot Chat na nagraniach, najwyżej jedno demo na żywo | nagrania + zrzuty ekranu | Uczestnik widzi swoje narzędzie |
-| 0:40–0:52 | Ty jako lider: zespół, strach, juniorzy, jawność użycia AI; Shopify i Duolingo | pytania do sali | Druga połowa tematu dla liderów |
-| 0:52–1:00 | Twój styl, toolbox, jedno zdanie na koniec, ankieta | wezwanie do działania | Miara sukcesu |
+| 0:00–0:03 | Pokaz: ta sama prośba w trzech próbach, od ogólnika do odpowiedzi, którą da się wysłać | nagranie 90 s | Pokaż, potem powiedz; obietnica i agenda na kadrze tytułowym |
+| 0:03–0:05 | Reguła: „Spróbuj z AI. Zostań, jeśli wygrywa.” Doświadczyć w najprostszych zadaniach, świadomie sprawdzać | kadr z regułą | Teza i dwa pierwsze przesłania |
+| 0:05–0:08 | Hipoteza Riemanna: AI w ścisłych ramach. Zasady, kontekst, forma, oczekiwanie i sprawdzenie | kadr, pytanie do czatu | Czwarte przesłanie |
+| 0:08–0:10 | Gdzie odpuszczam świadomie i zasada danych na dziś | kadr, czat | Granica |
+| 0:10–0:24 | Ćwiczenie 1: Trzy próby, z dwiema ankietami i omówieniem | ćwiczenie indywidualne | Trzecie przesłanie: iteruj; sprawdza tezę |
+| 0:24–0:27 | Dalej na własną rękę: pięć kategorii materiałów, po polsku i po angielsku, ankieta „po który sięgniesz”; cykl i ścieżki w jednym zdaniu | kadr, linki w czacie, ankieta | Wędka |
+| 0:27–0:30 | Ten tydzień: jedno zadanie dziennie, trzy próby; ankieta „po”; klamra | wezwanie do działania | Pomiar |
 
 ## Ćwiczenia
 
 | # | Ćwiczenie | Czas | Forma | Sprawdza cel |
 | --- | --- | --- | --- | --- |
-| 1 | [Moje zadanie tygodnia](cwiczenia/cw-01-moje-zadanie-tygodnia.md) | 3 min na szkoleniu + 1 tydzień | indywidualnie | 4 |
+| 1 | [Trzy próby](cwiczenia/cw-01-trzy-proby.md) | 14 min | indywidualnie, dwie anonimowe ankiety | 1, 2 |
 
 ## Kąt lidera
 
-To jest moduł lidera. Blok 40–52 min odpowiada na pytanie „jak prowadzę ludzi, którzy używają AI” i kieruje liderów do modułu 05.
+Kick-off jest dla wszystkich, ale na sali będą liderzy. Dla nich jedno zdanie w bloku 0:27–0:30: najprostsze, co lider może zrobić w tym tygodniu, to dać zespołowi pozwolenie i czas na trzy próby przy zwykłym zadaniu i samemu pokazać swoją. Rozmowy z zespołem, kontrakt i miary adopcji są w osobnych ścieżkach: Chapter Leader (moduł 05) i Product Owner (moduł 12).
 
 ## Gdzie AI nie pomaga
 
-Decyzje personalne, rozmowy wymagające zaufania, zadania, w których sam proces jest celem (nauka, budowanie relacji).
+Relacje i zaufanie (trudna rozmowa, feedback), decyzje o ludziach, nauka od zera, gdy celem jest sama umiejętność, i dane, których nie wolno wklejać. Granica wraca w ćwiczeniu: uczestnik może uczciwie ocenić „przegrywa” i to też jest wynik.
 
 ## Najsilniejszy kontrargument
 
-> Żadne z tych badań nie dotyczy Copilot Chat.
+> Próbowałem. Odpowiedź była ogólnikowa albo zmyślona. Szkoda mi czasu na trzy próby, skoro sam zrobię to szybciej.
 
-Odpowiedź: Mówimy to pierwsi. Badania pokazują mechanizmy (granica, weryfikacja, pomiar), nie skuteczność konkretnego narzędzia. Dlatego reguła brzmi „zostań, jeśli wygrywa”, a nie „AI zawsze wygrywa”, i dlatego mierzymy własne zadanie.
+Odpowiedź: Masz prawo do tej oceny, ale po trzeciej próbie, nie po pierwszej. Pierwsza prośba to zwykle jedno zdanie bez kontekstu, a takie zdanie dałoby ogólnik także u nowego kolegi. Jeśli po trzeciej próbie, z zasadami, kontekstem i formą, wciąż przegrywa, odpuść to zadanie świadomie: reguła działa w obie strony. Sprawdzamy to dziś na sali, a nie wierzymy na słowo; wynik ankiety pokazujemy, nawet jeśli obala tezę.
 
 ## Pojęcia ze słownika
 
 Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](../../docs/slownik.md).
 
-- [poszarpana granica](../../docs/slownik.md#1-podstawy)
-- [Copilot Chat](../../docs/slownik.md#3-dostawcy-i-ich-produkty)
+- [weryfikacja formalna (Lean), halucynacja](../../docs/slownik.md#1-podstawy)
+- [Copilot Chat, Microsoft 365 Copilot](../../docs/slownik.md#3-dostawcy-i-ich-produkty)
+- [prompt](../../docs/slownik.md#5-praca-z-modelem-prompty-instrukcje-skille)
 - [zielone, żółte, czerwone](../../docs/slownik.md#9-bezpieczeństwo-dane-i-prawo)
+
+## Dalej na własną rękę
+
+Wędka dla zainteresowanych (kryterium T9). Ten moduł jest wejściem do cyklu, więc pozycje są najprostsze. Nie powtarzamy na szkoleniu tego, co te materiały robią dobrze; robimy to, czego nie zrobią: pierwszą próbę na Twoim zadaniu, w Twoim narzędziu. Opisy, zastrzeżenia i daty sprawdzenia: [biblioteka materiałów otwartych](../../docs/materialy-otwarte.md).
+
+| Kategoria | Pozycja | Język | Po co |
+| --- | --- | --- | --- |
+| Oficjalne materiały dostawców | [Build foundational generative AI skills (Microsoft Learn, ścieżka o Copilot Chat)](https://learn.microsoft.com/pl-pl/training/paths/explore-microsoft-365-copilot-business-chat) (MO-D1)<br>[Anthropic Academy: AI Fluency](https://anthropic.skilljar.com/) (MO-D4) | PL/EN, EN | oficjalny kurs o narzędziu, które masz; kurs o nawykach dobrej pracy z AI niezależnie od narzędzia |
+| Kursy i szkolenia | [Elements of AI: Podstawy sztucznej inteligencji](https://www.elementsofai.pl/) (MO-K1) | PL | jak działa AI, po polsku, we własnym tempie |
+| Podcasty | [AI CODZIENNIE](https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig) (MO-P1)<br>[Hard Fork](https://podcasts.apple.com/us/podcast/id1528594034) (MO-P3) | PL, EN | 3–4 minuty dziennie po polsku; tygodniowy komentarz po angielsku |
+| Wywiady i rozmowy | [Terence Tao u Dwarkesha Patela](https://dwarkesh.com/p/terence-tao) (MO-W2)<br>[prof. Andrzej Dragan w didaskaliach](https://www.youtube.com/watch?v=QalHlv3LbuY) (MO-W3) | EN, PL | matematyk o tym, że sprawdzanie jest dziś wąskim gardłem (tło historii z Riemannem); szeroka rozmowa po polsku |
+| Debaty | [The Hopkins Forum: Will AI Make Work Obsolete?](https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work) (MO-B1)<br>[Czy sztuczna inteligencja pomoże Polsce?](https://www.youtube.com/watch?v=xioRP0tHigU) (MO-B2) | EN, PL | obie strony sporu o AI i pracę; polski panel z różnymi zdaniami |
 
 ## Powiązania w cyklu
 
-- Korzysta z: nic, to otwarcie cyklu
-- Przygotowuje do: 01 AI 101 dla zespołów lidera; 05 Lider zespołu z AI
+- Korzysta z: nic; to wejście do cyklu
+- Przygotowuje do: 01 AI 101 (jak działa i gdzie się myli), 02–03 (prośby i stałe instrukcje rozwijają czwartą próbę z dzisiejszego ćwiczenia); ścieżki A Każdy, B Chapter Leader, C Twórca, D Dane, E Product Owner
+- Zadanie z ćwiczenia może zostać zadaniem kotwicą w module 01
 - Mapa całego cyklu: [docs/mapa-programu.md](../../docs/mapa-programu.md)
 
 ## Pomiar
 
-- Ankieta: wspólny rdzeń z [szablonu](../../szablony/ankieta-przed-po.md) i pytania modułowe:
-    - Ile zadań z drabiny Copilota zrobisz w tym tygodniu?
-    - Czy porozmawiasz z zespołem o zasadach używania AI? Kiedy?
-- Ćwiczenie sprawdzające tezę: pomiar opisany w sekcji „Teza do obalenia”
-- Miara po 30 dniach: Odsetek liderów, którzy zmierzyli swoje zadanie i przeprowadzili rozmowę z zespołem
+- Ankieta skrócona, oparta na [szablonie](../../szablony/ankieta-przed-po.md):
+    - „przed” (ankieta w spotkaniu w minucie 0, 3 pytania): ile razy w ostatnim tygodniu użyłeś AI w zwykłym zadaniu (0, 1–2, 3–5, więcej); po której próbie zwykle oceniasz, czy AI pomaga (pierwszej, drugiej, trzeciej lub później, nie używam); jak pewnie czujesz się w pracy z AI (1–5)
+    - „po” (minuta 0:28, 3 pytania): jak pewnie czujesz się w pracy z AI (1–5); czy w tym tygodniu zrobisz trzy próby przy zwykłym zadaniu (tak, może, nie); ocena spotkania (1–5) i jedno zdanie, co zmienić
+    - po 30 dniach: dwa pierwsze pytania „przed” jeszcze raz
+- Ankieta w trakcie (cel 3): „Po który materiał sięgniesz najpierw?” z odpowiedziami: kurs Microsoft, Elements of AI, podcast, wywiad, debata, żaden
+- Ćwiczenie sprawdzające tezę: dwie anonimowe ankiety w ćwiczeniu 1 (pierwsza i trzecia próba); wynik zbiorczy zapisany w „Historii edycji”
+- Miara po 30 dniach: odsetek uczestników, którzy deklarują użycie AI w zwykłym zadaniu co najmniej raz w tygodniu i oceniają po więcej niż jednej próbie; liczba zapisów na 01 z tej edycji
+
+## Przygotowanie trenera
+
+- Tydzień przed: sprawdzić fakty o Copilot Chat (notatki slajdu „gdzie-nie” i appendix „copilot”) i status historii z Riemannem; sprawdzić, czy linki z sekcji „Dalej na własną rękę” działają (pozycje starsze niż 90 dni sprawdza `research-zrodel`).
+- Zaproszenie: jedno zdanie celu, prośba o przyniesienie jednego prostego zadania z dnia (mail, agenda, skrót dokumentu) bez nazwisk i danych klientów, informacja, że potrzebne jest firmowe konto w Copilot Chat.
+- Dzień wcześniej: test nagrania pokazu w udostępnianiu ekranu Teams z dźwiękiem; Copilot Chat zalogowany w przeglądarce (plan B); pięć ankiet przygotowanych w spotkaniu Teams, w kolejności: „przed” (3 pytania, minuta 0), „Próba 1” i „Próba 3” (wygrywa, remis, przegrywa; anonimowe, minuty 13 i 19), „Po który materiał sięgniesz najpierw?” (minuta 26), „po” (3 pytania, minuta 28).
+- Jedno nagranie według [scenariusza nagrania v5](materialy/nagranie-v5.md).
+- Teksty do wklejenia w czacie, w kolejności: [teksty-do-czatu.md](materialy/teksty-do-czatu.md) (ankieta „przed”, ćwiczenie z przykładem i mailem, materiały „dalej”, ankieta „po” i zapisy).
+- Po spotkaniu: wiadomość do uczestników ze [ściągą w PDF](materialy/sciaga-00.pdf) (linki są pełnymi adresami) i odpowiedziami na pytania z czatu.
+- Zasada danych na dziś, dopóki dział bezpieczeństwa nie zatwierdzi zasad zielone, żółte, czerwone: bez nazwisk, danych klientów, ocen pracowników i umów; w razie wątpliwości mail ćwiczeniowy.
+- Powyżej 40 osób: współprowadzący czyta czat, wkleja teksty i uruchamia ankiety.
 
 ## Materiały
 
 - Plan slajdów: [slajdy/README.md](slajdy/README.md)
-- Ćwiczenia: [cwiczenia/](cwiczenia/)
+- Prezentacja: [slajdy/v5/](slajdy/v5/) (HTML, PDF, notatki prowadzącego, źródło w `zrodlo/`)
+- Ćwiczenie: [cwiczenia/cw-01-trzy-proby.md](cwiczenia/cw-01-trzy-proby.md)
+- Mail ćwiczeniowy: [materialy/mail-cwiczeniowy.md](materialy/mail-cwiczeniowy.md); notatka z poprzedniej wersji: [materialy/notatka-cwiczeniowa.md](materialy/notatka-cwiczeniowa.md)
+- Ściąga dla uczestnika: [materialy/sciaga-00.md](materialy/sciaga-00.md)
 - Źródła z oznaczeniami: [materialy/zrodla.md](materialy/zrodla.md)
-- Handouty i dane ćwiczeniowe: [materialy/](materialy/)
-
-## Materiały w repo
-
-Gotowe szkolenie jest w repo. Wersje żywe (do dalszej edycji) zostają w Claude, linki niżej; pliki w repo to kopia ze stanu na 12.12.2026.
-
-| Materiał | W repo | Wersja żywa |
-| --- | --- | --- |
-| Prezentacja v3 (27 slajdów: 15 głównych + appendix) | [PDF](slajdy/v3/prezentacja-v3.pdf) · [HTML](slajdy/v3/prezentacja-v3.html) · [notatki prowadzącego](slajdy/v3/notatki-prowadzacego-v3.md) · [pliki źródłowe](slajdy/v3/zrodlo/) | https://claude.ai/artifact/5Ljp3Yh1BdxfXBPaUR2jw9 |
-| Prezentacja v1 (archiwum, 32 slajdy) | [PDF](slajdy/archiwum-v1/prezentacja-v1.pdf) · [HTML](slajdy/archiwum-v1/prezentacja-v1.html) · [notatki](slajdy/archiwum-v1/notatki-prowadzacego-v1.md) | https://claude.ai/artifact/4RVQGfgTHzcopmBrJ7mYTk |
-| Materiał roboczy (założenia, scenariusz, treści) | [material-roboczy.md](materialy/claude-docs/material-roboczy.md) | https://claude.ai/artifact/7vpejDBrAT4Vymb7oh3mBM |
-| Przegląd krytyczny i plan poprawek | [przeglad-krytyczny.md](materialy/claude-docs/przeglad-krytyczny.md) | https://claude.ai/artifact/Nzqkfe7WggkCCuwh8kVDY8 |
-| Weryfikacja faktów i źródeł | [weryfikacja-zrodel.md](materialy/claude-docs/weryfikacja-zrodel.md) | https://claude.ai/artifact/WTW3m5MZQqGgsENG8ZvXBL |
-| Nagrania demo i test #hashtagów (10 prób) | [nagrania-demo-i-test-hashtagow.md](materialy/claude-docs/nagrania-demo-i-test-hashtagow.md) | https://claude.ai/artifact/7beVgGG3fpYdVVyTjePhk4 |
-
-Placeholdery do uzupełnienia przed szkoleniem: [data], zrzuty z nagrań, własny pomiar przed/po, wynik testu #hashtagów (X/10), linki do toolboxa i ankiety.
-
-## Miejsce w cyklu
-
-To szkolenie otwiera cykl dla liderów. Daje im regułę, którą potem przejmują wszystkie moduły („spróbuj, zostań, jeśli wygrywa”), i pytanie „co jest naszym Lean?”, które w modułach technicznych zamienia się w testy i ewaluacje.
+- One-pager: [one-pagery/szkolenia/00-dlaczego-nie-ai.md](../../one-pagery/szkolenia/00-dlaczego-nie-ai.md)
 
 ## Ryzyka i plan B
 
 | Ryzyko | Plan B |
 | --- | --- |
-| Demo na żywo nie działa w Teams | Nagrania 30–90 s jako główna ścieżka, na żywo najwyżej jedno |
-| Ekspert na sali podważa wątek Riemanna | Status powiedziany wprost: sprawdzony formalnie, matematycy wciąż analizują; zdanie zapasowe w notatkach |
+| Nagranie pokazu nie działa albo go nie ma | Pokaz na żywo w Copilot Chat na mailu ćwiczeniowym, te same trzy prośby z notatek slajdu; jeśli i to zawiedzie, slajd z trzema prośbami i opowiedziany wynik w dwóch zdaniach |
+| Start opóźniony o 5 minut | Riemann jednym zdaniem, granica jednym przykładem; ćwiczenie i wędka w całości |
+| Start opóźniony o 10 minut | Pokaz tylko jako slajd z trzema prośbami (bez nagrania), Riemann jednym zdaniem, granica pominięta (zasada danych w instrukcji ćwiczenia), ćwiczenie bez próby 2 (10 min), wędka jako link w czacie i 30 s ankiety |
+| Pokaz idzie na żywo zamiast z nagrania (3–4 min) | Riemann skrócony do 2 minut (bez pytania do czatu); reszta bez zmian |
+| Spotkanie jako town hall (bez ankiet w spotkaniu i z ograniczonym czatem) | Ankiety jako jeden formularz Forms z linkiem w Q&A, z pięcioma sekcjami; teksty do czatu wklejane w Q&A przez współprowadzącego; omówienie ćwiczenia na wynikach formularza |
+| „U nas AI jest zakazane” albo „mój dział nie ma dostępu” | Nie rozstrzygamy na sali zasad działu: obowiązują zasady Twojego działu. Ćwiczenie możesz zrobić na mailu ćwiczeniowym albo tylko napisać trzy prośby i zobaczyć wynik trenera. Pytanie trafia do listy pytań otwartych dla działu bezpieczeństwa |
+| Pytanie „Czy AI zabierze nam pracę?” | Nie odpowiadamy prognozą. Odpowiedź: „Nie wiem i nikt tego dziś uczciwie nie wie; jest o tym dobra debata, link w czacie [MO-B1, obie strony]. Wiem, że dziś AI zmienia zadania, a nie etaty, i że ten, kto umie sprawdzić, gdzie AI pomaga, decyduje o tym sam.” Pytania o plany firmy wobec etatów: do listy pytań otwartych, bez obietnic |
+| Uczestnik nie ma zadania albo boi się wkleić swoje | Mail ćwiczeniowy z czatu; ocena względem tego, jak sam by odpowiedział |
+| Copilot Chat nie działa u części osób | Ci uczestnicy piszą trzy prośby w notatniku; trener w minucie 9 udostępnia ekran z trzema odpowiedziami na mailu ćwiczeniowym (zrzuty z nagrania albo przygotowane dzień wcześniej); w ankiecie głosują tylko ci, którzy zrobili próby |
+| Czat milczy przy pytaniach | Ankieta Teams z gotowymi odpowiedziami zamiast pytania otwartego |
+| Sceptyk: „AI zmyśla” | Zgoda: dlatego trzecia prośba ma zasadę „nie zgaduj, napisz »do ustalenia«”, a historia z Riemannem jest o sprawdzaniu, nie o zaufaniu |
+| Ekspert podważa wątek Riemanna | Status powiedziany wprost: dowód sprawdzony formalnie, zrozumienie i recenzja otwarte; autor pracuje w Anthropic |
+| Brak linków do ankiet i zapisów w dniu szkolenia | Ankiety Teams w spotkaniu; materiały „dalej” mają publiczne linki, ściąga wysłana po spotkaniu |
 
 ## Pytania otwarte
 
-- [ ] Wynik testu #hashtagów na 10 próbach (protokół w zestawie do nagrań)
-- [ ] Zrzuty ekranu z nagrań na slajdy drabiny
-- [ ] Własny pomiar jednego zadania (czas przed i po)
-- [ ] Linki do toolboxu i ankiety
-- [ ] Własny przykład opowiedziany w 60 sekund
-- [ ] Sprawdzić, czy drabina Copilota w v3 nie pokazuje Copilota w Word, Excel lub PowerPoint: od 15 kwietnia 2026 użytkownicy bez licencji go tam nie mają (zostaje web, aplikacja Microsoft 365 Copilot, Outlook)
-- [ ] Pre-mortem: „Jest miesiąc po szkoleniu i nikt nie zmienił sposobu pracy. Dlaczego?”
+- [ ] Linki do ankiety „przed” i „po” i do zapisów na 01 (właściciel: Adrian)
+- [ ] Nagranie pokazu według [scenariusza v5](materialy/nagranie-v5.md) (blokujące według krytyka trenera: bez niego plan B ćwiczenia dla osób bez Copilot Chat nie działa)
+- [ ] Forma spotkania: zwykłe spotkanie Teams (ankiety w spotkaniu) czy town hall (ankiety przez Forms w czacie)
+- [ ] Test ćwiczenia w Copilot Chat bez licencji M365 Copilot (czas trzech prób, czy mail ćwiczeniowy daje różnicę między próbą 1 a 3)
+- [ ] Zasady danych zielone, żółte, czerwone od działu bezpieczeństwa (do tego czasu zasada danych na dziś)
+- [ ] Kto zapisuje zbiorczy wynik ankiet do „Historii edycji”
+- [ ] Kto jest współprowadzącym przy grupie powyżej 40 osób (uruchamia ankiety, wkleja teksty, czyta czat)
 
 ## Historia edycji
 
 | Data | Grupa | Osób | Ankieta (śr. 1–5) | Wniosek | Zmiana na następną edycję |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-13 | rewizja przed pierwszą edycją | | | v3 nie pokazywała cyklu, nie zaczynała zadania kotwicy i powtarzała treści 02–05 | v4 (60 min, Chapter Leaderzy): ćwiczenie „Pierwsza próba”, cykl i ścieżki, Copilot Chat; dwie rundy bramek; raporty w `przeglady/` |
+| 2026-12-13 | zmiana odbiorcy (decyzja właściciela) | | | Kick-off ma być szerzej dostępny i krótszy, a szkolenia dla liderów osobne dla Chapter Leaderów i Product Ownerów; odbiorcy mają dużo dostępu do szkoleń i filmów, więc dajemy wędkę zamiast powtarzać internet | v5 (30 min, wszyscy): cztery przesłania (doświadczyć w prostych zadaniach, świadomie sprawdzać, iterować, zasady i forma jak w historii z Riemannem), ćwiczenie „Trzy próby” z dwiema ankietami, slajd „Dalej na własną rękę”; treści liderskie v4 przeniesione do 05 i 12; v4 w archiwum |

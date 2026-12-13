@@ -45,4 +45,15 @@ Agent słabo radzi sobie z decyzjami architektonicznymi bez kontekstu, kodem bez
 - VS Code z GitHub Copilot
 - Dostęp do repo ćwiczeniowego
 
+## Dalej na własną rękę
+
+Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: [biblioteka materiałów otwartych](../../docs/materialy-otwarte.md).
+
+- **EN** [Best practices for using GitHub Copilot](https://docs.github.com/en/enterprise-cloud@latest/copilot/get-started/best-practices): oficjalne dobre praktyki GitHub Copilot
+- **EN** [Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction): agenci od podstaw, z certyfikatem
+- **EN** [Latent Space: The AI Engineer Podcast](https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast-codegen-agents/id1674008350): inżynierowie o agentach kodujących
+- **EN** [Terence Tao: Kepler, Newton, and the true nature of mathematical discovery](https://dwarkesh.com/p/terence-tao): weryfikacja jako wąskie gardło: to samo dotyczy przeglądu kodu
+- **EN** [Open to Debate](https://podcasts.apple.com/lr/podcast/open-to-debate/id216713308): debata o zaufaniu do agentów
+- **PL** [Bliskie Spotkania z AI](https://rephonic.com/podcasts/bliskie-spotkania-z-ai): po polsku: rozmowy techniczne
+
 Konspekt trenera: [moduly/06-ai-w-kodowaniu](../../moduly/06-ai-w-kodowaniu/README.md)

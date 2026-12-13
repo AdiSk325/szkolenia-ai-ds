@@ -45,4 +45,15 @@ Agent z szerokimi uprawnieniami i niezaufanym wejściem (maile, strony, zgłosze
 - Plik instrukcji repo z modułu 06
 - Python lub Node w VS Code
 
+## Dalej na własną rękę
+
+Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: [biblioteka materiałów otwartych](../../docs/materialy-otwarte.md).
+
+- **EN** [Building effective AI agents](https://www.anthropic.com/engineering/building-effective-agents): wzorce budowy agentów od dostawcy
+- **EN** [Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction): kurs budowy agentów w trzech bibliotekach
+- **EN** [Latent Space: The AI Engineer Podcast](https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast-codegen-agents/id1674008350): praktycy o ewaluacji i agentach
+- **EN** [Terence Tao: Kepler, Newton, and the true nature of mathematical discovery](https://dwarkesh.com/p/terence-tao): jak sprawdzać to, co wygenerował model
+- **EN** [Open to Debate](https://podcasts.apple.com/lr/podcast/open-to-debate/id216713308): debata o zaufaniu do agentów z dostępem do danych
+- **PL** [Bliskie Spotkania z AI](https://rephonic.com/podcasts/bliskie-spotkania-z-ai): po polsku: architektura i infrastruktura AI
+
 Konspekt trenera: [moduly/07-budowa-agentow-i-skilli](../../moduly/07-budowa-agentow-i-skilli/README.md)

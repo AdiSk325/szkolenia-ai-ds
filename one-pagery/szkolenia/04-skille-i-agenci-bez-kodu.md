@@ -43,4 +43,15 @@ Agent nie powinien sam wysyłać wiadomości na zewnątrz, zmieniać danych prod
 
 - Instrukcja z checklistą z modułu 03
 
+## Dalej na własną rękę
+
+Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: [biblioteka materiałów otwartych](../../docs/materialy-otwarte.md).
+
+- **EN** [Copilot skilling center](https://adoption.microsoft.com/copilot/skilling-center): materiały Microsoft o agentach i automatyzacji
+- **EN** [Anthropic Academy: AI Fluency: Framework & Foundations](https://anthropic.skilljar.com/): Anthropic Academy ma też krótki kurs o skillach
+- **EN** [Hard Fork](https://podcasts.apple.com/us/podcast/id1528594034): komentarz do zmian w agentach
+- **EN** [Terence Tao: Kepler, Newton, and the true nature of mathematical discovery](https://dwarkesh.com/p/terence-tao): generowanie jest tanie, sprawdzanie drogie: test skilla na 5 przypadkach
+- **EN** [Open to Debate](https://podcasts.apple.com/lr/podcast/open-to-debate/id216713308): debata o zaufaniu do agentów
+- **PL** [AI CODZIENNIE, czyli co słychać w sztucznej inteligencji](https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig): po polsku: krótkie wiadomości
+
 Konspekt trenera: [moduly/04-skille-i-agenci-bez-kodu](../../moduly/04-skille-i-agenci-bez-kodu/README.md)

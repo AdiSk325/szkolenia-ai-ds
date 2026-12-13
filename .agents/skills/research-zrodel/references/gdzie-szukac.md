@@ -50,3 +50,17 @@ Gdzie: kursy dostawców narzędzi (Microsoft Learn, Google, Anthropic, OpenAI Ac
 ```markdown
 | Twierdzenie na slajdzie | Źródło (autor, tytuł, gdzie, data, link) | oznaczenie | Czego NIE mówi | RRRR-MM-DD |
 ```
+
+## Tryb „wędka”
+
+Pięć kategorii, w każdej osobno po polsku i po angielsku. Wynik zapisujemy w [docs/materialy-otwarte.md](../../../../docs/materialy-otwarte.md).
+
+| Kategoria | Gdzie szukać (EN) | Gdzie szukać (PL) | Na co uważać |
+| --- | --- | --- | --- |
+| Oficjalne materiały dostawców | Microsoft Learn i adoption.microsoft.com, Anthropic Academy, OpenAI Academy, Google Workspace i Google Skills, dokumentacja GitHub, Databricks, Ollama | wersje pl-pl stron dostawców (często tylko interfejs), programy dostawców dla Polski (np. Google „Umiejętności Jutra”) | dostawca chwali swoje narzędzie; część treści wymaga płatnej licencji |
+| Kursy i szkolenia | kursy uczelni i fundacji (Elements of AI), Hugging Face Learn, nagrania wykładów praktyków na YouTube | Elements of AI po polsku, kursy uczelni i fundacji (gov.pl, Digital Poland) | darmowy dostęp vs płatny certyfikat; wymagany Python |
+| Podcasty | katalog Apple Podcasts, strony serwisów (np. rephonic.com) z datą ostatniego odcinka | to samo, zapytanie „podcast sztuczna inteligencja” | data ostatniego odcinka; sklonowany głos; długość |
+| Wywiady i rozmowy | długie rozmowy z badaczami i praktykami (Lex Fridman, Dwarkesh Patel), z rozdziałami | polskie kanały rozmów na YouTube (np. didaskalia) | opinia jednej osoby, nie przegląd badań |
+| Debaty | Open to Debate (dawniej Intelligence Squared U.S.), debaty uczelni | panele konferencyjne na YouTube | nagranie za paywallem (Munk Debates); panel to nie debata z głosowaniem |
+
+Zapytania, które zadziałały w grudniu 2026: „Elements of AI kurs po polsku darmowy”, „Open to Debate AI debate”, „Scrum.org AI product owner podcast”, „Hugging Face Agents Course free”.
