@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>AI 101 w 5 minut: sceny</title>
+<!--
+  Obraz filmu. Każda <section data-scene> to jedna scena z sceny.json.
+  Elementy z data-cue pojawiają się, gdy lektor zaczyna dane zdanie sceny:
+    data-cue="2"      zdanie nr 2 (liczone od 1; 0 = początek sceny)
+    data-frac="0.5"   w połowie tego zdania (domyślnie 0)
+    data-at="0.3"     dodatkowe przesunięcie w sekundach (domyślnie 0)
+    data-anim         rise (domyślnie), fade, pop, grow, type, draw, count, drop
+    data-dur="0.6"    czas animacji w sekundach
+    data-out-cue / data-out-frac / data-out-at   kiedy element znika
+  Czasy zdań bierze z timing.js (generuje go narzedzia/film.py timing).
+  Podgląd w przeglądarce: otwórz plik z #play na końcu adresu.
+-->
+<style>
+@font-face { font-family:'Space Grotesk'; font-weight:600; src:url(fonts/space-grotesk-latin-600-normal.woff2) format('woff2'); unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2190-21FF; }
+@font-face { font-family:'Space Grotesk'; font-weight:600; src:url(fonts/space-grotesk-latin-ext-600-normal.woff2) format('woff2'); unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family:'EB Garamond'; font-style:italic; font-weight:500; src:url(fonts/eb-garamond-latin-500-italic.woff2) format('woff2'); unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122; }
+@font-face { font-family:'EB Garamond'; font-style:italic; font-weight:500; src:url(fonts/eb-garamond-latin-ext-500-italic.woff2) format('woff2'); unicode-range:U+0100-02AF,U+1E00-1EFF,U+20A0-20AB,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family:'Inter'; font-weight:400; src:url(fonts/inter-latin-400-normal.woff2) format('woff2'); unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2190-21FF,U+2212,U+2713,U+2717; }
+@font-face { font-family:'Inter'; font-weight:400; src:url(fonts/inter-latin-ext-400-normal.woff2) format('woff2'); unicode-range:U+0100-02AF,U+1E00-1EFF,U+20A0-20AB,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family:'Inter'; font-weight:600; src:url(fonts/inter-latin-600-normal.woff2) format('woff2'); unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2190-21FF,U+2212; }
+@font-face { font-family:'Inter'; font-weight:600; src:url(fonts/inter-latin-ext-600-normal.woff2) format('woff2'); unicode-range:U+0100-02AF,U+1E00-1EFF,U+20A0-20AB,U+2C60-2C7F,U+A720-A7FF; }
+
+:root { --paper:#F7F4EE; --ink:#18202C; --rust:#A94C1C; --rust2:#9C4519; --amber:#F0A868; --grey:#4A5260; --tile:#ECE6DA; --line:#CFC6B5; --green:#3F7D4E; --red:#B3261E; --yellow:#D9A520; }
+html, body { margin:0; padding:0; background:#000; }
+#stage { position:relative; width:1920px; height:1080px; overflow:hidden; background:var(--paper); font-family:'Inter', Arial, sans-serif; color:var(--ink); }
+section { position:absolute; inset:0; padding:150px 128px 120px; box-sizing:border-box; background:var(--paper); display:flex; flex-direction:column; opacity:0; visibility:hidden; }
+section.dark { background:var(--ink); color:var(--paper); }
+section.accent { background:var(--rust2); color:#FBF8F3; }
+
+h1 { font-family:'Space Grotesk', Arial, sans-serif; font-size:132px; line-height:1; font-weight:600; letter-spacing:-4px; margin:0; }
+h2 { font-family:'Space Grotesk', Arial, sans-serif; font-size:84px; line-height:1.04; font-weight:600; letter-spacing:-2px; margin:0; }
+h3 { font-family:'Space Grotesk', Arial, sans-serif; font-size:48px; line-height:1.1; font-weight:600; margin:0; }
+p { margin:0; }
+.txt { font-size:38px; line-height:1.32; color:var(--grey); }
+.dark .txt { color:#C3CAD4; }
+.small { font-size:28px; line-height:1.35; color:var(--grey); }
+.dark .small { color:#9AA3AF; }
+.serif { font-family:'EB Garamond', Georgia, serif; font-style:italic; font-weight:500; }
+.hl { color:var(--rust); }
+.dark .hl { color:var(--amber); }
+.key { font-family:'Space Grotesk', Arial, sans-serif; font-size:56px; font-weight:600; line-height:1.1; letter-spacing:-1px; }
+.dark .key { color:var(--amber); }
+.ev { display:inline-block; font-size:22px; font-weight:600; letter-spacing:2px; text-transform:uppercase; color:var(--rust); border:2px solid var(--rust); padding:4px 14px; border-radius:8px; }
+.dark .ev { color:var(--amber); border-color:var(--amber); }
+.src { position:absolute; left:128px; bottom:70px; font-size:22px; color:#6B7280; }
+.dark .src { color:#9AA3AF; }
+.abs { position:absolute; }
+.row { display:flex; gap:40px; }
+.col { display:flex; flex-direction:column; gap:20px; }
+.spacer { flex:1; }
+.tile { background:var(--tile); padding:32px 40px; border-radius:6px; }
+.dark .tile { background:#243042; }
+
+/* chrome */
+#chrome-eyebrow { position:absolute; left:128px; top:72px; font-size:26px; font-weight:600; letter-spacing:4px; text-transform:uppercase; color:var(--rust); z-index:50; }
+#chrome-brand { position:absolute; right:128px; top:72px; font-size:24px; font-weight:600; letter-spacing:2px; color:#8A8F98; z-index:50; }
+#chrome-bar { position:absolute; left:0; bottom:0; height:8px; background:var(--amber); z-index:50; }
+#stage.on-dark #chrome-eyebrow { color:var(--amber); }
+#stage.on-accent #chrome-eyebrow { color:#FBE3CF; }
+#stage.on-accent #chrome-brand, #stage.on-dark #chrome-brand { color:#9AA3AF; }
+
+/* chat mockup */
+.doc { width:700px; background:#fff; border:2px solid var(--line); border-radius:14px; padding:36px 40px; box-shadow:0 18px 40px rgba(24,32,44,.08); }
+.doc p.par { font-size:28px; line-height:1.5; color:#2A3240; }
+.doc .bar { margin-top:22px; border-top:2px solid #E6E0D4; padding-top:16px; font-size:24px; color:#6B7280; display:flex; justify-content:space-between; }
+.chat { flex:1; background:#fff; border:2px solid var(--line); border-radius:14px; display:flex; flex-direction:column; box-shadow:0 18px 40px rgba(24,32,44,.08); overflow:hidden; }
+.chat .head { padding:18px 28px; border-bottom:2px solid #E6E0D4; font-size:24px; font-weight:600; color:#6B7280; display:flex; gap:14px; align-items:center; }
+.chat .head i { width:14px; height:14px; border-radius:50%; background:var(--line); display:inline-block; }
+.chat .body { padding:28px; display:flex; flex-direction:column; gap:22px; }
+.u { align-self:flex-end; max-width:620px; background:var(--ink); color:#fff; border-radius:24px 24px 6px 24px; padding:20px 30px; font-size:34px; line-height:1.3; }
+.u .att { display:block; font-size:22px; color:#C3CAD4; margin-bottom:6px; }
+.a { position:relative; align-self:flex-start; max-width:720px; background:var(--tile); border-radius:24px 24px 24px 6px; padding:20px 30px; font-size:34px; line-height:1.35; color:var(--ink); }
+.mark { position:absolute; right:-26px; top:-22px; width:60px; height:60px; border-radius:50%; color:#fff; font-size:36px; font-weight:600; display:flex; align-items:center; justify-content:center; }
+.mark.ok { background:var(--green); }
+.mark.bad { background:var(--red); }
+.counter { display:inline-block; background:#FDECEA; color:var(--red); font-weight:600; border-radius:8px; padding:2px 12px; }
+
+/* bars */
+.bars { display:grid; grid-template-columns:240px 820px 120px; gap:22px 28px; align-items:center; margin-top:40px; }
+.bars .w { font-size:36px; font-weight:600; }
+.bars .b { height:44px; background:var(--rust); border-radius:4px; }
+.bars .b.lo { background:#D9B79F; }
+.blank { display:inline-block; min-width:230px; border-bottom:5px solid var(--rust); text-align:center; color:var(--rust); }
+
+/* tokens */
+.tok { font-family:'Space Grotesk', Arial, sans-serif; font-size:96px; font-weight:600; padding:12px 26px; border-radius:14px; border:3px solid var(--rust); background:#F6E3D3; color:var(--ink); }
+.tok.t2 { background:#E9EEF3; border-color:#5B7189; }
+.tool { display:flex; align-items:center; gap:18px; font-size:38px; font-weight:600; background:var(--tile); padding:22px 34px; border-radius:10px; }
+.tool b { font-family:'Space Grotesk', Arial, sans-serif; color:var(--rust); font-size:44px; }
+
+/* context window */
+.win { position:absolute; left:128px; top:300px; width:980px; height:600px; border:5px solid var(--rust); border-radius:28px; background:#FBF8F3; }
+.win .lab { position:absolute; left:36px; top:-26px; background:var(--paper); padding:0 16px; font-size:30px; font-weight:600; color:var(--rust); letter-spacing:2px; text-transform:uppercase; }
+.item { font-size:36px; font-weight:600; padding:22px 30px; border-radius:12px; background:#fff; border:2px solid var(--line); }
+.item.out { color:#9AA3AF; background:transparent; border:3px dashed #C9C2B4; font-weight:400; }
+.qm { font-family:'Space Grotesk', Arial, sans-serif; font-size:220px; font-weight:600; color:var(--rust); line-height:1; }
+
+/* timeline */
+.fog { position:absolute; left:1060px; top:470px; width:740px; height:200px; background:linear-gradient(90deg, rgba(247,244,238,0) 0%, rgba(201,194,180,.65) 30%, rgba(201,194,180,.85) 100%); border-radius:20px; }
+
+/* scorecard */
+.score { display:grid; grid-template-columns:520px 200px; gap:0; font-size:36px; }
+.score div { padding:18px 26px; border-bottom:2px solid #34404F; }
+.score .v { font-family:'Space Grotesk', Arial, sans-serif; font-weight:600; text-align:right; color:var(--amber); }
+.mdl { background:#243042; border-radius:12px; padding:32px 38px; width:640px; display:flex; flex-direction:column; gap:14px; }
+.mdl .t { font-size:34px; font-weight:600; color:#fff; }
+.hbar { height:36px; border-radius:4px; }
+.lbl { font-size:30px; color:#C3CAD4; }
+
+/* lists */
+.li { font-size:40px; line-height:1.25; padding:16px 0 16px 56px; position:relative; }
+.li::before { content:''; position:absolute; left:0; top:28px; width:28px; height:28px; border-radius:50%; }
+.good .li::before { background:var(--green); }
+.weak .li::before { background:var(--red); }
+.col-card { flex:1; padding:40px 48px; border-radius:10px; background:var(--tile); }
+.col-card h3 { margin-bottom:18px; }
+
+/* numbers */
+.giant { font-family:'Space Grotesk', Arial, sans-serif; font-size:230px; font-weight:600; line-height:.9; letter-spacing:-8px; color:var(--rust); }
+.cite { background:#fff; border:2px solid var(--line); border-radius:12px; padding:28px 34px; font-size:28px; line-height:1.45; color:#2A3240; width:1180px; }
+.stamp { font-family:'Space Grotesk', Arial, sans-serif; font-size:46px; font-weight:600; color:var(--green); border:6px solid var(--green); border-radius:14px; padding:10px 28px; transform:rotate(-6deg); background:rgba(255,255,255,.85); }
+
+/* data lights */
+.light { flex:1; padding:40px 42px; border-radius:12px; display:flex; flex-direction:column; gap:18px; min-height:420px; box-sizing:border-box; }
+.light-g { background:#DCEBDD; border-top:14px solid var(--green); }
+.light-y { background:#F7EBC9; border-top:14px solid var(--yellow); }
+.light-r { background:#F6D9D6; border-top:14px solid var(--red); }
+.light .txt { color:var(--ink); }
+.badge { align-self:flex-start; font-size:26px; font-weight:600; background:var(--amber); color:var(--ink); padding:10px 24px; border-radius:40px; }
+
+/* anchor card */
+.anchor { background:#FBF8F3; color:var(--ink); border-radius:16px; padding:40px 48px; width:1100px; display:flex; flex-direction:column; gap:22px; }
+.anchor .rowt { display:flex; justify-content:space-between; align-items:center; font-size:38px; border-bottom:2px solid #E6E0D4; padding-bottom:16px; }
+.anchor .rowt b { font-family:'Space Grotesk', Arial, sans-serif; font-size:48px; color:var(--rust); }
+.recap { font-size:46px; line-height:1.25; display:flex; gap:28px; align-items:baseline; }
+.recap b { font-family:'Space Grotesk', Arial, sans-serif; color:var(--amber); font-size:46px; min-width:60px; }
+</style>
+</head>
+<body>
+<div id="stage">
+
+<!-- 01 POKAZ -->
+<section data-scene="01-pokaz">
+  <div class="row" style="gap:56px; align-items:flex-start; margin-top:10px">
+    <div class="doc" data-cue="1" data-anim="rise">
+      <p class="small" style="font-weight:600; margin-bottom:16px; letter-spacing:2px; text-transform:uppercase">Przykładowy akapit</p>
+      <p class="par">W ubiegłym roku coraz więcej firm zaczęło korzystać z narzędzi sztucznej inteligencji w codziennej pracy biurowej. Najczęściej używano ich do streszczania dokumentów, przygotowywania pierwszych wersji tekstów i porządkowania notatek ze spotkań. Jednocześnie wiele osób deklarowało, że nie ma pewności, kiedy wynikom można ufać. Autorzy raportu zalecają, aby każdą odpowiedź zawierającą liczby, daty lub cytaty sprawdzać w źródle przed dalszym użyciem.</p>
+      <div class="bar"><span>Licznik w edytorze</span><span data-cue="5" data-frac="0.55" data-anim="pop"><span class="counter">60 słów</span></span></div>
+    </div>
+    <div class="chat" style="height:800px">
+      <div class="head"><i></i><i></i><i></i><span style="margin-left:10px">Czat AI · makieta</span></div>
+      <div class="body">
+        <div class="u" data-cue="1" data-frac="0.45"><span class="att">📄 wklejony akapit</span>Streść ten akapit w jednym zdaniu.</div>
+        <div class="a" data-cue="2" data-frac="0.6" data-anim="type" data-dur="2.4">Coraz więcej firm używa AI do pracy z tekstem, ale wyniki z liczbami, datami i cytatami warto sprawdzać w źródle.<div class="mark ok" data-cue="3" data-frac="0.15" data-anim="pop">✓</div></div>
+        <div class="u" data-cue="4">Ile słów ma ten akapit?</div>
+        <div class="a" data-cue="4" data-frac="0.8" data-anim="type" data-dur="0.9">Akapit ma 72 słowa.<div class="mark bad" data-cue="5" data-frac="0.7" data-anim="pop">✗</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 TEZA -->
+<section data-scene="02-teza" class="dark">
+  <div class="row" style="gap:48px; margin-top:40px" data-cue="0" data-anim="fade" data-out-cue="3" data-out-at="-0.1">
+    <div class="tile" style="flex:1"><p class="small" style="margin-bottom:14px">Prośba 1 · streszczenie</p><p class="txt" style="color:#fff">„Coraz więcej firm używa AI do pracy z tekstem…”</p><p class="key" style="margin-top:20px; color:#7CC08B" data-cue="1" data-frac="0.55" data-anim="pop">✓ trafna</p></div>
+    <div class="tile" style="flex:1"><p class="small" style="margin-bottom:14px">Prośba 2 · liczba słów</p><p class="txt" style="color:#fff">„Akapit ma 72 słowa.”</p><p class="key" style="margin-top:20px; color:#F08A80" data-cue="1" data-frac="0.75" data-anim="pop">✗ błędna</p></div>
+  </div>
+  <p class="key" style="margin-top:70px; font-size:64px" data-cue="2" data-out-cue="3" data-out-at="-0.1">Model nie mówi, kiedy nie jest pewien.</p>
+  <div class="abs" style="left:128px; top:300px; width:1600px" data-cue="3">
+    <h1>AI myli się w <span class="hl">przewidywalnych</span> miejscach.</h1>
+    <p class="txt" style="margin-top:44px" data-cue="3" data-frac="0.55">W 5 minut: jak działa model językowy i gdzie się myli.</p>
+  </div>
+</section>
+
+<!-- 03 PRZEWIDYWANIE -->
+<section data-scene="03-przewidywanie">
+  <h2 data-cue="0">Model przewiduje kolejne słowo</h2>
+  <p class="serif" style="font-size:66px; margin-top:56px" data-cue="2">„Po spotkaniu wyślę notatkę do <span class="blank"><span data-cue="3" data-frac="0.35" data-anim="drop">zespołu</span></span><span data-cue="4" data-frac="0.45" data-anim="type" data-dur="2.2"> z listą zadań.”</span></p>
+  <div class="bars" data-cue="3" data-anim="fade" data-out-cue="4" data-out-frac="0.3">
+    <p class="w">zespołu</p><div class="b" style="width:780px" data-cue="3" data-at="0.2" data-anim="grow" data-dur="0.9"></div><p class="txt">41%</p>
+    <p class="w">klienta</p><div class="b lo" style="width:540px" data-cue="3" data-at="0.4" data-anim="grow" data-dur="0.9"></div><p class="txt">28%</p>
+    <p class="w">piątku</p><div class="b lo" style="width:290px" data-cue="3" data-at="0.6" data-anim="grow" data-dur="0.9"></div><p class="txt">15%</p>
+  </div>
+  <div class="abs" style="left:128px; top:470px" data-cue="5" data-anim="fade">
+    <div class="row" style="gap:28px">
+      <p class="tile txt" style="color:var(--ink)" data-cue="5" data-frac="0.1" data-anim="pop">język</p>
+      <p class="tile txt" style="color:var(--ink)" data-cue="5" data-frac="0.25" data-anim="pop">styl</p>
+      <p class="tile txt" style="color:var(--ink)" data-cue="5" data-frac="0.4" data-anim="pop">porządek</p>
+    </div>
+  </div>
+  <div class="spacer"></div>
+  <p class="key" data-cue="6">Wybiera to, co <span class="hl">prawdopodobne</span>. Nie sprawdza, co prawdziwe.</p>
+  <p class="src" data-cue="3" data-at="0.5" data-anim="fade" style="left:auto; right:128px">schemat poglądowy · liczby dla ilustracji</p>
+</section>
+
+<!-- 04 TOKENY -->
+<section data-scene="04-tokeny">
+  <h2 data-cue="0">Model czyta kawałki tekstu, nie litery</h2>
+  <div style="position:relative; height:200px; margin-top:90px">
+    <p class="abs" style="left:0; top:0; font-family:'Space Grotesk'; font-size:110px; font-weight:600" data-cue="1" data-frac="0.4" data-anim="fade" data-out-cue="2" data-out-frac="0.25">Niewykonalne zadanie</p>
+    <div class="row abs" style="left:0; top:0; gap:16px">
+      <p class="tok" data-cue="2" data-frac="0.25" data-anim="pop">Nie</p>
+      <p class="tok t2" data-cue="2" data-frac="0.25" data-at="0.15" data-anim="pop">wyk</p>
+      <p class="tok" data-cue="2" data-frac="0.25" data-at="0.3" data-anim="pop">onal</p>
+      <p class="tok t2" data-cue="2" data-frac="0.25" data-at="0.45" data-anim="pop">ne</p>
+      <p class="tok" style="margin-left:40px" data-cue="2" data-frac="0.25" data-at="0.6" data-anim="pop">zadanie</p>
+    </div>
+  </div>
+  <p class="txt" style="margin-top:34px" data-cue="2" data-frac="0.6">Takie kawałki to <b class="hl">tokeny</b>. Każdy model dzieli tekst po swojemu.</p>
+  <p class="key" style="margin-top:50px" data-cue="3" data-frac="0.4">Ile liter ma „niewykonalne”? <span class="hl">Tu łatwo o błąd.</span></p>
+  <div class="spacer"></div>
+  <div class="row" style="gap:28px; align-items:center">
+    <p class="txt" style="color:var(--ink); font-weight:600" data-cue="4">Do liczenia:</p>
+    <p class="tool" data-cue="4" data-frac="0.35" data-anim="pop"><b>Aa</b>edytor</p>
+    <p class="tool" data-cue="4" data-frac="0.55" data-anim="pop"><b>Σ</b>Excel</p>
+    <p class="tool" data-cue="4" data-frac="0.75" data-anim="pop"><b>{ }</b>kod</p>
+  </div>
+  <p class="src" style="left:auto; right:128px" data-cue="2" data-frac="0.3" data-anim="fade">schemat poglądowy · każdy model dzieli inaczej</p>
+</section>
+
+<!-- 05 OKNO -->
+<section data-scene="05-okno">
+  <h2 data-cue="0">Model widzi tylko to, co mu dasz</h2>
+  <div class="win" data-cue="2" data-anim="pop">
+    <p class="lab">Okno kontekstowe</p>
+    <div class="col" style="padding:70px 56px; gap:26px">
+      <p class="item" data-cue="2" data-frac="0.35">❓ Twoje pytanie</p>
+      <p class="item" data-cue="2" data-frac="0.55">📄 wklejony tekst</p>
+      <p class="item" data-cue="2" data-frac="0.75">💬 wcześniejsza część rozmowy</p>
+    </div>
+  </div>
+  <div class="col abs" style="left:1220px; top:320px; gap:26px">
+    <p class="small" style="font-weight:600; letter-spacing:2px; text-transform:uppercase" data-cue="3">Poza oknem</p>
+    <p class="item out" data-cue="3" data-frac="0.1">plik na Twoim dysku</p>
+    <p class="item out" data-cue="3" data-frac="0.2">ustalenia ze spotkania</p>
+    <p class="item out" data-cue="3" data-frac="0.3">kontekst Twojego zespołu</p>
+    <p class="key" style="margin-top:30px" data-cue="3" data-frac="0.6">Nie wie, <span class="hl">ale zgaduje.</span></p>
+  </div>
+</section>
+
+<!-- 06 DATA WIEDZY -->
+<section data-scene="06-data">
+  <h2 data-cue="0">Wiedza modelu kończy się w pewnym dniu</h2>
+  <svg class="abs" style="left:0; top:0" width="1920" height="1080" viewBox="0 0 1920 1080">
+    <path d="M128 570 L1792 570" stroke="#18202C" stroke-width="6" fill="none" pathLength="1" data-cue="1" data-frac="0.2" data-anim="draw" data-dur="1.6"/>
+    <path d="M1000 560 C 1150 330, 1550 330, 1700 560" stroke="#3F7D4E" stroke-width="8" fill="none" stroke-dasharray="1" pathLength="1" data-cue="3" data-frac="0.15" data-anim="draw" data-dur="1.2"/>
+  </svg>
+  <div class="fog" data-cue="2" data-frac="0.6" data-anim="fade" data-dur="1"></div>
+  <p class="abs qm" style="left:1380px; top:600px; font-size:150px; color:#8A8F98" data-cue="2" data-frac="0.8" data-anim="fade">?</p>
+  <div class="abs" style="left:982px; top:552px; width:36px; height:36px; border-radius:50%; background:var(--rust)" data-cue="2" data-anim="pop"></div>
+  <div class="abs" style="left:860px; top:620px; text-align:center; width:280px" data-cue="2" data-frac="0.15">
+    <p class="txt" style="color:var(--ink); font-weight:600">data wiedzy</p>
+    <p class="small">koniec danych treningowych</p>
+  </div>
+  <p class="abs small" style="left:128px; top:600px" data-cue="1" data-frac="0.4" data-anim="fade">dane, na których model się uczył</p>
+  <p class="abs txt" style="left:950px; top:290px; color:var(--green); font-weight:600; width:900px; text-align:center" data-cue="3" data-frac="0.35">wyszukiwanie w sieci · dokument</p>
+  <div class="abs row" style="left:128px; top:780px; gap:20px; align-items:center" data-cue="3" data-frac="0.7">
+    <p class="key">Sprawdzaj źródła w odpowiedzi</p>
+    <p class="ev" style="font-size:30px">[1]</p><p class="ev" style="font-size:30px">[2]</p>
+  </div>
+</section>
+
+<!-- 07 HALUCYNACJE -->
+<section data-scene="07-halucynacje" class="dark">
+  <h2 data-cue="1" data-out-cue="2" data-out-at="-0.05" style="margin-top:60px; max-width:1500px">Halucynacja: odpowiedź, która <span class="hl">brzmi wiarygodnie</span>, a jest fałszywa.</h2>
+  <div class="abs" style="left:128px; top:200px">
+    <p class="txt" data-cue="2" style="margin-bottom:24px">Typowy test liczy tylko trafienia:</p>
+    <div class="score" data-cue="2" data-frac="0.3">
+      <div>trafienie</div><div class="v">+1</div>
+      <div>błąd</div><div class="v">0</div>
+      <div>„nie wiem”</div><div class="v">0</div>
+    </div>
+  </div>
+  <div class="abs col" style="left:1080px; top:200px; gap:30px">
+    <div class="mdl" data-cue="3">
+      <p class="t">Model, który zgaduje</p>
+      <div class="row" style="gap:16px; align-items:center"><div class="hbar" style="width:120px; background:#7CC08B" data-cue="3" data-frac="0.2" data-anim="grow"></div><p class="lbl">trafia 24%</p></div>
+      <div class="row" style="gap:16px; align-items:center"><div class="hbar" style="width:375px; background:#F08A80" data-cue="3" data-frac="0.3" data-anim="grow"></div><p class="lbl">myli się 75%</p></div>
+    </div>
+    <div class="mdl" data-cue="3" data-frac="0.45">
+      <p class="t">Model, który częściej mówi „nie wiem”</p>
+      <div class="row" style="gap:16px; align-items:center"><div class="hbar" style="width:110px; background:#7CC08B" data-cue="3" data-frac="0.6" data-anim="grow"></div><p class="lbl">trafia 22%</p></div>
+      <div class="row" style="gap:16px; align-items:center"><div class="hbar" style="width:130px; background:#F08A80" data-cue="3" data-frac="0.7" data-anim="grow"></div><p class="lbl">myli się 26%</p></div>
+    </div>
+  </div>
+  <p class="abs key" style="left:128px; top:700px; width:880px" data-cue="3" data-frac="0.8">W teście wygrywa ten, który <span class="hl">zgaduje</span>.</p>
+  <p class="abs key" style="left:128px; top:860px; width:1660px; color:#fff" data-cue="4">Pewny ton nie znaczy: prawdziwe.</p>
+  <p class="src" data-cue="3" data-anim="fade">Dane OpenAI z testu SimpleQA, pytania o fakty bez wyszukiwania (Kalai i in., „Why language models hallucinate”, 2025)</p>
+</section>
+
+<!-- 08 GRANICA -->
+<section data-scene="08-granica">
+  <div class="row" style="gap:48px; margin-top:20px" data-cue="0" data-anim="fade" data-out-cue="3" data-out-at="-0.05">
+    <div class="col-card good" data-cue="1">
+      <h3>Zwykle mocne</h3>
+      <p class="li" data-cue="1" data-frac="0.45">streszcza</p>
+      <p class="li" data-cue="1" data-frac="0.58">przeredagowuje</p>
+      <p class="li" data-cue="1" data-frac="0.72">porządkuje</p>
+      <p class="li" data-cue="1" data-frac="0.86">podsuwa pomysły</p>
+    </div>
+    <div class="col-card weak" data-cue="2">
+      <h3>Zwykle słabsze</h3>
+      <p class="li" data-cue="2" data-frac="0.4">dokładne liczenie</p>
+      <p class="li" data-cue="2" data-frac="0.55">świeże fakty</p>
+      <p class="li" data-cue="2" data-frac="0.7">dosłowne cytaty</p>
+      <p class="li" data-cue="2" data-frac="0.85">źródła</p>
+    </div>
+  </div>
+  <div class="abs" style="left:128px; top:150px" data-cue="3"><h2>Poszarpana granica</h2></div>
+  <svg class="abs" style="left:0; top:0" width="1920" height="1080" viewBox="0 0 1920 1080">
+    <path d="M128 720 L330 520 L470 650 L640 400 L790 610 L960 450 L1120 690 L1290 380 L1450 560 L1620 430 L1792 600" stroke="#A94C1C" stroke-width="7" fill="none" stroke-linejoin="round" pathLength="1" data-cue="3" data-frac="0.1" data-anim="draw" data-dur="1.8"/>
+    <g data-cue="3" data-frac="0.45" data-anim="fade">
+      <circle cx="330" cy="610" r="20" fill="#3F7D4E"/><circle cx="640" cy="500" r="20" fill="#3F7D4E"/><circle cx="1290" cy="470" r="20" fill="#3F7D4E"/><circle cx="1620" cy="520" r="20" fill="#3F7D4E"/>
+      <circle cx="470" cy="580" r="20" fill="#B3261E"/><circle cx="1120" cy="620" r="20" fill="#B3261E"/><circle cx="790" cy="540" r="20" fill="#B3261E"/>
+    </g>
+  </svg>
+  <p class="abs txt" style="left:128px; top:830px; color:var(--green); font-weight:600" data-cue="3" data-frac="0.5">● w zasięgu AI</p>
+  <p class="abs txt" style="left:520px; top:830px; color:var(--red); font-weight:600" data-cue="3" data-frac="0.55">● tuż za granicą</p>
+  <p class="abs key" style="left:1000px; top:820px" data-cue="3" data-frac="0.8">Nie widać tego z góry.</p>
+  <p class="src" data-cue="3" data-anim="fade">Dell’Acqua i in., badanie Harvard Business School i BCG na 758 konsultantach (Organization Science 2026, preprint 2023)</p>
+</section>
+
+<!-- 09 ŹRÓDŁA -->
+<section data-scene="09-zrodla">
+  <h2 data-cue="1">Szczególnie uważaj na źródła</h2>
+  <div class="row" style="gap:120px; margin-top:60px">
+    <div data-cue="2" data-frac="0.3">
+      <p class="giant" data-cue="2" data-frac="0.3" data-anim="count" data-to="55" data-suffix="%" data-dur="1.2">55%</p>
+      <p class="txt" style="margin-top:16px">zmyślonych przypisów<br>starszy model</p>
+    </div>
+    <div data-cue="2" data-frac="0.7">
+      <p class="giant" data-cue="2" data-frac="0.7" data-anim="count" data-to="18" data-suffix="%" data-dur="1">18%</p>
+      <p class="txt" style="margin-top:16px">zmyślonych przypisów<br>nowszy model</p>
+    </div>
+  </div>
+  <div class="row abs" style="left:128px; top:760px; gap:40px; align-items:center">
+    <p class="cite" data-cue="3" data-frac="0.15">Kowalski J., Nowak A. (2021). <i>Wpływ automatyzacji na jakość raportów</i>. Journal of Office Studies, 14(2). doi:10.0000/xyz.2021</p>
+    <p class="stamp" data-cue="3" data-frac="0.6" data-anim="pop">otwórz i sprawdź</p>
+  </div>
+  <p class="src" data-cue="2" data-anim="fade">Walters i Wilder, Scientific Reports 2023: 636 przypisów, GPT-3.5 i GPT-4 · przypis na ekranie jest wymyślony dla przykładu</p>
+</section>
+
+<!-- 10 DANE -->
+<section data-scene="10-dane">
+  <h2 data-cue="1">Odpowiadasz za to, co wklejasz</h2>
+  <div class="row" style="margin-top:60px; gap:40px">
+    <div class="light light-g" data-cue="2" data-frac="0"><h3>Zielone</h3><p class="txt">Dane publiczne, własne teksty, w zatwierdzonym narzędziu</p><p class="txt" style="font-weight:600">Wolno</p></div>
+    <div class="light light-y" data-cue="2" data-frac="0.33"><h3>Żółte</h3><p class="txt">Dane osobowe</p><p class="txt" style="font-weight:600">Najpierw sprawdź albo zanonimizuj</p></div>
+    <div class="light light-r" data-cue="2" data-frac="0.66"><h3>Czerwone</h3><p class="txt">Dane firmy w prywatnym narzędziu, decyzje o ludziach</p><p class="txt" style="font-weight:600">Nie robimy</p></div>
+  </div>
+  <div class="spacer"></div>
+  <div class="row" style="align-items:center; gap:40px">
+    <p class="key" data-cue="3" data-frac="0.45">Wątpliwość? <span class="hl">Żółte. Zapytaj.</span></p>
+    <p class="badge" data-cue="3" data-frac="0.75" data-anim="pop">wersja robocza · zasady Twojej firmy mają pierwszeństwo</p>
+  </div>
+</section>
+
+<!-- 11 KOTWICA -->
+<section data-scene="11-kotwica" class="accent">
+  <h1 style="margin-top:40px; font-size:120px" data-cue="2">Spróbuj z AI.<br>Zostań, jeśli wygrywa.</h1>
+  <div class="anchor abs" style="left:128px; top:560px" data-cue="3" data-frac="0.35">
+    <p class="small" style="font-weight:600; letter-spacing:2px; text-transform:uppercase; color:var(--rust)">Twoje zadanie kotwica</p>
+    <div class="rowt"><span>Czas bez AI</span><b>__ min</b></div>
+    <div class="rowt" data-cue="4" data-frac="0.3"><span>Czas z AI <b style="font-size:38px; color:var(--ink)">+ sprawdzenie</b></span><b>__ min</b></div>
+  </div>
+</section>
+
+<!-- 12 KONIEC -->
+<section data-scene="12-koniec" class="dark">
+  <div class="col" style="gap:34px; margin-top:40px" data-cue="0" data-anim="fade" data-out-cue="2" data-out-at="-0.05">
+    <p class="recap" data-cue="1" data-frac="0.08"><b>1</b>Model przewiduje, a nie sprawdza.</p>
+    <p class="recap" data-cue="1" data-frac="0.3"><b>2</b>Widzi tylko to, co mu dasz.</p>
+    <p class="recap" data-cue="1" data-frac="0.5"><b>3</b>Jego wiedza kończy się w pewnym dniu.</p>
+    <p class="recap" data-cue="1" data-frac="0.72"><b>4</b>Liczby i źródła zawsze weryfikujesz.</p>
+  </div>
+  <div class="abs" style="left:128px; top:330px" data-cue="2">
+    <p class="ev" style="font-size:28px">Moduł 01</p>
+    <h1 style="margin-top:30px">AI 101</h1>
+    <p class="txt" style="margin-top:24px; font-size:48px">Jak to działa i gdzie się myli</p>
+  </div>
+</section>
+
+<div id="chrome-eyebrow"></div>
+<div id="chrome-brand">AI 101 · w 5 minut</div>
+<div id="chrome-bar"></div>
+</div>
+
+<script src="timing.js"></script>
+<script>
+(function(){
+  const T = window.TIMING;
+  const FADE = 0.45;
+  const stage = document.getElementById('stage');
+  const eyebrow = document.getElementById('chrome-eyebrow');
+  const bar = document.getElementById('chrome-bar');
+  const scenes = {};
+  T.scenes.forEach(s => scenes[s.id] = s);
+  const clamp = x => Math.max(0, Math.min(1, x));
+  const ease = x => 1 - Math.pow(1 - x, 3);
+  const easeBack = x => { const c = 1.7; x = x - 1; return 1 + (c + 1) * x * x * x + c * x * x; };
+
+  function cueTime(s, cue, frac, at) {
+    let t = 0;
+    if (cue > 0) {
+      const c = s.cues[Math.min(cue, s.cues.length) - 1];
+      t = c.start + (frac || 0) * c.dur;
+    }
+    return t + (at || 0);
+  }
+
+  const sections = [...document.querySelectorAll('section[data-scene]')].map(sec => {
+    const s = scenes[sec.dataset.scene];
+    if (!s) throw new Error('Brak sceny w timing.js: ' + sec.dataset.scene);
+    const els = [...sec.querySelectorAll('[data-cue]')].map(el => {
+      const d = el.dataset;
+      const item = {
+        el, anim: d.anim || 'rise', dur: parseFloat(d.dur || (d.anim === 'draw' ? 1.2 : 0.6)),
+        tin: cueTime(s, +d.cue, +(d.frac || 0), +(d.at || 0)),
+        tout: d.outCue !== undefined ? cueTime(s, +d.outCue, +(d.outFrac || 0), +(d.outAt || 0)) : Infinity,
+      };
+      if (item.anim === 'type') {
+        const text = el.firstChild.nodeType === 3 ? el.firstChild.nodeValue : el.textContent;
+        item.text = text;
+        const vis = document.createElement('span'), hid = document.createElement('span');
+        hid.style.visibility = 'hidden'; hid.textContent = text;
+        if (el.firstChild.nodeType === 3) el.removeChild(el.firstChild);
+        el.insertBefore(hid, el.firstChild); el.insertBefore(vis, el.firstChild);
+        item.vis = vis; item.hid = hid;
+      }
+      if (item.anim === 'count') item.to = +d.to;
+      return item;
+    });
+    return { sec, s, els };
+  });
+
+  function applyEl(it, lt) {
+    const p = clamp((lt - it.tin) / it.dur), e = ease(p);
+    const po = isFinite(it.tout) ? clamp((lt - it.tout) / 0.35) : 0;
+    const st = it.el.style;
+    let op = 1, tf = '';
+    switch (it.anim) {
+      case 'fade': op = e; break;
+      case 'rise': op = e; tf = `translateY(${(1 - e) * 36}px)`; break;
+      case 'pop': op = clamp(p * 2.5); tf = `scale(${0.6 + 0.4 * easeBack(p)})`; break;
+      case 'drop': op = clamp(p * 2); tf = `translateY(${(1 - easeBack(p)) * -80}px)`; st.display = 'inline-block'; break;
+      case 'grow': op = p > 0 ? 1 : 0; tf = `scaleX(${e})`; st.transformOrigin = 'left center'; break;
+      case 'draw': st.strokeDasharray = '1'; st.strokeDashoffset = String(1 - e); op = p > 0 ? 1 : 0; break;
+      case 'type': {
+        op = lt >= it.tin ? 1 : 0;
+        const n = Math.round(clamp((lt - it.tin) / it.dur) * it.text.length);
+        it.vis.textContent = it.text.slice(0, n); it.hid.textContent = it.text.slice(n);
+        break;
+      }
+      case 'count': op = clamp(p * 3); it.el.textContent = Math.round(e * it.to) + (it.el.dataset.suffix || ''); break;
+    }
+    op *= (1 - po);
+    st.opacity = op;
+    if (tf) st.transform = tf;
+  }
+
+  window.seek = function(t) {
+    let top = null;
+    sections.forEach(({ sec, s, els }, i) => {
+      const lt = t - s.start;
+      const visible = (lt >= -0.001 || i === 0) && lt <= s.dur + FADE;
+      if (!visible) { sec.style.visibility = 'hidden'; sec.style.opacity = 0; return; }
+      sec.style.visibility = 'visible';
+      sec.style.opacity = i === 0 ? 1 : clamp(lt / FADE);
+      els.forEach(it => applyEl(it, lt));
+      if (lt >= 0 || i === 0) top = { sec, s };
+    });
+    if (top) {
+      eyebrow.textContent = top.s.rozdzial;
+      stage.classList.toggle('on-dark', top.sec.classList.contains('dark'));
+      stage.classList.toggle('on-accent', top.sec.classList.contains('accent'));
+    }
+    bar.style.width = (clamp(t / T.total) * 1920) + 'px';
+  };
+
+  window.seek(0);
+
+  // Podgląd w przeglądarce: sceny.html#play (opcjonalnie #play=12.5 od 12,5 s)
+  if (location.hash.startsWith('#play')) {
+    const from = parseFloat(location.hash.split('=')[1] || '0');
+    const fit = () => { const k = Math.min(innerWidth / 1920, innerHeight / 1080); stage.style.transform = `scale(${k})`; stage.style.transformOrigin = '0 0'; };
+    fit(); addEventListener('resize', fit);
+    const t0 = performance.now() - from * 1000;
+    const loop = now => { const t = (now - t0) / 1000; window.seek(t % T.total); requestAnimationFrame(loop); };
+    requestAnimationFrame(loop);
+  }
+})();
+</script>
+</body>
+</html>

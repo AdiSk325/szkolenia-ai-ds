@@ -110,6 +110,7 @@ Wędka dla zainteresowanych (kryterium T9). Nie powtarzamy na szkoleniu tego, co
 
 - Prezentacja v2 i plan slajdów: [slajdy/README.md](slajdy/README.md)
 - Dokumenty robocze: [materiał roboczy](materialy/claude-docs/material-roboczy.md) (łuk, skrypt, scenariusz nagrania, obiekcje), [przegląd krytyczny](materialy/claude-docs/przeglad-krytyczny.md), [weryfikacja źródeł](materialy/claude-docs/weryfikacja-zrodel.md)
+- Film pomocniczy „AI 101 w 5 minut” (pilot): [video/](video/README.md), scenariusz do nagrania: [video/scenariusz.md](video/scenariusz.md)
 - Ćwiczenia: [cwiczenia/](cwiczenia/)
 - Źródła z oznaczeniami: [materialy/zrodla.md](materialy/zrodla.md)
 - Ściąga dla uczestników: [materialy/sciaga-ai-101.md](materialy/sciaga-ai-101.md)

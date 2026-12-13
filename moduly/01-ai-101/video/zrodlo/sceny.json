@@ -1,0 +1,136 @@
+{
+  "tytul": "AI 101 w 5 minut: jak to działa i gdzie się myli",
+  "modul": "01 AI 101",
+  "fps": 30,
+  "przerwa_miedzy_zdaniami": 0.35,
+  "zapas_na_koncu_sceny": 0.8,
+  "sceny": [
+    {
+      "id": "01-pokaz",
+      "rozdzial": "Pokaz",
+      "obraz": "Makieta okna czatu (ogólna, bez logo). Wklejony akapit, prośba o streszczenie, poprawna odpowiedź z zielonym znaczkiem. Druga prośba o liczbę słów, pewna odpowiedź „72 słowa”, potem licznik edytora pokazuje 60 i czerwony krzyżyk.",
+      "narracja": [
+        "Wklejam do czatu jeden akapit tekstu i proszę o dwie rzeczy.",
+        "Najpierw: streść go w jednym zdaniu.",
+        "Odpowiedź jest dobra. Krótka, trafna i dobrze napisana.",
+        "Potem pytam: ile słów ma ten akapit?",
+        "Odpowiedź brzmi równie pewnie. Tylko że jest błędna."
+      ]
+    },
+    {
+      "id": "02-teza",
+      "rozdzial": "Teza",
+      "obraz": "Ciemne tło. Dwie odpowiedzi obok siebie, ten sam ton. Potem duży napis: AI myli się w przewidywalnych miejscach.",
+      "narracja": [
+        "Ten sam model, ta sama rozmowa i ten sam pewny ton. Jedna odpowiedź trafna, druga nie.",
+        "Model nie mówi, kiedy nie jest pewien.",
+        "Ale myli się w dość przewidywalnych miejscach. W pięć minut pokażę, w jakich i dlaczego."
+      ]
+    },
+    {
+      "id": "03-przewidywanie",
+      "rozdzial": "Jak to działa · 1 z 4",
+      "obraz": "Zdanie „Po spotkaniu wyślę notatkę do ___”. Słupki prawdopodobieństwa: zespołu, klienta, piątku (liczby poglądowe). Słowo „zespołu” wskakuje w lukę. Na koniec hasło: Wybiera to, co prawdopodobne. Nie sprawdza, co prawdziwe.",
+      "narracja": [
+        "Zacznijmy od tego, jak model językowy tworzy odpowiedź.",
+        "Dokończ zdanie: po spotkaniu wyślę notatkę do…",
+        "Pewnie przyszło Ci do głowy: do zespołu. Model robi to samo, tylko na ogromną skalę.",
+        "Na podstawie ogromnej ilości tekstu ocenia, które słowo jest najbardziej prawdopodobne, dopisuje je i powtarza ten krok, słowo po słowie.",
+        "Stąd jego siła: język, styl i porządek. I stąd jego słabość.",
+        "Model wybiera to, co prawdopodobne. Nie sprawdza, co prawdziwe."
+      ]
+    },
+    {
+      "id": "04-tokeny",
+      "rozdzial": "Jak to działa · 2 z 4",
+      "obraz": "Napis „Niewykonalne zadanie” rozpada się na kafelki-tokeny. Potem ikona licznika i hasło: do liczenia używaj narzędzia.",
+      "narracja": [
+        "Druga rzecz: model nie czyta liter tak jak my.",
+        "Dzieli tekst na kawałki, czyli tokeny. Czasem to całe słowo, czasem jego fragment.",
+        "Dlatego zadania, w których trzeba dokładnie policzyć słowa albo litery, bywają dla niego zaskakująco trudne.",
+        "Do liczenia używaj narzędzia: edytora, Excela albo kodu."
+      ]
+    },
+    {
+      "id": "05-okno",
+      "rozdzial": "Jak to działa · 3 z 4",
+      "obraz": "Rama „okno kontekstowe” z elementami w środku: pytanie, wklejony tekst, wcześniejsza rozmowa. Na zewnątrz wyszarzone: plik na Twoim dysku, ustalenia ze spotkania, kontekst zespołu. Znak zapytania nad modelem.",
+      "narracja": [
+        "Trzecia rzecz: model widzi tylko to, co mu dasz.",
+        "Wszystko, co widzi naraz, to okno kontekstowe: Twoje pytanie, wklejony tekst i wcześniejsza część rozmowy.",
+        "Czego nie ma w oknie, tego model nie wie. Ale i tak odpowie, zgadując."
+      ]
+    },
+    {
+      "id": "06-data",
+      "rozdzial": "Jak to działa · 4 z 4",
+      "obraz": "Oś czasu. Punkt „data wiedzy”, za nim mgła. Most nad mgłą: wyszukiwanie w sieci albo dokument. Ikona źródeł przy odpowiedzi.",
+      "narracja": [
+        "Czwarta rzecz: wiedza modelu kończy się w pewnym dniu.",
+        "To data wiedzy, czyli moment, do którego sięgają dane, na których model się uczył.",
+        "O późniejszych sprawach wie tylko wtedy, gdy korzysta z wyszukiwania w sieci albo dostał dokument. Dlatego sprawdzaj, czy odpowiedź podaje źródła."
+      ]
+    },
+    {
+      "id": "07-halucynacje",
+      "rozdzial": "Skąd halucynacje",
+      "obraz": "Definicja halucynacji. Karta wyników testu: trafienie +1, błąd 0, „nie wiem” 0. Dwa modele: zgadujący wygrywa z uczciwym. Źródło: Kalai i in., OpenAI 2025.",
+      "narracja": [
+        "Z tych czterech rzeczy biorą się halucynacje: odpowiedzi, które brzmią wiarygodnie, a są fałszywe.",
+        "Badacze z OpenAI wskazują jeszcze jeden powód. Testy, które liczą tylko trafienia, nagradzają zgadywanie zamiast odpowiedzi: nie wiem.",
+        "Model, który zgaduje, wypada w takim teście lepiej niż model, który przyznaje się do niewiedzy.",
+        "Dlatego pewny ton nic nie mówi o tym, czy odpowiedź jest prawdziwa."
+      ]
+    },
+    {
+      "id": "08-granica",
+      "rozdzial": "Gdzie się myli",
+      "obraz": "Dwie kolumny: mocne (streszcza, przeredagowuje, porządkuje, podsuwa pomysły) i słabsze (dokładne liczenie, świeże fakty, dosłowne cytaty, źródła). Potem rysuje się poszarpana linia z kropkami po obu stronach. Źródło: Dell’Acqua i in., Harvard i BCG.",
+      "narracja": [
+        "W praktyce wygląda to tak. AI jest mocne w zadaniach językowych: streszcza, przeredagowuje, porządkuje i podsuwa pomysły.",
+        "Słabsze jest tam, gdzie liczy się precyzja: dokładne liczenie, świeże fakty, dosłowne cytaty i źródła.",
+        "Badacze z Harvardu i BCG nazwali to poszarpaną granicą. Dwa podobne zadania: jedno w zasięgu AI, drugie tuż za granicą. I nie widać tego z góry."
+      ]
+    },
+    {
+      "id": "09-zrodla",
+      "rozdzial": "Gdzie się myli",
+      "obraz": "Dwie duże liczby: 55% i 18% zmyślonych przypisów (starszy i nowszy model, 2023). Makieta przypisu z DOI i znaczek „otwórz i sprawdź”. Źródło: Walters i Wilder, Scientific Reports 2023.",
+      "narracja": [
+        "Szczególnie uważaj na źródła.",
+        "W badaniu z dwa tysiące dwudziestego trzeciego roku ponad połowa przypisów od starszego modelu była zmyślona. U nowszego prawie co piąty.",
+        "Dziś modele częściej podają linki, ale zasada zostaje: każde źródło od AI otwórz i sprawdź."
+      ]
+    },
+    {
+      "id": "10-dane",
+      "rozdzial": "Dane",
+      "obraz": "Trzy kafelki: zielone, żółte, czerwone, z przykładami. Plakietka: wersja robocza, zasady Twojej firmy mają pierwszeństwo.",
+      "narracja": [
+        "Druga zasada dotyczy nie odpowiedzi, tylko tego, co wklejasz.",
+        "Zielone: dane publiczne i własne teksty w zatwierdzonym narzędziu. Żółte: dane osobowe, najpierw sprawdź albo zanonimizuj. Czerwone: dane firmy w prywatnym narzędziu i decyzje o ludziach.",
+        "Ta sama treść może mieć inny kolor w innym narzędziu. Masz wątpliwość? Traktuj to jak żółte i zapytaj."
+      ]
+    },
+    {
+      "id": "11-kotwica",
+      "rozdzial": "Reguła",
+      "obraz": "Akcentowe tło, hasło: Spróbuj z AI. Zostań, jeśli wygrywa. Karta zadania kotwicy: czas bez AI, czas z AI razem ze sprawdzeniem.",
+      "narracja": [
+        "Jak zamienić to w praktykę? Jedną regułą.",
+        "Spróbuj z AI. Zostań, jeśli wygrywa.",
+        "Wybierz jedno zadanie, które robisz co tydzień, i zmierz, ile zajmuje bez AI. To Twoje zadanie kotwica.",
+        "Na nim sprawdzisz, czy AI naprawdę pomaga, razem z czasem na sprawdzenie wyniku."
+      ]
+    },
+    {
+      "id": "12-koniec",
+      "rozdzial": "Podsumowanie",
+      "obraz": "Cztery punkty podsumowania pojawiają się po kolei. Plansza końcowa z tytułem modułu.",
+      "narracja": [
+        "Podsumujmy. Model przewiduje, a nie sprawdza. Widzi tylko to, co mu dasz. Jego wiedza kończy się w pewnym dniu. A liczby i źródła zawsze weryfikujesz.",
+        "Więcej w module pierwszym: AI 101. Do zobaczenia."
+      ]
+    }
+  ]
+}
