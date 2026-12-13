@@ -30,20 +30,23 @@ Oznaczenia w kolumnie „Język”: **PL**, **EN**, **PL/EN** (interfejs po pols
 | MO-D9 | [Building effective AI agents](https://www.anthropic.com/engineering/building-effective-agents) | Anthropic | EN | artykuł inżynierski, 19.12.2024 | 04, 07, 11 | Dostawca; z 2024 r., ale zasada „zacznij od najprostszego rozwiązania” się nie zestarzała | 2026-12-13 |
 | MO-D10 | [Databricks Free Edition](https://docs.databricks.com/aws/getting-started/free-edition) | Databricks | EN | bezpłatny workspace do nauki, z limitami | 09 | Środowisko z limitami, nie firmowy workspace; nie wgrywać danych firmy | 2026-12-13 |
 | MO-D11 | [Ollama: quickstart](https://docs.ollama.com/quickstart.md) | Ollama | EN | dokumentacja, instalacja na macOS, Windows, Linux | 11 | Lokalny model wymaga kilku GB pamięci i zgody IT na instalację | 2026-12-13 |
+| MO-D12 | [Transform your business with Microsoft AI](https://learn.microsoft.com/en-gb/training/paths/transform-your-business-with-microsoft-ai) | Microsoft Learn | EN | ścieżka online, 4 moduły, poziom podstawowy, dla liderów biznesu | 05 | Dostawca; o strategii i skalowaniu AI w organizacji, bez modułu o prowadzeniu ludzi; strona nie podaje czasu | 2026-12-13 |
+| MO-D13 | [Sztuczna inteligencja i zarządzanie produktem: co musisz wiedzieć](https://www.atlassian.com/pl/agile/product-management/pm-and-ai) | Atlassian (Axel Sooriah) | PL | artykuł, kilkanaście minut, bez daty publikacji | 12 | Dostawca, mocno promuje własne narzędzia (Jira, Confluence, Rovo); liczby z badania Atlassian bez niezależnej weryfikacji. Dobry przegląd zastosowań w pracy produktowej po polsku | 2026-12-13 |
+| MO-D14 | [Add skills to your declarative agent in Agent Builder](https://learn.microsoft.com/pl-pl/plugins/agent-builder-add-skills) | Microsoft Learn | EN (interfejs PL) | dokumentacja, kilka minut czytania, aktualizacja 16.11.2026 | 04, 07 | Dostawca opisuje własne narzędzie; dostępność zależy od administratora firmy; treść po angielsku | 2026-12-13 |
 
 ## 2. Kursy i szkolenia
 
 | ID | Materiał | Kto | Język | Forma i czas | Moduły | Zastrzeżenie | Sprawdzone |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| MO-K1 | [Elements of AI: Podstawy sztucznej inteligencji](https://www.elementsofai.pl/) | Uniwersytet Helsiński, Reaktor, Fundacja Digital Poland | PL | kurs online we własnym tempie, z ćwiczeniami | 00, 01 | Wersja polska od 2020 r.; najnowsza wersja jest na stronie globalnej po angielsku. Uczy, jak działa AI, nie pracy z czatem | 2026-12-13 |
-| MO-K2 | [How I use LLMs](https://www.youtube.com/watch?v=EWvNQjAaOHw) | Andrej Karpathy | EN | film, ok. 2 h 10 min, 27.02.2025 | 01, 02, 03 | Pokazuje wiele narzędzi naraz; z 2025 r., nazwy produktów się zmieniły, nawyki nie | 2026-12-13 |
+| MO-K1 | [Elements of AI: Podstawy sztucznej inteligencji](https://www.elementsofai.pl/) | Uniwersytet Helsiński, Reaktor, Fundacja Digital Poland | PL | kurs online we własnym tempie, z ćwiczeniami | 00, 01, 05 | Wersja polska od 2020 r.; najnowsza wersja jest na stronie globalnej po angielsku. Uczy, jak działa AI, nie pracy z czatem | 2026-12-13 |
+| MO-K2 | [How I use LLMs](https://www.youtube.com/watch?v=EWvNQjAaOHw) | Andrej Karpathy | EN | film, ok. 2 h 10 min, 27.02.2025 | 01, 02, 03, 12 | Pokazuje wiele narzędzi naraz; z 2025 r., nazwy produktów się zmieniły, nawyki nie | 2026-12-13 |
 | MO-K3 | [Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) | Hugging Face | EN | kurs online, 4 jednostki + dodatkowe, bezpłatny certyfikat | 07, 11 | Wymaga podstaw Pythona | 2026-12-13 |
 
 ## 3. Podcasty
 
 | ID | Materiał | Kto | Język | Forma i czas | Moduły | Zastrzeżenie | Sprawdzone |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| MO-P1 | [AI CODZIENNIE, czyli co słychać w sztucznej inteligencji](https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig) | Michał Dobrzański | PL | codziennie, 3–4 min | 00, 01 | Przegląd wiadomości, czytany sklonowanym głosem; nie uczy pracy z narzędziem | 2026-12-13 |
+| MO-P1 | [AI CODZIENNIE, czyli co słychać w sztucznej inteligencji](https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig) | Michał Dobrzański | PL | codziennie, 3–4 min | 00, 01, 05, 12 | Przegląd wiadomości, czytany sklonowanym głosem; nie uczy pracy z narzędziem | 2026-12-13 |
 | MO-P2 | [Bliskie Spotkania z AI](https://rephonic.com/podcasts/bliskie-spotkania-z-ai) | Krzysztof Tutak | PL | rozmowy z ekspertami i przeglądy wiadomości, 1,5–2 h | 01, 06, 11 | Długie odcinki; część techniczna (architektura, infrastruktura) | 2026-12-13 |
 | MO-P3 | [Hard Fork](https://podcasts.apple.com/us/podcast/id1528594034) | The New York Times | EN | cotygodniowy, ok. 1 h | 00, 05 | Publicystyka technologiczna, nie poradnik | 2026-12-13 |
 | MO-P4 | [Lenny's Podcast](https://podcasts.apple.com/us/podcast/lennys-podcast-product-career-growth/id1627920305) | Lenny Rachitsky | EN | wywiady z liderami produktu, ok. 1–1,5 h | 12 | Perspektywa firm technologicznych z USA; newsletter częściowo płatny, podcast otwarty | 2026-12-13 |
@@ -56,14 +59,16 @@ Oznaczenia w kolumnie „Język”: **PL**, **EN**, **PL/EN** (interfejs po pols
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | MO-W1 | [Terence Tao: Hardest Problems in Mathematics, Physics & the Future of AI (#472)](https://lexfridman.com/terence-tao) | Lex Fridman | EN | wywiad, ponad 3 h, 14.06.2025; rozdział o Lean od 1:41:50 | 00, 03 | Długi; o AI i dowodach tylko część. Tło historii z hipotezą Riemanna | 2026-12-13 |
 | MO-W2 | [Terence Tao: Kepler, Newton, and the true nature of mathematical discovery](https://dwarkesh.com/p/terence-tao) | Dwarkesh Patel | EN | wywiad, ok. 1 h 20 min, 20.03.2026 | 00, 03, 07 | Teza: generowanie pomysłów tanieje, wąskim gardłem jest weryfikacja. Głos jednego matematyka | 2026-12-13 |
-| MO-W3 | [Dokąd zmierza sztuczna inteligencja? prof. Andrzej Dragan (didaskalia #159)](https://www.youtube.com/watch?v=QalHlv3LbuY) | didaskalia | PL | rozmowa, ok. 2,5 h, 9.11.2025 | 00, 01 | Mocne opinie jednego fizyka; to rozmowa, nie przegląd badań | 2026-12-13 |
+| MO-W3 | [Dokąd zmierza sztuczna inteligencja? prof. Andrzej Dragan (didaskalia #159)](https://www.youtube.com/watch?v=QalHlv3LbuY) | didaskalia | PL | rozmowa, ok. 2,5 h, 9.11.2025 | 00, 01, 05 | Mocne opinie jednego fizyka; to rozmowa, nie przegląd badań | 2026-12-13 |
+| MO-W4 | [AI w polskim biznesie: entuzjazm, efektywność i cienka granica bezpieczeństwa](https://www.forbes.pl/inwestowanie/jak-ai-zmienia-polski-biznes-praktyczne-korzysci-i-ukryte-ryzyka-podcast/e9qvg8f) | Forbes Polska, rozmowa z menedżerami Audioteki, PKO, Comarchu i Santandera | PL | podcast wideo, 29.05.2025; długość niepodana na stronie | 05 | Głosy menedżerów dużych firm, nie badanie; o zespołach i zasadach mało, więcej o produktywności i bezpieczeństwie; z 2025 r. | 2026-12-13 |
+| MO-W5 | [Don't Build Agents, Build Skills Instead](https://www.youtube.com/watch?v=CEvIs9y1uog) | Barry Zhang, Mahesh Murag (Anthropic), AI Engineer Code 2025 | EN | wystąpienie, 16 min | 04, 07 | Autorzy formatu mówią o własnym pomyśle; część przykładów dla programistów | 2026-12-13 |
 
 ## 5. Debaty
 
 | ID | Materiał | Kto | Język | Forma i czas | Moduły | Zastrzeżenie | Sprawdzone |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | MO-B1 | [The Hopkins Forum: Will AI Make Work Obsolete?](https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work) | Open to Debate (dawniej Intelligence Squared U.S.) | EN | debata oksfordzka, 25.02.2026 (Yang i Johnson przeciw Hughesowi i Chowdhury) | 00, 05, 12 | Perspektywa rynku pracy w USA; wynik głosowania sali to nie dowód | 2026-12-13 |
-| MO-B2 | [Czy sztuczna inteligencja pomoże Polsce? (A. Dragan, A. Przegalińska, A. Suchwałko)](https://www.youtube.com/watch?v=xioRP0tHigU) | Kanał Otwarty, konferencja Upgrade'23 | PL | panel, ok. 55 min, 19.12.2023 | 00, 05 | Z 2023 r.; to panel z różnymi zdaniami, nie debata z głosowaniem | 2026-12-13 |
+| MO-B2 | [Czy sztuczna inteligencja pomoże Polsce? (A. Dragan, A. Przegalińska, A. Suchwałko)](https://www.youtube.com/watch?v=xioRP0tHigU) | Kanał Otwarty, konferencja Upgrade'23 | PL | panel, ok. 55 min, 19.12.2023 | 00, 04, 05, 12 | Z 2023 r.; to panel z różnymi zdaniami, nie debata z głosowaniem | 2026-12-13 |
 | MO-B3 | [Open to Debate](https://podcasts.apple.com/lr/podcast/open-to-debate/id216713308) (np. „Should We Stop Trusting AI Agents with Our Information?”) | John Donvan | EN | cotygodniowe debaty, ok. 50 min | 04, 07 | Nie każdy odcinek dotyczy AI; wybierz tytuł z AI w nazwie | 2026-12-13 |
 
 ## 6. Artykuły i przewodniki (dodatkowo)
@@ -74,7 +79,7 @@ Oznaczenia w kolumnie „Język”: **PL**, **EN**, **PL/EN** (interfejs po pols
 
 ## Luki do uzupełnienia
 
-- Brak sprawdzonego **polskiego** materiału o pracy z kodem i agentami (06, 07), o Databricks (09) i dla Product Ownerów (12). Do tego czasu sekcje tych modułów mówią to wprost.
+- Brak sprawdzonego **polskiego** materiału o pracy z kodem i agentami (06, 07), o Databricks (09) i kursu dla Product Ownerów (12; od 13.12.2026 jest polski artykuł dostawcy MO-D13, ale nie kurs). Do tego czasu sekcje tych modułów mówią to wprost.
 - Brak polskiej **debaty z głosowaniem** o AI w pracy biurowej; MO-B2 to panel.
 - Oficjalne materiały Microsoft po polsku: na Microsoft Learn interfejs jest po polsku, treść modułów po angielsku (stan 2026-12-13).
 

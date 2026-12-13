@@ -1,0 +1,85 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-13T14:00:00Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "Skille i agenci bez kodu: pierwszy skill, który działa bez Ciebie (moduł 04)",
+ "order": [
+  "cover",
+  "plik",
+  "siedem",
+  "trzeci-raz",
+  "teza",
+  "drabina",
+  "gdzie",
+  "anatomia",
+  "cw1",
+  "cw2",
+  "kryteria",
+  "wynik",
+  "tylko-prompt",
+  "cw3",
+  "agent",
+  "polecenia",
+  "granica",
+  "wlasciciel",
+  "trzydziesci-dni",
+  "wedka",
+  "finale",
+  "sep-app",
+  "standard",
+  "licencje",
+  "przyklad",
+  "zrodla"
+ ],
+ "cover": "cover",
+ "sections": {
+  "s1": {
+   "description": "Pokaz: plik, który przeczytał szkolenie, i ten sam prompt trzeci raz.",
+   "start": "cover"
+  },
+  "s2": {
+   "description": "Teza, drabina autonomii, gdzie działa skill, anatomia pliku.",
+   "start": "teza"
+  },
+  "s3": {
+   "description": "Ćwiczenia: skill do notatek i pięć przypadków, wynik grupy, kontrargument.",
+   "start": "cw1"
+  },
+  "s4": {
+   "description": "Twój skill bez autora.",
+   "start": "cw3"
+  },
+  "s5": {
+   "description": "Agent i granica, właściciel skilla, 30 dni, wędka, klamra.",
+   "start": "agent"
+  },
+  "s6": {
+   "description": "Appendix: standard, licencje, przykładowy skill, źródła.",
+   "start": "sep-app"
+  }
+ },
+ "faces": {
+  "space-grotesk": {
+   "family": "Space Grotesk",
+   "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&display=swap"
+  },
+  "inter": {
+   "family": "Inter",
+   "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+  },
+  "eb-garamond": {
+   "family": "EB Garamond",
+   "href": "https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;1,500&display=swap"
+  }
+ },
+ "designSystems": []
+}

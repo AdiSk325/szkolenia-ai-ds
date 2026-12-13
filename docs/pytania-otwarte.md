@@ -50,3 +50,21 @@ Szczegółowe pytania pogrupowane tematycznie są poniżej.
 - [ ] Kick-off 00 jest otwarty dla wszystkich: ile terminów, jaki kanał zaproszeń (intranet, newsletter), kto prowadzi przy grupach powyżej 40 osób (współprowadzący)?
 - [ ] Ścieżka E Product Owner i moduł 12: czy PO w firmie pracują w Scrumie i jakim narzędziem do backlogu; czy to narzędzie ma wbudowane AI i na jakich zasadach danych?
 - [ ] Czy biblioteka materiałów otwartych (`docs/materialy-otwarte.md`) może linkować do materiałów dostawców spoza listy zatwierdzonych narzędzi (np. Anthropic Academy, OpenAI Academy), z zastrzeżeniem, że to nauka nawyków, nie zgoda na narzędzie?
+
+## Dodane 13.12.2026 (moduł 05 v1)
+
+- [ ] Czy firma ma politykę AI i kto jest jej właścicielem? Moduł 05 zakłada, że kontrakt zespołu odsyła do zasad firmy; bez nich kontrakt wpisuje zasadę danych z modułu 01 z dopiskiem „do potwierdzenia z bezpieczeństwem”.
+- [ ] Czy liderzy mogą prowadzić w zespole anonimową ankietę pulsu o jawnym użyciu AI (miara 30 dni w module 05), i w jakim narzędziu.
+
+## Dodane 13.12.2026 (moduł 12 v1)
+
+- [ ] Czy uczestnik modułu 12 może na szkoleniu wkleić do Copilot Chat pozycję z własnego backlogu (bez nazw klientów i danych osobowych)? Do decyzji ćwiczenie 3 domyślnie pracuje na historyjce zapasowej.
+- [ ] Nagranie pokazu i test ćwiczeń 1 i 2 modułu 12 w Copilot Chat bez licencji Microsoft 365 Copilot (właściciel: Adrian); wynik do `moduly/12-product-owner-z-ai/materialy/klucze-trenera.md`.
+- [ ] Linki do ankiet modułu 12 („przed”, „Wynik ćwiczenia 1”, „Czy AI dobrze policzyło?”, „po”, po 30 dniach) i kto je zakłada.
+
+## Dodane 13.12.2026 (moduł 04 v1, podstawa szkolenia o budowaniu skilli)
+
+- [ ] Czy administrator włączył Agent Builder w Copilot Chat i czy użytkownicy mogą dodawać skille (pliki SKILL.md) do własnych agentów? Od tego zależy wariant A ćwiczeń modułu 04; wariant B (treść pliku wklejona do rozmowy) działa zawsze.
+- [ ] Gdzie zespoły mają trzymać wspólne skille i kto zatwierdza agentów z dostępem do danych albo z możliwością wysyłania wiadomości?
+- [ ] Test ćwiczeń 1 i 2 modułu 04 w Copilot Chat bez licencji Microsoft 365 Copilot (właściciel: Adrian); wynik do `moduly/04-skille-i-agenci-bez-kodu/materialy/klucze-trenera.md`.
+- [ ] Moduł 07 (twórcy, skille w kodzie) zostaje szkicem; czy budować go teraz na bazie 04 v1 i skilli z `.agents/skills/` jako żywego przykładu?

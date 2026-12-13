@@ -1,51 +1,51 @@
-# Ćwiczenie 1: Karta skilla
+# Ćwiczenie 1: Skill do notatek ze spotkań
 
 | | |
 | --- | --- |
 | Moduł | [04. Skille i agenci bez kodu](../README.md) |
-| Czas | 25 min |
+| Czas | 22 min (0:22–0:44): 2 min wprowadzenie, 16 min pisanie, 4 min omówienie (dwa opisy na głos) |
 | Forma | indywidualnie |
-| Sprawdza cel | 2: zaprojektować skill na karcie: wejście, kroki, wyjście, kryteria, przypadki brzegowe |
-| Potrzebne | instrukcja z checklistą z modułu 03, karta poniżej |
+| Sprawdza cel | 2: zapisać skill jako SKILL.md: nazwa, opis „kiedy użyć”, kroki, forma wyniku, zasady, przykład |
+| Potrzebne | notatnik, Word albo dowolny edytor tekstu; [szablon SKILL.md](../materialy/szablon-skill.md) (blok 3 z [tekstów do czatu](../materialy/teksty-do-czatu.md)); Copilot Chat niepotrzebny |
 
 ## Instrukcja dla uczestnika
 
-1. Wypełnij kartę dla swojego zadania kotwicy. Zacznij od instrukcji z modułu 03.
-2. Dopisz 5 przypadków testowych: 4 typowe i 1 brzegowy (brak danych, dziwny format, za długi materiał).
-3. Pokaż kartę sąsiadowi. Czy zrozumiałby, co skill robi, bez Twojego komentarza? Popraw to, o co zapytał.
+Zadanie, dla którego piszesz skill: z notatki ze spotkania zrobić tabelę zadań (Zadanie, Kto, Do kiedy). Notatek jeszcze nie widzisz; zobaczysz je w ćwiczeniu 2.
 
-## Karta skilla
-
-| Pole | Opis | Przykład: raport tygodniowy zespołu |
-| --- | --- | --- |
-| Nazwa | Krótka, mówi, co robi | Raport tygodniowy |
-| Kiedy użyć | Jedno zdanie: w jakiej sytuacji | W piątek, gdy mam notatki z tygodnia i listę zadań z Plannera |
-| Wejście | Co trzeba dać | Notatki z tygodnia, eksport zadań (CSV), raport z zeszłego tygodnia |
-| Kroki | 3–6 kroków, które wykonuje AI | 1. Wyciągnij zamknięte zadania. 2. Porównaj z zeszłym tygodniem. 3. Wypisz ryzyka. 4. Napisz raport według wzoru |
-| Wyjście | Jak wygląda wynik | Pół strony: Zrobione, W toku, Ryzyka, Prośby do kierownictwa |
-| Kryteria | Checklista przed oddaniem | Liczby zgadzają się z CSV; każde ryzyko ma właściciela; brak informacji spoza wejścia |
-| Przypadki testowe | 5, w tym 1 brzegowy | 4 ostatnie tygodnie + tydzień bez eksportu zadań |
-| Człowiek w pętli | Co zatwierdzam przed użyciem | Czytam raport przed wysłaniem; skill sam niczego nie wysyła |
+1. Skopiuj szablon SKILL.md z czatu do edytora tekstu.
+2. Napisz `description` jednym-dwoma zdaniami: co robi i kiedy go użyć.
+3. Wypełnij oczekiwanie, wejście, 3–5 kroków i formę wyniku.
+4. Dopisz zasady. Co zrobi skill, gdy w notatce nie ma osoby, terminu albo żadnego zadania?
+5. Dopisz jeden krótki przykład: dwa zdania notatki i tabelę, którą uważasz za dobrą.
+6. Zapisz plik. W ćwiczeniu 2 sprawdzisz go na pięciu notatkach.
 
 ## Kryteria sukcesu
 
-- [ ] Karta ma wszystkie pola
-- [ ] Jest 5 przypadków testowych z oczekiwanym wynikiem
+- [ ] `description` mówi, co skill robi i kiedy go użyć, i ma najwyżej dwa zdania
+- [ ] Kroki da się wykonać po kolei bez Twojego komentarza
+- [ ] Forma wyniku jest opisana tak, że dwie osoby narysowałyby tę samą tabelę
+- [ ] Jest zasada na brak osoby, brak terminu i brak zadań
+- [ ] Jest jeden przykład wejścia i wyniku
 
 ## Przebieg dla trenera
 
-- **Na start:** „Skill to instrukcja, która działa bez Ciebie. Karta jest testem: jeśli sąsiad jej nie rozumie, model też będzie zgadywał.”
-- **W trakcie:** najczęściej brakuje pola „Kiedy użyć” i przypadku brzegowego. Dopytuj o nie.
-- **Omówienie:** 2 osoby pokazują kartę. Grupa szuka jednego brakującego przypadku.
+- **Na start (2 min):** wklej bloki 2 i 3 z tekstów do czatu (instrukcja z listą „Gotowe, gdy”, szablon). „Skill to plik tekstowy. Nie trzeba programować. Opis mówi narzędziu, kiedy użyć skilla; reszta mówi modelowi, jak. Za pół godziny sprawdzicie go na pięciu notatkach, których jeszcze nie widzieliście.”
+- **W trakcie (16 min):** najczęściej brakuje zasady na brak zadań w notatce i przykładu. W 8. minucie powiedz na głos: „Co zrobi Wasz skill, jeśli w notatce nie ma żadnego zadania?”. W 12. minucie: „Kto nie ma przykładu, dopisuje teraz dwa zdania notatki i tabelę”. Drugi częsty błąd: opis w stylu „Pomocnik do notatek”; poproś o słowo „kiedy”.
+- **Omówienie (4 min, 0:40–0:44):** dwie osoby czytają swój `description`. Grupa w czacie: „Czy po tym opisie wiesz, kiedy użyć skilla? tak, nie”. Wniosek: opis to nie tytuł, to warunek użycia.
+
+## Klucz
+
+Przykładowy skill: [klucze-trenera.md](../materialy/klucze-trenera.md#przykładowy-skill-notatki-ze-spotkań). Próbne przejście autora 13.12.2026: wypełnienie szablonu dla tego zadania zajmuje 12–15 minut; najdłużej trwa przykład.
 
 ## Pomiar
 
-Odsetek kart kompletnych. Karty idą do biblioteki zespołu razem ze skillem z ćwiczenia 2.
+Odsetek plików z zasadą na brak zadań i z przykładem (trener pyta w czacie: „Masz zasadę na brak zadań? tak, nie”). Pliki idą do ćwiczenia 2.
 
 ## Plan B
 
-Ktoś nie ma instrukcji z 03: wypełnia kartę dla przykładu „raport tygodniowy”.
+- Ktoś nie zdążył: w ćwiczeniu 2 używa przykładowego skilla z kluczy (trener wkleja go do czatu na początku ćwiczenia 2); w ankiecie zaznacza „skill przykładowy” w polu uwag.
+- Nie ma edytora tekstu: pisze w notatce Teams albo w wiadomości do siebie w czacie.
 
 ## Pytania otwarte
 
-- [ ] Wydruk lub szablon karty w Teams/OneNote
+- [ ] Test czasu pisania na grupie pilotażowej

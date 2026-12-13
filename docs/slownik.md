@@ -26,6 +26,7 @@ Kolumna „Moduł” mówi, gdzie pojęcie pada po raz pierwszy i gdzie wraca.
 | Pojęcie | Co to jest | Moduł |
 | --- | --- | --- |
 | AI, sztuczna inteligencja | Szeroka dziedzina. Na szkoleniach mówimy głównie o modelach językowych i narzędziach na nich zbudowanych | 01 |
+| Zadanie kotwica | Jedno powtarzalne zadanie uczestnika (co tydzień, co najmniej 20 minut), na którym przez cały cykl sprawdza AI: z AI i bez AI, z pomiarem czasu i jakości. Pojęcie cyklu, nie branżowe | 00, 01, 04, 05, 12 |
 | Model językowy, LLM | Model (Large Language Model) wytrenowany na ogromnej ilości tekstu, który przewiduje kolejne fragmenty tekstu na podstawie tego, co dostał. Z tej prostej zasady biorą się zarówno jego umiejętności, jak i błędy | 01 |
 | Token | Kawałek tekstu, na którym pracuje model (słowo, część słowa, znak). Za tokeny płaci się w API i w tokenach mierzy się okno kontekstowe. Polski tekst zużywa zwykle więcej tokenów niż angielski | 01, 02 |
 | Okno kontekstowe, kontekst | Wszystko, co model „widzi” naraz: instrukcje, rozmowa, wklejone pliki. Co się nie mieści albo nie zostało podane, tego model nie wie | 01, 03 |
@@ -97,7 +98,7 @@ Ten sam model może być dostępny na kilka sposobów, a od sposobu dostępu zal
 | Pojęcie | Co to jest | Moduł |
 | --- | --- | --- |
 | Prompt | Polecenie dla modelu. Dobry prompt ma cel, kontekst, przykład, format i kryteria | 03 |
-| Instrukcja stała | Polecenie, które narzędzie dołącza do każdej rozmowy (custom instructions, pamięć, projekt) | 03 |
+| Instrukcja stała | Polecenie, które narzędzie dołącza do każdej rozmowy (custom instructions, pamięć, projekt) | 03, 04 |
 | Pamięć | Funkcja chatbota, która zapamiętuje fakty między rozmowami. Nie zawsze działa niezawodnie, dlatego ją testujemy | 03 |
 | Projekt | Przestrzeń w chatbocie z własnymi plikami i instrukcjami dla serii rozmów | 02, 03 |
 | Skill | Spakowana procedura wielokrotnego użytku: instrukcja, przykłady, czasem skrypty, w otwartym formacie `SKILL.md`. Agent wczytuje go, gdy zadanie pasuje | 04, 07 |
@@ -118,7 +119,7 @@ Ten sam model może być dostępny na kilka sposobów, a od sposobu dostępu zal
 | Frameworki agentowe w kodzie | Biblioteki do budowy agentów w Pythonie lub innych językach. Przykłady: LangGraph, CrewAI, Microsoft Agent Framework (następca AutoGen i Semantic Kernel), SDK dostawców (OpenAI Agents SDK, Claude Agent SDK, Antigravity SDK) | 07 |
 | Agent Bricks | Narzędzie Databricks do budowy i ewaluacji agentów na danych w Unity Catalog | 09 |
 | OpenClaw | Otwartoźródłowy agent osobisty uruchamiany na własnym komputerze lub serwerze (dawniej Clawdbot, potem Moltbot; nazwa od stycznia 2026). Łączy model (np. Claude, GPT) z plikami, przeglądarką, skryptami i komunikatorami (WhatsApp, Telegram, Slack). Bardzo popularny, ale niebezpieczny w domyślnej konfiguracji: szerokie uprawnienia, odnotowane nadużycia w rynku skilli. Dobry przykład do rozmowy o ryzykach agentów | 07, 11 |
-| Prompt injection | Atak, w którym złośliwe polecenie ukryte w treści (mailu, stronie, dokumencie) przejmuje agenta | 07 |
+| Prompt injection | Atak, w którym złośliwe polecenie ukryte w treści (mailu, stronie, dokumencie) przejmuje agenta | 04, 07 |
 
 ## 7. AI w kodowaniu
 
@@ -156,6 +157,7 @@ Ten sam model może być dostępny na kilka sposobów, a od sposobu dostępu zal
 | Zielone, żółte, czerwone | Wspólne zasady cyklu: co wolno wkleić do AI, co trzeba najpierw sprawdzić, czego nie robimy | 01 |
 | Trenowanie na danych użytkownika | Czy dostawca używa rozmów do ulepszania modeli. Zależy od rodzaju konta i ustawień; w kontach firmowych i API zwykle wyłączone | 02 |
 | Shadow AI | Używanie AI w pracy na prywatnych kontach, bez wiedzy i zasad firmy. W badaniu Deloitte w Wielkiej Brytanii (2026) dotyczyło 31% użytkowników AI | 05 |
+| Kontrakt zespołu (AI) | Jednostronicowa umowa zespołu i lidera: do czego zachęcamy, jakie dane gdzie, jak mówimy o użyciu AI, kto sprawdza, czego nie robimy z AI. Uzupełnia politykę firmy, nie zastępuje jej | 05 |
 | AI Act | Rozporządzenie UE 2024/1689 o sztucznej inteligencji. Art. 4 od 27.07.2026 (po zmianie rozporządzeniem 2026/1744) zobowiązuje firmy do podejmowania środków, które wspierają rozwój kompetencji pracowników w zakresie AI; nie trzeba gwarantować poziomu każdej osoby | 01, 05 |
 | RODO a AI | Dane osobowe w promptach i plikach podlegają RODO tak samo jak w innych narzędziach | 01 |
 
@@ -172,6 +174,9 @@ Angielskie słowa zostają tylko wtedy, gdy są w tym słowniku. Pierwsze użyci
 | człowiek w pętli (human-in-the-loop) | po polsku |
 | poszarpana granica (jagged frontier) | po polsku |
 | on-prem, chmura | „on-prem” zostaje, bo tak mówią zespoły IT |
+| Product Owner, Scrum Master, backlog, refinement, sprint | po angielsku, bo tak mówią zespoły produktowe; przy pierwszym użyciu w module 12 krótko po polsku (backlog: uporządkowana lista pracy produktu; refinement: spotkanie, na którym zespół doprecyzowuje pozycje backlogu; sprint: kilkutygodniowy cykl pracy) |
+| historyjka użytkownika (user story), kryteria akceptacji | po polsku; kryterium w formie „zakładając…, gdy…, wtedy…” (moduł 12) |
+| preprint | po polsku z wyjaśnieniem: badanie opublikowane przed recenzją naukową |
 
 Do decyzji: „skill” czy „umiejętność”. Propozycja: „skill”, bo tak nazywają to narzędzia.
 
