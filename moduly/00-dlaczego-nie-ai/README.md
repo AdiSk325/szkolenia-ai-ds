@@ -16,7 +16,7 @@ Konspekt trenera. Wersja 5: 30-minutowy kick-off dla wszystkich zainteresowanych
 
 ## Po tym szkoleniu uczestnik…
 
-…spróbował AI w jednym prostym zadaniu ze swojego dnia co najmniej trzy razy, za trzecim razem z zasadami, kontekstem, formą i oczekiwaniem, ocenił, czy AI w tym zadaniu wygrywa, i ma trzy bezpłatne materiały, od których zacznie szukać dalej.
+…spróbował AI w jednym prostym zadaniu ze swojego dnia co najmniej trzy razy, za trzecim razem z zasadami, kontekstem, formą i oczekiwaniem, ocenił, czy AI w tym zadaniu wygrywa, i wybrał z listy bezpłatnych materiałów jeden, od którego zacznie szukać dalej.
 
 ## Teza do obalenia
 
@@ -32,7 +32,7 @@ Uczestnik potrafi:
 
 1. zrobić jedno proste zadanie z dnia w Copilot Chat w trzech próbach: prośba, poprawka, prośba z zasadami, kontekstem, formą i oczekiwaniem
 2. ocenić wynik według reguły „Spróbuj z AI. Zostań, jeśli wygrywa” i nazwać jedną sytuację, w której świadomie nie użyje AI
-3. wskazać po jednym bezpłatnym materiale z pięciu kategorii (dostawcy, kursy, podcasty, wywiady, debaty), od którego zacznie szukać dalej
+3. wybrać z pięciu kategorii (dostawcy, kursy, podcasty, wywiady, debaty) jeden bezpłatny materiał, od którego zacznie szukać dalej
 
 ## Agenda
 
@@ -40,17 +40,17 @@ Uczestnik potrafi:
 | --- | --- | --- | --- |
 | 0:00–0:03 | Pokaz: ta sama prośba w trzech próbach, od ogólnika do odpowiedzi, którą da się wysłać | nagranie 90 s | Pokaż, potem powiedz; obietnica i agenda na kadrze tytułowym |
 | 0:03–0:05 | Reguła: „Spróbuj z AI. Zostań, jeśli wygrywa.” Doświadczyć w najprostszych zadaniach, świadomie sprawdzać | kadr z regułą | Teza i dwa pierwsze przesłania |
-| 0:05–0:09 | Hipoteza Riemanna: AI w ścisłych ramach. Zasady, kontekst, forma, oczekiwanie i sprawdzenie | kadr, pytanie do czatu | Czwarte przesłanie |
-| 0:09–0:11 | Gdzie odpuszczam świadomie i zasada danych na dziś | kadr, czat | Granica |
-| 0:11–0:23 | Ćwiczenie 1: Trzy próby, z dwiema ankietami i omówieniem | ćwiczenie indywidualne | Trzecie przesłanie: iteruj; sprawdza tezę |
-| 0:23–0:27 | Dalej na własną rękę: pięć kategorii materiałów, po polsku i po angielsku; cykl i ścieżki w jednym zdaniu | kadr, linki w czacie | Wędka |
+| 0:05–0:08 | Hipoteza Riemanna: AI w ścisłych ramach. Zasady, kontekst, forma, oczekiwanie i sprawdzenie | kadr, pytanie do czatu | Czwarte przesłanie |
+| 0:08–0:10 | Gdzie odpuszczam świadomie i zasada danych na dziś | kadr, czat | Granica |
+| 0:10–0:24 | Ćwiczenie 1: Trzy próby, z dwiema ankietami i omówieniem | ćwiczenie indywidualne | Trzecie przesłanie: iteruj; sprawdza tezę |
+| 0:24–0:27 | Dalej na własną rękę: pięć kategorii materiałów, po polsku i po angielsku, ankieta „po który sięgniesz”; cykl i ścieżki w jednym zdaniu | kadr, linki w czacie, ankieta | Wędka |
 | 0:27–0:30 | Ten tydzień: jedno zadanie dziennie, trzy próby; ankieta „po”; klamra | wezwanie do działania | Pomiar |
 
 ## Ćwiczenia
 
 | # | Ćwiczenie | Czas | Forma | Sprawdza cel |
 | --- | --- | --- | --- | --- |
-| 1 | [Trzy próby](cwiczenia/cw-01-trzy-proby.md) | 12 min | indywidualnie, dwie anonimowe ankiety | 1, 2 |
+| 1 | [Trzy próby](cwiczenia/cw-01-trzy-proby.md) | 14 min | indywidualnie, dwie anonimowe ankiety | 1, 2 |
 
 ## Kąt lidera
 
@@ -96,20 +96,22 @@ Wędka dla zainteresowanych (kryterium T9). Ten moduł jest wejściem do cyklu, 
 
 ## Pomiar
 
-- Ankieta: wspólny rdzeń z [szablonu](../../szablony/ankieta-przed-po.md) w wersji skróconej (3 pytania „przed” w zaproszeniu, 3 „po” w minucie 0:28) i pytania modułowe:
-    - Ile razy w ostatnim tygodniu użyłeś AI w zwykłym zadaniu? (przed i po 30 dniach)
-    - Po której próbie zwykle oceniasz, czy AI pomaga: po pierwszej, drugiej, trzeciej lub później?
-    - Po który materiał z listy sięgniesz najpierw?
+- Ankieta skrócona, oparta na [szablonie](../../szablony/ankieta-przed-po.md):
+    - „przed” (ankieta w spotkaniu w minucie 0, 3 pytania): ile razy w ostatnim tygodniu użyłeś AI w zwykłym zadaniu (0, 1–2, 3–5, więcej); po której próbie zwykle oceniasz, czy AI pomaga (pierwszej, drugiej, trzeciej lub później, nie używam); jak pewnie czujesz się w pracy z AI (1–5)
+    - „po” (minuta 0:28, 3 pytania): jak pewnie czujesz się w pracy z AI (1–5); czy w tym tygodniu zrobisz trzy próby przy zwykłym zadaniu (tak, może, nie); ocena spotkania (1–5) i jedno zdanie, co zmienić
+    - po 30 dniach: dwa pierwsze pytania „przed” jeszcze raz
+- Ankieta w trakcie (cel 3): „Po który materiał sięgniesz najpierw?” z odpowiedziami: kurs Microsoft, Elements of AI, podcast, wywiad, debata, żaden
 - Ćwiczenie sprawdzające tezę: dwie anonimowe ankiety w ćwiczeniu 1 (pierwsza i trzecia próba); wynik zbiorczy zapisany w „Historii edycji”
 - Miara po 30 dniach: odsetek uczestników, którzy deklarują użycie AI w zwykłym zadaniu co najmniej raz w tygodniu i oceniają po więcej niż jednej próbie; liczba zapisów na 01 z tej edycji
 
 ## Przygotowanie trenera
 
-- Tydzień przed: sprawdzić fakty o Copilot Chat (notatki slajdu „granica”) i status historii z Riemannem; sprawdzić, czy linki z sekcji „Dalej na własną rękę” działają (pozycje starsze niż 90 dni sprawdza `research-zrodel`).
-- Zaproszenie: jedno zdanie celu, prośba o przyniesienie jednego prostego zadania z dnia (mail, agenda, skrót dokumentu) bez nazwisk i danych klientów, link do ankiety „przed”.
-- Dzień wcześniej: test nagrania pokazu w udostępnianiu ekranu Teams z dźwiękiem; Copilot Chat zalogowany w przeglądarce (plan B); dwie ankiety Teams przygotowane jako anonimowe: „Próba 1: wygrywa, remis, przegrywa” i „Próba 3: wygrywa, remis, przegrywa”.
+- Tydzień przed: sprawdzić fakty o Copilot Chat (notatki slajdu „gdzie-nie” i appendix „copilot”) i status historii z Riemannem; sprawdzić, czy linki z sekcji „Dalej na własną rękę” działają (pozycje starsze niż 90 dni sprawdza `research-zrodel`).
+- Zaproszenie: jedno zdanie celu, prośba o przyniesienie jednego prostego zadania z dnia (mail, agenda, skrót dokumentu) bez nazwisk i danych klientów, informacja, że potrzebne jest firmowe konto w Copilot Chat.
+- Dzień wcześniej: test nagrania pokazu w udostępnianiu ekranu Teams z dźwiękiem; Copilot Chat zalogowany w przeglądarce (plan B); pięć ankiet przygotowanych w spotkaniu Teams, w kolejności: „przed” (3 pytania, minuta 0), „Próba 1” i „Próba 3” (wygrywa, remis, przegrywa; anonimowe, minuty 13 i 19), „Po który materiał sięgniesz najpierw?” (minuta 26), „po” (3 pytania, minuta 28).
 - Jedno nagranie według [scenariusza nagrania v5](materialy/nagranie-v5.md).
-- Teksty do wklejenia w czacie, w jednym pliku i w tej kolejności: lista prostych zadań i zasada danych na dziś, instrukcja ćwiczenia, cztery części prośby, [mail ćwiczeniowy](materialy/mail-cwiczeniowy.md), lista materiałów „dalej”, [ściąga](materialy/sciaga-00.md), ankieta „po”, zapisy na 01.
+- Teksty do wklejenia w czacie, w kolejności: [teksty-do-czatu.md](materialy/teksty-do-czatu.md) (ankieta „przed”, ćwiczenie z przykładem i mailem, materiały „dalej”, ankieta „po” i zapisy).
+- Po spotkaniu: wiadomość do uczestników ze [ściągą w PDF](materialy/sciaga-00.pdf) (linki są pełnymi adresami) i odpowiedziami na pytania z czatu.
 - Zasada danych na dziś, dopóki dział bezpieczeństwa nie zatwierdzi zasad zielone, żółte, czerwone: bez nazwisk, danych klientów, ocen pracowników i umów; w razie wątpliwości mail ćwiczeniowy.
 - Powyżej 40 osób: współprowadzący czyta czat, wkleja teksty i uruchamia ankiety.
 
@@ -128,21 +130,28 @@ Wędka dla zainteresowanych (kryterium T9). Ten moduł jest wejściem do cyklu, 
 | Ryzyko | Plan B |
 | --- | --- |
 | Nagranie pokazu nie działa albo go nie ma | Pokaz na żywo w Copilot Chat na mailu ćwiczeniowym, te same trzy prośby z notatek slajdu; jeśli i to zawiedzie, slajd z trzema prośbami i opowiedziany wynik w dwóch zdaniach |
-| Start opóźniony o 5 minut | Skróć Riemanna do jednego zdania i granicę do jednego przykładu; ćwiczenie i wędka zostają w całości |
+| Start opóźniony o 5 minut | Riemann jednym zdaniem, granica jednym przykładem; ćwiczenie i wędka w całości |
+| Start opóźniony o 10 minut | Pokaz tylko jako slajd z trzema prośbami (bez nagrania), Riemann jednym zdaniem, granica pominięta (zasada danych w instrukcji ćwiczenia), ćwiczenie bez próby 2 (10 min), wędka jako link w czacie i 30 s ankiety |
+| Pokaz idzie na żywo zamiast z nagrania (3–4 min) | Riemann skrócony do 2 minut (bez pytania do czatu); reszta bez zmian |
+| Spotkanie jako town hall (bez ankiet w spotkaniu i z ograniczonym czatem) | Ankiety jako jeden formularz Forms z linkiem w Q&A, z pięcioma sekcjami; teksty do czatu wklejane w Q&A przez współprowadzącego; omówienie ćwiczenia na wynikach formularza |
+| „U nas AI jest zakazane” albo „mój dział nie ma dostępu” | Nie rozstrzygamy na sali zasad działu: obowiązują zasady Twojego działu. Ćwiczenie możesz zrobić na mailu ćwiczeniowym albo tylko napisać trzy prośby i zobaczyć wynik trenera. Pytanie trafia do listy pytań otwartych dla działu bezpieczeństwa |
+| Pytanie „Czy AI zabierze nam pracę?” | Nie odpowiadamy prognozą. Odpowiedź: „Nie wiem i nikt tego dziś uczciwie nie wie; jest o tym dobra debata, link w czacie [MO-B1, obie strony]. Wiem, że dziś AI zmienia zadania, a nie etaty, i że ten, kto umie sprawdzić, gdzie AI pomaga, decyduje o tym sam.” Pytania o plany firmy wobec etatów: do listy pytań otwartych, bez obietnic |
 | Uczestnik nie ma zadania albo boi się wkleić swoje | Mail ćwiczeniowy z czatu; ocena względem tego, jak sam by odpowiedział |
-| Copilot Chat nie działa u części osób | Ci uczestnicy piszą trzy prośby i oceniają odpowiedzi z nagrania; w ankiecie głosują tylko ci, którzy zrobili próby |
+| Copilot Chat nie działa u części osób | Ci uczestnicy piszą trzy prośby w notatniku; trener w minucie 9 udostępnia ekran z trzema odpowiedziami na mailu ćwiczeniowym (zrzuty z nagrania albo przygotowane dzień wcześniej); w ankiecie głosują tylko ci, którzy zrobili próby |
 | Czat milczy przy pytaniach | Ankieta Teams z gotowymi odpowiedziami zamiast pytania otwartego |
-| Sceptyk: „AI zmyśla” | Zgoda: dlatego trzecia prośba ma zasadę „nie zgaduj, napisz »brak«”, a historia z Riemannem jest o sprawdzaniu, nie o zaufaniu |
+| Sceptyk: „AI zmyśla” | Zgoda: dlatego trzecia prośba ma zasadę „nie zgaduj, napisz »do ustalenia«”, a historia z Riemannem jest o sprawdzaniu, nie o zaufaniu |
 | Ekspert podważa wątek Riemanna | Status powiedziany wprost: dowód sprawdzony formalnie, zrozumienie i recenzja otwarte; autor pracuje w Anthropic |
 | Brak linków do ankiet i zapisów w dniu szkolenia | Ankiety Teams w spotkaniu; materiały „dalej” mają publiczne linki, ściąga wysłana po spotkaniu |
 
 ## Pytania otwarte
 
 - [ ] Linki do ankiety „przed” i „po” i do zapisów na 01 (właściciel: Adrian)
-- [ ] Nagranie pokazu według [scenariusza v5](materialy/nagranie-v5.md)
+- [ ] Nagranie pokazu według [scenariusza v5](materialy/nagranie-v5.md) (blokujące według krytyka trenera: bez niego plan B ćwiczenia dla osób bez Copilot Chat nie działa)
+- [ ] Forma spotkania: zwykłe spotkanie Teams (ankiety w spotkaniu) czy town hall (ankiety przez Forms w czacie)
 - [ ] Test ćwiczenia w Copilot Chat bez licencji M365 Copilot (czas trzech prób, czy mail ćwiczeniowy daje różnicę między próbą 1 a 3)
 - [ ] Zasady danych zielone, żółte, czerwone od działu bezpieczeństwa (do tego czasu zasada danych na dziś)
 - [ ] Kto zapisuje zbiorczy wynik ankiet do „Historii edycji”
+- [ ] Kto jest współprowadzącym przy grupie powyżej 40 osób (uruchamia ankiety, wkleja teksty, czyta czat)
 
 ## Historia edycji
 

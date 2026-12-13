@@ -1,0 +1,38 @@
+# Teksty do czatu spotkania (kick-off 00, v5)
+
+Wklejaj po kolei. Linki do ankiet i zapisów uzupełnia organizator przed spotkaniem (lista w „Pytania otwarte” konspektu); do tego czasu ankiety robimy w spotkaniu Teams.
+
+## 1. Minuta 0: ankieta „przed”
+
+Dzień dobry! Zanim zaczniemy: trzy pytania, 30 sekund (ankieta w spotkaniu). Zaczynamy punktualnie, kończymy za 30 minut.
+
+## 2. Minuta 10: ćwiczenie
+
+Ćwiczenie: Trzy próby (14 min). Copilot Chat: copilot.cloud.microsoft (konto firmowe).
+Zasada danych na dziś: bez nazwisk, danych klientów, ocen pracowników i umów.
+1. Wybierz proste zadanie z dzisiaj: mail, agenda, skrót dokumentu, plan dnia. Brak zadania: mail poniżej.
+2. Próba 1: poproś jednym zdaniem, jak kolegę. Oceń w ankiecie: lepiej, tak samo czy gorzej niż Ty?
+3. Próba 2: w tej samej rozmowie napisz, co jest nie tak.
+4. Próba 3: NOWA rozmowa (przycisk nowego czatu), prośba w czterech częściach: oczekiwanie, kontekst, forma, zasady. Oceń w drugiej ankiecie.
+Przykład próby 3: „Oczekiwanie: odpowiedź, po której nadawca wie, co dostanie do piątku. Kontekst: [mail]; pełnego raportu nie zdążymy. Forma: do 6 zdań. Zasady: nie obiecuj terminu; czego nie wiesz, napisz »do ustalenia«.”
+
+Mail ćwiczeniowy (wymyślony):
+„Cześć, potrzebuję raportu kwartalnego z Waszego działu do piątku zamiast do środy przyszłego tygodnia, bo zarząd przesunął spotkanie. Wiem, że to krótko. Daj znać, czy dacie radę, a jeśli nie, to co możecie dać do piątku. Pozdrawiam, Kierownik działu planowania”
+Twoja sytuacja: zamknięcie miesiąca, pełnego raportu do piątku nie zrobicie, wstępne liczby tak, innego terminu sam nie obiecasz.
+
+## 3. Minuta 24: dalej na własną rękę
+
+Bezpłatnie, na start (więcej w ściądze po spotkaniu):
+- Microsoft Learn, ścieżka o Copilot Chat (PL/EN): https://learn.microsoft.com/pl-pl/training/paths/explore-microsoft-365-copilot-business-chat
+- Elements of AI, kurs po polsku: https://www.elementsofai.pl/
+- AI CODZIENNIE, podcast 3–4 min (PL): https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig
+- Hard Fork, podcast (EN): https://podcasts.apple.com/us/podcast/id1528594034
+- Terence Tao u Dwarkesha Patela, wywiad (EN): https://dwarkesh.com/p/terence-tao
+- prof. Andrzej Dragan w didaskaliach, rozmowa (PL): https://www.youtube.com/watch?v=QalHlv3LbuY
+- Will AI Make Work Obsolete?, debata (EN): https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work
+- Czy sztuczna inteligencja pomoże Polsce?, panel (PL): https://www.youtube.com/watch?v=xioRP0tHigU
+Ankieta: po który sięgniesz najpierw? (kurs Microsoft, Elements of AI, podcast, wywiad, debata, żaden)
+
+## 4. Minuta 28: ankieta „po” i co dalej
+
+Trzy pytania, minuta (ankieta w spotkaniu). Ten tydzień: jedno zwykłe zadanie dziennie, trzy próby. Chcesz więcej: zapisy na 01 AI 101 (link w wiadomości po spotkaniu). Ściągę z linkami wyślemy po spotkaniu.

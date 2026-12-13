@@ -14,7 +14,7 @@ Jedna strona na ten tydzień. Wszystkie linki są bezpłatne.
     - **oczekiwanie:** co ma wyjść i po co,
     - **kontekst:** dla kogo, jaki materiał,
     - **forma:** długość, układ, ton,
-    - **zasady:** czego nie robić; „nie zgaduj, napisz »brak«”.
+    - **zasady:** czego nie robić; „nie zgaduj, napisz »do ustalenia«”.
 
 Przykład trzeciej prośby: „Oczekiwanie: agenda 30-minutowego spotkania, po którym zespół wie, kto co robi. Kontekst: [wklej notatki bez nazwisk]. Forma: 4 punkty z czasem przy każdym. Zasady: nie dopisuj tematów spoza notatek; jeśli czegoś brakuje, napisz »do ustalenia«.”
 
@@ -28,7 +28,7 @@ Trudna rozmowa i feedback, decyzje o ludziach, nauka od zera, dane, których nie
 
 ## Ten tydzień
 
-Jedno zwykłe zadanie dziennie, trzy próby. Zapisz, gdzie AI wygrywa, a gdzie odpuszczasz. Chcesz więcej: zapisz się na 01 AI 101.
+Jedno zwykłe zadanie dziennie, trzy próby. Zapisz, gdzie AI wygrywa, a gdzie odpuszczasz. Chcesz więcej: zapisz się na 01 AI 101 (link w wiadomości po spotkaniu). Copilot Chat: copilot.cloud.microsoft.
 
 ## Dalej na własną rękę
 
@@ -40,8 +40,16 @@ Jedno zwykłe zadanie dziennie, trzy próby. Zapisz, gdzie AI wygrywa, a gdzie o
 | Wywiady i rozmowy | [Terence Tao u Dwarkesha Patela](https://dwarkesh.com/p/terence-tao) · [prof. Andrzej Dragan w didaskaliach](https://www.youtube.com/watch?v=QalHlv3LbuY) | EN · PL |
 | Debaty | [Will AI Make Work Obsolete? (Open to Debate)](https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work) · [Czy sztuczna inteligencja pomoże Polsce?](https://www.youtube.com/watch?v=xioRP0tHigU) | EN · PL |
 
-Więcej, z opisami i zastrzeżeniami: [biblioteka materiałów otwartych](../../../docs/materialy-otwarte.md).
+Uwaga: materiały dostawców uczą ich własnych narzędzi; podcast AI CODZIENNIE czyta sklonowany głos; panel o Polsce jest z 2023 r. Pełna lista z opisami: biblioteka materiałów otwartych cyklu (u trenera).
+
+## Sprawdź sam: historia z Riemannem
+
+- [Oświadczenie Lean FRO i Mathlib, 21.11.2026](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/)
+- [Strona weryfikacji A. Sutherlanda, MIT](https://math.mit.edu/~drew/grh/)
+- [TechCrunch, 20.11.2026](https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/)
+
+Status: dowód sprawdzony formalnie; zrozumienie i recenzja matematyków otwarte.
 
 ## Cykl
 
-Kick-off to wejście. Dalej: A Każdy (01–04), B Chapter Leader (A i 05), E Product Owner (A i 12), C Twórca (A, 06, 07, 10), D Dane (A, 06, 08, 09, 10). Opisy: [one-pagery](../../../one-pagery/README.md).
+Kick-off to wejście. Dalej: A Każdy (01–04), B Chapter Leader (A i 05), E Product Owner (A i 12), C Twórca (A, 06, 07, 10), D Dane (A, 06, 08, 09, 10). Opisy ścieżek i zapisy: link w wiadomości po spotkaniu.

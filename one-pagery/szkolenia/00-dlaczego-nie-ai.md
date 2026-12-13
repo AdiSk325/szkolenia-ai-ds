@@ -10,7 +10,7 @@
 
 ## Główny cel
 
-Po tym szkoleniu uczestnik spróbował AI w jednym prostym zadaniu ze swojego dnia co najmniej trzy razy, za trzecim razem z zasadami, kontekstem, formą i oczekiwaniem, ocenił, czy AI w tym zadaniu wygrywa, i ma trzy bezpłatne materiały, od których zacznie szukać dalej.
+Po tym szkoleniu uczestnik spróbował AI w jednym prostym zadaniu ze swojego dnia co najmniej trzy razy, za trzecim razem z zasadami, kontekstem, formą i oczekiwaniem, ocenił, czy AI w tym zadaniu wygrywa, i wybrał z listy bezpłatnych materiałów jeden, od którego zacznie szukać dalej.
 
 ## Tematyka
 
@@ -22,7 +22,7 @@ Po tym szkoleniu uczestnik spróbował AI w jednym prostym zadaniu ze swojego dn
 
 ## Jak to wygląda
 
-Zaczynamy od nagrania: ta sama prośba w trzech próbach. Potem 12 minut ćwiczenia na Twoim zadaniu i dwie anonimowe ankiety. Teza, którą sprawdzamy: „W prostym codziennym zadaniu trzecia próba, z zasadami, kontekstem, formą i oczekiwaniem, wygrywa częściej niż pierwsza.”
+Zaczynamy od nagrania: ta sama prośba w trzech próbach. Potem 14 minut ćwiczenia na Twoim zadaniu i dwie anonimowe ankiety. Teza, którą sprawdzamy: „W prostym codziennym zadaniu trzecia próba, z zasadami, kontekstem, formą i oczekiwaniem, wygrywa częściej niż pierwsza.”
 
 ## Gdzie AI nie pomaga
 

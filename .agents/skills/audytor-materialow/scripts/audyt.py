@@ -460,6 +460,9 @@ def pakiet(mod_dir: Path, kto: str) -> str:
             out += keep
         for p in sorted((mod_dir / "materialy").glob("sciaga*.md")):
             out += [f"\n## Handout ({rel(p)})\n", read(p)]
+        for pat in ("teksty-do-czatu*.md", "*cwiczeniow*.md"):
+            for p in sorted((mod_dir / "materialy").glob(pat)):
+                out += [f"\n## Uczestnik widzi w czacie lub dostaje ({rel(p)})\n", read(p)]
         sc = mod_dir / "video" / "scenariusz.md"
         if sc.exists():
             out += [f"\n## Film ({rel(sc)})\n", read(sc)]
