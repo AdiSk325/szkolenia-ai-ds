@@ -32,6 +32,7 @@ Oznaczenia w kolumnie „Język”: **PL**, **EN**, **PL/EN** (interfejs po pols
 | MO-D11 | [Ollama: quickstart](https://docs.ollama.com/quickstart.md) | Ollama | EN | dokumentacja, instalacja na macOS, Windows, Linux | 11 | Lokalny model wymaga kilku GB pamięci i zgody IT na instalację | 2026-12-13 |
 | MO-D12 | [Transform your business with Microsoft AI](https://learn.microsoft.com/en-gb/training/paths/transform-your-business-with-microsoft-ai) | Microsoft Learn | EN | ścieżka online, 4 moduły, poziom podstawowy, dla liderów biznesu | 05 | Dostawca; o strategii i skalowaniu AI w organizacji, bez modułu o prowadzeniu ludzi; strona nie podaje czasu | 2026-12-13 |
 | MO-D13 | [Sztuczna inteligencja i zarządzanie produktem: co musisz wiedzieć](https://www.atlassian.com/pl/agile/product-management/pm-and-ai) | Atlassian (Axel Sooriah) | PL | artykuł, kilkanaście minut, bez daty publikacji | 12 | Dostawca, mocno promuje własne narzędzia (Jira, Confluence, Rovo); liczby z badania Atlassian bez niezależnej weryfikacji. Dobry przegląd zastosowań w pracy produktowej po polsku | 2026-12-13 |
+| MO-D14 | [Add skills to your declarative agent in Agent Builder](https://learn.microsoft.com/pl-pl/plugins/agent-builder-add-skills) | Microsoft Learn | EN (interfejs PL) | dokumentacja, kilka minut czytania, aktualizacja 16.11.2026 | 04, 07 | Dostawca opisuje własne narzędzie; dostępność zależy od administratora firmy; treść po angielsku | 2026-12-13 |
 
 ## 2. Kursy i szkolenia
 
@@ -60,13 +61,14 @@ Oznaczenia w kolumnie „Język”: **PL**, **EN**, **PL/EN** (interfejs po pols
 | MO-W2 | [Terence Tao: Kepler, Newton, and the true nature of mathematical discovery](https://dwarkesh.com/p/terence-tao) | Dwarkesh Patel | EN | wywiad, ok. 1 h 20 min, 20.03.2026 | 00, 03, 07 | Teza: generowanie pomysłów tanieje, wąskim gardłem jest weryfikacja. Głos jednego matematyka | 2026-12-13 |
 | MO-W3 | [Dokąd zmierza sztuczna inteligencja? prof. Andrzej Dragan (didaskalia #159)](https://www.youtube.com/watch?v=QalHlv3LbuY) | didaskalia | PL | rozmowa, ok. 2,5 h, 9.11.2025 | 00, 01, 05 | Mocne opinie jednego fizyka; to rozmowa, nie przegląd badań | 2026-12-13 |
 | MO-W4 | [AI w polskim biznesie: entuzjazm, efektywność i cienka granica bezpieczeństwa](https://www.forbes.pl/inwestowanie/jak-ai-zmienia-polski-biznes-praktyczne-korzysci-i-ukryte-ryzyka-podcast/e9qvg8f) | Forbes Polska, rozmowa z menedżerami Audioteki, PKO, Comarchu i Santandera | PL | podcast wideo, 29.05.2025; długość niepodana na stronie | 05 | Głosy menedżerów dużych firm, nie badanie; o zespołach i zasadach mało, więcej o produktywności i bezpieczeństwie; z 2025 r. | 2026-12-13 |
+| MO-W5 | [Don't Build Agents, Build Skills Instead](https://www.youtube.com/watch?v=CEvIs9y1uog) | Barry Zhang, Mahesh Murag (Anthropic), AI Engineer Code 2025 | EN | wystąpienie, 16 min | 04, 07 | Autorzy formatu mówią o własnym pomyśle; część przykładów dla programistów | 2026-12-13 |
 
 ## 5. Debaty
 
 | ID | Materiał | Kto | Język | Forma i czas | Moduły | Zastrzeżenie | Sprawdzone |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | MO-B1 | [The Hopkins Forum: Will AI Make Work Obsolete?](https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work) | Open to Debate (dawniej Intelligence Squared U.S.) | EN | debata oksfordzka, 25.02.2026 (Yang i Johnson przeciw Hughesowi i Chowdhury) | 00, 05, 12 | Perspektywa rynku pracy w USA; wynik głosowania sali to nie dowód | 2026-12-13 |
-| MO-B2 | [Czy sztuczna inteligencja pomoże Polsce? (A. Dragan, A. Przegalińska, A. Suchwałko)](https://www.youtube.com/watch?v=xioRP0tHigU) | Kanał Otwarty, konferencja Upgrade'23 | PL | panel, ok. 55 min, 19.12.2023 | 00, 05, 12 | Z 2023 r.; to panel z różnymi zdaniami, nie debata z głosowaniem | 2026-12-13 |
+| MO-B2 | [Czy sztuczna inteligencja pomoże Polsce? (A. Dragan, A. Przegalińska, A. Suchwałko)](https://www.youtube.com/watch?v=xioRP0tHigU) | Kanał Otwarty, konferencja Upgrade'23 | PL | panel, ok. 55 min, 19.12.2023 | 00, 04, 05, 12 | Z 2023 r.; to panel z różnymi zdaniami, nie debata z głosowaniem | 2026-12-13 |
 | MO-B3 | [Open to Debate](https://podcasts.apple.com/lr/podcast/open-to-debate/id216713308) (np. „Should We Stop Trusting AI Agents with Our Information?”) | John Donvan | EN | cotygodniowe debaty, ok. 50 min | 04, 07 | Nie każdy odcinek dotyczy AI; wybierz tytuł z AI w nazwie | 2026-12-13 |
 
 ## 6. Artykuły i przewodniki (dodatkowo)

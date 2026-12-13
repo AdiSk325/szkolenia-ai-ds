@@ -109,7 +109,7 @@ Wędka dla zainteresowanych (kryterium T9). Nie powtarzamy na szkoleniu tego, co
 
 ## Powiązania w cyklu
 
-- Korzysta z: 04: karta skilla; 06: plik instrukcji repo i cykl pracy z agentem
+- Korzysta z: 04 (v1 z 13.12.2026: plik SKILL.md, test na pięciu przypadkach w porównaniu z promptem, test bez autora; ten sam format w repozytorium); 06: plik instrukcji repo i cykl pracy z agentem. Przy pełnej budowie 07 żywym przykładem są skille, którymi powstaje ten cykl: [.agents/skills/](../../.agents/skills/) (orkiestrator, oceniający w czystym kontekście, skrypty kontrolne)
 - Przygotowuje do: 09 (agenci w Databricks), 10 (projekt końcowy)
 - Mapa całego cyklu: [docs/mapa-programu.md](../../docs/mapa-programu.md)
 

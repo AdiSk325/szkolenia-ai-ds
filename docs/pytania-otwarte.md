@@ -61,3 +61,10 @@ Szczegółowe pytania pogrupowane tematycznie są poniżej.
 - [ ] Czy uczestnik modułu 12 może na szkoleniu wkleić do Copilot Chat pozycję z własnego backlogu (bez nazw klientów i danych osobowych)? Do decyzji ćwiczenie 3 domyślnie pracuje na historyjce zapasowej.
 - [ ] Nagranie pokazu i test ćwiczeń 1 i 2 modułu 12 w Copilot Chat bez licencji Microsoft 365 Copilot (właściciel: Adrian); wynik do `moduly/12-product-owner-z-ai/materialy/klucze-trenera.md`.
 - [ ] Linki do ankiet modułu 12 („przed”, „Wynik ćwiczenia 1”, „Czy AI dobrze policzyło?”, „po”, po 30 dniach) i kto je zakłada.
+
+## Dodane 13.12.2026 (moduł 04 v1, podstawa szkolenia o budowaniu skilli)
+
+- [ ] Czy administrator włączył Agent Builder w Copilot Chat i czy użytkownicy mogą dodawać skille (pliki SKILL.md) do własnych agentów? Od tego zależy wariant A ćwiczeń modułu 04; wariant B (treść pliku wklejona do rozmowy) działa zawsze.
+- [ ] Gdzie zespoły mają trzymać wspólne skille i kto zatwierdza agentów z dostępem do danych albo z możliwością wysyłania wiadomości?
+- [ ] Test ćwiczeń 1 i 2 modułu 04 w Copilot Chat bez licencji Microsoft 365 Copilot (właściciel: Adrian); wynik do `moduly/04-skille-i-agenci-bez-kodu/materialy/klucze-trenera.md`.
+- [ ] Moduł 07 (twórcy, skille w kodzie) zostaje szkicem; czy budować go teraz na bazie 04 v1 i skilli z `.agents/skills/` jako żywego przykładu?

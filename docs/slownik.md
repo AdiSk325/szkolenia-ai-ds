@@ -26,7 +26,7 @@ Kolumna „Moduł” mówi, gdzie pojęcie pada po raz pierwszy i gdzie wraca.
 | Pojęcie | Co to jest | Moduł |
 | --- | --- | --- |
 | AI, sztuczna inteligencja | Szeroka dziedzina. Na szkoleniach mówimy głównie o modelach językowych i narzędziach na nich zbudowanych | 01 |
-| Zadanie kotwica | Jedno powtarzalne zadanie uczestnika (co tydzień, co najmniej 20 minut), na którym przez cały cykl sprawdza AI: z AI i bez AI, z pomiarem czasu i jakości. Pojęcie cyklu, nie branżowe | 00, 01, 05, 12 |
+| Zadanie kotwica | Jedno powtarzalne zadanie uczestnika (co tydzień, co najmniej 20 minut), na którym przez cały cykl sprawdza AI: z AI i bez AI, z pomiarem czasu i jakości. Pojęcie cyklu, nie branżowe | 00, 01, 04, 05, 12 |
 | Model językowy, LLM | Model (Large Language Model) wytrenowany na ogromnej ilości tekstu, który przewiduje kolejne fragmenty tekstu na podstawie tego, co dostał. Z tej prostej zasady biorą się zarówno jego umiejętności, jak i błędy | 01 |
 | Token | Kawałek tekstu, na którym pracuje model (słowo, część słowa, znak). Za tokeny płaci się w API i w tokenach mierzy się okno kontekstowe. Polski tekst zużywa zwykle więcej tokenów niż angielski | 01, 02 |
 | Okno kontekstowe, kontekst | Wszystko, co model „widzi” naraz: instrukcje, rozmowa, wklejone pliki. Co się nie mieści albo nie zostało podane, tego model nie wie | 01, 03 |
@@ -98,7 +98,7 @@ Ten sam model może być dostępny na kilka sposobów, a od sposobu dostępu zal
 | Pojęcie | Co to jest | Moduł |
 | --- | --- | --- |
 | Prompt | Polecenie dla modelu. Dobry prompt ma cel, kontekst, przykład, format i kryteria | 03 |
-| Instrukcja stała | Polecenie, które narzędzie dołącza do każdej rozmowy (custom instructions, pamięć, projekt) | 03 |
+| Instrukcja stała | Polecenie, które narzędzie dołącza do każdej rozmowy (custom instructions, pamięć, projekt) | 03, 04 |
 | Pamięć | Funkcja chatbota, która zapamiętuje fakty między rozmowami. Nie zawsze działa niezawodnie, dlatego ją testujemy | 03 |
 | Projekt | Przestrzeń w chatbocie z własnymi plikami i instrukcjami dla serii rozmów | 02, 03 |
 | Skill | Spakowana procedura wielokrotnego użytku: instrukcja, przykłady, czasem skrypty, w otwartym formacie `SKILL.md`. Agent wczytuje go, gdy zadanie pasuje | 04, 07 |
@@ -119,7 +119,7 @@ Ten sam model może być dostępny na kilka sposobów, a od sposobu dostępu zal
 | Frameworki agentowe w kodzie | Biblioteki do budowy agentów w Pythonie lub innych językach. Przykłady: LangGraph, CrewAI, Microsoft Agent Framework (następca AutoGen i Semantic Kernel), SDK dostawców (OpenAI Agents SDK, Claude Agent SDK, Antigravity SDK) | 07 |
 | Agent Bricks | Narzędzie Databricks do budowy i ewaluacji agentów na danych w Unity Catalog | 09 |
 | OpenClaw | Otwartoźródłowy agent osobisty uruchamiany na własnym komputerze lub serwerze (dawniej Clawdbot, potem Moltbot; nazwa od stycznia 2026). Łączy model (np. Claude, GPT) z plikami, przeglądarką, skryptami i komunikatorami (WhatsApp, Telegram, Slack). Bardzo popularny, ale niebezpieczny w domyślnej konfiguracji: szerokie uprawnienia, odnotowane nadużycia w rynku skilli. Dobry przykład do rozmowy o ryzykach agentów | 07, 11 |
-| Prompt injection | Atak, w którym złośliwe polecenie ukryte w treści (mailu, stronie, dokumencie) przejmuje agenta | 07 |
+| Prompt injection | Atak, w którym złośliwe polecenie ukryte w treści (mailu, stronie, dokumencie) przejmuje agenta | 04, 07 |
 
 ## 7. AI w kodowaniu
 

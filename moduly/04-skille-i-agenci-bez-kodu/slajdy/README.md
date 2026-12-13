@@ -1,31 +1,41 @@
 # Plan slajdów: 04. Skille i agenci bez kodu
 
-Jedna myśl na slajd, tekst co najmniej 40 px, źródła w notatkach, oznaczenie rodzaju źródła na slajdzie. Budżet: około 1 slajdu głównego na 4–5 minut mówienia, ćwiczenia mają jeden slajd z instrukcją.
+Talia v1 (13.12.2026): 21 slajdów głównych i appendix. Slajd wspiera narrację trenera: forma szkolenia (czasy, agenda, numery ćwiczeń) jest w notatkach, nie na slajdach (zasada 12, kryteria S7 i S8). Puenty odsłaniane na klik (`fragment`).
 
-| # | Blok | Myśl slajdu (jedno zdanie) | Kadr | Źródło i oznaczenie | Status |
-| --- | --- | --- | --- | --- | --- |
-| 1 | Otwarcie | Za 2 godziny masz pierwszy skill, który działa bez Ciebie | agenda i obietnica |  | do zrobienia |
-| 2 | Demo | Agent robi zadanie od pliku do gotowego dokumentu | nagranie |  | do zrobienia |
-| 3 | Teza | Robisz coś trzeci raz? Zamień to w skill | kadr z tezą |  | do zrobienia |
-| 4 | Drabina | Prompt, instrukcja, skill, agent, automatyzacja: każdy szczebel to mniej Twojej pracy i więcej odpowiedzialności | schemat budowany krok po kroku |  | do zrobienia |
-| 5 | Drabina | Skill: procedura, którą AI wczytuje, gdy zadanie pasuje | przykład karty |  | do zrobienia |
-| 6 | Drabina | Agent: AI, które samo planuje kroki i używa narzędzi | schemat: cel → plan → narzędzia → wynik |  | do zrobienia |
-| 7 | Narzędzia | Gdzie to zbudować u nas | zrzuty ekranu narzędzi dostępnych w firmie |  | do zrobienia |
-| 8 | Narzędzia | Kolejny szczebel: automatyzacje w Copilot Studio i n8n | zrzut ekranu przepływu | słownik, sekcja 6 | do zrobienia |
-| 9 | Ćwiczenie 1 | Karta skilla dla Twojego zadania kotwicy | instrukcja + karta |  | do zrobienia |
-| 10 | Ćwiczenie 2 | Zbuduj i przetestuj na 5 przypadkach | instrukcja + tabela testów |  | do zrobienia |
-| 11 | Ćwiczenie 2: wynik | Skill zadziałał w X z 5 przypadków. Czas zadania: 02 → 03 → 04 | wykres trzech punktów | własny pomiar | do zrobienia |
-| 12 | Ryzyka | Agent z dostępem do wysyłki i danych potrzebuje Twojej zgody przed każdym ruchem | kadr: człowiek w pętli |  | do zrobienia |
-| 13 | Ryzyka | Błąd agenta w kroku 1 przechodzi do kroku 5 | schemat kaskady |  | do zrobienia |
-| 14 | Granica | Zadanie robione raz nie potrzebuje skilla | kadr |  | do zrobienia |
-| 15 | Zamknięcie | Daj swój skill jednej osobie z zespołu. Liderzy: moduł 05, techniczni: moduł 06 | wezwanie do działania + ankieta |  | do zrobienia |
+- Podgląd talii (prywatny, do prowadzenia z przeglądarki): https://claude.ai/artifact/JKLhUgrXdT3WzveRTLabLu
+- Źródło: [v1/zrodlo/](v1/zrodlo/) (deck.json, deck.css, slides/*.html z notatkami w `<aside>`)
+- Eksporty: [prezentacja-v1.html](v1/prezentacja-v1.html), [prezentacja-v1.pdf](v1/prezentacja-v1.pdf) (plan B), [notatki-prowadzacego-v1.md](v1/notatki-prowadzacego-v1.md)
 
-Kadr: demo (nagranie), zrzut ekranu, jedna liczba, obraz, pytanie do sali, schemat poglądowy. Liczby oznaczone „własny pomiar” uzupełniamy wynikami grupy na żywo albo z poprzedniej edycji.
+| # | Id | Myśl slajdu | Źródło i oznaczenie |
+| --- | --- | --- | --- |
+| 1 | cover | Przepis, który działa bez Ciebie | |
+| 2 | plik | Nagłówek prawdziwego SKILL.md z repozytorium cyklu: co to jest? | .agents/skills/krytyk-uczestnika |
+| 3 | siedem | Ten plik znalazł 7 ważnych uwag w szkoleniu dla PO | własny pomiar |
+| 4 | trzeci-raz | Ten sam prompt trzeci raz, za każdym razem inny | |
+| 5 | teza | Skill przechodzi więcej przypadków testowych niż prompt | teza do sprawdzenia |
+| 6 | drabina | Prompt, instrukcja stała, skill, agent, automatyzacja | MO-D9 [dokumentacja] w notatkach |
+| 7 | gdzie | Jeden plik, wiele narzędzi; zawsze działa wklejenie do rozmowy | Microsoft Learn [dokumentacja], Anthropic [doniesienie] |
+| 8 | anatomia | Opis mówi, kiedy. Reszta mówi, jak | |
+| 9 | cw1 | Skill do notatek ze spotkań | ćwiczenie 1 |
+| 10 | cw2 | Pięć notatek, dwie rundy | ćwiczenie 2 |
+| 11 | kryteria | Zaliczony, gdy: trzy kryteria | ćwiczenie 2 |
+| 12 | wynik | Ile z pięciu: prompt, skill | własny pomiar grupy |
+| 13 | tylko-prompt | „To tylko zapisany prompt.” Tak, plus opis, kryteria, testy, druga osoba | kontrargument |
+| 14 | cw3 | Twój skill bez autora | ćwiczenie 3 |
+| 15 | agent | Agent: skill plus narzędzia; narzędzia to uprawnienia | |
+| 16 | polecenia | Mail, który czyta agent, może wydawać mu polecenia | OWASP 2025 [raport] |
+| 17 | granica | Bez człowieka agent nie wysyła, nie zmienia danych, nie decyduje o ludziach | |
+| 18 | wlasciciel | Skill zespołu ma właściciela | kąt lidera |
+| 19 | trzydziesci-dni | Najbliższe 30 dni | zadanie kotwica |
+| 20 | wedka | Gdzie szukać dalej | biblioteka materiałów otwartych |
+| 21 | finale | Zdanie działa u Ciebie. Plik działa bez Ciebie | klamra |
 
 ## Appendix
 
-Slajdy, które nie wspierają zdania „Po tym szkoleniu uczestnik…”, ale mogą się przydać przy pytaniach.
-
-## Pliki
-
-Tu trafiają pliki prezentacji (`.pptx`, eksport PDF) i nagrania demo albo linki do nich.
+| Id | Po co |
+| --- | --- |
+| sep-app | separator |
+| standard | skąd format SKILL.md (Anthropic, GitHub, fundacja przy Linux Foundation) |
+| licencje | co działa w Copilot Chat bez licencji Microsoft 365 Copilot |
+| przyklad | skrót przykładowego skilla (pokazywać dopiero po ćwiczeniu 2) |
+| zrodla | źródła |

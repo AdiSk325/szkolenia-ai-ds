@@ -1,57 +1,64 @@
 # 04. Skille i agenci bez kodu
 
-**Robisz coś trzeci raz? Zamień to w skill.**
+**Zapisz swój najlepszy prompt tak, żeby działał bez Ciebie.**
 
 | | |
 | --- | --- |
-| Dla kogo | A, B, C, D (wszyscy) |
-| Czas i forma | 120 min, warsztat przy komputerach |
-| Wymagania | 03 |
+| Dla kogo | Wspólny rdzeń: wszystkie ścieżki (A, B, C, D, E) |
+| Czas i forma | 120 min, warsztat online w Teams z pracą indywidualną i w parach albo stacjonarnie przy komputerach |
+| Wymagania | 03 Prompty i instrukcje (zalecane 00) |
 
 ## Główny cel
 
-Po tym szkoleniu uczestnik zamienia zadanie, które robi trzeci raz, w skill lub prostego agenta, testuje go na 5 przypadkach i wie, kiedy agent potrzebuje człowieka w pętli.
+Po tym szkoleniu wychodzisz ze swoim pierwszym skillem zapisanym jako plik SKILL.md: sprawdzonym na pięciu przypadkach w porównaniu z jednozdaniowym promptem i przekazanym drugiej osobie, która użyła go bez Twoich wyjaśnień. Wiesz, kiedy wystarczy prompt, kiedy warto zrobić skill, a kiedy agenta, i czego agent nie robi bez człowieka.
 
 ## Tematyka
 
-- Drabina autonomii: prompt, instrukcja, skill, agent, automatyzacja
-- Gdzie budować bez kodu: narzędzia dostępne w firmie, Copilot Studio, n8n
-- Karta skilla: wejście, kroki, wyjście, kryteria, przypadki brzegowe
-- Budowa i test skilla na 5 przypadkach
-- Ryzyka agentów: uprawnienia, dane, kaskada błędów, człowiek w pętli
+- Drabina: prompt, instrukcja stała, skill, agent, automatyzacja
+- Plik SKILL.md: opis „kiedy użyć”, kroki, forma wyniku, zasady, przykład; otwarty format, który działa w wielu narzędziach, także w Copilot Chat
+- Test na pięciu przypadkach: czy skill wygrywa z promptem
+- Test bez autora: czy skill działa u kogoś innego
+- Agent i granica: narzędzia to uprawnienia, ukryte polecenia w treści z zewnątrz, człowiek w pętli
 
 ## Jak to wygląda
 
-Zaczynamy od demonstracji na prawdziwym zadaniu, potem ćwiczenia na Twoich zadaniach (liczba ćwiczeń: 2). Teza, którą sprawdzamy: „Jeśli robisz coś trzeci raz, zamień to w skill.”.
+Zaczynamy od pliku tekstowego, który przeczytał materiały innego szkolenia i znalazł w nich siedem ważnych problemów. Potem trzy ćwiczenia, bez programowania: piszesz skill do notatek ze spotkań, sprawdzasz go na pięciu notatkach (wymyślonych) raz z promptem, raz ze skillem, a na koniec piszesz skill dla swojego zadania i dajesz go partnerowi. Teza, którą sprawdzamy na sali: „Skill przechodzi więcej przypadków testowych niż jednozdaniowy prompt.”
 
 ## Gdzie AI nie pomaga
 
-Agent nie powinien sam wysyłać wiadomości na zewnątrz, zmieniać danych produkcyjnych ani podejmować decyzji o ludziach. Zadanie robione raz nie potrzebuje skilla.
+Zadanie robione raz nie potrzebuje skilla. Skill nie naprawi procesu, który każdy w zespole robi inaczej. Agent nie wysyła niczego na zewnątrz, nie zmienia danych w systemach i nie decyduje o ludziach bez Twojej zgody.
 
 ## Miejsce w cyklu
 
-- Korzysta z: 03: instrukcja z checklistą
-- Przygotowuje do: 05 (liderzy), 06 (techniczni), 07: skille w kodzie zamiast w interfejsie
+- Korzysta z: 03 (prośba w czterech częściach, instrukcja stała)
+- Przygotowuje do: 05 (wspólne skille zespołu), 12 (szablon historyjki jako skill), 06 i 07 (skille w repozytorium, ze skryptami i ewaluacją)
 
 ## Co wynosisz
 
-- Pierwszy skill lub agent dla Twojego zadania kotwicy
-- Wynik testu X/5 i czas zadania ze skillem
-- Wiedzę, kiedy agent musi poczekać na Twoją zgodę
+- Plik SKILL.md dla Twojego zadania kotwicy, poprawiony po pytaniach partnera
+- Wynik testu: ile z pięciu przypadków zaliczył prompt, ile skill
+- Ściągę z szablonem SKILL.md i przykładowym skillem
+- Plan na 30 dni: pięć własnych przypadków i jedna osoba, która używa Twojego skilla
 
 ## Przygotuj przed szkoleniem
 
-- Instrukcja z checklistą z modułu 03
+- Jedno zadanie, które robisz co tydzień (Twoje zadanie kotwica), opisane w dwóch zdaniach, bez danych klientów
+- Dostęp do Copilot Chat na koncie firmowym
 
 ## Dalej na własną rękę
 
 Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: [biblioteka materiałów otwartych](../../docs/materialy-otwarte.md).
 
-- **EN** [Copilot skilling center](https://adoption.microsoft.com/copilot/skilling-center): materiały Microsoft o agentach i automatyzacji
-- **EN** [Anthropic Academy: AI Fluency: Framework & Foundations](https://anthropic.skilljar.com/): Anthropic Academy ma też krótki kurs o skillach
-- **EN** [Hard Fork](https://podcasts.apple.com/us/podcast/id1528594034): komentarz do zmian w agentach
-- **EN** [Terence Tao: Kepler, Newton, and the true nature of mathematical discovery](https://dwarkesh.com/p/terence-tao): generowanie jest tanie, sprawdzanie drogie: test skilla na 5 przypadkach
-- **EN** [Open to Debate](https://podcasts.apple.com/lr/podcast/open-to-debate/id216713308): debata o zaufaniu do agentów
-- **PL** [AI CODZIENNIE, czyli co słychać w sztucznej inteligencji](https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig): po polsku: krótkie wiadomości
+- **EN** [Add skills to your declarative agent in Agent Builder](https://learn.microsoft.com/pl-pl/plugins/agent-builder-add-skills): jak dodać SKILL.md do agenta w Copilot Chat (polski interfejs, treść po angielsku)
+- **EN** [Copilot skilling center](https://adoption.microsoft.com/copilot/skilling-center): materiały Microsoft o agentach
+- **EN** [Building effective AI agents](https://www.anthropic.com/engineering/building-effective-agents): kiedy agent, a kiedy prosty przepis
+- **EN** [Anthropic Academy: AI Fluency](https://anthropic.skilljar.com/): kurs o nawykach pracy z AI
+- **EN** [Don't Build Agents, Build Skills Instead](https://www.youtube.com/watch?v=CEvIs9y1uog): 16 minut od autorów formatu
+- **EN** [Hard Fork](https://podcasts.apple.com/us/podcast/id1528594034): podcast o zmianach w AI, także o agentach
+- **EN** [Open to Debate](https://podcasts.apple.com/lr/podcast/open-to-debate/id216713308): debaty, m.in. o zaufaniu do agentów
+- **PL** [AI CODZIENNIE, czyli co słychać w sztucznej inteligencji](https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig): krótko o AI po polsku
+- **PL** [Czy sztuczna inteligencja pomoże Polsce?](https://www.youtube.com/watch?v=xioRP0tHigU): panel o AI w gospodarce
+
+Po polsku nie znaleźliśmy sprawdzonego kursu ani rozmowy o skillach (stan 13.12.2026).
 
 Konspekt trenera: [moduly/04-skille-i-agenci-bez-kodu](../../moduly/04-skille-i-agenci-bez-kodu/README.md)
