@@ -10,10 +10,12 @@ Jedna strona na poniedziałek po szkoleniu.
 
 | Element | Przykład |
 | --- | --- |
-| Cel | Przygotuj mnie do rozmowy 1:1 |
-| Kontekst | Osoba jest u nas 8 miesięcy, kwartał temu zmieniła zespół |
-| Materiał | Notatki z poprzedniego 1:1 (bez nazwisk) |
-| Wynik | 5 tematów z pytaniem otwartym, pół strony |
+| Cel | Agenda przeglądu kwartału chaptera |
+| Kontekst | 6 osób, 2 projekty, jeden opóźniony |
+| Materiał | Notatki z 3 ostatnich spotkań (bez nazwisk) |
+| Wynik | 45 minut, 4 punkty, pytanie do każdego |
+
+Co wklejać, dopóki nie ma firmowych zasad: tylko to, co bez szkody mogłoby trafić do maila do całej firmy. Bez nazwisk, danych klientów, ocen pracowników i umów.
 
 ## Twój Copilot Chat bez dodatkowej licencji (stan na 13.12.2026)
 
@@ -26,10 +28,10 @@ Trudna rozmowa i feedback · decyzje o ludziach · nauka od zera · dane czerwon
 
 ## Trzy kroki do piątku
 
-1. Zrób zadanie kotwicę z AI jeszcze 2 razy. Zmierz czas razem ze sprawdzeniem wyniku i wpisz go w arkuszu cyklu.
+1. Zmierz zadanie kotwicę raz bez AI i dwa razy z AI, razem ze sprawdzeniem wyniku. Wpisz czasy w arkuszu cyklu.
 2. Zadaj zespołowi jedno pytanie: „Które zadania chcesz oddać AI?”, „Jak mówimy o pracy zrobionej z AI?” albo „Czego musisz umieć bez AI?”.
 3. Zapisz zespół na moduł 01 i zdecyduj, kto pójdzie dalej ścieżką C (Twórca) albo D (Dane).
 
 ## Co dalej w cyklu
 
-01 AI 101 → 02 Chatboty → 03 Prompty i instrukcje → 04 Skille bez kodu → 05 Lider zespołu z AI. Mapa: [docs/mapa-programu.md](../../../docs/mapa-programu.md).
+Ścieżka lidera (B): 01 AI 101, 02 Chatboty w praktyce, 03 Prompty i instrukcje, 04 Skille i agenci bez kodu, 05 Lider zespołu z AI, co 2 tygodnie. Ścieżki zespołu: A Każdy (01–04), C Twórca (A, 06, 07, 10), D Dane (A, 06, 08, 09, 10). Opisy ścieżek są w pakiecie startowym.

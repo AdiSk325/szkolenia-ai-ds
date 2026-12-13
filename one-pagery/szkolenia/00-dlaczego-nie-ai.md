@@ -10,11 +10,11 @@
 
 ## Główny cel
 
-Po tym szkoleniu uczestnik ma wybrane swoje zadanie kotwicę, zrobił na nim pierwszą próbę w Copilot Chat i ocenił ją według reguły „Spróbuj z AI. Zostań, jeśli wygrywa”, a w tym tygodniu wie, którą ścieżką cyklu wysłać swój zespół.
+Po tym szkoleniu uczestnik ma wybrane swoje zadanie kotwicę, zrobił na nim pierwszą próbę w Copilot Chat i ocenił ją według reguły „Spróbuj z AI. Zostań, jeśli wygrywa”, a w tym tygodniu wie, którą ścieżką cyklu wysłać swój zespół i od jakiego pytania zacząć z nim rozmowę o AI.
 
 ## Tematyka
 
-- Zwykły poniedziałek lidera zrobiony w Copilot Chat na Twoich oczach
+- Zwykły poniedziałek lidera: notatka po spotkaniu zrobiona w Copilot Chat w 90 sekund
 - Reguła cyklu „Spróbuj z AI. Zostań, jeśli wygrywa” i dlaczego w tytule jest nawias
 - Gdzie AI działa, a gdzie nie: co mówią badania, a czego nie mówią
 - Co ma Twój Copilot Chat bez dodatkowej licencji, a czego nie ma
@@ -24,7 +24,7 @@ Po tym szkoleniu uczestnik ma wybrane swoje zadanie kotwicę, zrobił na nim pie
 
 ## Jak to wygląda
 
-Zaczynamy od pokazu na prawdziwym zadaniu, w środku godziny robisz jedną próbę na swoim zadaniu (ćwiczenie: 1). Teza, którą sprawdzamy: „Przy większości powtarzalnych zadań lidera AI daje co najmniej remis już przy pierwszej próbie.”
+Zaczynamy od pokazu na typowym zadaniu lidera, w środku godziny robisz jedną próbę na swoim zadaniu (ćwiczenie: 1). Teza, którą sprawdzamy: „Przy większości powtarzalnych zadań lidera AI daje co najmniej remis już przy pierwszej próbie.”
 
 ## Gdzie AI nie pomaga
 

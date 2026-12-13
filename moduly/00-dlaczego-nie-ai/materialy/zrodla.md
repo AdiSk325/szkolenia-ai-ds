@@ -14,9 +14,14 @@ Oznaczenia według [docs/zrodla-i-oznaczenia.md](../../../docs/zrodla-i-oznaczen
 | Programiści czuli się szybsi o 20%, a byli wolniejsi o 19% | Becker i in., METR, 10.07.2025, arXiv 2507.09089; aktualizacja 24.02.2026 https://metr.org/blog/2026-02-24-uplift-update/ | badanie | 16 osób, narzędzia z początku 2025 r. Aktualizacja z 2026 jest niejednoznaczna; nie mówimy „AI spowalnia” | 2026-12-12 |
 | Shopify: odruchowe używanie AI jako podstawowe oczekiwanie (appendix) | Memo Tobiego Lütke na X, 7.04.2025 https://x.com/tobi/status/1909231499448401946; Fortune, 8.04.2025 | doniesienie | Jedna firma, deklaracja, nie wynik | 2026-12-12 |
 | Duolingo „AI-first”, krytyka i przyznanie braku kontekstu (appendix) | Fortune, 18.08.2025 https://fortune.com/2025/08/18/duolingo-ceo-admits-controversial-ai-memo-did-not-give-enough-context-insists-company-never-laid-off-full-time-employees/ | doniesienie | Lekcja o komunikacji zmiany, nie dowód nieskuteczności AI | 2026-12-12 |
-| Wynik ćwiczenia 1 na sali: ilu liderów uznało, że AI wygrało pierwszą próbę | głosowanie w czacie, zapis w arkuszu cyklu | własny pomiar | Jedna próba, subiektywna ocena; to sygnał, nie dowód | na szkoleniu |
+| Appendix: Harvard × P&G, osoba z AI dorównała zespołowi bez AI (791 osób) | Dell'Acqua i in., „The Cybernetic Teammate”, Organization Science, 12.06.2026, DOI 10.1287/orsc.2025.20702 | badanie | Jedna firma, zadania produktowe; zespół z AI nie był istotnie lepszy w średniej | 2026-12-12 |
+| Appendix: 52% rozmów z Claude to wzmacnianie, 45% automatyzacja | Anthropic Economic Index, 15.01.2026 (dane z listopada 2025) https://www.anthropic.com/research/anthropic-economic-index-january-2026-report | badanie dostawcy | Dane jednego dostawcy, rozmowy z Claude.ai, nie Copilot Chat | 2026-12-13 |
+| Appendix: 43% najbardziej zaawansowanych użytkowników AI celowo robi część zadań bez AI (ogół: 30%) | Microsoft, 2026 Work Trend Index, 5.05.2026, za Fast Company https://fastcompany.com/91536348/ai-power-users-are-pulling-away-from-everyone-else-says-microsoft | raport | Ankieta dostawcy Copilota (ok. 20 tys. osób), nie eksperyment | 2026-12-13 |
+| Appendix: „95% pilotaży AI bez efektu” to złe odczytanie raportu | MIT Project NANDA, „The GenAI Divide”, 08.2025; krytyka: 80,000 Hours (2026), HPCwire/BigDATAwire 4.09.2025 | raport | Raport niezrecenzowany; używamy go tylko jako przestrogi | 2026-12-12 |
+| Wynik ćwiczenia 1 na sali: ilu liderów uznało, że AI wygrało pierwszą próbę | anonimowa ankieta Teams, zapis w arkuszu cyklu | własny pomiar | Jedna próba, subiektywna ocena; to sygnał, nie dowód | zbierany na każdej edycji |
 
 ## Handouty i dane
 
 - Ściąga dla uczestnika: [sciaga-00.md](sciaga-00.md)
-- Nagrania demo i test #hashtagów: [protokół](claude-docs/nagrania-demo-i-test-hashtagow.md)
+- Scenariusz nagrań v4: [nagrania-v4.md](nagrania-v4.md); test #hashtagów (appendix): [protokół z 12.12](claude-docs/nagrania-demo-i-test-hashtagow.md)
+- Notatka ćwiczeniowa: [notatka-cwiczeniowa.md](notatka-cwiczeniowa.md)
