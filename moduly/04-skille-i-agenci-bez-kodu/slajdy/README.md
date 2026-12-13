@@ -1,3 +1,35 @@
+# Plan slajdów: 04. Skille i agenci bez kodu (v2)
+
+Wersja alternatywna: jedna opowieść z metaforą przepisu babci. Styl: [docs/styl-wizualny.md](../../../docs/styl-wizualny.md). Kolumny „Akt” i „Typ kadru” są dla prowadzącego (kryteria A1, A5). Prezentacja: [v2/](v2/) ([PDF](v2/prezentacja-v2.pdf), [notatki](v2/notatki-prowadzacego-v2.md)) i wersja żywa: https://claude.ai/artifact/38BRk85xLhBkXMNvewt17y. Appendix: standard SKILL.md, licencje, przykładowy skill, źródła.
+
+| # | Akt | Myśl slajdu | Typ kadru | Źródło | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Wstęp | Babcia wie, ile to szczypta. Ty nie. | scena |  | v2 |
+| 2 | Wstęp | Plik, który przeczytał szkolenie: co to jest? | narzędzie |  | v2 |
+| 3 | Wstęp | 7 ważnych uwag do szkolenia dla PO | liczba | [własny pomiar] | v2 |
+| 4 | Wstęp | Ten sam prompt trzeci raz, za każdym razem inny | przed i po |  | v2 |
+| 5 | Wstęp | Spisany przepis przechodzi więcej przypadków niż zdanie z głowy | pytanie (teza) |  | v2 |
+| 6 | Budowanie | Wejdź tak wysoko, jak zadanie potrzebuje | animacja „Drabina” | schemat poglądowy | v2 |
+| 7 | Budowanie | Jeden przepis, wiele kuchni | schemat | Microsoft Learn, Anthropic | v2 |
+| 8 | Budowanie | Opis mówi, kiedy. Reszta mówi, jak. | animacja „Półka z przepisami” | schemat poglądowy | v2 |
+| 9 | Budowanie | Przepis ma sześć części | schemat odsłaniany |  | v2 |
+| 10 | Budowanie | Spisz przepis na notatki ze spotkań | ćwiczenie |  | v2 |
+| 11 | Kulminacja | Policz na pięciu przypadkach | animacja „Pięć przypadków” | schemat poglądowy | v2 |
+| 12 | Kulminacja | Pięć notatek, dwie rundy | ćwiczenie |  | v2 |
+| 13 | Kulminacja | Zaliczony, gdy… | ćwiczenie |  | v2 |
+| 14 | Kulminacja | Wasz wynik: ? / 5 i ? / 5 | wynik sali | [własny pomiar] | v2 |
+| 15 | Kulminacja | To tylko zapisany prompt? Tak, plus… | przed i po |  | v2 |
+| 16 | Kulminacja | Twój przepis bez autora | ćwiczenie |  | v2 |
+| 17 | Zakończenie | Agent: przepis plus narzędzia | schemat |  | v2 |
+| 18 | Zakończenie | Mail, który czyta agent, może wydawać mu polecenia | scena | OWASP [raport] | v2 |
+| 19 | Zakończenie | Bez człowieka agent nie… | schemat |  | v2 |
+| 20 | Zakończenie | Przepis zespołu ma właściciela | pytanie |  | v2 |
+| 21 | Zakończenie | Na najbliższe 30 dni + szablon | na wynos |  | v2 |
+| 22 | Zakończenie | Dalej na własną rękę | mapa | biblioteka | v2 |
+| 23 | Zakończenie | Zdanie działa u Ciebie. Przepis działa bez Ciebie. | klamra |  | v2 |
+
+---
+
 # Plan slajdów: 04. Skille i agenci bez kodu
 
 Talia v1 (13.12.2026): 21 slajdów głównych i appendix. Slajd wspiera narrację trenera: forma szkolenia (czasy, agenda, numery ćwiczeń) jest w notatkach, nie na slajdach (zasada 12, kryteria S7 i S8). Puenty odsłaniane na klik (`fragment`).

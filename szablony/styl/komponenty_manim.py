@@ -24,6 +24,7 @@ from manim import (
     FadeOut, GrowFromCenter, Indicate, LaggedStart, Line, Rectangle,
     RoundedRectangle, Scene, Star, Transform, VGroup, Write, ReplacementTransform,
     Square, Triangle, CurvedArrow, ValueTracker, always_redraw, rate_functions,
+    SurroundingRectangle,
 )
 
 from styl_manim import (

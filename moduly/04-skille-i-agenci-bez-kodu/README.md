@@ -1,6 +1,6 @@
 # 04. Skille i agenci bez kodu
 
-Konspekt trenera. Prezentacja v1: [PDF](slajdy/v1/prezentacja-v1.pdf), [HTML](slajdy/v1/prezentacja-v1.html), [notatki prowadzącego](slajdy/v1/notatki-prowadzacego-v1.md), wersja żywa https://claude.ai/artifact/JKLhUgrXdT3WzveRTLabLu. To szkolenie jest podstawą budowania skilli w cyklu: moduł 07 (twórcy, w kodzie) zakłada, że uczestnik zna kartę skilla, plik SKILL.md i test na pięciu przypadkach z tego modułu. Żywym przykładem są skille, którymi powstał ten cykl ([.agents/skills/](../../.agents/skills/)).
+Konspekt trenera. Prezentacja v2 (opowieść o przepisie babci, trzy animacje): [PDF](slajdy/v2/prezentacja-v2.pdf), [notatki prowadzącego](slajdy/v2/notatki-prowadzacego-v2.md), wersja żywa https://claude.ai/artifact/38BRk85xLhBkXMNvewt17y. Materiał dla uczestnika po szkoleniu: [po-szkoleniu.md](materialy/po-szkoleniu.md) ([PDF](materialy/po-szkoleniu.pdf)). Poprzednia wersja: [v1](slajdy/v1/). To szkolenie jest podstawą budowania skilli w cyklu: moduł 07 (twórcy, w kodzie) zakłada, że uczestnik zna kartę skilla, plik SKILL.md i test na pięciu przypadkach z tego modułu. Żywym przykładem są skille, którymi powstał ten cykl ([.agents/skills/](../../.agents/skills/)).
 
 | | |
 | --- | --- |
@@ -11,7 +11,7 @@ Konspekt trenera. Prezentacja v1: [PDF](slajdy/v1/prezentacja-v1.pdf), [HTML](sl
 | Liczba osób | 6–16 |
 | Wymagania wstępne | 03 (prośba w czterech częściach, instrukcja stała), zalecane 00 |
 | Narzędzia i dostępy | Copilot Chat na koncie firmowym (wystarczy bez licencji Microsoft 365 Copilot); Teams z pokojami i ankietami; opcjonalnie Agent Builder w Copilot Chat, jeśli administrator go włączył |
-| Status | v1 gotowa do pilotażu po teście w narzędziu i uzupełnieniu pytań otwartych |
+| Status | wersja alternatywna v2 do akceptacji trenera (13.12.2026); v1 zostaje jako wersja zapasowa; przed pilotażem test w narzędziu i pytania otwarte |
 | Fakty o narzędziach sprawdzone | 2026-12-13 (źródła w [materialy/zrodla.md](materialy/zrodla.md)); narzędzia zmieniają się co kwartał: powtórzyć przed każdą edycją |
 
 ## Po tym szkoleniu uczestnik…
@@ -35,6 +35,21 @@ Uczestnik potrafi:
 3. sprawdzić skill na pięciu przypadkach testowych (cztery typowe, jeden brzegowy) i porównać go z promptem
 4. przekazać skill drugiej osobie i poprawić go po jej pytaniach
 5. wskazać, czego agent nie robi bez człowieka (wysyłka na zewnątrz, zmiana danych, decyzje o ludziach) i dlaczego treść z zewnątrz może wydawać mu polecenia
+
+## Opowieść
+
+Jeden wątek (kryteria A1–A8): prompt z głowy działa, bo autor dopowiada resztę; skill to ten sam przepis spisany tak, że działa bez autora. Metafora prowadząca: **przepis babci** („szczypta tego, na oko tamtego, piec, aż będzie dobre”). Babcia wie, ile to szczypta; wnuczka nie. Wraca przy anatomii (nagłówek przepisu to opis skilla), przy teście („ugotuj z przepisu pięć razy”), w ćwiczeniu 3 (wnuczka gotuje, babcia milczy) i w klamrze („Zdanie działa u Ciebie. Przepis działa bez Ciebie.”).
+
+| Akt | Co się dzieje | Kadry |
+| --- | --- | --- |
+| Wstęp (0:00–0:10) | Hak „Sernik na święta”, plik, który przeczytał inne szkolenie i znalazł 7 problemów, ten sam prompt trzeci raz, teza jako wyzwanie | scena, narzędzie, liczba, przed i po, pytanie |
+| Budowanie (0:10–0:44) | Animacja „Drabina”, gdzie działa skill, animacja „Półka z przepisami”, sześć części przepisu, ćwiczenie 1 | animacja, schemat, animacja, schemat odsłaniany, ćwiczenie |
+| Kulminacja (0:49–1:45) | Animacja „Pięć przypadków”, ćwiczenie 2 i wynik sali (teza może przegrać), kontrargument „to tylko zapisany prompt”, ćwiczenie 3 „przepis bez autora” | animacja, ćwiczenie, wynik sali, przed i po, ćwiczenie |
+| Zakończenie (1:45–2:00) | Agent i granica, polecenia w treści z zewnątrz, właściciel przepisu, 30 dni z szablonem, wędka, klamra | schemat, scena, przed i po, na wynos, mapa, klamra |
+
+**Animacje** (Manim, schematy poglądowe, bez dźwięku; prowadzący mówi według scenariusza): [Drabina](animacje/drabina/), [Półka z przepisami](animacje/polka-z-przepisami/), [Pięć przypadków](animacje/piec-przypadkow/). Pliki MP4 są poza repo, w plikach projektu `szkolenia-ai/animacje/04-skille/`.
+
+**Na wynos:** szablon SKILL.md (nagłówek z opisem „Użyj, gdy…”, kroki, forma, zasady, przykład, właściciel) i trzy kroki na 30 dni. **Miara sukcesu:** odsetek osób, których skill dla zadania kotwicy po 30 dniach przeszedł pięć własnych przypadków i ma co najmniej jednego użytkownika poza autorem.
 
 ## Agenda
 
@@ -164,3 +179,4 @@ Wędka dla zainteresowanych (kryterium T9). Nie powtarzamy na szkoleniu klikania
 | 2026-12-13 | (zmiana cyklu) |  |  |  | Dodana sekcja „Dalej na własną rękę” (kryterium T9): bezpłatne materiały PL i EN z biblioteki cyklu |
 | 2026-12-13 | (v1, przed pilotażem) | | | Pełny potok skilli: research i benchmark, konspekt, ćwiczenia (nowe ćwiczenie 3 „bez autora”), prezentacja v1, audyt, krytyk uczestnika, krytyk trenera; raporty w [przeglady/](przeglady/). Moduł 04 wybrany jako podstawa szkolenia z budowania skilli (07 buduje na nim) | Teza mierzona na pięciu wspólnych przypadkach (prompt czy skill), format SKILL.md jako otwarty standard, żywy przykład ze skilli cyklu, wariant A i B narzędzia |
 | 2026-12-13 | (v1 po bramkach) | | | Bramki przeszły bez pozycji blokujących (audytor, krytyk uczestnika, krytyk trenera); decyzje w [przeglady/2026-12-13-odpowiedz-redakcji.md](przeglady/2026-12-13-odpowiedz-redakcji.md) | Uczciwsze porównanie (prompt też prosi o tabelę), jednoznaczne notatki, nowy zegar ćwiczeń, anonimowe wyniki; przed pilotażem test w Copilot Chat i zrzuty |
+| 2026-12-13 | wersja alternatywna v2 |  |  | Uwaga właściciela: talie schematyczne, bez opowieści | v2: jedna opowieść z metaforą przepisu babci, trzy animacje Manim (drabina, półka z przepisami, pięć przypadków), styl projektu, materiał po szkoleniu z bibliografią; ćwiczenia i agenda bez zmian |
