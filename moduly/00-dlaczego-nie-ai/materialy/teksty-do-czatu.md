@@ -6,7 +6,7 @@ Wklejaj po kolei. Linki do ankiet i zapisów uzupełnia organizator przed spotka
 
 Dzień dobry! Zanim zaczniemy: trzy pytania, 30 sekund (ankieta w spotkaniu). Zaczynamy punktualnie, kończymy za 30 minut.
 
-## 2. Minuta 10: ćwiczenie
+## 2. Minuta 11: ćwiczenie
 
 Ćwiczenie: Trzy próby (14 min). Copilot Chat: copilot.cloud.microsoft (konto firmowe).
 Zasada danych na dziś: bez nazwisk, danych klientów, ocen pracowników i umów.
@@ -20,7 +20,25 @@ Mail ćwiczeniowy (wymyślony):
 „Cześć, potrzebuję raportu kwartalnego z Waszego działu do piątku zamiast do środy przyszłego tygodnia, bo zarząd przesunął spotkanie. Wiem, że to krótko. Daj znać, czy dacie radę, a jeśli nie, to co możecie dać do piątku. Pozdrawiam, Kierownik działu planowania”
 Twoja sytuacja: zamknięcie miesiąca, pełnego raportu do piątku nie zrobicie, wstępne liczby tak, innego terminu sam nie obiecasz.
 
-## 3. Minuta 24: dalej na własną rękę
+## 3. Minuta 26: karta na jutro
+
+```
+Cztery pytania przed wysłaniem prośby do AI:
+1. Dla kogo i po co?
+2. Jak ma wyglądać?
+3. Czego nie wolno?
+4. Po czym poznam, że gotowe?
+
+Szablon (skopiuj i wypełnij luki swoim jutrzejszym zadaniem):
+Napisz ____ dla ____, żeby ____.
+Forma: ____.
+Nie ____. Czego nie wiesz, oznacz „do ustalenia”.
+Gotowe, gdy ____.
+
+Zasada: oceniaj po trzeciej próbie, nie po pierwszej.
+```
+
+## 4. Minuta 27: dalej na własną rękę
 
 Bezpłatnie, na start (więcej w ściądze po spotkaniu):
 - Microsoft Learn, ścieżka o Copilot Chat (PL/EN): https://learn.microsoft.com/pl-pl/training/paths/explore-microsoft-365-copilot-business-chat
@@ -33,6 +51,6 @@ Bezpłatnie, na start (więcej w ściądze po spotkaniu):
 - Czy sztuczna inteligencja pomoże Polsce?, panel (PL): https://www.youtube.com/watch?v=xioRP0tHigU
 Ankieta: po który sięgniesz najpierw? (kurs Microsoft, Elements of AI, podcast, wywiad, debata, żaden)
 
-## 4. Minuta 28: ankieta „po” i co dalej
+## 5. Minuta 29: ankieta „po” i co dalej
 
 Trzy pytania, minuta (ankieta w spotkaniu). Ten tydzień: jedno zwykłe zadanie dziennie, trzy próby. Chcesz więcej: zapisy na 01 AI 101 (link w wiadomości po spotkaniu). Ściągę z linkami wyślemy po spotkaniu.

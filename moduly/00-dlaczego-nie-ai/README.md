@@ -1,17 +1,17 @@
 # 00. Dlaczego (nie) AI?
 
-Konspekt trenera. Wersja 5: 30-minutowy kick-off dla wszystkich zainteresowanych pracowników. Prezentacja: [slajdy/v5](slajdy/v5/) i wersja żywa w Claude: https://claude.ai/artifact/BihSJ4pvzk3Ye53gnkyQrM. Poprzednia wersja (60 min dla Chapter Leaderów) jest w [slajdy/v4](slajdy/v4/) i [materialy/archiwum-v4](materialy/archiwum-v4/); jej treści liderskie przeszły do modułów [05](../05-lider-zespolu-z-ai/README.md) i [12](../12-product-owner-z-ai/README.md).
+Konspekt trenera. Wersja 7 (2026-12-13): 30-minutowy kick-off dla wszystkich zainteresowanych pracowników, przebudowany jako jedna opowieść z metaforą tortu w cukierni i trzema animacjami. Prezentacja: [slajdy/v7](slajdy/v7/) i wersja żywa w Claude: https://claude.ai/artifact/8wGSC5hG6TmxS11Uo7otat. Szkielet fabuły: [materialy/szkielet-fabuly-v7.md](materialy/szkielet-fabuly-v7.md). Materiał dla uczestników po szkoleniu: [materialy/po-szkoleniu.md](materialy/po-szkoleniu.md). Poprzednie wersje: [slajdy/v6](slajdy/v6/) (ta sama treść, układ bez opowieści), [slajdy/v4](slajdy/v4/) (60 min dla Chapter Leaderów).
 
 | | |
 | --- | --- |
 | Poziom | Start |
 | Ścieżki | wejście do wszystkich ścieżek (A, B, C, D, E); otwarte także dla osób, które nie zapiszą się na cykl |
 | Czas | 30 min |
-| Forma | online (Teams), prezentacja, jedno ćwiczenie przy własnym komputerze, dwie anonimowe ankiety |
+| Forma | online (Teams), opowieść z trzema animacjami, jedno ćwiczenie przy własnym komputerze, trzy anonimowe ankiety; mówienia około 16 minut, najdłuższy odcinek 11 minut |
 | Liczba osób | bez limitu; powyżej 40 osób ze współprowadzącym, który czyta czat |
 | Wymagania wstępne | nic; firmowe konto w Copilot Chat |
 | Narzędzia i dostępy | Copilot Chat (bez dodatkowej licencji), Teams z ankietami |
-| Status | v6 gotowa do pierwszej edycji po nagraniu pokazu i uzupełnieniu linków (lista w „Pytania otwarte”) |
+| Status | v7 do akceptacji trenera; przed pierwszą edycją nagranie pokazu i linki (lista w „Pytania otwarte”) |
 | Fakty o narzędziach sprawdzone | 2026-12-13; powtórzyć tydzień przed edycją |
 
 ## Po tym szkoleniu uczestnik…
@@ -34,23 +34,38 @@ Uczestnik potrafi:
 2. ocenić wynik według reguły „Spróbuj z AI. Zostań, jeśli wygrywa” i nazwać jedną sytuację, w której świadomie nie użyje AI
 3. wybrać z pięciu kategorii (dostawcy, kursy, podcasty, wywiady, debaty) jeden bezpłatny materiał, od którego zacznie szukać dalej
 
+## Opowieść
+
+Jeden wątek (kryteria A1–A8): oceniamy AI po pierwszym zdaniu, a dobra odpowiedź przychodzi, gdy zawęzimy pole zgadywania. Metafora prowadząca: **tort w cukierni**. „Poproszę tort.” daje tort przeciętny; zamówienie z kontekstem (urodziny Zosi, dinozaury), formą (dwa piętra, dwanaście osób), zasadą (bez orzechów) i oczekiwaniem (sobota, 10:00, „Zosia 6”) daje ten właściwy. Różnica, która niesie puentę: tort z cukierni widzisz w sobotę, kiedy na poprawkę jest za późno; od AI po 20 sekundach.
+
+| Akt | Co się dzieje | Kadry |
+| --- | --- | --- |
+| Wstęp | Hak „Poproszę tort.”, czat „jaki tort dostanie…”, pokaz trzech prób przy mailu | scena, pytanie, przed i po |
+| Budowanie | Nawyk wyszukiwarki (ankieta „ile słów”), animacja „Przestrzeń odpowiedzi”, historia Riemanna, zamówienie tortu jako cztery elementy prośby | pytanie, animacja, liczba z historią, scena |
+| Kulminacja | Cztery pytania przed wysłaniem, animacja „Koszt próby”, ćwiczenie „Trzy próby” i wynik sali, który może obalić tezę | schemat odsłaniany, animacja, ćwiczenie, wynik sali |
+| Zakończenie | Animacja „Zostać czy odpuścić” (granica), karta i szablon na jutro, wędka jako mapa, klamra do cukierni | animacja, przed i po, na wynos, mapa, klamra |
+
+**Animacje** (Manim, schematy poglądowe, bez dźwięku; prowadzący mówi według scenariusza): [Przestrzeń odpowiedzi](animacje/pilot-przestrzen-odpowiedzi/), [Koszt próby](animacje/koszt-proby/), [Zostać czy odpuścić](animacje/zostac-czy-odpuscic/). Pliki MP4 są poza repo, w plikach projektu `szkolenia-ai/animacje/00-kick-off/`.
+
+**Na wynos:** karta „Cztery pytania przed wysłaniem” (Dla kogo i po co? Jak ma wyglądać? Czego nie wolno? Po czym poznam, że gotowe?) i szablon prośby z lukami, wypełniany na szkoleniu własnym zadaniem. **Miara sukcesu:** liczba osób, które w ciągu tygodnia zgłoszą jedno zadanie z wynikiem wygrywa, remis albo przegrywa.
+
 ## Agenda
 
 | Czas | Blok | Forma | Po co |
 | --- | --- | --- | --- |
-| 0:00–0:03 | Pokaz: ta sama prośba w trzech próbach, od ogólnika do odpowiedzi, którą da się wysłać | nagranie 90 s | Pokaż, potem powiedz; obietnica i agenda na kadrze tytułowym |
-| 0:03–0:05 | Reguła: „Spróbuj z AI. Zostań, jeśli wygrywa.” Doświadczyć w najprostszych zadaniach, świadomie sprawdzać | kadr z regułą | Teza i dwa pierwsze przesłania |
-| 0:05–0:08 | Hipoteza Riemanna: AI w ścisłych ramach. Zasady, kontekst, forma, oczekiwanie i sprawdzenie | kadr, pytanie do czatu | Czwarte przesłanie |
-| 0:08–0:10 | Gdzie odpuszczam świadomie i zasada danych na dziś | kadr, czat | Granica |
-| 0:10–0:24 | Ćwiczenie 1: Trzy próby, z dwiema ankietami i omówieniem | ćwiczenie indywidualne | Trzecie przesłanie: iteruj; sprawdza tezę |
-| 0:24–0:27 | Dalej na własną rękę: pięć kategorii materiałów, po polsku i po angielsku, ankieta „po który sięgniesz”; cykl i ścieżki w jednym zdaniu | kadr, linki w czacie, ankieta | Wędka |
-| 0:27–0:30 | Ten tydzień: jedno zadanie dziennie, trzy próby; ankieta „po”; klamra | wezwanie do działania | Pomiar |
+| 0:00–0:02 | Wstęp: „Poproszę tort.”, pytanie na czacie; obietnica i plan powiedziane | scena, czat | Hak i nazwany problem |
+| 0:02–0:04 | Pokaz: ten sam mail w trzech próbach | nagranie 90 s | Historia z przykładem |
+| 0:04–0:10 | Budowanie: ankieta „ile słów”, animacja „Przestrzeń odpowiedzi”, Riemann, zamówienie tortu, cztery pytania | ankieta, animacja, kadry na klik | Dlaczego trzecia próba wygrywa |
+| 0:10–0:11 | Animacja „Koszt próby” | animacja | Iteruj, nie oceniaj po pierwszej |
+| 0:11–0:24 | Ćwiczenie 1: Trzy próby, dwie ankiety i wynik sali | ćwiczenie indywidualne | Sprawdza tezę |
+| 0:24–0:27 | Animacja „Zostać czy odpuścić”, granica i dane, karta na jutro | animacja, kadry, czat | Granica i artefakt na wynos |
+| 0:27–0:30 | Wędka (ankieta „po który sięgniesz”), ten tydzień, klamra | mapa, ankieta, wezwanie | Wędka i pomiar |
 
 ## Ćwiczenia
 
 | # | Ćwiczenie | Czas | Forma | Sprawdza cel |
 | --- | --- | --- | --- | --- |
-| 1 | [Trzy próby](cwiczenia/cw-01-trzy-proby.md) | 14 min | indywidualnie, dwie anonimowe ankiety | 1, 2 |
+| 1 | [Trzy próby](cwiczenia/cw-01-trzy-proby.md) | 13 min | indywidualnie, dwie anonimowe ankiety | 1, 2 |
 
 ## Kąt lidera
 
@@ -160,4 +175,4 @@ Wędka dla zainteresowanych (kryterium T9). Ten moduł jest wejściem do cyklu, 
 | 2026-12-13 | rewizja przed pierwszą edycją | | | v3 nie pokazywała cyklu, nie zaczynała zadania kotwicy i powtarzała treści 02–05 | v4 (60 min, Chapter Leaderzy): ćwiczenie „Pierwsza próba”, cykl i ścieżki, Copilot Chat; dwie rundy bramek; raporty w `przeglady/` |
 | 2026-12-13 | zmiana odbiorcy (decyzja właściciela) | | | Kick-off ma być szerzej dostępny i krótszy, a szkolenia dla liderów osobne dla Chapter Leaderów i Product Ownerów; odbiorcy mają dużo dostępu do szkoleń i filmów, więc dajemy wędkę zamiast powtarzać internet | v5 (30 min, wszyscy): cztery przesłania (doświadczyć w prostych zadaniach, świadomie sprawdzać, iterować, zasady i forma jak w historii z Riemannem), ćwiczenie „Trzy próby” z dwiema ankietami, slajd „Dalej na własną rękę”; treści liderskie v4 przeniesione do 05 i 12; v4 w archiwum |
 | 2026-12-13 | uwaga właściciela | | | Slajdy v5 mówiły o formie szkolenia (czas, numer ćwiczenia, agenda, etykiety „Teza”, „Granica tezy”) i wykładały puentę Riemanna w tytule | v6: ta sama treść i kolejność; okładka bez agendy, kadry zamiast wyjaśnień, puenty na klik, forma w notatkach (zasada 12, S7, S8) |
-| 2026-12-13 | ocena właściciela: 2/10 | | | Talia v6 poprawna, ale przewidywalna po czterech slajdach i bez opowieści | Szkielet fabuły v7 do akceptacji (`materialy/szkielet-fabuly-v7.md`: cztery akty, metafora tortu w cukierni (wybór trenera), karta „Cztery pytania” na wynos), pilot animacji „Przestrzeń odpowiedzi” (`animacje/`), styl wizualny cyklu; slajdy v7 po akceptacji szkieletu |
+| 2026-12-13 | ocena właściciela: 2/10 | | | Talia v6 poprawna, ale przewidywalna po czterech slajdach i bez opowieści | Szkielet fabuły v7 do akceptacji (`materialy/szkielet-fabuly-v7.md`: cztery akty, metafora tortu w cukierni (wybór trenera), karta „Cztery pytania” na wynos), trzy animacje (`animacje/`), talia v7 w stylu cyklu, materiał po szkoleniu; ćwiczenie skrócone do 13 min |
