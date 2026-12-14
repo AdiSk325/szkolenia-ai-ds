@@ -58,3 +58,21 @@ ffmpeg -i build/tlo_raw.wav -af "afade=t=out:st=87.8:d=3,loudnorm=I=-20:TP=-1.5"
 ## Ograniczenia
 
 Brzmienie pochodzi z darmowej biblioteki próbek General MIDI (MuseScore General). Smyczki i dęte brzmią poprawnie, ale syntetycznie: bez artykulacji, vibrata i oddechu prawdziwych muzyków. Do szkicu i testu z animacją wystarczy; do wersji finalnej lepiej podłożyć MIDI pod lepszą bibliotekę orkiestrową albo nagrać kwartet. Kompozycja jest nasza, więc nie ma kwestii licencji utworu; soundfont MuseScore General jest na licencji MIT.
+
+## Użycie w kick-offie (v7)
+
+Talia slajdów nie ma ścieżki dźwiękowej biegnącej przez całą prezentację; dźwięk niosą tylko klipy wideo. Dlatego muzyka jest tam, gdzie trener i tak oddaje scenę obrazowi albo pracy uczestników:
+
+| Slajd | Klip | Tempo | Głośność |
+|---|---|---|---|
+| przestrzen | animacja „Przestrzeń odpowiedzi” z muzyką, 88,6 s | ♩ = 50 | −26 LUFS (pod głosem trenera) |
+| koszt | animacja „Koszt próby” z muzyką, 79,2 s | ♩ = 56 | −26 LUFS |
+| zostac | animacja „Zostać czy odpuścić” z muzyką, 85,5 s | ♩ = 52 | −26 LUFS |
+| cwiczenie | znak motywu w rogu, pętla ok. 100 s, start kliknięciem | ♩ = 44, drewno ciszej (`--drewno 0.75`) | −24 LUFS |
+
+```bash
+python motyw_cyklu.py --wyjscie build-koszt --tempo 56
+python motyw_cyklu.py --wyjscie build-cw --tempo 44 --drewno 0.75
+```
+
+Pliki źródłowe slajdów kick-offu są na gałęzi PR 12; zmiany w nich (atrybut `data-video-sound="on"` i nowe klipy) przeniesiemy do repo po jego scaleniu.

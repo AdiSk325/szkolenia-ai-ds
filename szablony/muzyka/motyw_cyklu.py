@@ -415,10 +415,10 @@ OSEMKA = TPQ // 2
 def tempo_w(t_osemki: float) -> int:
     """Tempo (ćwierćnuta/min) z ritardando w dwóch ostatnich taktach."""
     takt = int(t_osemki // TAKT) + 1
-    return {23: 46, 24: 40}.get(takt, TEMPO)
+    return {23: round(TEMPO * 0.92), 24: round(TEMPO * 0.8)}.get(takt, TEMPO)
 
 
-def zapisz_midi(L, cemb, sciezka):
+def zapisz_midi(L, cemb, sciezka, drewno=1.0):
     mid = mido.MidiFile(ticks_per_beat=TPQ)
     tr0 = mido.MidiTrack()
     mid.tracks.append(tr0)
@@ -441,7 +441,8 @@ def zapisz_midi(L, cemb, sciezka):
         mid.tracks.append(tr)
         tr.append(mido.MetaMessage("track_name", name=nazwa, time=0))
         ev = [(0, 0, mido.Message("program_change", channel=kanal, program=PROGRAM[nazwa]))]
-        ev.append((0, 1, mido.Message("control_change", channel=kanal, control=7, value=GLOSNOSC[nazwa])))
+        glos = GLOSNOSC[nazwa] * (drewno if nazwa in ("Flauto", "Oboe", "Fagotto") else 1.0)
+        ev.append((0, 1, mido.Message("control_change", channel=kanal, control=7, value=min(127, int(glos)))))
         ev.append((0, 1, mido.Message("control_change", channel=kanal, control=10, value=PANORAMA[nazwa])))
         ev.append((0, 1, mido.Message("control_change", channel=kanal, control=91, value=80)))
         ev.append((0, 1, mido.Message("control_change", channel=kanal, control=93, value=20)))
@@ -660,9 +661,15 @@ def szkic(akordy, glosy) -> str:
 
 # ---------------------------------------------------------------- main
 def main():
+    global TEMPO
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--wyjscie", default="build")
+    ap.add_argument("--tempo", type=int, default=TEMPO,
+                    help="ćwierćnuty na minutę (dopasowanie do długości klipu: 24 takty ≈ 4400/tempo s)")
+    ap.add_argument("--drewno", type=float, default=1.0,
+                    help="mnożnik głośności drewna (np. 0.75 w wersji pod ćwiczenie)")
     args = ap.parse_args()
+    TEMPO = args.tempo
     os.makedirs(args.wyjscie, exist_ok=True)
     akordy = plan()
     glosy = harmonizuj(akordy)
@@ -675,7 +682,7 @@ def main():
     print("\n".join(raport[-3:]))
     L = instrumenty(akordy, glosy)
     cemb = cembalo(akordy, glosy)
-    zapisz_midi(L, cemb, os.path.join(args.wyjscie, "tlo.mid"))
+    zapisz_midi(L, cemb, os.path.join(args.wyjscie, "tlo.mid"), args.drewno)
     with open(os.path.join(args.wyjscie, "partytura.ly"), "w") as f:
         f.write(partytura(L, akordy))
     with open(os.path.join(args.wyjscie, "szkic.ly"), "w") as f:
