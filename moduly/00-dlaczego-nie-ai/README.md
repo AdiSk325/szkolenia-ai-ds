@@ -41,7 +41,7 @@ Jeden wątek (kryteria A1–A8): oceniamy AI po pierwszym zdaniu, a dobra odpowi
 | Akt | Co się dzieje | Kadry |
 | --- | --- | --- |
 | Wstęp | Hak „Poproszę tort.”, czat „jaki tort dostanie…”, pokaz trzech prób przy mailu | scena, pytanie, przed i po |
-| Budowanie | Nawyk wyszukiwarki (ankieta „ile słów”), animacja „Przestrzeń odpowiedzi”, historia Riemanna, zamówienie tortu jako cztery elementy prośby | pytanie, animacja, liczba z historią, scena |
+| Budowanie | Nawyk wyszukiwarki (ankieta „ile słów”), animacja „Przestrzeń odpowiedzi”, historia Riemanna, zdanie Terence'a Tao o końcu „ery bohaterów”, zamówienie tortu jako cztery elementy prośby | pytanie, animacja, liczba z historią, cytat, scena |
 | Kulminacja | Cztery pytania przed wysłaniem, animacja „Koszt próby”, ćwiczenie „Trzy próby” i wynik sali, który może obalić tezę | schemat odsłaniany, animacja, ćwiczenie, wynik sali |
 | Zakończenie | Animacja „Zostać czy odpuścić” (granica), karta i szablon na jutro, wędka jako mapa, klamra do cukierni | animacja, przed i po, na wynos, mapa, klamra |
 
@@ -55,7 +55,7 @@ Jeden wątek (kryteria A1–A8): oceniamy AI po pierwszym zdaniu, a dobra odpowi
 | --- | --- | --- | --- |
 | 0:00–0:02 | Wstęp: „Poproszę tort.”, pytanie na czacie; obietnica i plan powiedziane | scena, czat | Hak i nazwany problem |
 | 0:02–0:04 | Pokaz: ten sam mail w trzech próbach | nagranie 90 s | Historia z przykładem |
-| 0:04–0:10 | Budowanie: ankieta „ile słów”, animacja „Przestrzeń odpowiedzi”, Riemann, zamówienie tortu, cztery pytania | ankieta, animacja, kadry na klik | Dlaczego trzecia próba wygrywa |
+| 0:04–0:10 | Budowanie: ankieta „ile słów”, animacja „Przestrzeń odpowiedzi”, Riemann, cytat Tao, zamówienie tortu, cztery pytania | ankieta, animacja, kadry na klik | Dlaczego trzecia próba wygrywa |
 | 0:10–0:11 | Animacja „Koszt próby” | animacja | Iteruj, nie oceniaj po pierwszej |
 | 0:11–0:24 | Ćwiczenie 1: Trzy próby, dwie ankiety i wynik sali | ćwiczenie indywidualne | Sprawdza tezę |
 | 0:24–0:27 | Animacja „Zostać czy odpuścić”, granica i dane, karta na jutro | animacja, kadry, czat | Granica i artefakt na wynos |
@@ -99,7 +99,7 @@ Wędka dla zainteresowanych (kryterium T9). Ten moduł jest wejściem do cyklu, 
 | Oficjalne materiały dostawców | [Build foundational generative AI skills (Microsoft Learn, ścieżka o Copilot Chat)](https://learn.microsoft.com/pl-pl/training/paths/explore-microsoft-365-copilot-business-chat) (MO-D1)<br>[Anthropic Academy: AI Fluency](https://anthropic.skilljar.com/) (MO-D4) | PL/EN, EN | oficjalny kurs o narzędziu, które masz; kurs o nawykach dobrej pracy z AI niezależnie od narzędzia |
 | Kursy i szkolenia | [Elements of AI: Podstawy sztucznej inteligencji](https://www.elementsofai.pl/) (MO-K1) | PL | jak działa AI, po polsku, we własnym tempie |
 | Podcasty | [AI CODZIENNIE](https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig) (MO-P1)<br>[Hard Fork](https://podcasts.apple.com/us/podcast/id1528594034) (MO-P3) | PL, EN | 3–4 minuty dziennie po polsku; tygodniowy komentarz po angielsku |
-| Wywiady i rozmowy | [Terence Tao u Dwarkesha Patela](https://dwarkesh.com/p/terence-tao) (MO-W2)<br>[prof. Andrzej Dragan w didaskaliach](https://www.youtube.com/watch?v=QalHlv3LbuY) (MO-W3) | EN, PL | matematyk o tym, że sprawdzanie jest dziś wąskim gardłem (tło historii z Riemannem); szeroka rozmowa po polsku |
+| Wywiady i rozmowy | [Terence Tao w Numberphile: No More Heroes](https://www.youtube.com/watch?v=bAnwMdfcMVw) (MO-W6)<br>[prof. Andrzej Dragan w didaskaliach](https://www.youtube.com/watch?v=QalHlv3LbuY) (MO-W3) | EN, PL | 20 minut z matematykiem, którego zdanie słyszałeś na kick-offie: co AI zmienia w jego dziedzinie i co się traci (dłuższa rozmowa: MO-W2); szeroka rozmowa po polsku |
 | Debaty | [The Hopkins Forum: Will AI Make Work Obsolete?](https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work) (MO-B1)<br>[Czy sztuczna inteligencja pomoże Polsce?](https://www.youtube.com/watch?v=xioRP0tHigU) (MO-B2) | EN, PL | obie strony sporu o AI i pracę; polski panel z różnymi zdaniami |
 
 ## Powiązania w cyklu
@@ -145,8 +145,8 @@ Wędka dla zainteresowanych (kryterium T9). Ten moduł jest wejściem do cyklu, 
 | Ryzyko | Plan B |
 | --- | --- |
 | Nagranie pokazu nie działa albo go nie ma | Pokaz na żywo w Copilot Chat na mailu ćwiczeniowym, te same trzy prośby z notatek slajdu; jeśli i to zawiedzie, slajd z trzema prośbami i opowiedziany wynik w dwóch zdaniach |
-| Start opóźniony o 5 minut | Riemann jednym zdaniem, granica jednym przykładem; ćwiczenie i wędka w całości |
-| Start opóźniony o 10 minut | Pokaz tylko jako slajd z trzema prośbami (bez nagrania), Riemann jednym zdaniem, granica pominięta (zasada danych w instrukcji ćwiczenia), ćwiczenie bez próby 2 (10 min), wędka jako link w czacie i 30 s ankiety |
+| Start opóźniony o 5 minut | Riemann jednym zdaniem, slajd z cytatem Tao pominięty, granica jednym przykładem; ćwiczenie i wędka w całości |
+| Start opóźniony o 10 minut | Pokaz tylko jako slajd z trzema prośbami (bez nagrania), Riemann jednym zdaniem, cytat Tao pominięty, granica pominięta (zasada danych w instrukcji ćwiczenia), ćwiczenie bez próby 2 (10 min), wędka jako link w czacie i 30 s ankiety |
 | Pokaz idzie na żywo zamiast z nagrania (3–4 min) | Riemann skrócony do 2 minut (bez pytania do czatu); reszta bez zmian |
 | Spotkanie jako town hall (bez ankiet w spotkaniu i z ograniczonym czatem) | Ankiety jako jeden formularz Forms z linkiem w Q&A, z pięcioma sekcjami; teksty do czatu wklejane w Q&A przez współprowadzącego; omówienie ćwiczenia na wynikach formularza |
 | „U nas AI jest zakazane” albo „mój dział nie ma dostępu” | Nie rozstrzygamy na sali zasad działu: obowiązują zasady Twojego działu. Ćwiczenie możesz zrobić na mailu ćwiczeniowym albo tylko napisać trzy prośby i zobaczyć wynik trenera. Pytanie trafia do listy pytań otwartych dla działu bezpieczeństwa |
@@ -155,6 +155,7 @@ Wędka dla zainteresowanych (kryterium T9). Ten moduł jest wejściem do cyklu, 
 | Copilot Chat nie działa u części osób | Ci uczestnicy piszą trzy prośby w notatniku; trener w minucie 9 udostępnia ekran z trzema odpowiedziami na mailu ćwiczeniowym (zrzuty z nagrania albo przygotowane dzień wcześniej); w ankiecie głosują tylko ci, którzy zrobili próby |
 | Czat milczy przy pytaniach | Ankieta Teams z gotowymi odpowiedziami zamiast pytania otwartego |
 | Sceptyk: „AI zmyśla” | Zgoda: dlatego trzecia prośba ma zasadę „nie zgaduj, napisz »do ustalenia«”, a historia z Riemannem jest o sprawdzaniu, nie o zaufaniu |
+| „Tao powiedział, że matematyka się skończyła?” | Nie. Tao mówił o końcu „ery bohaterów” i przejściu do pracy w dużych zespołach z programami, i dodał, że coś się traci. „Matematyka się skończyła” to nagłówek o wywiadzie z prof. Mądrym (OpenAI). Źródła w materialy/zrodla.md |
 | Ekspert podważa wątek Riemanna | Status powiedziany wprost: dowód sprawdzony formalnie, zrozumienie i recenzja otwarte; autor pracuje w Anthropic |
 | Brak linków do ankiet i zapisów w dniu szkolenia | Ankiety Teams w spotkaniu; materiały „dalej” mają publiczne linki, ściąga wysłana po spotkaniu |
 
@@ -176,3 +177,4 @@ Wędka dla zainteresowanych (kryterium T9). Ten moduł jest wejściem do cyklu, 
 | 2026-12-13 | zmiana odbiorcy (decyzja właściciela) | | | Kick-off ma być szerzej dostępny i krótszy, a szkolenia dla liderów osobne dla Chapter Leaderów i Product Ownerów; odbiorcy mają dużo dostępu do szkoleń i filmów, więc dajemy wędkę zamiast powtarzać internet | v5 (30 min, wszyscy): cztery przesłania (doświadczyć w prostych zadaniach, świadomie sprawdzać, iterować, zasady i forma jak w historii z Riemannem), ćwiczenie „Trzy próby” z dwiema ankietami, slajd „Dalej na własną rękę”; treści liderskie v4 przeniesione do 05 i 12; v4 w archiwum |
 | 2026-12-13 | uwaga właściciela | | | Slajdy v5 mówiły o formie szkolenia (czas, numer ćwiczenia, agenda, etykiety „Teza”, „Granica tezy”) i wykładały puentę Riemanna w tytule | v6: ta sama treść i kolejność; okładka bez agendy, kadry zamiast wyjaśnień, puenty na klik, forma w notatkach (zasada 12, S7, S8) |
 | 2026-12-13 | ocena właściciela: 2/10 | | | Talia v6 poprawna, ale przewidywalna po czterech slajdach i bez opowieści | Szkielet fabuły v7 do akceptacji (`materialy/szkielet-fabuly-v7.md`: cztery akty, metafora tortu w cukierni (wybór trenera), karta „Cztery pytania” na wynos), trzy animacje (`animacje/`), talia v7 w stylu cyklu, materiał po szkoleniu; ćwiczenie skrócone do 13 min |
+| 2026-12-14 | prośba właściciela | | | Tao w wywiadzie Numberphile (15.10.2026) powiedział o końcu „romantycznej ery matematyki, ery bohaterów”; to most od historii Riemanna do zamówienia | v7: slajd „tao” po Riemannie (30 s, do pominięcia przy opóźnieniu), źródło w zrodla.md (doniesienie, brzmienie z relacji i strony Tao), w wędce Numberphile zamiast dłuższego wywiadu u Dwarkesha; biblioteka MO dostała 15 pozycji popularyzatorów (Tao, Dragan, Mądry, Pachocki, Sidor, Kaiser, Zaremba, Duch, Przegalińska) i sekcję „Ludzie, których warto śledzić” |

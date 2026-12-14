@@ -1,6 +1,6 @@
 # Plan slajdów: 00. Dlaczego (nie) AI? (v7)
 
-Kick-off 30 min dla wszystkich zainteresowanych, jako jedna opowieść z metaforą tortu w cukierni ([szkielet](../materialy/szkielet-fabuly-v7.md)). Styl: [docs/styl-wizualny.md](../../../docs/styl-wizualny.md). Kolumny „Akt” i „Typ kadru” są dla prowadzącego (kryteria A1, A5). Prezentacja: [v7/](v7/) i wersja żywa: https://claude.ai/artifact/8wGSC5hG6TmxS11Uo7otat. 16 slajdów głównych na 30 minut przekracza budżet S3 świadomie: siedem z nich to kadry na kilkadziesiąt sekund (pytanie, scena, animacja). Poprzednie wersje: [v6/](v6/), [v5/](v5/), [v4/](v4/), [v3/](v3/), [archiwum-v1/](archiwum-v1/).
+Kick-off 30 min dla wszystkich zainteresowanych, jako jedna opowieść z metaforą tortu w cukierni ([szkielet](../materialy/szkielet-fabuly-v7.md)). Styl: [docs/styl-wizualny.md](../../../docs/styl-wizualny.md). Kolumny „Akt” i „Typ kadru” są dla prowadzącego (kryteria A1, A5). Prezentacja: [v7/](v7/) i wersja żywa: https://claude.ai/artifact/8wGSC5hG6TmxS11Uo7otat. 17 slajdów głównych na 30 minut przekracza budżet S3 świadomie: osiem z nich to kadry na kilkadziesiąt sekund (pytanie, scena, cytat, animacja). Poprzednie wersje: [v6/](v6/), [v5/](v5/), [v4/](v4/), [v3/](v3/), [archiwum-v1/](archiwum-v1/).
 
 | # | Akt | Myśl slajdu (jedno zdanie) | Typ kadru | Źródło i oznaczenie | Status |
 | --- | --- | --- | --- | --- | --- |
@@ -10,6 +10,7 @@ Kick-off 30 min dla wszystkich zainteresowanych, jako jedna opowieść z metafor
 | 4 | budowanie | Piszemy do AI jak do wyszukiwarki | pytanie | ankieta [własny pomiar] | v7 |
 | 5 | budowanie | Każde zdanie prośby zawęża przestrzeń odpowiedzi | animacja | schemat poglądowy | v7 |
 | 6 | budowanie | Dowód, którego nikt nie przeczytał, sprawdził program | historia | Lean FRO 21.11.2026 [raport] | v7 |
+| 6a | budowanie | Nawet w matematyce kończy się era samotnych bohaterów; coś zyskujemy, coś tracimy | cytat | Numberphile 15.10.2026 [doniesienie] | v7, 2026-12-14 |
 | 7 | budowanie | Zamówienie tortu to kontekst, forma, zasady, oczekiwanie | scena | | v7 |
 | 8 | kulminacja | Cztery pytania przed wysłaniem | schemat odsłaniany | | v7 |
 | 9 | kulminacja | Poprawka przy AI prawie nic nie kosztuje | animacja | schemat poglądowy | v7 |

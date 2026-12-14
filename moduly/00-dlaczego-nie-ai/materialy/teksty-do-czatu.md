@@ -45,7 +45,7 @@ Bezpłatnie, na start (więcej w ściądze po spotkaniu):
 - Elements of AI, kurs po polsku: https://www.elementsofai.pl/
 - AI CODZIENNIE, podcast 3–4 min (PL): https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig
 - Hard Fork, podcast (EN): https://podcasts.apple.com/us/podcast/id1528594034
-- Terence Tao u Dwarkesha Patela, wywiad (EN): https://dwarkesh.com/p/terence-tao
+- Terence Tao w Numberphile, „No More Heroes”, 20 min (EN): https://www.youtube.com/watch?v=bAnwMdfcMVw
 - prof. Andrzej Dragan w didaskaliach, rozmowa (PL): https://www.youtube.com/watch?v=QalHlv3LbuY
 - Will AI Make Work Obsolete?, debata (EN): https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work
 - Czy sztuczna inteligencja pomoże Polsce?, panel (PL): https://www.youtube.com/watch?v=xioRP0tHigU

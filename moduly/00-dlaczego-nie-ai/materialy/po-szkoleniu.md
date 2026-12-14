@@ -41,7 +41,7 @@ Zanim użyjesz AI, zapytaj: **jak łatwo sprawdzę wynik?** i **ile kosztuje bł
 | Oficjalne materiały dostawców | [Microsoft Learn: ścieżka o Copilot Chat](https://learn.microsoft.com/pl-pl/training/paths/explore-microsoft-365-copilot-business-chat) | PL/EN |
 | Kursy i szkolenia | [Elements of AI: Podstawy sztucznej inteligencji](https://www.elementsofai.pl/) | PL |
 | Podcasty | [AI CODZIENNIE](https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig) · [Hard Fork](https://podcasts.apple.com/us/podcast/id1528594034) | PL · EN |
-| Wywiady i rozmowy | [Terence Tao u Dwarkesha Patela](https://dwarkesh.com/p/terence-tao) · [prof. Andrzej Dragan w didaskaliach](https://www.youtube.com/watch?v=QalHlv3LbuY) | EN · PL |
+| Wywiady i rozmowy | [Terence Tao w Numberphile: No More Heroes](https://www.youtube.com/watch?v=bAnwMdfcMVw) · [prof. Andrzej Dragan w didaskaliach](https://www.youtube.com/watch?v=QalHlv3LbuY) | EN · PL |
 | Debaty | [Will AI Make Work Obsolete? (Open to Debate)](https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work) · [Czy sztuczna inteligencja pomoże Polsce?](https://www.youtube.com/watch?v=xioRP0tHigU) | EN · PL |
 
 Uwaga: materiały dostawców uczą ich własnych narzędzi; podcast AI CODZIENNIE czyta sklonowany głos; panel o Polsce jest z 2023 r. Pełna lista z opisami: biblioteka materiałów otwartych cyklu (u trenera).
