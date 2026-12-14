@@ -4,6 +4,10 @@ Jeden wygląd dla talii HTML, plików pptx, animacji i handoutów. Wzorem są fi
 
 Wartości kolorów są w trzech plikach, które trzymamy w zgodzie: ten dokument, [szablony/styl/styl.css](../szablony/styl/styl.css) (talie HTML) i [szablony/styl/styl_manim.py](../szablony/styl/styl_manim.py) (animacje). Kryterium jakości: A8 w [kryteriach](kryteria-jakosci.md#a-atrakcyjność-i-narracja).
 
+## Skąd ten styl (zastrzeżenie)
+
+Paleta i krój jawnie opierają się na publicznej identyfikacji wizualnej Erste Group: krój Inter i kolorowa paleta na granatowym tle ([komunikat prasowy, 27.12.2022](https://www.erstegroup.com/en/news-media/press-releases/2022/12/27/new-brand-identity-erste-group), sprawdzone 14.12.2026; komunikat nie podaje wartości kolorów, więc wartości poniżej pochodzą z publicznych zestawień marki, a bursztyn, mięta i koral są nasze). Repozytorium jest prywatne, a treści i układy są pomysłem autora: to nie są oficjalne materiały Erste Group. Nie używamy logo, sygnetu „S” ani innych znaków firmowych. Każda talia ma to zastrzeżenie na slajdzie w appendixie (wzór: slajd „Autorzy grafik” w talii v7 szkolenia 00), a one-pager w stopce przy następnym wydaniu.
+
 ## Paleta projektu
 
 Granat jako tło, jeden niebieski akcent, chłodne szarości. Trzy kolory uzupełniające mają stałe znaczenie i nie są dekoracją.
@@ -39,7 +43,7 @@ Zasady koloru:
 
 - Siatka 12 kolumn, margines 96 px. Dużo pustego miejsca: kadr zaczyna się prawie pusty i rośnie.
 - Podział „lewa i prawa”: po lewej to, co robi człowiek (prośba, kroki, decyzja), po prawej to, co się dzieje w wyniku (odpowiedź, wykres, przestrzeń możliwości). Pilot animacji pokazuje ten układ.
-- Bez logotypów, ikon z banków grafik, clipartów i zdjęć stockowych. Ilustracje rysujemy prostymi kształtami (kropka, linia, okrąg, strzałka) w palecie projektu.
+- Bez logotypów, ikon z banków grafik i clipartów. Zdjęcia tylko na otwartej licencji, z autorem na slajdzie „Autorzy grafik” i w karcie źródeł. Schematy rysujemy prostymi kształtami (kropka, linia, okrąg, strzałka) w palecie projektu.
 - Podpis „schemat poglądowy” w prawym dolnym rogu każdego naszego schematu (D5), kolorem stal.
 
 ## Ruch
