@@ -50,7 +50,7 @@ Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: [b
 - **PL/EN** [Microsoft Learn: ścieżka o Copilot Chat](https://learn.microsoft.com/pl-pl/training/paths/explore-microsoft-365-copilot-business-chat): oficjalny kurs o narzędziu, które masz
 - **PL** [Elements of AI: Podstawy sztucznej inteligencji](https://www.elementsofai.pl/): jak działa AI, we własnym tempie
 - **PL** [AI CODZIENNIE](https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig): 3–4 minuty dziennie
-- **EN** [Terence Tao u Dwarkesha Patela](https://dwarkesh.com/p/terence-tao): matematyk o tym, że sprawdzanie jest dziś wąskim gardłem
+- **EN** [Terence Tao w Numberphile: No More Heroes](https://www.youtube.com/watch?v=bAnwMdfcMVw): 20 minut z matematykiem o tym, co AI zmienia w jego dziedzinie i co się traci
 - **EN** [Will AI Make Work Obsolete? (Open to Debate)](https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work): obie strony sporu o AI i pracę
 
 Konspekt trenera: [moduly/00-dlaczego-nie-ai](../../moduly/00-dlaczego-nie-ai/README.md)

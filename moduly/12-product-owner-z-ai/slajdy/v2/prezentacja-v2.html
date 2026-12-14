@@ -1,0 +1,365 @@
+<!DOCTYPE html><html lang="pl"><head><meta charset="utf-8"><title>Product Owner: lista zakupów dla współlokatora (v2)</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"><style>/* Styl wizualny cyklu (docs/styl-wizualny.md): paleta projektu, Inter, kadr rośnie razem z myślą */
+section { padding:128px; background:#0B1F42; color:#C9D3E6; font-family:'Inter', Arial, sans-serif; font-size:44px; line-height:1.3; display:flex; flex-direction:column; }
+section.niebieski { background:#2870ED; color:#FBFCFF; }
+section.foot { padding:128px 128px 160px; }
+
+h1 { font-size:120px; line-height:1.02; font-weight:700; letter-spacing:-3px; color:#FFFFFF; margin:0; }
+h2 { font-size:72px; line-height:1.1; font-weight:600; letter-spacing:-1px; color:#FFFFFF; margin:0; }
+h3 { font-size:48px; line-height:1.15; font-weight:600; color:#FFFFFF; margin:0; }
+.niebieski h2, .niebieski h3 { color:#FBFCFF; }
+
+.tekst { font-size:44px; line-height:1.3; color:#C9D3E6; margin:0; }
+.niebieski .tekst { color:#FBFCFF; }
+.duzy { font-size:72px; line-height:1.12; font-weight:600; color:#FFFFFF; margin:0; }
+.wielki { font-size:120px; line-height:1.02; font-weight:700; letter-spacing:-3px; color:#FFFFFF; margin:0; }
+.liczba { font-size:200px; line-height:1; font-weight:700; letter-spacing:-6px; color:#FFFFFF; margin:0; }
+.klucz { color:#7FB2FF; }
+.cel { color:#FFB547; }
+.wygrywa { color:#3DD9A8; }
+.ryzyko { color:#FF7A66; }
+.stal { color:#8493AD; }
+.etykieta { font-size:32px; font-weight:600; color:#7FB2FF; margin:0; }
+.podpis { font-size:26px; line-height:1.3; color:#8493AD; margin:0; }
+.zrodlo { position:absolute; left:128px; bottom:64px; width:1664px; font-size:26px; color:#8493AD; margin:0; }
+.poglad { position:absolute; right:64px; bottom:40px; width:400px; text-align:right; font-size:26px; color:#8493AD; margin:0; }
+.niebieski .podpis { color:#E3ECFF; }
+
+.spacer { flex:1; }
+.row { display:flex; gap:48px; }
+.col { display:flex; flex-direction:column; gap:24px; }
+
+.dymek { background:#13294F; border:2px solid #1B3766; border-radius:36px; padding:40px 56px; }
+.dymek-ty { background:#2870ED; border-radius:36px; padding:40px 56px; }
+.dymek-ty p { color:#FBFCFF; }
+.karta { flex:1; background:#13294F; border-left:8px solid #2870ED; border-radius:12px; padding:40px 48px; display:flex; flex-direction:column; gap:12px; }
+.karta-cel { flex:1; background:#13294F; border-left:8px solid #FFB547; border-radius:12px; padding:40px 48px; display:flex; flex-direction:column; gap:12px; }
+.karta-ok { flex:1; background:#13294F; border-top:8px solid #3DD9A8; border-radius:12px; padding:36px 40px; display:flex; flex-direction:column; gap:16px; }
+.karta-stop { flex:1; background:#13294F; border-top:8px solid #FF7A66; border-radius:12px; padding:36px 40px; display:flex; flex-direction:column; gap:16px; }
+.kafel { flex:1; border:3px solid #1B3766; border-radius:20px; padding:40px; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; gap:8px; }
+.kafel .liczba-mala { font-size:96px; font-weight:700; line-height:1; color:#FFFFFF; margin:0; }
+.znacznik { width:88px; height:88px; border-radius:50%; border:5px solid #7FB2FF; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+.znacznik p { font-size:44px; font-weight:700; color:#7FB2FF; margin:0; }
+.znacznik.z1 { border-color:#FF7A66; } .znacznik.z1 p { color:#FF7A66; }
+.znacznik.z2 { border-color:#FFB547; } .znacznik.z2 p { color:#FFB547; }
+.znacznik.z3 { border-color:#3DD9A8; } .znacznik.z3 p { color:#3DD9A8; }
+.linia-zam { display:flex; gap:32px; align-items:baseline; border-bottom:2px dashed #1B3766; padding:20px 0; }
+.linia-zam .etykieta { width:260px; flex-shrink:0; }
+.wezel { background:#13294F; border:2px solid #1B3766; border-radius:16px; padding:24px 32px; display:flex; flex-direction:column; gap:6px; }
+.wezel .etykieta { font-size:28px; }
+.wezel p.tekst { font-size:40px; }
+.szablon { background:#13294F; border:2px dashed #7FB2FF; border-radius:16px; padding:36px 44px; }
+.szablon p { font-size:40px; line-height:1.45; color:#C9D3E6; margin:0; }
+.szablon .luka { color:#FFB547; font-weight:600; }
+
+/* odsłony: przed kliknięciem niewidoczne, po kliknięciu wjeżdżają */
+.fragment { opacity:0; }
+.fragment.visible { opacity:1; animation:wjazd 500ms ease-out both; }
+.rise { animation:wjazd 600ms ease-out both; animation-delay:calc(var(--i, 0) * 160ms); }
+@keyframes wjazd { from { opacity:0; transform:translateY(24px); } to { opacity:1; transform:translateY(0px); } }
+
+
+html,body{margin:0;padding:0;background:#222}
+section{width:1920px;height:1080px;box-sizing:border-box;position:relative;overflow:hidden;margin:0 auto 24px;page-break-after:always;break-after:page}
+aside{display:none!important}
+.rise{animation:none!important;opacity:1!important;transform:none!important}
+.fragment{opacity:1!important}
+@page{size:1920px 1080px;margin:0}
+@media print{body{background:none}section{margin:0}}
+</style></head><body>
+<section id="obiad" lang="pl">
+<div class="spacer"></div>
+<div class="dymek-ty rise" style="width:1100px"><p class="wielki">„Kup coś na obiad.”</p></div>
+<p class="duzy fragment" style="margin-top:56px">Wysłane do współlokatora. <span class="klucz">Telefon zaraz zawibruje.</span></p>
+<div class="spacer"></div>
+<aside>Minuta 0:00–0:01. Zacznij od sceny, nie od powitania i nie od agendy. „Wychodzicie z pracy, piszecie do współlokatora: kup coś na obiad. Co się dzieje dalej?” Klik. Daj sali 10 sekund na czat: jedno pytanie, które przyjdzie SMS-em ze sklepu. To metafora prowadząca całego szkolenia: lista zakupów to historyjka w backlogu, SMS-y ze sklepu to pytania zespołu na refinemencie. Wraca przy animacji, przy prośbie w czterech częściach, przy liście od AI z winem, o które nikt nie prosił, i w klamrze. Obietnicę mówisz Ty, nie slajd: „Za dwie godziny wyjdziecie z własnym szablonem prośby do historyjki i checklistą przed refinementem, sprawdzonymi na Waszej pozycji backlogu.” Ankieta „przed” poszła z zaproszeniem; wklej blok 1 z materialy/teksty-do-czatu.md.</aside>
+</section>
+
+<section id="sms" lang="pl">
+<div class="row" style="gap:64px; align-items:center; flex:1">
+<p class="wielki fragment" style="flex:1">Każdy SMS to pytanie, <span class="klucz">na które znałeś odpowiedź.</span></p>
+<div class="col" style="gap:20px; align-items:flex-end; flex:1">
+<div class="dymek rise" style="--i:1; padding:24px 44px"><p class="tekst">Makaron czy ryż?</p></div>
+<div class="dymek rise" style="--i:2; padding:24px 44px"><p class="tekst">Ile osób?</p></div>
+<div class="dymek rise" style="--i:3; padding:24px 44px"><p class="tekst">Pomidory świeże czy z puszki?</p></div>
+<div class="dymek rise" style="--i:4; padding:24px 44px"><p class="tekst">Zosia dalej bez orzechów?</p></div>
+<div class="dymek rise" style="--i:5; padding:24px 44px"><p class="tekst">Na dziś czy na jutro też?</p></div>
+</div>
+</div>
+<aside>Minuta 0:01–0:02. Odczytaj dwa SMS-y z czatu, jeśli przyszły; potem pokaż te. Klik. „Każdy z tych SMS-ów to pytanie, na które znaliście odpowiedź, tylko jej nie napisaliście. Współlokator nie jest głupi. Po prostu nie siedzi w Waszej głowie.” Most: „Wasz zespół też nie siedzi w Waszej głowie. Zobaczcie, co leży w backlogu.”</aside>
+</section>
+
+<section id="jedno-zdanie" lang="pl">
+<p class="etykieta rise">Backlog, czwartek, refinement za godzinę</p>
+<div class="spacer"></div>
+<p class="wielki rise" style="--i:1">„Jako pracownik chcę zgłaszać urlop w aplikacji, żeby nie szukać kierownika.”</p>
+<p class="duzy fragment" style="margin-top:48px">Ile SMS-ów <span class="klucz">przyśle zespół?</span></p>
+<div class="spacer"></div>
+<aside>Minuta 0:02–0:03. Historyjka z backlogu, w jednym zdaniu; produkt „Grafik” jest wymyślony. Powiedz: „Czwartek, refinement za godzinę, a w backlogu leży to.” Klik: pytanie. Daj sali 15 sekund na czat: jedno pytanie, które zadałby zespół (np. „a jeśli kierownik nie odpowie?”, „a jeśli urlop koliduje z dyżurem?”). Ta historyjka jest tylko do pokazu; w ćwiczeniu pracujecie na innej. Przeczytaj dwa. Przejście: „Zobaczmy, co zrobi z tym AI w minutę.”</aside>
+</section>
+
+<section id="wersja-ai" lang="pl">
+<p class="etykieta rise">Ta sama historyjka, minuta z AI</p>
+<div class="col" style="gap:20px; margin-top:40px">
+<div class="karta-ok rise" style="--i:1"><p class="tekst">Gdy zgłaszam urlop, kierownik dostaje powiadomienie.</p></div>
+<div class="karta-ok rise" style="--i:2"><p class="tekst">Gdy kierownik zatwierdzi, urlop pojawia się w grafiku.</p></div>
+<div class="karta-stop fragment"><p class="tekst">Urlop trzeba zgłosić <span class="ryzyko">co najmniej 14 dni wcześniej.</span></p></div>
+</div>
+<p class="duzy fragment" style="margin-top:40px">Nikt o to nie prosił.</p>
+<p class="zrodlo">przykład odpowiedzi; na żywo pokaż swoją</p>
+<aside>Minuta 0:03–0:07. Puść nagranie (60–90 s, scenariusz w materialy/nagranie-12.md): jedna prośba w Copilot Chat, odpowiedź z kryteriami. Na slajdzie skrót typowej odpowiedzi (w pełnej wersji kryteria mają formę zakładając, gdy, wtedy). Zapytaj: „Wygląda dobrze?” Klik: trzecie kryterium podświetlone. Klik: „Nikt o to nie prosił.” W kontekście nie ma terminu zgłoszenia; model dopisał regułę, która brzmi rozsądnie, i dlatego przejdzie na refinemencie niezauważona. Inne możliwe dopiski: limit dni urlopu, zastępstwo w czasie urlopu, zgoda działu kadr, powiadomienia mailowe. Slajd pokazuje przykład, nie zapis prawdziwej rozmowy; jeśli Twoje nagranie pokazało inny dopisek, powiedz, jaki, i podmień tekst na slajdzie. Jeśli model nic nie dopisał: pomiń podświetlenie i drugi klik, powiedz „Tym razem czysto. Za pół godziny sprawdzimy, jak często tak jest” i przejdź dalej; ćwiczenie 1 i tak mierzy dopiski. Plan B bez nagrania: pokaz na żywo tej samej prośby albo sam slajd. Przejście: „Czy to znaczy, że AI do historyjek się nie nadaje? Sprawdzimy.”</aside>
+</section>
+
+<section id="pytania-anim" style="padding:0" lang="pl">
+<img src="kadry/pytania-na-refinemencie.jpg" data-video="kadry/pytania-na-refinemencie.jpg" data-video-loop="off" data-video-start="click" alt="Animacja: historyjka w jednym zdaniu zbiera siedem pytań zespołu; pięć kryteriów z AI zamyka pięć z nich; kryterium o 14 dniach nie ma podstawy i zamienia się w pytanie otwarte" style="width:1920px; height:1080px; object-fit:cover">
+<aside>Minuta 0:07–0:09. Animacja „Pytania na refinemencie”, około 80 sekund; mówisz według animacje/pytania-na-refinemencie/scenariusz.md. Pytania i liczby są przykładowe, to schemat poglądowy, nie pomiar. Kluczowe zdania: „Kryteria zamykają pytania.” „Czternaście dni? Nikt o to nie prosił.” „Dopisek bez podstawy to pytanie w przebraniu.” Po klipie zapytaj: „Kto miał w ostatnim sprincie kryterium, które nikt nie wiedział, skąd się wzięło?” Jedna, dwie odpowiedzi z czatu.</aside>
+</section>
+
+<section id="teza" class="niebieski" lang="pl">
+<div class="spacer"></div>
+<p class="wielki rise" style="color:#FBFCFF">Historyjka doprecyzowana z AI i sprawdzona checklistą zostawia zespołowi mniej pytań.</p>
+<p class="duzy fragment" style="margin-top:48px; color:#FBFCFF">Za dziesięć minut sprawdzicie. Na ślepo.</p>
+<div class="spacer"></div>
+<aside>Minuta 0:09–0:11. Teza do obalenia, nie mów „teza”, powiedz: „Sprawdzimy to dziś na ślepo. Jedna osoba z pary pisze kryteria bez AI, druga z AI, w tym samym czasie. Druga para dostaje obie wersje jako X i Y i zapisuje pytania, które zadałaby na refinemencie. Jeśli w większości par wersja z AI dostanie mniej pytań, teza przetrwa. Jeśli nie, powiem to na głos.” Dodaj: liczymy też dopiski bez podstawy, bo historyjka bez pytań, ale z wymyślonym kryterium, to nie wygrana. Przejście: „Skąd wiadomo, czy kryterium jest dobre?”</aside>
+</section>
+
+<section id="lista" lang="pl">
+<div class="row" style="gap:64px; align-items:stretch; margin-top:24px">
+<div class="col rise" style="--i:1; flex:1"><p class="etykieta">przed</p><div class="dymek" style="margin-top:16px"><p class="duzy">Kup coś na obiad.</p></div></div>
+<div class="col rise" style="--i:2; flex:1.3"><p class="etykieta">po</p>
+<div class="szablon" style="margin-top:16px">
+<p><span class="luka">oczekiwanie</span> obiad dla 3 osób, dziś</p>
+<p><span class="luka">kontekst</span> makaron jest w szafce</p>
+<p><span class="luka">forma</span> pomidory krojone, 2 puszki</p>
+<p><span class="luka">zasady</span> bez orzechów; nie ma, to dzwoń</p>
+</div></div>
+</div>
+<p class="duzy fragment" style="margin-top:40px">Lista od AI dopisała: <span class="ryzyko">i wino.</span></p>
+<aside>Minuta 0:11–0:13. Cztery części prośby z kick-offu na liście zakupów: oczekiwanie, kontekst, forma, zasady. Zatrzymaj się na zasadzie „nie ma, to dzwoń”: to odpowiednik „czego nie wiesz, wpisz jako pytanie”. Klik: lista, którą dopisało AI, ma wino. Brzmi rozsądnie, nikt o nie nie prosił, a współlokator kupi je bez pytania, bo jest na liście. Tak samo przechodzi kryterium o 14 dniach. Pytanie do sali: „Co jest Waszym winem? Jakie kryterium pojawia się w historyjkach, choć nikt o nie nie prosił?”</aside>
+</section>
+
+<section id="sprawdzalne" lang="pl">
+<p class="etykieta rise">Kryterium, które da się sprawdzić</p>
+<div class="szablon rise" style="--i:1; margin-top:32px">
+<p><span class="luka">Zakładając,</span> że kierownik odrzucił wniosek,</p>
+<p><span class="luka">gdy</span> pracownik otworzy aplikację,</p>
+<p><span class="luka">wtedy</span> widzi, że urlop nie został przyjęty.</p>
+</div>
+<p class="duzy fragment" style="margin-top:48px">Da się to sprawdzić. <span class="klucz">Albo nie.</span></p>
+<aside>Minuta 0:13–0:15. Kryterium akceptacji w formie „zakładając, gdy, wtedy” to w pracy PO to, czym w historii z kick-offu był program, który mechanicznie sprawdził dowód matematyczny: niezależny sprawdzian wyniku. Kto nie był na kick-offie, nie musi znać tej historii: chodzi o to, że wynik da się sprawdzić bez wiary w autora. Jeśli kryterium da się zamienić w test albo w pokaz, wiadomo, czy jest spełnione, niezależnie od tego, kto je napisał, człowiek czy AI. Klik: „Da się to sprawdzić. Albo nie.” Pytanie do sali: „Kryterium »aplikacja ma być intuicyjna«: da się sprawdzić?” Nie da się, więc to nie kryterium, tylko życzenie. Kontekst: według Scrum Guide PO odpowiada za backlog i przejrzystość jego pozycji (dokumentacja); forma „zakładając, gdy, wtedy” nie jest wymogiem Scruma, tylko popularną praktyką. Przejście: „Jak poprosić AI, żeby pisało takie kryteria i nie zgadywało?”</aside>
+</section>
+
+<section id="prosba" lang="pl">
+<h2>Prośba do historyjki</h2>
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:28px 40px; margin-top:40px">
+<div class="karta rise" style="--i:1"><p class="etykieta">oczekiwanie</p><h3>mniej pytań na refinemencie</h3></div>
+<div class="karta rise" style="--i:2"><p class="etykieta">kontekst</p><h3>historyjka i to, co wiesz</h3></div>
+<div class="karta rise" style="--i:3"><p class="etykieta">forma</p><h3>zakładając, gdy, wtedy</h3></div>
+<div class="karta-cel fragment"><p class="etykieta cel">zasady</p><h3>Czego nie wiesz, wpisz jako pytanie.</h3></div>
+</div>
+<aside>Minuta 0:15–0:20. Cztery części prośby znane z kick-offu (oczekiwanie, kontekst, forma, zasady), przełożone na historyjkę. Oczekiwanie: „zespół ma zadać jak najmniej pytań »a co, jeśli…«”. Kontekst: historyjka plus to, co PO wie (reguły, ograniczenia, kto używa), bez nazw klientów. Forma: 4–6 kryteriów „zakładając, gdy, wtedy”, osobno przypadki brzegowe, na końcu pytania otwarte. Zasady: nie zgaduj, zaznacz założenia. Klik: najważniejsza zasada. To ona zamienia wymyślony termin zgłoszenia z pokazu w pytanie do zespołu. Druga próba w tej samej rozmowie: „Które kryteria nie wynikają z kontekstu? Przenieś je do pytań otwartych.” Pełny tekst szablonu jest w bloku 2 tekstów do czatu i w ściądze (materialy/sciaga-12.md). Przejście: „Sprawdźmy, czy to działa, na ślepo.”</aside>
+</section>
+
+<section id="cw1" data-rola="cwiczenie" class="niebieski" lang="pl">
+<h2>Ta sama historyjka. Dwie wersje.</h2>
+<div class="row" style="gap:40px; margin-top:48px; align-items:stretch">
+<div class="wezel" style="flex:1"><p class="etykieta">osoba A</p><p class="tekst">bez AI</p></div>
+<div class="wezel" style="flex:1"><p class="etykieta">osoba B</p><p class="tekst">z AI, dwie próby</p></div>
+<div class="wezel" style="flex:1"><p class="etykieta">druga para</p><p class="tekst">X i Y na ślepo</p></div>
+</div>
+<div class="spacer"></div>
+<p class="duzy" style="color:#FBFCFF">Druga para zapisuje pytania do X i do Y. Tak jak SMS-y ze sklepu.</p>
+<aside>Minuta 0:20–0:41. md). 0–2: wklej blok 2 z tekstów do czatu i powiedz: „Skopiujcie go albo otwórzcie ściągę, w pokoju czatu spotkania nie zobaczycie.” Pokoje po cztery osoby: dwie pary, w parze A bez AI, B z AI. „To test tezy, nie konkurs. Jeśli wersja bez AI wygra, powiem to na głos.” Otwórz pokoje. Zegar ogłoszeniami do pokojów: 2–10 pisanie (po 4 min „Druga próba z AI”), 10–12 przepisanie zwykłym tekstem i wymiana X i Y w czacie pokoju, bez zaznaczania dopisków, 12–17 druga para zapisuje pytania, 17–21 odsłona i checklista (następny slajd), 21–23 ankieta (osoba B), potem zamknij pokoje. Najczęstszy błąd: druga para ocenia, która wersja „ładniejsza”, zamiast zapisywać pytania. Drugi: para zaznacza dopiski AI przed wymianą i zdradza wersję. Przejście: na ekranie checklista.</aside>
+</section>
+
+<section id="checklista" data-rola="cwiczenie" lang="pl">
+<h2>Checklista przed refinementem</h2>
+<div class="col" style="gap:16px; margin-top:40px">
+<p class="tekst rise" style="--i:1">1 · Forma: zakładając, gdy, wtedy</p>
+<p class="tekst rise" style="--i:2">2 · Da się sprawdzić testem albo pokazem</p>
+<p class="tekst rise" style="--i:3">3 · Odmowa, brak odpowiedzi, konflikt godzin</p>
+<p class="tekst rise" style="--i:4"><span class="ryzyko">4 · Nic bez podstawy w kontekście</span></p>
+<p class="tekst rise" style="--i:5">5 · Mieści się w sprincie</p>
+</div>
+<aside>Minuta 0:37–0:41. Ćwiczenie 1, minuty 17–21 (odsłona) i do końca ćwiczenia na ekranie. Pięć punktów checklisty z materialy/historyjka-cwiczeniowa.md, skrócone. Pary sprawdzają swoje wersje dopiero po tym, jak druga para zapisała pytania. Punkt 4 jest dla wersji z AI najważniejszy: zaznaczcie każde kryterium, którego nie da się wywieść z kontekstu, i policzcie je (trzecia liczba w ankiecie). Punkt 3 łapie najczęstszą lukę wersji bez AI: brak odpowiedzi drugiej osoby i konflikt godzin. Gdy grupa nie zdąży: bez wymiany między parami; para sama zapisuje pytania do obu wersji (wynik „bez ślepej próby”). Przejście po ankiecie: zamknij pokoje, pokaż wynik.</aside>
+</section>
+
+<section id="wynik" class="foot" lang="pl">
+<p class="etykieta rise">Ile SMS-ów przysłałaby druga para?</p>
+<div class="row" style="margin-top:48px; gap:72px; align-items:flex-end">
+<div class="col rise" style="--i:1; flex:1"><p class="liczba"><span class="wygrywa">?</span></p><p class="tekst">pytań do wersji z AI</p></div>
+<div class="col rise" style="--i:2; flex:1"><p class="liczba"><span class="stal">?</span></p><p class="tekst">pytań do wersji bez AI</p></div>
+<div class="col fragment" style="flex:1"><p class="liczba"><span class="ryzyko">?</span></p><p class="tekst">butelek wina: dopisków bez podstawy</p></div>
+</div>
+<div class="spacer"></div>
+<p class="zrodlo">własny pomiar · wynik tej grupy, na żywo</p>
+<aside>Minuta 0:41–0:48. Znaki zapytania wypełniasz na głos wynikami ankiety (średnie na parę); w artefakcie możesz je wpisać przed pokazaniem. Powiedz, czy teza przetrwała: w większości par mniej pytań do wersji z AI. Jeśli nie, powiedz to wprost i zapytaj, co zawiodło: prośba, sprawdzanie czy sama historyjka. Zapytaj o jedno „wymyślone” kryterium, bez wskazywania osoby. Pytania: „Czy pytania do wersji z AI były inne niż do wersji bez AI?”, „Które dopisane kryterium mogło przejść na refinemencie niezauważone?”. Zapisz wynik do Historii edycji. Przejście: „Jest jeden poważny zarzut wobec całego tego pomysłu.”</aside>
+</section>
+
+<section id="kompletne" lang="pl">
+<div class="spacer"></div>
+<p class="wielki rise">Wygląda kompletnie. Czy zespół przestanie pytać?</p>
+<p class="duzy fragment" style="margin-top:48px">Szkic do refinementu. <span class="klucz">Nie zamiast refinementu.</span></p>
+<div class="spacer"></div>
+<aside>Minuta 0:48–0:53. Najsilniejszy kontrargument, powiedz go pierwszy: historyjka z AI wygląda kompletnie, więc zespół przestaje zadawać pytania, a to gorzej niż krótka historyjka, która zmusza do rozmowy. Dlatego liczyliśmy pytania drugiej pary i dopiski bez podstawy. Klik. Doprecyzowanie z AI to szkic; dopiski bez podstawy wracają do zespołu jako pytania. Jeśli w Twoim zespole rozmowa na refinemencie ginie, wracasz do krótszej historyjki: reguła „Spróbuj z AI. Zostań, jeśli wygrywa” działa w obie strony. Pytanie do czatu: „Po czym poznasz w zespole, że rozmowa zginęła?” Przejście: „A co mówią badania?”</aside>
+</section>
+
+<section id="badanie" class="foot" lang="pl">
+<p class="etykieta rise">Historyjki z dziesięciu modeli</p>
+<div class="col" style="gap:24px; margin-top:48px">
+<p class="duzy rise" style="--i:1"><span class="wygrywa">podobne do ludzkich</span> w pokryciu i stylu</p>
+<p class="duzy rise" style="--i:2"><span class="stal">mniej różnorodne</span></p>
+<p class="duzy fragment"><span class="ryzyko">rzadziej spełniają kryteria akceptacji</span></p>
+</div>
+<div class="spacer"></div>
+<p class="zrodlo">badanie · Quattrocchi i in., preprint, 2025 · wywiady symulowane</p>
+<aside>Minuta 0:53–0:58. Quattrocchi, Pasquale, Spoletini, Baresi, „Can LLMs Generate User Stories and Assess Their Quality?”, preprint z lipca 2025: 10 modeli pisało historyjki na podstawie symulowanych wywiadów z klientem, porównanie z historyjkami ekspertów i studentów. Wynik ze streszczenia: podobne w pokryciu i stylu, mniej różnorodne i kreatywne, rzadziej spełniają kryteria akceptacji, niezależnie od wielkości modelu. Klik na trzeci punkt. Druga część tego samego badania: modele dobrze oceniają jakość historyjek, gdy dostaną jasne kryteria. To argument za checklistą: AI może sprawdzać według Twoich kryteriów. Zastrzeżenia, powiedz je: preprint, czytaliśmy streszczenie, wywiady symulowane, inne modele niż Copilot Chat. Dlatego mierzymy na sali, a nie obiecujemy. Drugie badanie, o kryteriach „zakładając, gdy, wtedy”, jest w appendixie. Przejście: „Druga połowa pracy PO: głos klienta.”</aside>
+</section>
+
+<section id="cw2" data-rola="cwiczenie" class="niebieski" lang="pl">
+<h2>Dwanaście rozmów z klientami</h2>
+<div class="col" style="gap:16px; margin-top:40px">
+<p class="tekst" style="color:#FBFCFF">1 · Trzy problemy z liczbą i numerami notatek</p>
+<p class="tekst" style="color:#FBFCFF">2 · Jeden sprawdź ręcznie</p>
+<p class="tekst" style="color:#FBFCFF">3 · Czego w notatkach nie ma?</p>
+</div>
+<div class="spacer"></div>
+<p class="duzy" style="color:#FBFCFF">Co bierzesz do backlogu, a czego nie?</p>
+<aside>Minuta 0:58–1:16. md). 0–2: wklej blok 3 z tekstów do czatu z pełnym tekstem 12 notatek (wymyślone). „Synteza to nie głosowanie. Jeden klient z ważnym problemem może być ważniejszy niż pięciu z drobnym. Numery notatek to Wasz sposób na mechaniczne sprawdzenie.” 2–17: praca indywidualna. Zwracaj uwagę na liczenie: modele potrafią pomylić liczbę notatek albo przypisać jedną do dwóch problemów. Najczęstszy błąd: prośba o samo „podsumowanie”, bez liczb i numerów. 17–18: ankieta „Czy AI dobrze policzyło?”. Przejście: klucz na następnym slajdzie.</aside>
+</section>
+
+<section id="notatki-anim" style="padding:0" lang="pl">
+<img src="kadry/dwanascie-notatek.jpg" data-video="kadry/dwanascie-notatek.jpg" data-video-loop="off" data-video-start="click" alt="Animacja: dwanaście notatek układa się w trzy wzorce (5, 3, 2) i dwa pojedyncze głosy; podsumowanie AI liczy sześć notatek, sprawdzenie po numerach znajduje błąd; na końcu pytania, których w notatkach nie ma" style="width:1920px; height:1080px; object-fit:cover">
+<aside>Minuta 1:16–1:18. Animacja „Dwanaście notatek”, około 80 sekund, na omówieniu ćwiczenia 2 (to odsłona klucza, nie pokazuj jej wcześniej); mówisz według animacje/dwanascie-notatek/scenariusz.md. Podsumowanie AI z błędnym numerem to przykład typowego błędu liczenia, nie zapis z Copilot Chat. Zaraz po klipie pokaż wynik ankiety: u ilu osób AI dobrze policzyło sprawdzany problem.</aside>
+</section>
+
+<section id="jeden-glos" lang="pl">
+<div class="spacer"></div>
+<div class="karta-cel rise" style="width:1400px"><p class="etykieta cel">notatka 6</p><p class="wielki">„Mam słaby wzrok, a przyciski są bardzo małe.”</p></div>
+<p class="duzy fragment" style="margin-top:48px">Jeden głos. <span class="klucz">Bierzesz do backlogu?</span></p>
+<div class="spacer"></div>
+<aside>Minuta 1:18–1:23. Pokaż wynik ankiety: u ilu osób AI dobrze policzyło sprawdzany problem. Klucz na ekranie; porównajcie z wynikiem AI. Klik: notatka 6, pojedynczy głos o dostępności. Pytanie do sali: „Kto wziąłby notatkę 6 do backlogu, choć jest jedna?” Wzorzec mówi, co jest częste; pojedynczy głos mówi, czego nie widać; o kolejności decyduje PO, nie liczba notatek. Drugi pojedynczy głos: notatka 11, kalendarz. Zbierz z czatu 2–3 pytania do kolejnych rozmów z klientami. Most: „Eksport godzin to historyjka zapasowa do następnego ćwiczenia, dla tych, którzy nie mogą użyć własnej.”</aside>
+</section>
+
+<section id="cw3" data-rola="cwiczenie" class="niebieski" lang="pl">
+<h2>Twoja lista zakupów</h2>
+<div class="col" style="gap:16px; margin-top:40px">
+<p class="tekst" style="color:#FBFCFF">1 · Twoja pozycja z backlogu albo historyjka zapasowa</p>
+<p class="tekst" style="color:#FBFCFF">2 · Szablon prośby, dwie próby</p>
+<p class="tekst" style="color:#FBFCFF">3 · Checklista, punkt 4 najpierw</p>
+</div>
+<div class="spacer"></div>
+<p class="duzy" style="color:#FBFCFF">Zapisz prośbę tam, gdzie znajdziesz ją w czwartek.</p>
+<aside>Minuta 1:23–1:40. md). 0–2: wklej blok 4 z tekstów do czatu w wariancie ustalonym z organizatorem (A: własny backlog dozwolony; B, domyślny: historyjka zapasowa o eksporcie godzin). „To jest szablon, który zabieracie.” W wariancie A kto woli nie używać własnej pozycji, bierze historyjkę zapasową. 2–14: praca. Pilnuj danych: jeśli ktoś wkleja nazwę klienta, przypomnij publicznie, bez wskazywania osoby. Najczęstszy błąd: cała epika zamiast jednej historyjki. Kto skończy wcześniej: niech poprosi AI o podział historyjki, jeśli nie mieści się w sprincie. 14–17: dwa głosy z czatu: „Co AI dopisało w Waszej historyjce bez podstawy?”, „Kto zmienił szablon i jak?”. Wniosek: szablon żyje; po refinemencie dopisz do zasad to, o co zespół pytał najczęściej. Przejście: „Są decyzje, których z tym szablonem nie oddacie.”</aside>
+</section>
+
+<section id="tory-anim" style="padding:0" lang="pl">
+<img src="kadry/dwa-tory.jpg" data-video="kadry/dwa-tory.jpg" data-video-loop="off" data-video-start="click" alt="Animacja: dwa tory, AI szkicuje i PO decyduje; kryteria, synteza, pytania brzegowe i argumenty idą na tor szkicu, kolejność backlogu, cel produktu, „nie” dla interesariusza i rozmowa z klientem na tor decyzji; interesariusz z trzema stronami wymagań z AI dostaje pytanie o problem" style="width:1920px; height:1080px; object-fit:cover">
+<aside>Minuta 1:40–1:42. Animacja „Dwa tory”, około 80 sekund; mówisz według animacje/dwa-tory/scenariusz.md. Podział na tory to schemat poglądowy; tylko odpowiedzialność za cel produktu i kolejność backlogu pochodzi ze Scrum Guide 2020 (dokumentacja). Kluczowe zdania: „Na górze szkic. Na dole decyzja.” „AI pisze szybciej. Ty decydujesz, co warto pisać.”</aside>
+</section>
+
+<section id="granica" class="foot" lang="pl">
+<h2>Tego nie oddajesz AI</h2>
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:32px 40px; margin-top:48px">
+<div class="karta-stop rise" style="--i:1"><h3>Kolejność backlogu</h3></div>
+<div class="karta-stop rise" style="--i:2"><h3>Cel produktu</h3></div>
+<div class="karta-stop rise" style="--i:3"><h3>„Nie” dla interesariusza</h3></div>
+<div class="karta-stop rise" style="--i:4"><h3>Rozmowa z klientem</h3></div>
+</div>
+<div class="spacer"></div>
+<p class="zrodlo">dokumentacja · Scrum Guide 2020 (odpowiedzialność PO)</p>
+<aside>Minuta 1:42–1:45. Według Scrum Guide 2020 Product Owner odpowiada za maksymalizację wartości produktu i za backlog: cel produktu, pozycje, ich kolejność i przejrzystość (dokumentacja; jeśli Wasz zespół nie pracuje w Scrumie, odpowiedzialność jest ta sama, tylko nazwa inna). AI może przygotować argumenty, porównanie, szkic odpowiedzi; decyzja i odpowiedzialność zostają u PO. Synteza notatek pokazuje, co klienci powiedzieli, a nie, czego nie powiedzieli: rozmowy z klientem nie zastąpi. Pytanie do czatu (sprawdza cel 4): „Jedna decyzja z ostatniego sprintu, której nie oddałbyś AI, i dlaczego.” Przeczytaj dwie. Przejście: „A co, gdy to interesariusz używa AI?”</aside>
+</section>
+
+<section id="interesariusz" lang="pl">
+<div class="spacer"></div>
+<p class="wielki rise">Interesariusz przynosi trzy strony wymagań napisanych z AI.</p>
+<div class="dymek-ty fragment" style="margin-top:56px; width:1200px"><p class="duzy" style="color:#FBFCFF">Jaki problem chcesz rozwiązać?</p></div>
+<div class="spacer"></div>
+<aside>Minuta 1:45–1:50. Kąt lidera: PO prowadzi zespół i interesariuszy, choć nie jest ich przełożonym. Sytuacja coraz częstsza: interesariusz przynosi długie, gładkie wymagania napisane z AI. Pytanie do sali, zanim klikniesz: „Co robisz?” Klik: pytaj o problem, nie o tekst. Długość i gładkość nie mówią, czy problem jest prawdziwy i ważny. Druga strona: gdy Ty dajesz zespołowi historyjki doprecyzowane z AI, mów o tym jawnie i odpowiadaj za ich treść tak samo jak bez AI. Chapter Leaderzy mają o tym osobne szkolenie (kontrakt zespołu). Przejście: „Co zrobicie w najbliższych dwóch tygodniach?”</aside>
+</section>
+
+<section id="dwa-tygodnie" lang="pl">
+<h2>Najbliższe dwa sprinty</h2>
+<div class="row" style="gap:40px; margin-top:56px; align-items:stretch">
+<div class="kafel rise" style="--i:1"><p class="liczba-mala"><span class="wygrywa">2</span></p><p class="tekst">historyjki z szablonem i AI</p></div>
+<div class="kafel rise" style="--i:2"><p class="liczba-mala"><span class="stal">2</span></p><p class="tekst">historyjki bez AI</p></div>
+<div class="kafel rise" style="--i:3"><p class="liczba-mala"><span class="cel">?</span></p><p class="tekst">SMS-ów na refinemencie, liczy ktoś z zespołu</p></div>
+</div>
+<aside>Minuta 1:50–1:53. Zadanie kotwica PO na dwa sprinty (sprawdza cel 5): dwie historyjki przygotowane z szablonem i AI, dwie bez, podobnej wielkości; na refinemencie pytania „a co, jeśli…” liczy ktoś z zespołu (Scrum Master albo osoba od notatek), bo PO prowadzi rozmowę; zapisz też czas przygotowania. To ten sam pomiar co dziś, tylko na prawdziwym zespole. Reguła cyklu: spróbuj z AI, zostań, jeśli wygrywa. Wklej blok 5 z tekstów do czatu: ankieta „po” z polem zadania kotwicy (która historyjka z AI, która bez). Daj dwie minuty. Przejście: „Jeśli chcecie dalej, nie musicie czekać na kolejne szkolenie.”</aside>
+</section>
+
+<section id="wedka" lang="pl">
+<h2>Dalej na własną rękę</h2>
+<div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:32px 40px; margin-top:56px; align-items:center">
+<div class="wezel rise" style="--i:1"><p class="etykieta">dostawca · PL</p><p class="tekst">Atlassian: AI w zarządzaniu produktem</p></div>
+<div></div>
+<div class="wezel rise" style="--i:2"><p class="etykieta">kurs</p><p class="tekst">How I use LLMs · AI Fluency</p></div>
+<div class="wezel rise" style="--i:3"><p class="etykieta">podcast</p><p class="tekst">Scrum.org o roli PO · AI CODZIENNIE</p></div>
+<div class="dymek-ty rise" style="text-align:center; padding:32px"><p class="duzy" style="font-size:56px; color:#FBFCFF">Twój backlog</p></div>
+<div class="wezel rise" style="--i:4"><p class="etykieta">rozmowa</p><p class="tekst">Lenny’s Podcast</p></div>
+<div></div>
+<div class="wezel rise" style="--i:5"><p class="etykieta">debata</p><p class="tekst">Will AI Make Work Obsolete?</p></div>
+<div></div>
+</div>
+<aside>Minuta 1:53–1:56. Nie powtarzamy tego, co te materiały robią dobrze: discovery, persony, wizja produktu, prototypy. Wklej blok 6 z tekstów do czatu (linki). Po pół zdania: artykuł Atlassian po polsku to przegląd zastosowań AI w pracy produktowej (tekst dostawcy, promuje swoje narzędzia); AI Fluency (Anthropic) uczy nawyków pracy z AI. Karpathy „How I use LLMs” pokazuje, jak ekspert pracuje z modelami. Podcast Scrum.org, 40 minut o tym, jak AI zmienia rolę PO; AI CODZIENNIE 3 minuty po polsku. Lenny’s Podcast: rozmowy z liderami produktu. Debata: argumenty do rozmów z interesariuszami o pracy. Polskiego kursu i rozmowy dla PO nie znaleźliśmy (stan 13.12.2026). Wszystko w ściądze po spotkaniu. Przejście: „Wróćmy do jednego zdania z początku.”</aside>
+</section>
+
+<section id="klamra" lang="pl">
+<div class="spacer"></div>
+<div class="dymek rise" style="width:1300px"><p class="duzy">„Parmezan był tylko tarty. Może być?”</p></div>
+<p class="wielki fragment" style="margin-top:56px">Dobra lista nie znosi SMS-ów. <span class="klucz">Zostawia te, które warto zadać.</span></p>
+<div class="spacer"></div>
+<aside>Minuta 1:56–2:00. Klamra do listy zakupów i do pierwszego slajdu. Po dobrej liście przychodzi jeden SMS, i to dobry: taki, na który współlokator nie mógł znać odpowiedzi. Tak samo historyjka po szablonie i checkliście: zostaje kilka pytań, ale prawdziwych. Klik. Dopowiedz, nawiązując do pokazu: „Kryterium o 14 dniach też może tam być, ale jako pytanie do zespołu, nie jako kryterium.” Kończysz punktualnie. Pytania, na które nie starczyło czasu, zbierz i odpowiedz w wiadomości po spotkaniu, razem ze ściągą, materiałem „po szkoleniu” i wynikiem grupy z ćwiczenia 1.</aside>
+</section>
+
+<section id="sep-app" lang="pl">
+<div class="spacer"></div><h2 class="stal">Na pytania z sali</h2><div class="spacer"></div>
+<aside>Appendix. Nie pokazujesz go po kolei; wracasz tu przy pytaniach z czatu.</aside>
+</section>
+
+<section id="gherkin" class="foot" lang="pl">
+<p class="etykieta">Prosta prośba czy rozbudowany proces?</p>
+<div class="row" style="margin-top:48px; gap:96px; align-items:flex-end">
+<div class="col" style="flex:1"><p class="liczba"><span class="wygrywa">81%</span></p><p class="tekst">przypadki brzegowe przy prostej prośbie</p></div>
+<div class="col" style="flex:1"><p class="liczba"><span class="stal">67%</span></p><p class="tekst">przy rozbudowanym procesie</p></div>
+</div>
+<p class="tekst" style="margin-top:32px">Rozbudowany proces dostał za to wyższe oceny ekspertów za kompletność.</p>
+<div class="spacer"></div>
+<p class="zrodlo">badanie · Siddeeq i in., 107 wymagań, jeden model, 2026 · oceniający prawie się nie zgadzali</p>
+<aside>Na pytanie „czy lepszy prompt zawsze daje lepsze kryteria?”. Siddeeq i in. (Uniwersytety w Tampere i Jyväskylä), preprint z lipca 2026, przyjęty na SEET 2026: kryteria „zakładając, gdy, wtedy” dla 107 wymagań z czterech dokumentów, jeden model, porównanie prostej prośby z dwuetapowym procesem. Prosta prośba częściej obejmowała przypadki brzegowe (81% bloków funkcji wobec 67%), rozbudowany proces dostał wyższe oceny ekspertów za poprawność i kompletność. Zastrzeżenia: zgodność oceniających bliska zera, jeden model, jedno uruchomienie, badanie nie mierzy wprost kryteriów wymyślonych. Wniosek ostrożny: przypadki brzegowe trzeba sprawdzać checklistą niezależnie od prośby.</aside>
+</section>
+
+<section id="narzedzie" lang="pl">
+<h2>AI w narzędziu do backlogu</h2>
+<div class="row" style="margin-top:56px; gap:48px; align-items:stretch">
+<div class="karta-ok" style="flex:1"><h3>Szablon i checklista działają w każdym narzędziu.</h3></div>
+<div class="karta-cel" style="flex:1"><h3>Wbudowane AI: licencja i zasady danych firmy.</h3></div>
+</div>
+<aside>Na pytanie „a Jira, Azure DevOps albo inne narzędzie ma już AI?”. Nie oceniamy narzędzia, którego nie sprawdziliśmy w firmie. Wbudowane AI w narzędziu do backlogu zależy od licencji i zasad danych; to pytanie do właściciela narzędzia i działu bezpieczeństwa (lista pytań otwartych cyklu). Szablon prośby i checklista działają tak samo w Copilot Chat i w AI wbudowanym w narzędzie: oczekiwanie, kontekst, forma, zasady, sprawdzenie.</aside>
+</section>
+
+<section id="szablon" lang="pl">
+<p class="etykieta">Szablon prośby</p>
+<div class="szablon" style="margin-top:24px">
+<p style="font-size:30px"><span class="luka">Oczekiwanie:</span> doprecyzuj historyjkę tak, żeby zespół na refinemencie zadał jak najmniej pytań „a co, jeśli…”.</p>
+<p style="font-size:30px"><span class="luka">Kontekst:</span> [historyjka] [reguły, ograniczenia, kto używa]. Bez nazw klientów i danych osobowych.</p>
+<p style="font-size:30px"><span class="luka">Forma:</span> 4–6 kryteriów „zakładając…, gdy…, wtedy…”, osobno przypadki brzegowe, na końcu pytania otwarte.</p>
+<p style="font-size:30px"><span class="luka">Zasady:</span> nie zgaduj; czego nie ma w kontekście, wpisz jako pytanie otwarte. Zaznacz każde założenie.</p>
+</div>
+<aside>Pełny szablon do skopiowania jest w materialy/sciaga-12.md i w bloku 2 tekstów do czatu. Druga próba w tej samej rozmowie: „Które kryteria nie wynikają z kontekstu? Przenieś je do pytań otwartych.”</aside>
+</section>
+
+<section id="zrodla" lang="pl">
+<p class="etykieta">Źródła</p>
+<div class="col" style="margin-top:24px; gap:12px">
+<p class="podpis">K. Schwaber, J. Sutherland, The 2020 Scrum Guide · dokumentacja</p>
+<p class="podpis">Quattrocchi, Pasquale, Spoletini, Baresi, Can LLMs Generate User Stories and Assess Their Quality?, arXiv 2507.15157, 2025 · badanie (preprint)</p>
+<p class="podpis">Siddeeq i in., Epic-Organized vs. Requirement-Aligned Gherkin, arXiv 2607.01980, 2026 · badanie (preprint, SEET 2026)</p>
+<p class="podpis">Atlassian, Sztuczna inteligencja i zarządzanie produktem · dokumentacja dostawcy (wędka)</p>
+<p class="podpis">Lista zakupów, historyjki „Grafik”, 12 notatek klientów: zmyślone; animacje: schematy poglądowe</p>
+<p class="podpis">Wyniki ćwiczeń 1 i 2: własny pomiar grupy</p>
+</div>
+<aside>Linki, zastrzeżenia i daty sprawdzenia (13.12.2026): materialy/zrodla.md.</aside>
+</section>
+
+</body></html>

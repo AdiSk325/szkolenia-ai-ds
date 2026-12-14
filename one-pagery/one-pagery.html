@@ -602,7 +602,7 @@ a { color:inherit; } code { font-size:8.5pt; }
 <li><strong>PL/EN</strong> <a href="https://learn.microsoft.com/pl-pl/training/paths/explore-microsoft-365-copilot-business-chat">Microsoft Learn: ścieżka o Copilot Chat</a>: oficjalny kurs o narzędziu, które masz</li>
 <li><strong>PL</strong> <a href="https://www.elementsofai.pl/">Elements of AI: Podstawy sztucznej inteligencji</a>: jak działa AI, we własnym tempie</li>
 <li><strong>PL</strong> <a href="https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig">AI CODZIENNIE</a>: 3–4 minuty dziennie</li>
-<li><strong>EN</strong> <a href="https://dwarkesh.com/p/terence-tao">Terence Tao u Dwarkesha Patela</a>: matematyk o tym, że sprawdzanie jest dziś wąskim gardłem</li>
+<li><strong>EN</strong> <a href="https://www.youtube.com/watch?v=bAnwMdfcMVw">Terence Tao w Numberphile: No More Heroes</a>: 20 minut z matematykiem o tym, co AI zmienia w jego dziedzinie i co się traci</li>
 <li><strong>EN</strong> <a href="https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work">Will AI Make Work Obsolete? (Open to Debate)</a>: obie strony sporu o AI i pracę</li>
 </ul>
 <p>Konspekt trenera: moduly/00-dlaczego-nie-ai</p></section><section class="page" style="--c:#2E6F95"><div class="band"></div><p class="kicker">Cykl szkoleń AI · Szkolenie</p><h1>01. AI 101: jak to działa i gdzie się myli</h1>
@@ -797,7 +797,7 @@ a { color:inherit; } code { font-size:8.5pt; }
 <li><strong>PL</strong> <a href="https://www.youtube.com/watch?v=xioRP0tHigU">Czy sztuczna inteligencja pomoże Polsce? (A. Dragan, A. Przegalińska, A. Suchwałko)</a>: po polsku: różne zdania o tym, czego AI nie zrobi</li>
 </ul>
 <p>Konspekt trenera: moduly/03-prompty-i-instrukcje</p></section><section class="page" style="--c:#2E6F95"><div class="band"></div><p class="kicker">Cykl szkoleń AI · Szkolenie</p><h1>04. Skille i agenci bez kodu</h1>
-<p><strong>Robisz coś trzeci raz? Zamień to w skill.</strong></p>
+<p><strong>Zapisz swój najlepszy prompt tak, żeby działał bez Ciebie.</strong></p>
 <table>
 <thead>
 <tr>
@@ -808,57 +808,63 @@ a { color:inherit; } code { font-size:8.5pt; }
 <tbody>
 <tr>
 <td>Dla kogo</td>
-<td>A, B, C, D (wszyscy)</td>
+<td>Wspólny rdzeń: wszystkie ścieżki (A, B, C, D, E)</td>
 </tr>
 <tr>
 <td>Czas i forma</td>
-<td>120 min, warsztat przy komputerach</td>
+<td>120 min, warsztat online w Teams z pracą indywidualną i w parach albo stacjonarnie przy komputerach</td>
 </tr>
 <tr>
 <td>Wymagania</td>
-<td>03</td>
+<td>03 Prompty i instrukcje (zalecane 00)</td>
 </tr>
 </tbody>
 </table>
 <h2>Główny cel</h2>
-<p>Po tym szkoleniu uczestnik zamienia zadanie, które robi trzeci raz, w skill lub prostego agenta, testuje go na 5 przypadkach i wie, kiedy agent potrzebuje człowieka w pętli.</p>
+<p>Po tym szkoleniu wychodzisz ze swoim pierwszym skillem zapisanym jako plik SKILL.md: sprawdzonym na pięciu przypadkach w porównaniu z jednozdaniowym promptem i przekazanym drugiej osobie, która użyła go bez Twoich wyjaśnień. Wiesz, kiedy wystarczy prompt, kiedy warto zrobić skill, a kiedy agenta, i czego agent nie robi bez człowieka.</p>
 <h2>Tematyka</h2>
 <ul>
-<li>Drabina autonomii: prompt, instrukcja, skill, agent, automatyzacja</li>
-<li>Gdzie budować bez kodu: narzędzia dostępne w firmie, Copilot Studio, n8n</li>
-<li>Karta skilla: wejście, kroki, wyjście, kryteria, przypadki brzegowe</li>
-<li>Budowa i test skilla na 5 przypadkach</li>
-<li>Ryzyka agentów: uprawnienia, dane, kaskada błędów, człowiek w pętli</li>
+<li>Drabina: prompt, instrukcja stała, skill, agent, automatyzacja</li>
+<li>Plik SKILL.md: opis „kiedy użyć”, kroki, forma wyniku, zasady, przykład; otwarty format, który działa w wielu narzędziach, także w Copilot Chat</li>
+<li>Test na pięciu przypadkach: czy skill wygrywa z promptem</li>
+<li>Test bez autora: czy skill działa u kogoś innego</li>
+<li>Agent i granica: narzędzia to uprawnienia, ukryte polecenia w treści z zewnątrz, człowiek w pętli</li>
 </ul>
 <h2>Jak to wygląda</h2>
-<p>Zaczynamy od demonstracji na prawdziwym zadaniu, potem ćwiczenia na Twoich zadaniach (liczba ćwiczeń: 2). Teza, którą sprawdzamy: „Jeśli robisz coś trzeci raz, zamień to w skill.”.</p>
+<p>Zaczynamy od pliku tekstowego, który przeczytał materiały innego szkolenia i znalazł w nich siedem ważnych problemów. Potem trzy ćwiczenia, bez programowania: piszesz skill do notatek ze spotkań, sprawdzasz go na pięciu notatkach (wymyślonych) raz z promptem, raz ze skillem, a na koniec piszesz skill dla swojego zadania i dajesz go partnerowi. Teza, którą sprawdzamy na sali: „Skill przechodzi więcej przypadków testowych niż jednozdaniowy prompt.”</p>
 <h2>Gdzie AI nie pomaga</h2>
-<p>Agent nie powinien sam wysyłać wiadomości na zewnątrz, zmieniać danych produkcyjnych ani podejmować decyzji o ludziach. Zadanie robione raz nie potrzebuje skilla.</p>
+<p>Zadanie robione raz nie potrzebuje skilla. Skill nie naprawi procesu, który każdy w zespole robi inaczej. Agent nie wysyła niczego na zewnątrz, nie zmienia danych w systemach i nie decyduje o ludziach bez Twojej zgody.</p>
 <h2>Miejsce w cyklu</h2>
 <ul>
-<li>Korzysta z: 03: instrukcja z checklistą</li>
-<li>Przygotowuje do: 05 (liderzy), 06 (techniczni), 07: skille w kodzie zamiast w interfejsie</li>
+<li>Korzysta z: 03 (prośba w czterech częściach, instrukcja stała)</li>
+<li>Przygotowuje do: 05 (wspólne skille zespołu), 12 (szablon historyjki jako skill), 06 i 07 (skille w repozytorium, ze skryptami i ewaluacją)</li>
 </ul>
 <h2>Co wynosisz</h2>
 <ul>
-<li>Pierwszy skill lub agent dla Twojego zadania kotwicy</li>
-<li>Wynik testu X/5 i czas zadania ze skillem</li>
-<li>Wiedzę, kiedy agent musi poczekać na Twoją zgodę</li>
+<li>Plik SKILL.md dla Twojego zadania kotwicy, poprawiony po pytaniach partnera</li>
+<li>Wynik testu: ile z pięciu przypadków zaliczył prompt, ile skill</li>
+<li>Ściągę z szablonem SKILL.md i przykładowym skillem</li>
+<li>Plan na 30 dni: pięć własnych przypadków i jedna osoba, która używa Twojego skilla</li>
 </ul>
 <h2>Przygotuj przed szkoleniem</h2>
 <ul>
-<li>Instrukcja z checklistą z modułu 03</li>
+<li>Jedno zadanie, które robisz co tydzień (Twoje zadanie kotwica), opisane w dwóch zdaniach, bez danych klientów</li>
+<li>Dostęp do Copilot Chat na koncie firmowym</li>
 </ul>
 <h2>Dalej na własną rękę</h2>
 <p>Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: biblioteka materiałów otwartych.</p>
 <ul>
-<li><strong>EN</strong> <a href="https://adoption.microsoft.com/copilot/skilling-center">Copilot skilling center</a>: materiały Microsoft o agentach i automatyzacji</li>
-<li><strong>EN</strong> <a href="https://anthropic.skilljar.com/">Anthropic Academy: AI Fluency: Framework &amp; Foundations</a>: Anthropic Academy ma też krótki kurs o skillach</li>
-<li><strong>EN</strong> <a href="https://podcasts.apple.com/us/podcast/id1528594034">Hard Fork</a>: komentarz do zmian w agentach</li>
-<li><strong>EN</strong> <a href="https://dwarkesh.com/p/terence-tao">Terence Tao: Kepler, Newton, and the true nature of mathematical discovery</a>: generowanie jest tanie, sprawdzanie drogie: test skilla na 5 przypadkach</li>
-<li><strong>EN</strong> <a href="https://podcasts.apple.com/lr/podcast/open-to-debate/id216713308">Open to Debate</a>: debata o zaufaniu do agentów</li>
-<li><strong>PL</strong> <a href="https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig">AI CODZIENNIE, czyli co słychać w sztucznej inteligencji</a>: po polsku: krótkie wiadomości</li>
+<li><strong>EN</strong> <a href="https://learn.microsoft.com/pl-pl/plugins/agent-builder-add-skills">Add skills to your declarative agent in Agent Builder</a>: jak dodać SKILL.md do agenta w Copilot Chat (polski interfejs, treść po angielsku)</li>
+<li><strong>EN</strong> <a href="https://adoption.microsoft.com/copilot/skilling-center">Copilot skilling center</a>: materiały Microsoft o agentach</li>
+<li><strong>EN</strong> <a href="https://www.anthropic.com/engineering/building-effective-agents">Building effective AI agents</a>: kiedy agent, a kiedy prosty przepis</li>
+<li><strong>EN</strong> <a href="https://anthropic.skilljar.com/">Anthropic Academy: AI Fluency</a>: kurs o nawykach pracy z AI</li>
+<li><strong>EN</strong> <a href="https://www.youtube.com/watch?v=CEvIs9y1uog">Don't Build Agents, Build Skills Instead</a>: 16 minut od autorów formatu</li>
+<li><strong>EN</strong> <a href="https://podcasts.apple.com/us/podcast/id1528594034">Hard Fork</a>: podcast o zmianach w AI, także o agentach</li>
+<li><strong>EN</strong> <a href="https://podcasts.apple.com/lr/podcast/open-to-debate/id216713308">Open to Debate</a>: debaty, m.in. o zaufaniu do agentów</li>
+<li><strong>PL</strong> <a href="https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig">AI CODZIENNIE, czyli co słychać w sztucznej inteligencji</a>: krótko o AI po polsku</li>
+<li><strong>PL</strong> <a href="https://www.youtube.com/watch?v=xioRP0tHigU">Czy sztuczna inteligencja pomoże Polsce?</a>: panel o AI w gospodarce</li>
 </ul>
+<p>Po polsku nie znaleźliśmy sprawdzonego kursu ani rozmowy o skillach (stan 13.12.2026).</p>
 <p>Konspekt trenera: moduly/04-skille-i-agenci-bez-kodu</p></section><section class="page" style="--c:#A94C1C"><div class="band"></div><p class="kicker">Cykl szkoleń AI · Szkolenie</p><h1>05. Chapter Leader z AI</h1>
 <p><strong>Prowadź zespół, który pracuje z AI, zamiast udawać, że tego nie robi.</strong></p>
 <table>
@@ -875,53 +881,56 @@ a { color:inherit; } code { font-size:8.5pt; }
 </tr>
 <tr>
 <td>Czas i forma</td>
-<td>90 min, warsztat stacjonarny lub online z pracą w grupach</td>
+<td>90 min, warsztat online w Teams z pracą w grupach albo stacjonarnie, 8–16 osób</td>
 </tr>
 <tr>
 <td>Wymagania</td>
-<td>02, zalecany kick-off 00</td>
+<td>01 AI 101 (zasady danych), zalecane 00 i 02</td>
 </tr>
 </tbody>
 </table>
 <h2>Główny cel</h2>
-<p>Po tym szkoleniu uczestnik ma spisany z zespołem kontrakt używania AI, wie, jak oceniać pracę zrobioną z AI i czego junior musi nauczyć się bez AI, i mierzy adopcję w zespole.</p>
+<p>Po tym szkoleniu wychodzisz ze szkicem jednostronicowego kontraktu używania AI (napisanym w grupie i z jedną zmianą zapisaną dla Twojego zespołu), sprawdzonym na sześciu pytaniach, które ludzie boją się zadać, z listą trzech umiejętności, których Twój junior uczy się bez AI, i z dwiema miarami adopcji na najbliższe 30 dni.</p>
 <h2>Tematyka</h2>
 <ul>
-<li>Trzy rozmowy na start: strach, jawność, juniorzy; własny przykład lidera</li>
-<li>Kontrakt zespołu: zielone, żółte, czerwone, jawność, weryfikacja</li>
-<li>Jak oceniać pracę zrobioną z AI</li>
-<li>Czego junior musi nauczyć się bez AI</li>
-<li>Mierzenie adopcji bez rankingu ludzi</li>
-<li>Shadow AI: co się dzieje, gdy zasad nie ma</li>
-<li>Kogo z zespołu wysłać na którą ścieżkę</li>
+<li>Co mówisz osobie, która oddała pracę zrobioną z AI: scenka z raportem</li>
+<li>Dlaczego ludzie używają AI po cichu i co zmienia lider</li>
+<li>Pierwsza rozmowa z zespołem: pokaż swoje i zadaj trzy pytania (strach, jawność, juniorzy)</li>
+<li>Kontrakt zespołu na jedną stronę: zachęty, dane, jawność, kto sprawdza, czego nie robimy z AI</li>
+<li>Ocena pracy zrobionej z AI: te same kryteria, pytania o drogę</li>
+<li>Czego junior uczy się bez AI i jak to sprawdzić</li>
+<li>Gdzie lider nie używa AI; miary bez rankingu ludzi; komunikacja zmiany na dwóch przykładach firm</li>
 </ul>
 <h2>Jak to wygląda</h2>
-<p>Zaczynamy od demonstracji na prawdziwym zadaniu, potem ćwiczenia na Twoich zadaniach (liczba ćwiczeń: 2). Teza, którą sprawdzamy: „Zespół przyjmuje AI tak szybko, jak lider pokazuje własne użycie i ustala zasady.”.</p>
+<p>Zaczynamy od scenki z raportem, w którym jest jeden błąd. Potem dwa ćwiczenia w grupach na zespole jednej z osób: piszecie kontrakt i od razu testujecie go sześcioma pytaniami, a potem ustalacie, czego junior uczy się bez AI. Teza, którą sprawdzamy na sali: „Jedna strona zasad odpowiada na większość pytań, których ludzie boją się zadać o AI.”</p>
 <h2>Gdzie AI nie pomaga</h2>
-<p>AI nie zastąpi rozmowy o ocenie, feedbacku trudnej sprawy ani decyzji o ludziach. Nie mierzymy adopcji rankingiem osób.</p>
+<p>Ocena pracownika, feedback w trudnej sprawie, decyzje o ludziach i ranking „kto ile używa AI”. Tego lider z AI nie robi.</p>
 <h2>Miejsce w cyklu</h2>
 <ul>
 <li>Korzysta z: 00, 01, 02</li>
-<li>Przygotowuje do: kierowanie zespołu na ścieżki A, C i D; rozmowy z zespołem po module 01</li>
+<li>Przygotowuje do: rozmów z zespołem, kierowania ludzi na ścieżki A, C, D i E, odbioru projektów na demo day (10)</li>
 </ul>
 <h2>Co wynosisz</h2>
 <ul>
-<li>Szkic kontraktu używania AI dla swojego zespołu</li>
-<li>Listę umiejętności, które juniorzy budują bez AI</li>
-<li>Dwie miary adopcji i zobowiązanie na 30 dni</li>
+<li>Szkic kontraktu używania AI dla swojego zespołu i szablon do pracy z zespołem</li>
+<li>Listę trzech umiejętności, które juniorzy budują bez AI, z pomysłem na sprawdzanie</li>
+<li>Plan pierwszej rozmowy z zespołem i dwie miary na 30 dni</li>
+<li>Ściągę na jedną stronę</li>
 </ul>
 <h2>Przygotuj przed szkoleniem</h2>
 <ul>
-<li>Lista obaw zespołu wobec AI (z rozmów lub ankiety)</li>
+<li>Pomyśl o jednym zadaniu, które zrobiłeś z AI i możesz pokazać zespołowi</li>
+<li>Zapisz 2–3 pytania o AI, które słyszałeś od swoich ludzi (bez nazwisk)</li>
 </ul>
 <h2>Dalej na własną rękę</h2>
 <p>Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: biblioteka materiałów otwartych.</p>
 <ul>
-<li><strong>EN</strong> <a href="https://adoption.microsoft.com/copilot/skilling-center">Copilot skilling center</a>: sekcja dla liderów: jak prowadzić wdrożenie Copilota</li>
+<li><strong>EN</strong> <a href="https://adoption.microsoft.com/copilot/skilling-center">Copilot skilling center</a>: sekcja dla liderów, jak prowadzić wdrożenie narzędzia, które macie</li>
+<li><strong>EN</strong> <a href="https://learn.microsoft.com/en-gb/training/paths/transform-your-business-with-microsoft-ai">Transform your business with Microsoft AI</a>: strategia i skalowanie AI w organizacji</li>
 <li><strong>PL</strong> <a href="https://www.elementsofai.pl/">Elements of AI: Podstawy sztucznej inteligencji</a>: kurs, który możesz polecić zespołowi po polsku</li>
-<li><strong>EN</strong> <a href="https://podcasts.apple.com/us/podcast/id1528594034">Hard Fork</a>: tygodniowy komentarz: co mówią firmy o AI i pracy</li>
-<li><strong>PL</strong> <a href="https://www.youtube.com/watch?v=QalHlv3LbuY">Dokąd zmierza sztuczna inteligencja? prof. Andrzej Dragan (didaskalia #159)</a>: po polsku: rozmowa o przyszłości AI, materiał na dyskusję w zespole</li>
-<li><strong>EN</strong> <a href="https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work">The Hopkins Forum: Will AI Make Work Obsolete?</a>: debata o tym, czy AI zabierze pracę: argumenty na rozmowę z zespołem</li>
+<li><strong>EN</strong> <a href="https://podcasts.apple.com/us/podcast/id1528594034">Hard Fork</a>: tygodniowy komentarz, co mówią firmy o AI i pracy</li>
+<li><strong>PL</strong> <a href="https://www.forbes.pl/inwestowanie/jak-ai-zmienia-polski-biznes-praktyczne-korzysci-i-ukryte-ryzyka-podcast/e9qvg8f">AI w polskim biznesie (Forbes)</a>: menedżerowie polskich firm o wdrażaniu AI i ryzyku</li>
+<li><strong>EN</strong> <a href="https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work">The Hopkins Forum: Will AI Make Work Obsolete?</a>: obie strony sporu, argumenty na rozmowę o strachu w zespole</li>
 </ul>
 <p>Konspekt trenera: moduly/05-lider-zespolu-z-ai</p></section><section class="page" style="--c:#2F7D5B"><div class="band"></div><p class="kicker">Cykl szkoleń AI · Szkolenie</p><h1>06. AI w kodowaniu i projektach</h1>
 <p><strong>Agent pisze szybciej. Ty odpowiadasz za to, że działa.</strong></p>
@@ -1324,7 +1333,7 @@ a { color:inherit; } code { font-size:8.5pt; }
 </tr>
 <tr>
 <td>Czas i forma</td>
-<td>120 min, warsztat online lub stacjonarnie, praca w parach</td>
+<td>120 min, warsztat online w Teams z pracą w parach albo stacjonarnie</td>
 </tr>
 <tr>
 <td>Wymagania</td>
@@ -1333,17 +1342,18 @@ a { color:inherit; } code { font-size:8.5pt; }
 </tbody>
 </table>
 <h2>Główny cel</h2>
-<p>Po tym szkoleniu uczestnik ma swój szablon doprecyzowania historyjki z kryteriami akceptacji i checklistą weryfikacji, sprawdzony na jednej prawdziwej pozycji backlogu, i wie, których decyzji produktowych nie oddaje AI.</p>
+<p>Po tym szkoleniu wychodzisz z własnym szablonem prośby do doprecyzowania historyjki i checklistą przed refinementem, sprawdzonymi na jednej historyjce (z Twojego backlogu, jeśli zasady danych firmy na to pozwalają), z wynikiem pomiaru grupy (czy historyjka z AI zostawia zespołowi mniej pytań) i z listą decyzji produktowych, których nie oddajesz AI.</p>
 <h2>Tematyka</h2>
 <ul>
-<li>Historyjka z AI: kontekst, kryteria akceptacji, przypadki brzegowe</li>
+<li>Jedno zdanie w backlogu i wersja z AI: co wygląda dobrze, a czego nikt nie prosił</li>
 <li>Testowalne kryterium akceptacji jako sposób sprawdzenia wyniku</li>
+<li>Prośba w czterech częściach: oczekiwanie, kontekst, forma, zasady</li>
 <li>Synteza notatek z rozmów z klientami: wzorzec czy pojedynczy głos</li>
 <li>Czego AI nie zdecyduje: kolejność backlogu, cel produktu, „nie” dla interesariusza</li>
 <li>Interesariusz z wymaganiami „napisanymi przez AI”</li>
 </ul>
 <h2>Jak to wygląda</h2>
-<p>Zaczynamy od nagrania: jednozdaniowa historyjka zamienia się w historyjkę z kryteriami akceptacji. Potem dwa ćwiczenia na danych syntetycznych. Teza, którą sprawdzamy: „Historyjka doprecyzowana z AI i sprawdzona checklistą zostawia zespołowi mniej otwartych pytań niż historyjka pisana bez AI w tym samym czasie.”</p>
+<p>Zaczynamy od nagrania: jednozdaniowa historyjka zamienia się w historyjkę z kryteriami akceptacji, a jedno z nich jest wymyślone. Potem trzy ćwiczenia: w parach piszecie tę samą historyjkę z AI i bez AI, a inna para, nie wiedząc, która jest która, zapisuje do obu pytania; potem synteza 12 notatek z rozmów z klientami (dane wymyślone); na koniec Twoja własna historyjka. Teza, którą sprawdzamy na sali: „Historyjka doprecyzowana z AI i sprawdzona checklistą zostawia zespołowi mniej otwartych pytań niż historyjka pisana bez AI w tym samym czasie.”</p>
 <h2>Gdzie AI nie pomaga</h2>
 <p>Kolejność backlogu i cel produktu to decyzje PO. AI nie zastąpi rozmowy z klientem i nie powie „nie” interesariuszowi za Ciebie.</p>
 <h2>Miejsce w cyklu</h2>
@@ -1353,22 +1363,26 @@ a { color:inherit; } code { font-size:8.5pt; }
 </ul>
 <h2>Co wynosisz</h2>
 <ul>
-<li>Szablon doprecyzowania historyjki i checklistę przed refinementem</li>
+<li>Szablon prośby do historyjki i checklistę przed refinementem (ściąga)</li>
 <li>Sprawdzalną syntezę notatek z rozmów z klientami</li>
-<li>Zadanie kotwica PO na 2 tygodnie z pomiarem</li>
+<li>Plan na dwa sprinty: dwie historyjki z AI, dwie bez AI, liczba pytań na refinemencie</li>
 </ul>
 <h2>Przygotuj przed szkoleniem</h2>
 <ul>
-<li>Jedna pozycja backlogu bez nazw klientów i danych poufnych</li>
+<li>Jedna pozycja z Twojego backlogu w jednym zdaniu, bez nazw klientów i danych poufnych; użyjesz jej, jeśli zasady danych firmy na to pozwolą (jeśli nie, dostaniesz historyjkę zapasową)</li>
+<li>Dostęp do czatu AI dopuszczonego w firmie (np. Copilot Chat)</li>
 </ul>
 <h2>Dalej na własną rękę</h2>
 <p>Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: biblioteka materiałów otwartych.</p>
 <ul>
+<li><strong>PL</strong> <a href="https://www.atlassian.com/pl/agile/product-management/pm-and-ai">Sztuczna inteligencja i zarządzanie produktem</a>: przegląd zastosowań AI w pracy produktowej (tekst dostawcy)</li>
 <li><strong>EN</strong> <a href="https://anthropic.skilljar.com/">Anthropic Academy: AI Fluency: Framework &amp; Foundations</a>: kurs o nawykach dobrej pracy z AI</li>
-<li><strong>EN</strong> <a href="https://www.youtube.com/watch?v=EWvNQjAaOHw">How I use LLMs</a>: jak ekspert pracuje z modelami: dobre do własnych notatek z discovery</li>
+<li><strong>EN</strong> <a href="https://www.youtube.com/watch?v=EWvNQjAaOHw">How I use LLMs</a>: jak ekspert pracuje z modelami</li>
 <li><strong>EN</strong> <a href="https://www.scrum.org/resources/ai-and-future-product-ownership">AI and the Future of Product Ownership</a>: 40 minut o tym, jak AI zmienia rolę PO</li>
-<li><strong>EN</strong> <a href="https://podcasts.apple.com/us/podcast/lennys-podcast-product-career-growth/id1627920305">Lenny's Podcast</a>: odcinki z gośćmi, np. o roli product managera w erze AI</li>
+<li><strong>EN</strong> <a href="https://podcasts.apple.com/us/podcast/lennys-podcast-product-career-growth/id1627920305">Lenny's Podcast</a>: rozmowy z liderami produktu o pracy z AI</li>
 <li><strong>EN</strong> <a href="https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work">The Hopkins Forum: Will AI Make Work Obsolete?</a>: debata o pracy: argumenty do rozmów z interesariuszami</li>
-<li><strong>PL</strong> <a href="https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig">AI CODZIENNIE, czyli co słychać w sztucznej inteligencji</a>: po polsku, ogólnie o AI</li>
+<li><strong>PL</strong> <a href="https://www.youtube.com/watch?v=xioRP0tHigU">Czy sztuczna inteligencja pomoże Polsce?</a>: panel o AI w gospodarce</li>
+<li><strong>PL</strong> <a href="https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig">AI CODZIENNIE</a>: podcast po polsku, ogólnie o AI</li>
 </ul>
+<p>Po polsku nie znaleźliśmy sprawdzonego kursu ani rozmowy dla Product Ownerów (stan 13.12.2026).</p>
 <p>Konspekt trenera: moduly/12-product-owner-z-ai</p></section></body></html>

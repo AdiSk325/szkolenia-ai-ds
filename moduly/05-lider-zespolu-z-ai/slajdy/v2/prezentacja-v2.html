@@ -1,0 +1,351 @@
+<!DOCTYPE html><html lang="pl"><head><meta charset="utf-8"><title>Chapter Leader: kartka na lodówce (v2)</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"><style>/* Styl wizualny cyklu (docs/styl-wizualny.md): paleta projektu, Inter, kadr rośnie razem z myślą */
+section { padding:128px; background:#0B1F42; color:#C9D3E6; font-family:'Inter', Arial, sans-serif; font-size:44px; line-height:1.3; display:flex; flex-direction:column; }
+section.niebieski { background:#2870ED; color:#FBFCFF; }
+section.foot { padding:128px 128px 160px; }
+
+h1 { font-size:120px; line-height:1.02; font-weight:700; letter-spacing:-3px; color:#FFFFFF; margin:0; }
+h2 { font-size:72px; line-height:1.1; font-weight:600; letter-spacing:-1px; color:#FFFFFF; margin:0; }
+h3 { font-size:48px; line-height:1.15; font-weight:600; color:#FFFFFF; margin:0; }
+.niebieski h2, .niebieski h3 { color:#FBFCFF; }
+
+.tekst { font-size:44px; line-height:1.3; color:#C9D3E6; margin:0; }
+.niebieski .tekst { color:#FBFCFF; }
+.duzy { font-size:72px; line-height:1.12; font-weight:600; color:#FFFFFF; margin:0; }
+.wielki { font-size:120px; line-height:1.02; font-weight:700; letter-spacing:-3px; color:#FFFFFF; margin:0; }
+.liczba { font-size:200px; line-height:1; font-weight:700; letter-spacing:-6px; color:#FFFFFF; margin:0; }
+.klucz { color:#7FB2FF; }
+.cel { color:#FFB547; }
+.wygrywa { color:#3DD9A8; }
+.ryzyko { color:#FF7A66; }
+.stal { color:#8493AD; }
+.etykieta { font-size:32px; font-weight:600; color:#7FB2FF; margin:0; }
+.podpis { font-size:26px; line-height:1.3; color:#8493AD; margin:0; }
+.zrodlo { position:absolute; left:128px; bottom:64px; width:1664px; font-size:26px; color:#8493AD; margin:0; }
+.poglad { position:absolute; right:64px; bottom:40px; width:400px; text-align:right; font-size:26px; color:#8493AD; margin:0; }
+.niebieski .podpis { color:#E3ECFF; }
+
+.spacer { flex:1; }
+.row { display:flex; gap:48px; }
+.col { display:flex; flex-direction:column; gap:24px; }
+
+.dymek { background:#13294F; border:2px solid #1B3766; border-radius:36px; padding:40px 56px; }
+.dymek-ty { background:#2870ED; border-radius:36px; padding:40px 56px; }
+.dymek-ty p { color:#FBFCFF; }
+.karta { flex:1; background:#13294F; border-left:8px solid #2870ED; border-radius:12px; padding:40px 48px; display:flex; flex-direction:column; gap:12px; }
+.karta-cel { flex:1; background:#13294F; border-left:8px solid #FFB547; border-radius:12px; padding:40px 48px; display:flex; flex-direction:column; gap:12px; }
+.karta-ok { flex:1; background:#13294F; border-top:8px solid #3DD9A8; border-radius:12px; padding:36px 40px; display:flex; flex-direction:column; gap:16px; }
+.karta-stop { flex:1; background:#13294F; border-top:8px solid #FF7A66; border-radius:12px; padding:36px 40px; display:flex; flex-direction:column; gap:16px; }
+.kafel { flex:1; border:3px solid #1B3766; border-radius:20px; padding:40px; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; gap:8px; }
+.kafel .liczba-mala { font-size:96px; font-weight:700; line-height:1; color:#FFFFFF; margin:0; }
+.znacznik { width:88px; height:88px; border-radius:50%; border:5px solid #7FB2FF; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+.znacznik p { font-size:44px; font-weight:700; color:#7FB2FF; margin:0; }
+.znacznik.z1 { border-color:#FF7A66; } .znacznik.z1 p { color:#FF7A66; }
+.znacznik.z2 { border-color:#FFB547; } .znacznik.z2 p { color:#FFB547; }
+.znacznik.z3 { border-color:#3DD9A8; } .znacznik.z3 p { color:#3DD9A8; }
+.linia-zam { display:flex; gap:32px; align-items:baseline; border-bottom:2px dashed #1B3766; padding:20px 0; }
+.linia-zam .etykieta { width:260px; flex-shrink:0; }
+.wezel { background:#13294F; border:2px solid #1B3766; border-radius:16px; padding:24px 32px; display:flex; flex-direction:column; gap:6px; }
+.wezel .etykieta { font-size:28px; }
+.wezel p.tekst { font-size:40px; }
+.szablon { background:#13294F; border:2px dashed #7FB2FF; border-radius:16px; padding:36px 44px; }
+.szablon p { font-size:40px; line-height:1.45; color:#C9D3E6; margin:0; }
+.szablon .luka { color:#FFB547; font-weight:600; }
+
+/* odsłony: przed kliknięciem niewidoczne, po kliknięciu wjeżdżają */
+.fragment { opacity:0; }
+.fragment.visible { opacity:1; animation:wjazd 500ms ease-out both; }
+.rise { animation:wjazd 600ms ease-out both; animation-delay:calc(var(--i, 0) * 160ms); }
+@keyframes wjazd { from { opacity:0; transform:translateY(24px); } to { opacity:1; transform:translateY(0px); } }
+
+
+html,body{margin:0;padding:0;background:#222}
+section{width:1920px;height:1080px;box-sizing:border-box;position:relative;overflow:hidden;margin:0 auto 24px;page-break-after:always;break-after:page}
+aside{display:none!important}
+.rise{animation:none!important;opacity:1!important;transform:none!important}
+.fragment{opacity:1!important}
+@page{size:1920px 1080px;margin:0}
+@media print{body{background:none}section{margin:0}}
+</style></head><body>
+<section id="kuchnia" lang="pl">
+<p class="etykieta rise" style="font-size:40px">Zespół, który pracuje z AI</p>
+<div class="spacer"></div>
+<p class="wielki rise" style="--i:1">Wspólna kuchnia. Każdy gotuje.</p>
+<p class="duzy fragment" style="margin-top:48px">Nikt nie pyta, czy wolno. <span class="klucz">Na lodówce nie ma kartki.</span></p>
+<div class="spacer"></div>
+<aside>Minuta 0:00–0:01. Zacznij od sceny, nie od powitania. „Wyobraźcie sobie wspólną kuchnię w biurze. Każdy gotuje, nikt nie pyta, czy można wziąć mleko z półki. Nie ma kartki na lodówce, więc każdy robi po swojemu i po cichu.” To metafora prowadząca całego szkolenia: zespół już używa AI, tylko nie mówi o tym, bo nie wie, co wolno. Kartka na lodówce to kontrakt zespołu na jedną stronę. Wraca przy animacji „Po cichu”, w ćwiczeniu 1 (piszecie kartkę), przy teście sześciu pytań i w klamrze. Przejście: „Zobaczcie, co Ola zostawiła w piątek na stole.”</aside>
+</section>
+
+<section id="raport" lang="pl">
+<div class="szablon rise" style="width:1300px">
+<p>Zgłoszeń coraz więcej: 412.</p>
+<p>W terminie: 84%, we wrześniu 78%.</p>
+<p><span class="luka">Czas obsługi spadł o 23% rok do roku.</span></p>
+<p>Dwie osoby więcej na pierwszą linię.</p>
+</div>
+<p class="wielki fragment" style="margin-top:48px">Co mówisz Oli?</p>
+<aside>Minuta 0:01–0:04. Scenka, bez wstępu. Powiedz: „Piątek, 16:30. Ola, analityczka z Waszego zespołu, przysyła raport miesięczny. Wygląda świetnie. Na ekranie są jej wnioski.” Daj 20 sekund na przeczytanie. Wklej blok 2 z tekstów do czatu i uruchom anonimową ankietę „Co mówisz Oli?”: A „Świetny raport, wysyłam dalej”, B „Czy to robiło AI?”, C „Skąd te 23%?”, D „Popraw, proszę, wnioski”. 60 sekund. Nie komentuj, dopóki nie zobaczysz wyniku. Pełny raport z tabelą danych masz w materialy/raport-oli.md (plan B, gdy ktoś prosi o dane: pokaż tabelę). Raport, Ola i liczby są zmyślone. Przejście: pokaż wynik ankiety i kliknij do następnego slajdu.</aside>
+</section>
+
+<section id="raport-odslona" lang="pl">
+<div class="spacer"></div>
+<div class="karta-stop rise"><h3>Czas obsługi spadł o 23% rok do roku.</h3><p class="tekst ryzyko">W danych nie ma zeszłego roku.</p></div>
+<p class="wielki fragment" style="margin-top:56px">Ola użyła AI. <span class="klucz">Nie wiedziała, czy wolno to powiedzieć.</span></p>
+<div class="spacer"></div>
+<aside>Minuta 0:04–0:07. Odsłona w dwóch krokach. Najpierw zapytaj: „Kto sprawdził, skąd te 23%?” Klik: „W danych nie ma zeszłego roku.” Tabela Oli ma wrzesień, październik i listopad; liczby „rok do roku” nie da się policzyć. Wnioski 1 i 2 się zgadzają (78% i 84%), trzeci jest dopisany, czwarty wychodzi poza zadanie. Klik: Ola wkleiła tabelę do Copilot Chat i poprosiła o wnioski. Dwa sprawdziła, trzeciego nie. Nie napisała, że użyła AI, bo nie wiedziała, czy wolno. Wróć do ankiety: „Nie ma tu odpowiedzi idealnej. C sprawdza wynik bez względu na narzędzie. B jest dobrym pytaniem, ale bez zasad w zespole brzmi jak przesłuchanie. A przepuszcza błąd. D nie mówi, co poprawić.” Puenty nie mów jeszcze w całości; wrócimy do Oli przy ocenie pracy. Jedno zdanie: „Dziś zrobimy tak, żeby następnym razem Ola sama napisała, co zrobiło AI, a co sprawdziła.” Przejście: „Ola nie jest wyjątkiem.”</aside>
+</section>
+
+<section id="po-cichu-anim" style="padding:0" lang="pl">
+<img src="kadry/po-cichu.jpg" data-video="/_blob/a98bf96f7257ca26b80361338228d25c" data-video-loop="off" data-video-start="click" alt="Animacja: dwanaście osób we wspólnej kuchni, część używa AI po cichu i nosi pytania, których nie zadaje; kartka na lodówce odpowiada na pytania, a użycie AI staje się jawne, jak w zdaniu Oli o szkicu i sprawdzonych liczbach" style="width:1920px; height:1080px; object-fit:cover">
+<aside>Minuta 0:07–0:10. Animacja „Po cichu”, około 80 sekund; mówisz według animacje/po-cichu/scenariusz.md. Liczba 31% pochodzi z raportu Deloitte UK (ankieta w Wielkiej Brytanii, 2026); nie wiemy, jak jest w naszej firmie. Pytania nad głowami i odpowiedzi z kartki są przykładowe. Kluczowe zdania: „To są pytania, których nikt nie zadaje na głos.” „Kartka na lodówce niczego nie zabrania. Pozwala mówić na głos.” Liczba i zawieszenie głosu. Ankieta Deloitte wśród 25 tysięcy pracowników w Wielkiej Brytanii, badanie terenowe maj–czerwiec 2026: co trzeci użytkownik AI w pracy używa jej bez wiedzy pracodawcy, co szósty (17%) płaci za własne narzędzia. Zastrzeżenie, powiedz je sam: to ankieta deklaratywna, inny kraj; nie wiemy, ile jest u nas. Pytanie do sali, retoryczne: „Jak myślicie, ile osób w Waszym zespole używa AI tak, że o tym nie wiecie?” Kontrargument, powiedz go, zanim padnie: „Moi ludzie są dorośli, nie potrzebują kontraktu, a firma ma politykę.” Odpowiedź: kontrakt nie jest do kontroli, tylko żeby nikt nie musiał zgadywać, czy wolno. Polityka firmy mówi, czego nie wolno w całej firmie; kontrakt mówi, jak pracujemy u nas. Zakaz bez rozmowy nie zatrzymuje używania, tylko je ukrywa. Przejście: „Co zmienia lider?”</aside>
+</section>
+
+<section id="wsparcie" class="foot" lang="pl">
+<p class="etykieta rise">Ile osób myśli o AI dobrze?</p>
+<div class="row" style="margin-top:48px; gap:96px; align-items:flex-end">
+<div class="col rise" style="--i:1; flex:1"><p class="liczba"><span class="stal">15%</span></p><p class="tekst">bez silnego wsparcia liderów</p></div>
+<div class="col fragment" style="flex:1"><p class="liczba"><span class="wygrywa">55%</span></p><p class="tekst">przy silnym wsparciu liderów</p></div>
+</div>
+<div class="spacer"></div>
+<p class="zrodlo">raport · BCG AI at Work, 10 600 osób, 11 krajów, 2025 · związek, nie przyczyna</p>
+<aside>Minuta 0:10–0:12. Najpierw 15%. Pytanie: „Zgadnijcie, ile przy silnym wsparciu liderów?” Klik: 55%. Źródło: BCG, AI at Work 2025, ponad 10 600 liderów, menedżerów i pracowników w 11 krajach. W tym samym badaniu tylko około jednej czwartej pracowników pierwszej linii mówi, że takie wsparcie dostaje. Zastrzeżenie, powiedz je: to związek z ankiety, nie eksperyment. Może to lider zmienia nastawienie, a może w lepszych zespołach i lider wspiera, i ludzie są pozytywni. Firma konsultingowa sprzedaje też wdrożenia. Dlatego nie obiecujemy efektu; dziś sprawdzimy coś mniejszego, na Waszych kontraktach. Przejście: „Co to znaczy w praktyce.”</aside>
+</section>
+
+<section id="teza" class="niebieski" lang="pl">
+<div class="spacer"></div>
+<p class="wielki rise" style="color:#FBFCFF">Jedna kartka na lodówce odpowiada na większość pytań, których ludzie boją się zadać.</p>
+<p class="duzy fragment" style="margin-top:48px; color:#FBFCFF">Za pół godziny sprawdzicie. Próg: 4 z 6.</p>
+<div class="spacer"></div>
+<aside>Minuta 0:12–0:14. Teza do obalenia, ale nie nazywaj jej tezą ze slajdu; powiedz: „Sprawdzimy to dziś. Napiszecie w grupach kontrakt na jedną stronę i przetestujecie go na sześciu pytaniach, które ludzie zadają liderowi rzadko, bo boją się odpowiedzi. Jeśli średnio Wasze kontrakty odpowiedzą jasno na co najmniej cztery z sześciu, teza przetrwa. Jeśli nie, powiem to na głos.” Druga część wraca za 30 dni: czy w Waszych zespołach więcej osób mówi otwarcie, że używa AI. Przejście: „Zanim zapytacie zespół o AI, pokażcie swoje. Ja zacznę od swojego.”</aside>
+</section>
+
+<section id="moje-uzycie" lang="pl">
+<h2>Moje użycie, pokazane pierwsze</h2>
+<div class="row" style="margin-top:56px; gap:48px; align-items:stretch">
+<div class="dymek-ty rise" style="--i:1; flex:1.4"><p class="tekst" style="color:#FBFCFF">Komunikat do zespołu o nowym grafiku dyżurów. Ustalenia poniżej. Pięć zdań. Nie obiecuj nic ponad ustalenia.</p></div>
+<div class="karta-ok fragment" style="flex:1"><h3 class="wygrywa">Co sprawdziłem</h3><p class="tekst">daty, ton, jedną obietnicę za dużo</p></div>
+</div>
+<aside>Minuta 0:14–0:17. Najlepiej podmień ten przykład na własny: jedno zadanie lidera, które naprawdę zrobiłeś z AI w ostatnich tygodniach (bez danych osobowych). Przykład zastępczy: komunikat do zespołu o zmianie grafiku dyżurów. Opowiedz w 60 sekund: problem, prośba (cztery części z kick-offu: oczekiwanie, kontekst, forma, zasady), wynik. Klik: co sprawdziłeś. W przykładzie AI dopisało „w razie potrzeby zamienimy się bez problemu”, czego nie ustaliliśmy; usunąłem. Puenta, powiedz ją: „Pokazuję to zespołowi pierwszy. Jeśli lider mówi o swoim użyciu i o tym, co poprawił, ludzie przestają się bać powiedzieć o swoim.” Kąt lidera: wzór działa w obie strony. Jeśli lider ukrywa, zespół też będzie. Jeśli masz nagranie swojego użycia (30–60 s), pokaż je zamiast opowiadać. Przejście: „Po pokazie trzy pytania do zespołu.”</aside>
+</section>
+
+<section id="trzy-rozmowy" lang="pl">
+<h2>Trzy pytania przy kuchennym stole</h2>
+<div class="row" style="margin-top:56px; gap:32px; align-items:stretch">
+<div class="karta rise" style="--i:1; flex:1"><p class="etykieta">strach</p><h3>Które zadanie chcesz oddać AI, a którego nie?</h3></div>
+<div class="karta rise" style="--i:2; flex:1"><p class="etykieta">jawność</p><h3>Jak mówimy o pracy zrobionej z AI?</h3></div>
+<div class="karta rise" style="--i:3; flex:1"><p class="etykieta">juniorzy</p><h3>Czego musisz umieć bez AI?</h3></div>
+</div>
+<aside>Minuta 0:17–0:22. Jeśli start się opóźnił albo czat milczy, skróć do jednego pytania z czatu; zaoszczędzone minuty idą na ćwiczenie 1. Trzy pytania na pierwszą rozmowę z zespołem (20 minut, po pokazaniu własnego użycia). Strach: pytanie nie brzmi „czy boisz się AI”, tylko „co chcesz oddać, a czego nie”; ludzie mówią wtedy o zadaniach, nie o etatach. Jawność: odpowiedź staje się punktem 3 kontraktu. Juniorzy: odpowiedź staje się punktem 5 i wróci w drugim ćwiczeniu. Pytanie do czatu, 60 sekund, jedno słowo: „Które z tych trzech pytań byłoby najtrudniejsze w Waszym zespole?” Przeczytaj 2–3 odpowiedzi bez nazwisk. To sprawdza cel 1. Jeśli pada „czy AI zabierze nam pracę”: nie prognozuj; powiedz, że zmienia zadania, a młodsi są najbardziej narażeni (appendix „kanarki”), dlatego dziś rozmawiamy o juniorach. Przejście: „Odpowiedzi na te pytania to właśnie kontrakt. Piszemy go teraz.”</aside>
+</section>
+
+<section id="kontrakt" data-rola="cwiczenie" class="niebieski" lang="pl">
+<h2>Napiszcie kartkę na lodówkę</h2>
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:20px 64px; margin-top:48px">
+<p class="tekst">1 · Do czego zachęcamy?</p><p class="tekst">4 · Kto sprawdza?</p>
+<p class="tekst">2 · Jakie dane gdzie?</p><p class="tekst">5 · Czego nie robimy z AI?</p>
+<p class="tekst">3 · Jak mówimy o użyciu AI?</p><p class="tekst"></p>
+</div>
+<div class="spacer"></div>
+<p class="duzy" style="color:#FBFCFF">Zespół jednej osoby z grupy. Pełne zdania, z przykładem.</p>
+<aside>Minuta 0:22–0:34. Ćwiczenie 1, 27 minut razem z testem i otwieraniem pokoi; jeden zegar, ten sam co w pliku cwiczenia/cw-01-kontrakt-zespolu.md. 0–2: wprowadzenie w sali głównej (2–3 minuty, w tym otwarcie pokoi): „Kontrakt nie jest regulaminem. To odpowiedź na pytanie, które ludzie boją się zadać: czy mi wolno?” Wklej blok 3 z tekstów do czatu (link do dokumentów grup i zasad danych firmy). Otwórz pokoje. 1 minuta na wybór zespołu: zespół osoby, która najszybciej ma spotkanie ze swoim zespołem. 3–15: pisanie. Grupy dostają kopię szablonu bez przykładu (materialy/szablon-kontraktu-pusty.md), żeby test był uczciwy. Odwiedź każdy pokój raz. Typowe błędy: sam katalog zakazów (zapytaj „do czego zachęcacie?”), jawność bez formy (zapytaj „gdzie i jednym zdaniem jak?”), kontrakt dla „typowego zespołu” zamiast zespołu jednej osoby. W 12. minucie pisania wyślij blok 4 (sześć pytań) jako ogłoszenie do wszystkich pokojów (Teams: pokoje podgrupowe, „Ogłoszenie”); stacjonarnie rozdaj kartki. Przejście: na ekranie zostaje następny slajd z pytaniami.</aside>
+</section>
+
+<section id="szesc-anim" style="padding:0" lang="pl">
+<img src="kadry/szesc-pytan.jpg" data-video="/_blob/7cd63a07e4a04a85594f045bcfe14407" data-video-loop="off" data-video-start="click" alt="Animacja: sześć pytań zespołu trafia do kontraktu na jedną stronę; cztery dostają jasną odpowiedź, jedno częściową, jedno żadną; próg tezy 4 z 6; wynik sali zostaje pusty" style="width:1920px; height:1080px; object-fit:cover">
+<aside>Minuta 0:34–0:36. Animacja „Sześć pytań”, około 75 sekund; mówisz według animacje/szesc-pytan/scenariusz.md. To instrukcja testu, nie wynik: przykładowy kontrakt dostaje 4 z 6, żeby pokazać, jak liczymy (jasno, częściowo, nie) i jak wygląda luka. Kluczowe zdania: „Każde »nie« to brakujące zdanie. Dopisz je, zanim ktoś zapyta.” Zaraz po klipie grupy wracają do pokojów i testują swoje kontrakty.</aside>
+</section>
+
+<section id="szesc-pytan" data-rola="cwiczenie" lang="pl">
+<h2>Czy Wasza kartka odpowiada jasno?</h2>
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:20px 56px; margin-top:40px">
+<p class="tekst">1 · Notatka z klientem do Copilota?</p><p class="tekst">4 · Prywatny chatbot, bo lepszy?</p>
+<p class="tekst">2 · Muszę mówić, że z AI?</p><p class="tekst">5 · Nowa osoba: z AI od pierwszego dnia?</p>
+<p class="tekst">3 · Kto odpowiada za błąd AI?</p><p class="tekst">6 · Będziesz liczyć, kto ile używa?</p>
+</div>
+<aside>Minuta 0:36–0:47. 15–20: test w pokojach: przy każdym pytaniu grupa wskazuje zdanie z kontraktu, które odpowiada jasno, czyli pracownik po przeczytaniu wie, co zrobić. 20–21: zamknij pokoje; uruchom anonimową ankietę „Test sześciu pytań” w sali głównej, jedna osoba z grupy wpisuje liczbę jasnych odpowiedzi (0–6). 21–27: omówienie w sali głównej. Pokaż wynik i powiedz, czy teza przetrwała (średnia co najmniej 4). Jeśli nie, powiedz to wprost i zapytaj: „Czego zabrakło: miejsca, wiedzy o zasadach firmy czy odwagi, żeby coś rozstrzygnąć?” Pytania: „Które pytanie najczęściej zostało bez odpowiedzi?” (zwykle 4 albo 6), „Co powiesz zespołowi, który już używa AI po cichu?”. Wniosek, powiedz go: kontrakt jest dobry, gdy człowiek z zespołu po przeczytaniu wie, co zrobić, nie gdy jest długi. Na koniec minuta dla każdego: zapisz w swojej notatce jedną rzecz, którą w tym kontrakcie zmienisz dla własnego zespołu (to Twój szkic). Pytanie 5 zostaje otwarte: wrócimy do niego przy juniorach. Typowe luki: tabela w materialy/szesc-pytan-zespolu.md. Gdy ćwiczenie się przeciąga: test tylko na pytaniach 1–3; wtedy teza przetrwała, jeśli średnio jasne są co najmniej 2 z 3 (w ankiecie wybierz opcję „skrócony test: 0–3”). Przejście: „Wróćmy do Oli. Co jej powiedzieć?”</aside>
+</section>
+
+<section id="wynik" class="foot" lang="pl">
+<p class="etykieta rise">Wasz wynik</p>
+<p class="liczba rise" style="--i:1; margin-top:24px">? <span class="stal">z 6</span></p>
+<p class="duzy fragment" style="margin-top:48px">Teza przetrwała czy przegrała? <span class="klucz">Którego zdania brakowało?</span></p>
+<div class="spacer"></div>
+<p class="zrodlo">własny pomiar · średnia grup, anonimowa ankieta, na żywo</p>
+<aside>Minuta 0:47–0:49. Wynik ankiety: średnia liczba jasnych odpowiedzi w grupach. Próg tezy: 4 z 6 (w skróconym teście 2 z 3). Jeśli teza przegrała, powiedz to na głos i zapytaj, czego zabrakło: jednej strony, wiedzy o zasadach firmy czy odwagi, żeby coś rozstrzygnąć. Najczęstsza luka to pytanie 6: brak zdania „mierzymy zadania, nie ludzi”.</aside>
+</section>
+
+<section id="ocena" lang="pl">
+<h2>Te same kryteria. Pytania o drogę.</h2>
+<div class="row" style="margin-top:56px; gap:32px; align-items:stretch">
+<div class="dymek rise" style="--i:1; flex:1"><p class="duzy">Co sprawdziłaś?</p></div>
+<div class="dymek rise" style="--i:2; flex:1"><p class="duzy">Skąd ta liczba?</p></div>
+<div class="dymek rise" style="--i:3; flex:1"><p class="duzy">Co zrobiłaś sama?</p></div>
+</div>
+<p class="duzy fragment" style="margin-top:56px">Za wynik odpowiada autor. <span class="klucz">Nie narzędzie.</span></p>
+<aside>Minuta 0:49–0:55. Wracamy do Oli. Pracę zrobioną z AI oceniasz według tych samych kryteriów co bez AI: czy jest poprawna, czy odpowiada na zadanie, czy da się ją obronić. Różnica jest jedna: pytasz o drogę do wyniku. Trzy pytania na ekranie pasują do każdej pracy, z AI i bez; dlatego nie brzmią jak przesłuchanie. Pytanie do sali (czat albo głos, to sprawdza cel 3): „Napiszcie jedno zdanie, które powiecie Oli w poniedziałek.” Przeczytaj 2–3. Dobre odpowiedzi łączą pochwałę konkretu z pytaniem o 23% i o rekomendację. Klik: „Za wynik odpowiada autor. Nie narzędzie.” To zdanie z punktu 4 kontraktu. Granica: nie karzemy za to, że ktoś użył AI, i nie nagradzamy za to, że nie użył. Kogo pytać, jeśli lider sam nie umie sprawdzić wyniku (np. kodu)? Drugiej osoby z zespołu; to też punkt 4. Przejście: „Ostatnie pytanie Oli: co zrobiłaś sama. U juniorów to pytanie jest najważniejsze.”</aside>
+</section>
+
+<section id="schody-anim" style="padding:0" lang="pl">
+<img src="kadry/schody-i-winda.jpg" data-video="/_blob/a3c794f11dfa9054132888236749cb30" data-video-loop="off" data-video-start="click" alt="Animacja: dwoje juniorów, jedno idzie schodami umiejętności, drugie jedzie windą z AI i szybciej oddaje wynik, ale nie zauważa błędu; potem wynik eksperymentu: 67% w teście wiedzy bez AI i 50% z asystentem AI" style="width:1920px; height:1080px; object-fit:cover">
+<aside>Minuta 0:55–0:58. Animacja „Schody i winda”, około 80 sekund; mówisz według animacje/schody-i-winda/scenariusz.md. Część z windą to metafora; liczby 67% i 50% pochodzą z eksperymentu Anthropic (badanie dostawcy, 52 programistów, test zaraz po zadaniu, jedno źródło). Ważne zastrzeżenie na głos: osoby, które pytały AI o wyjaśnienia i pisały same, wypadły podobnie jak grupa bez AI; to analiza jakościowa. Kluczowe zdanie: „Winda dowozi wynik. Schody budują nogi.” Eksperyment Anthropic ze stycznia 2026: 52 głównie młodszych programistów, losowo w dwóch grupach, uczyli się nowej biblioteki do Pythona i od razu potem pisali test wiedzy. Bez AI średnio 67%, klik: z asystentem AI 50%. Najwięcej tracili na pytaniach o szukanie błędów. Czas: grupa z AI skończyła około 2 minuty szybciej, ale różnica nie była istotna statystycznie. Zastrzeżenia, powiedz je: to badanie dostawcy AI, jedno źródło, mała grupa, programowanie, test zaraz po zadaniu (nie wiemy, co po pół roku). Ważny szczegół: osoby, które pytały AI o wyjaśnienia i pisały same, wypadły podobnie jak grupa bez AI. Wniosek: z AI nie było istotnie szybciej, a wiedzy było mniej; nie chodzi o zakaz, tylko o kolejność: najpierw sam, potem z AI. Przejście: „Co w Waszych zespołach junior musi umieć sam?”</aside>
+</section>
+
+<section id="junior" data-rola="cwiczenie" class="niebieski" lang="pl">
+<h2>Czego Twój junior uczy się bez AI?</h2>
+<div class="row" style="margin-top:56px; gap:40px">
+<div class="col" style="flex:1"><p class="liczba" style="color:#FBFCFF">1</p><p class="tekst">Jedna rola juniora w zespole z kontraktu</p></div>
+<div class="col" style="flex:1"><p class="liczba" style="color:#FBFCFF">2</p><p class="tekst">Trzy schody: czynność, nie cecha</p></div>
+<div class="col" style="flex:1"><p class="liczba" style="color:#FBFCFF">3</p><p class="tekst">Jak to sprawdzisz, skoro junior i tak ma AI?</p></div>
+</div>
+<div class="spacer"></div>
+<p class="duzy" style="color:#FBFCFF">Wynik wpiszcie w punkcie 5 kartki.</p>
+<aside>Minuta 0:58–1:13. Ćwiczenie 2, 15 minut, te same grupy i pokoje, ten sam dokument; zegar jak w pliku cwiczenia/cw-02-junior-bez-ai.md. 0–1: wklej blok 5 z tekstów do czatu, otwórz pokoje. 1–10: praca. Pilnuj konkretu: na „myślenie krytyczne” zapytaj „po czym poznasz, że go nie ma?”. Najczęstszy błędny odczyt: lista zakazów AI dla juniora zamiast kolejności „najpierw sam, potem z AI”. Przykłady na wypadek ciszy są w pliku ćwiczenia (analityk, specjalista obsługi, programista). 10–15: omówienie w sali głównej: 2–3 grupy czytają jedną umiejętność i sposób sprawdzenia, pozostałe wklejają swoją do czatu. Pytania: „Jak to sprawdzisz w ocenie pracy?”, „Czego Ty nauczyłeś się na błędach, które AI dziś by za Ciebie poprawiło?”. Wniosek: nie zakazujemy, ustalamy kolejność i pytamy o drogę do wyniku. Przejście: „Są też rzeczy, których lider z AI nie robi wcale.”</aside>
+</section>
+
+<section id="granica" lang="pl">
+<h2>Gdzie lider nie używa AI</h2>
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:40px; margin-top:64px">
+<div class="karta-stop rise" style="--i:1"><h3>Ocena pracownika i rozmowa o niej</h3></div>
+<div class="karta-stop rise" style="--i:2"><h3>Feedback w trudnej sprawie</h3></div>
+<div class="karta-stop rise" style="--i:3"><h3>Decyzje o ludziach</h3></div>
+<div class="karta-stop rise" style="--i:4"><h3>Ranking „kto ile używa AI”</h3></div>
+</div>
+<aside>Minuta 1:13–1:15. Granica czyni całą resztę wiarygodną. AI może pomóc przygotować się do trudnej rozmowy (lista pytań, struktura, ćwiczenie scenariusza na zmyślonym przykładzie), ale nie dostaje danych o osobie, nie pisze oceny i nie decyduje o awansie, przydziale ani zwolnieniu. Dane o ocenach pracowników to dane czerwone z modułu 01. Czwarty punkt jest najważniejszy na dziś: ranking „kto ile używa AI” niszczy jawność, którą budujemy kontraktem. Ludzie zaczną używać na pokaz albo przestaną mówić. Przejście: „To co mierzyć?”</aside>
+</section>
+
+<section id="miary" lang="pl">
+<h2>Mierz zadania, nie ludzi</h2>
+<div class="col" style="margin-top:48px; gap:24px">
+<div class="karta rise" style="--i:1"><p class="etykieta">Gdzie AI u nas wygrywa?</p><h3>Zadania kotwice zmierzone z AI i bez AI</h3></div>
+<div class="karta rise" style="--i:2"><p class="etykieta">Czy użycie jest jawne?</p><h3>„Tak” w anonimowej ankiecie: czy mówisz, że użyłeś AI?</h3></div>
+<div class="karta rise" style="--i:3"><p class="etykieta">Czy ktoś sprawdza?</p><h3>Błędy znalezione w przeglądzie</h3></div>
+</div>
+<aside>Minuta 1:15–1:18. Dwie miary na 30 dni, wybrane z tych trzech albo własne (to sprawdza cel 5). Daj minutę: każdy zapisuje swoje dwie miary w notatce albo w czacie; wpisze je też w ankiecie „po”. Zadanie kotwica to jedno powtarzalne zadanie, na którym każdy sprawdza AI przez cały cykl (z AI i bez AI, z pomiarem czasu); powiedz to jednym zdaniem, jeśli ktoś nie był na 00 i 01. Pierwsza miara to reguła cyklu „Spróbuj z AI. Zostań, jeśli wygrywa” na poziomie zespołu: ile zadań kotwic ludzie zmierzyli z AI i bez AI, i gdzie AI wygrywa. Druga mierzy jawność, czyli to, co chce zmienić kontrakt: anonimowa ankieta pulsu co dwa tygodnie, jedno pytanie: „Czy w ostatnich 2 tygodniach powiedziałeś komuś w zespole, że użyłeś AI w pracy?” Zmierz przed rozmową z zespołem i po 30 dniach. Trzecia: liczba błędów znalezionych w przeglądzie pracy zrobionej z AI; celem jest znajdowanie, nie ukrywanie, więc rosnąca liczba na początku to dobry znak. Wszystkie trzy są zbiorcze, bez nazwisk. Wklej blok 6 z tekstów do czatu. Przejście: „Ostatnia decyzja lidera: kogo wysłać dalej.”</aside>
+</section>
+
+<section id="sciezki" lang="pl">
+<h2>Kogo wysyłasz dalej?</h2>
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:32px; margin-top:56px">
+<div class="kafel rise" style="--i:1"><h3>Każdy</h3><p class="tekst">chatboty, prompty, skille bez kodu</p></div>
+<div class="kafel rise" style="--i:2"><h3>Twórca</h3><p class="tekst">AI w kodowaniu, agenci</p></div>
+<div class="kafel rise" style="--i:3"><h3>Dane</h3><p class="tekst">analiza danych, notebooki, Databricks</p></div>
+<div class="kafel rise" style="--i:4"><h3>Product Owner</h3><p class="tekst">historyjki, głos klienta</p></div>
+</div>
+<aside>Minuta 1:18–1:20. Mapa ścieżek z one-pagerów, bez numerów modułów na slajdzie. Każdy: ścieżka A (moduły 01–04), dla wszystkich w zespole. Twórca: ścieżka C (06, 07, 10), dla osób, które piszą kod albo chcą budować agentów i skille. Dane: ścieżka D (06, 08, 09, 10), dla analityków i osób pracujących z danymi. Product Owner: ścieżka E (moduł 12), dla PO i analityków biznesowych. Pytanie do czatu, 30 sekund: „Ile osób z Twojego zespołu zapiszesz w tym miesiącu na ścieżkę A?” (0, 1–2, 3+, nie wiem). Opisy ścieżek: one-pagery/sciezki/. Przejście: „Jak to wszystko powiedzieć zespołowi? Dwie firmy, podobny kierunek, dwa różne odbiory.”</aside>
+</section>
+
+<section id="dwie-firmy" class="foot" lang="pl">
+<div class="row" style="margin-top:24px; gap:48px; align-items:stretch">
+<div class="karta rise" style="--i:1; flex:1"><p class="etykieta">Shopify, kwiecień 2025</p><h3>„Reflexive AI usage is now a baseline expectation.”</h3></div>
+<div class="karta rise" style="--i:2; flex:1"><p class="etykieta">Duolingo, kwiecień 2025</p><h3>„AI-first”: mniej kontraktorów, etaty tylko, gdy nie da się zautomatyzować</h3></div>
+</div>
+<p class="duzy fragment" style="margin-top:56px">Podobny kierunek. <span class="ryzyko">Burza tylko przy jednym.</span></p>
+<div class="spacer"></div>
+<p class="zrodlo">doniesienie · Digital Commerce 360, 8.04.2025; Fortune, 18.08.2025</p>
+<aside>Minuta 1:20–1:24. Dwie notatki prezesów z kwietnia 2025. Shopify (Tobi Lütke): używanie AI to podstawowe oczekiwanie; zanim poprosisz o ludzi lub zasoby, uzasadnij, dlaczego AI tego nie zrobi; AI w ocenach pracy (dosłowny cytat to tylko zdanie na slajdzie, reszta to streszczenie artykułu). Duolingo (Luis von Ahn): „AI-first”, stopniowo mniej kontraktorów do pracy, którą AI może przejąć, zatrudnianie tylko, gdy zespół nie zautomatyzuje więcej. Tłumaczenie cytatu Shopify: „Odruchowe używanie AI jest teraz podstawowym oczekiwaniem.” Pytanie do sali, zanim klikniesz: „Która z tych notatek wywołała burzę?” Klik. Duolingo: fala krytyki w sieci; w sierpniu prezes powiedział „This was on me. I did not give enough context” i że firma nie zwolniła pracowników etatowych. Uczciwie: wewnątrz firmy notatka podobno nie wywołała sprzeciwu, burza przyszła z zewnątrz. Nie mów, że notatkę Shopify „dobrze przyjęto”: tego źródła nie mówią; wiemy tylko, że burza była przy Duolingo. To doniesienia o dwóch firmach, nie dowód, co działa. Lekcja dla lidera: kierunek był podobny, różnica była w kontekście. Ludzie słyszą „AI” i pytają „co ze mną?”; kontrakt i trzy rozmowy dają ten kontekst, zanim padnie decyzja. Przejście: „Co zrobicie w tym miesiącu?”</aside>
+</section>
+
+<section id="na-wynos" lang="pl">
+<h2>Na najbliższe 30 dni</h2>
+<div class="row" style="margin-top:56px; gap:56px; align-items:stretch">
+<div class="col rise" style="--i:1; flex:1; gap:24px">
+<p class="tekst"><span class="cel">1</span> · Pokaż swoje i zadaj trzy pytania</p>
+<p class="tekst"><span class="cel">2</span> · Powieś kartkę: kontrakt z zespołem</p>
+<p class="tekst"><span class="cel">3</span> · Zmierz dwie miary</p>
+</div>
+<div class="szablon rise" style="--i:2; flex:1.2">
+<p>Zachęcamy do: <span class="luka">____</span></p>
+<p>Dane: <span class="luka">____</span></p>
+<p>Mówimy: „AI: <span class="luka">do czego</span>; sprawdziłem: <span class="luka">co</span>”</p>
+<p>Sprawdza: <span class="luka">____</span> · Bez AI: <span class="luka">____</span></p>
+</div>
+</div>
+<aside>Minuta 1:24–1:27. Artefakt na wynos: szablon kontraktu (kartka na lodówkę) w materiale po szkoleniu i trzy kroki na 30 dni. Miara sukcesu: ile osób po 30 dniach ma kontrakt spisany z zespołem i dwie miary. Jedno wezwanie do działania w trzech krokach. Rozmowa z zespołem (20 minut na spotkaniu zespołu): pokaż swoje użycie, zadaj trzy pytania. Kontrakt: szkic z dzisiaj to punkt wyjścia; zespół pisze go z Tobą, nie dostaje do podpisu. Wróćcie do niego po miesiącu. Dwie miary: zmierz przed rozmową i po 30 dniach. Wklej blok 7 z tekstów do czatu: ankieta „po” z polem zobowiązania (kiedy rozmowa, kiedy kontrakt, jakie dwie miary). Daj dwie minuty. Za 30 dni dostaniecie krótką ankietę: czy rozmowa się odbyła i czy kontrakt jest. Przejście: „Jeśli chcecie dalej, nie musicie czekać na kolejne szkolenie.”</aside>
+</section>
+
+<section id="wedka" lang="pl">
+<h2>Dalej na własną rękę</h2>
+<div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:32px 40px; margin-top:56px; align-items:center">
+<div class="wezel rise" style="--i:1"><p class="etykieta">dostawca</p><p class="tekst">Copilot skilling center · Microsoft Learn</p></div>
+<div></div>
+<div class="wezel rise" style="--i:2"><p class="etykieta">kurs</p><p class="tekst">Elements of AI · AI Fluency</p></div>
+<div class="wezel rise" style="--i:3"><p class="etykieta">podcast</p><p class="tekst">Hard Fork · AI CODZIENNIE</p></div>
+<div class="dymek-ty rise" style="text-align:center; padding:32px"><p class="duzy" style="font-size:56px; color:#FBFCFF">Twój zespół</p></div>
+<div class="wezel rise" style="--i:4"><p class="etykieta">rozmowa · PL</p><p class="tekst">AI w polskim biznesie (Forbes)</p></div>
+<div></div>
+<div class="wezel rise" style="--i:5"><p class="etykieta">debata</p><p class="tekst">Will AI Make Work Obsolete?</p></div>
+<div></div>
+</div>
+<aside>Minuta 1:27–1:28. Nie powtarzamy tego, co te materiały robią dobrze; wskazujemy, od czego zacząć. Wklej blok 8 z tekstów do czatu (linki). Po pół zdania: Copilot skilling center ma sekcję dla liderów o wdrażaniu narzędzia, które macie; Microsoft Learn „Transform your business with Microsoft AI” to strategia i skalowanie AI w firmie, czego dziś nie robiliśmy. Elements of AI to kurs po polsku, który możecie polecić zespołowi; AI Fluency (Anthropic) uczy nawyków pracy z AI. Hard Fork co tydzień po angielsku, AI CODZIENNIE 3 minuty po polsku. Rozmowa Forbes: menedżerowie polskich banków i firm o wdrażaniu AI. Debata: obie strony sporu, czy AI zabierze pracę, dobry materiał na rozmowę o strachu. Wszystko jest w ściądze, którą dostaniecie po spotkaniu. Przejście: „Wróćmy do Oli.”</aside>
+</section>
+
+<section id="klamra" lang="pl">
+<div class="spacer"></div>
+<div class="dymek-ty rise" style="width:1400px"><p class="wielki">„AI: szkic wniosków. Sprawdziłam: liczby 1 i 2.”</p></div>
+<p class="duzy fragment" style="margin-top:48px">Tak napisze Ola, gdy <span class="klucz">na lodówce wisi kartka.</span></p>
+<div class="spacer"></div>
+<aside>Minuta 1:28–1:30. Klamra do kuchni i do Oli. Klamra do scenki z początku. Na ekranie zdanie, które Ola dopisze do następnego raportu, gdy zespół będzie miał kontrakt (punkt 3: jak mówimy o użyciu AI). Zawieś głos. Klik: „Tak napisze Ola, gdy będzie wiedziała, że wolno.” Powiedz: „A Wy wtedy zapytacie o trzecią liczbę, zanim raport pójdzie dalej.” Kończysz punktualnie. Pytania z czatu, na które nie starczyło czasu, zbierz i odpowiedz w wiadomości po spotkaniu, razem ze ściągą i szablonem kontraktu. Pytania o politykę firmy i licencje dopisz do listy pytań otwartych, nie obiecuj odpowiedzi.</aside>
+</section>
+
+<section id="sep-app" lang="pl">
+<div class="spacer"></div><h2 class="stal">Na pytania z sali</h2><div class="spacer"></div>
+<aside>Appendix. Nie pokazujesz go po kolei; wracasz tu przy pytaniach z czatu.</aside>
+</section>
+
+<section id="kanarki" class="foot" lang="pl">
+<p class="etykieta">Czy AI zabiera pracę młodszym?</p>
+<p class="liczba" style="margin-top:24px"><span class="ryzyko">−19%</span></p>
+<p class="tekst">zatrudnienie osób w wieku 22–25 lat w zawodach najbardziej narażonych na AI, wobec mniej narażonych rówieśników</p>
+<p class="tekst" style="margin-top:24px">U doświadczonych takiej luki nie ma. Spadki tam, gdzie AI zastępuje zadania.</p>
+<div class="spacer"></div>
+<p class="zrodlo">badanie · Stanford, dane płacowe ADP, USA, wersja z 12.08.2026 · dokument roboczy</p>
+<aside>Na pytanie „czy AI zabierze moim ludziom pracę?”. Brynjolfsson, Chandar, Chen (Stanford Digital Economy Lab), „Canaries in the Coal Mine?”, wersja z 12.08.2026, dane płacowe ADP o milionach pracowników w USA do czerwca 2026. Zatrudnienie osób w wieku 22–25 lat w zawodach narażonych na AI jest o 19% niższe, niż gdyby rosło jak u mniej narażonych rówieśników; u doświadczonych takiej luki nie ma. Spadki są tam, gdzie AI głównie zastępuje zadania; tam, gdzie je wspiera, zatrudnienie stoi albo rośnie. Zastrzeżenia: dokument roboczy bez recenzji, USA, korelacja z narażeniem zawodu, nie dowód, że AI zabrało te etaty. Wniosek dla lidera: juniorzy są najbardziej narażeni, dlatego plan ich nauki (ćwiczenie 2) to nie ostrożność, tylko inwestycja.</aside>
+</section>
+
+<section id="bcg-2026" class="foot" lang="pl">
+<p class="etykieta">Ludzie już używają. Czy wiedzą po co?</p>
+<div class="row" style="margin-top:48px; gap:96px; align-items:flex-end">
+<div class="col" style="flex:1"><p class="liczba">74%</p><p class="tekst">pracowników pierwszej linii regularnie używa AI</p></div>
+<div class="col" style="flex:1"><p class="liczba"><span class="cel">66%</span></p><p class="tekst">z nich nie dostaje wskazówek, co robić z zaoszczędzonym czasem</p></div>
+</div>
+<div class="spacer"></div>
+<p class="zrodlo">raport · BCG AI at Work 2026, 11 749 osób, 14 krajów · komunikat prasowy</p>
+<aside>Na pytanie „czy moi ludzie w ogóle używają AI?”. BCG, AI at Work 2026, komunikat prasowy z 3.06.2026, 11 749 pracowników w 14 krajach: 74% pracowników pierwszej linii regularnie używa AI (ponad 20 punktów więcej niż dwa lata wcześniej); 66% regularnych użytkowników dostaje mało albo żadnych wskazówek, co robić z zaoszczędzonym czasem. Zastrzeżenia: komunikat prasowy, pełnego raportu nie analizowaliśmy; Polski nie ma wśród krajów wymienionych z nazwy. Wniosek dla lidera: pytanie „co robimy z czasem, który oszczędza AI” to dobry punkt kontraktu albo rozmowy po 30 dniach.</aside>
+</section>
+
+<section id="polityka" lang="pl">
+<h2>Polityka firmy a kartka zespołu</h2>
+<div class="row" style="margin-top:56px; gap:48px; align-items:stretch">
+<div class="karta-stop" style="flex:1"><p class="etykieta ryzyko">polityka firmy</p><h3>czego nie wolno w całej firmie: narzędzia, dane, prawo</h3></div>
+<div class="karta-ok" style="flex:1"><p class="etykieta wygrywa">kontrakt zespołu</p><h3>jak pracujemy u nas: zachęty, jawność, kto sprawdza, juniorzy</h3></div>
+</div>
+<aside>Na pytanie „po co kontrakt, skoro firma ma politykę?” albo „nie mamy polityki”. Polityka (jeśli jest) wygrywa zawsze: kontrakt do niej odsyła w punkcie 2 i niczego nie dopuszcza ponad nią. Kontrakt odpowiada na pytania, których polityka nie rozstrzyga: do czego zachęcamy, jak mówimy o użyciu AI, kto sprawdza, czego uczą się juniorzy. Bez polityki: punkt 2 wpisuje zasadę danych z modułu 01 i dopisek „do potwierdzenia z bezpieczeństwem”; pytanie idzie do listy pytań otwartych cyklu.</aside>
+</section>
+
+<section id="przyklad-kontraktu" lang="pl">
+<p class="etykieta">Przykład: zespół raportowania (zmyślony)</p>
+<div class="szablon" style="margin-top:24px">
+<p style="font-size:30px"><span class="luka">Zachęcamy:</span> szkice opisów, streszczenia wątków, sprawdzanie formuł; każdy mierzy swoje zadanie kotwicę</p>
+<p style="font-size:30px"><span class="luka">Dane:</span> tylko firmowy Copilot Chat; notatki z klientem po usunięciu nazw i kwot; oceny i umowy nigdy</p>
+<p style="font-size:30px"><span class="luka">Jawność:</span> w opisie raportu „AI: [do czego]; sprawdziłem: [co]”</p>
+<p style="font-size:30px"><span class="luka">Sprawdzanie:</span> autor odpowiada; każda liczba ma źródło w danych; raport dla zarządu czyta druga osoba</p>
+<p style="font-size:30px"><span class="luka">Bez AI:</span> oceny ludzi; nowe osoby 3 miesiące piszą zapytania same</p>
+</div>
+<aside>Na prośbę „pokaż, jak to wygląda”. Wersja skrócona przykładu z materialy/szablon-kontraktu.md. Nie pokazuj przed ćwiczeniem 1, żeby grupy go nie przepisały. Ten przykład odpowiada jasno na wszystkie sześć pytań testu (sprawdzone przez autora 13.12.2026).</aside>
+</section>
+
+<section id="zrodla" lang="pl">
+<p class="etykieta">Źródła</p>
+<div class="col" style="margin-top:24px; gap:12px">
+<p class="podpis">Deloitte UK, GenAI Workforce Survey 2026, 25 tys. pracowników, maj–czerwiec 2026 · raport</p>
+<p class="podpis">BCG, AI at Work 2025: Momentum Builds, but Gaps Remain, 23.06.2025 · raport</p>
+<p class="podpis">BCG, AI at Work 2026, komunikat prasowy 3.06.2026 · raport</p>
+<p class="podpis">Shen, Tamkin (Anthropic), How AI assistance impacts the formation of coding skills, 29.01.2026 · badanie dostawcy</p>
+<p class="podpis">Brynjolfsson, Chandar, Chen, Canaries in the Coal Mine?, Stanford, wersja z 12.08.2026 · badanie (dokument roboczy)</p>
+<p class="podpis">Notatka T. Lütke (Shopify), Digital Commerce 360, 8.04.2025 · doniesienie</p>
+<p class="podpis">Duolingo: Fortune, 18.08.2025 · doniesienie</p>
+<p class="podpis">Raport Oli, sześć pytań, przykład kontraktu: zmyślone; animacje: schematy poglądowe</p>
+</div>
+<aside>Linki, zastrzeżenia i daty sprawdzenia (13.12.2026): materialy/zrodla.md.</aside>
+</section>
+
+</body></html>

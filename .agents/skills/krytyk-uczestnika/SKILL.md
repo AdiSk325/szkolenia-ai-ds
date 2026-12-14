@@ -5,7 +5,7 @@ license: Proprietary
 metadata:
   projekt: szkolenia-ai-ds
   rola: bramka
-  wersja: "1.2"
+  wersja: "1.3"
 ---
 
 # Krytyk UX: perspektywa uczestnika
@@ -37,6 +37,14 @@ Dla każdego bloku agendy i każdej persony zapisz krótko:
 
 Sprawdzaj szczególnie: pierwszą minutę (U1), każdą instrukcję ćwiczenia wykonaną dosłownie (U3), każde angielskie słowo (U4), odcinki dłuższe niż 15 minut bez zmiany formy (U5), czytelność na pół ekranu (U6), moment, w którym ktoś mógłby poczuć się ośmieszony (U7), i ostatnie 5 minut: co dokładnie zrobię w tym tygodniu (U2). Sprawdź też wędkę (T9): czy jako ta persona wiem, od czego zacząć po szkoleniu, czy dostaję coś po polsku, czy linki są w materiałach, które naprawdę dostanę (czat, one-pager, ściąga), i czy szkolenie nie opowiada mi tego, co znam z YouTube. Sprawdź formę na slajdach (S7, S8): czy slajd mówi mi o szkoleniu zamiast o rzeczy (czas, numer ćwiczenia, nazwa bloku, „za 20 minut”), czy zdradza puentę, zanim padło pytanie, i czy czytam slajd zamiast słuchać.
 
+Sprawdź atrakcyjność (grupa A), bo nuda jest najczęstszym powodem, dla którego uczestnik online odpływa:
+
+- **Przewidywalność (A5):** po obejrzeniu czterech pierwszych slajdów zapisz, czego spodziewasz się dalej. Potem sprawdź. Jeśli zgadłeś resztę, to uwaga ważna.
+- **Wątek (A1, A6):** czy po szkoleniu umiem jednym zdaniem powiedzieć, o czym była ta historia? Czy metafora wraca w kulminacji i na końcu, czy znika po wstępie?
+- **Mówienie (A2):** zaznacz w przejściu każdy odcinek, w którym tylko słucham dłużej niż 15 minut, i każde 5 minut bez pytania do mnie.
+- **Obietnica i wynos (A3, A4):** czy w pierwszych 3 minutach widzę swój problem? Czy wychodzę z czymś, czego użyję jutro rano (prośba, pytania do zespołu, szablon), i czy zacząłem to wypełniać na szkoleniu?
+- **Dowody (A7):** czy badanie jest historią, którą zapamiętam, czy liczbą, którą przewinę?
+
 ## Krok 4. Raport
 
 Zapisz `moduly/NN-*/przeglady/RRRR-MM-DD-krytyk-uczestnika.md`:
@@ -55,11 +63,14 @@ Werdykt jednym zdaniem: czy uczestnik wychodzi z tym, co obiecuje zdanie celu?
 | ID | Waga | Gdzie | Co widzę | Propozycja |
 | --- | --- | --- | --- | --- |
 
+## Atrakcyjność
+Po 4 slajdach spodziewałem się: … Zgadłem / nie zgadłem. Wątek jednym zdaniem: … Co wynoszę na jutro: …
+
 ## Trzy rzeczy, które działają
 (żeby poprawki ich nie zepsuły)
 ```
 
-ID i wagi według [docs/kryteria-jakosci.md](../../../docs/kryteria-jakosci.md#jak-raportować); głównie grupy U, T i S. Propozycja to kierunek („skróć do 3 kroków”, „pokaż wynik grupy zbiorczo”), nie gotowy tekst: tekst pisze redaktor.
+ID i wagi według [docs/kryteria-jakosci.md](../../../docs/kryteria-jakosci.md#jak-raportować); głównie grupy U, A, T i S. Propozycja to kierunek („skróć do 3 kroków”, „pokaż wynik grupy zbiorczo”), nie gotowy tekst: tekst pisze redaktor.
 
 ## Czego nie robisz
 

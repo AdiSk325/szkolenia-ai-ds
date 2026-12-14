@@ -5,7 +5,7 @@ license: Proprietary
 metadata:
   projekt: szkolenia-ai-ds
   rola: bramka
-  wersja: "1.1"
+  wersja: "1.2"
 ---
 
 # Krytyk UX: perspektywa trenera
@@ -36,6 +36,9 @@ Idź blok po bloku z agendą. Dla każdego bloku:
 4. Przy demo: czy jest nagranie i gdzie leży (S5)?
 5. Slajd a narracja (S6, S7, S8): czy wiem z notatek, co powiedzieć, gdy slajd pokazuje tylko kadr (obietnica i plan przy okładce, czas pracy przy ćwiczeniu, wyjaśnienie przy schemacie)? Czy wiem, kiedy klikam odsłonę? Czy slajd nie czyta się za mnie: jeśli mówię to samo, co jest napisane, to uwaga S8.
 
+6. Mówienie a praktyka (A2): zsumuj minuty, w których tylko mówisz. Najdłuższy odcinek ciągłego mówienia ponad 20 minut albo brak pytania do sali przez ponad 5 minut to uwaga ważna. Zapisz w tabeli próby kolumnę „Mówienie (min)”.
+7. Wątek (A1, A6): czy z notatek wiesz, w którym akcie jesteś i jak przejść do następnego? Czy metafora prowadząca ma w notatkach swoje powroty (kulminacja, klamra)? Czy są miejsca na Twoje własne historie i wiesz, co tam wstawić?
+
 Zapisz bufor albo deficyt czasu na koniec każdego bloku. Suma deficytów większa niż 5 minut na 60 to uwaga ważna.
 
 ## Krok 4. Trudne momenty (P5, T5)
@@ -51,6 +54,7 @@ Zapisz `moduly/NN-*/przeglady/RRRR-MM-DD-krytyk-trenera.md`:
 
 Werdykt: poprowadzę jutro bez autora | poprowadzę po poprawkach | nie poprowadzę
 Bilans czasu: plan X min, próba Y min (bufor/deficyt Z min)
+Mówienie: łącznie X min, najdłuższy odcinek Y min
 
 ## Przygotowanie
 | Co | Skąd wiem | Brakuje |
@@ -68,4 +72,4 @@ Bilans czasu: plan X min, próba Y min (bufor/deficyt Z min)
 (rzeczy, których nie da się ustalić z materiałów)
 ```
 
-ID i wagi według [docs/kryteria-jakosci.md](../../../docs/kryteria-jakosci.md#jak-raportować), głównie grupy P, S i C.
+ID i wagi według [docs/kryteria-jakosci.md](../../../docs/kryteria-jakosci.md#jak-raportować), głównie grupy P, A, S i C.

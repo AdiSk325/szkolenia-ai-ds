@@ -3,7 +3,7 @@
 | | |
 | --- | --- |
 | Moduł | [00. Dlaczego (nie) AI?](../README.md) |
-| Czas | 14 min (1 min wprowadzenie, 9 min próby i dwie ankiety, 3 min omówienie, 1 min zapas) |
+| Czas | 13 min (1 min wprowadzenie, 9 min próby i dwie ankiety, 3 min omówienie) |
 | Forma | indywidualnie przy własnym komputerze; dwie anonimowe ankiety Teams |
 | Sprawdza cel | 1: zrobić proste zadanie w trzech próbach; 2: ocenić wynik według reguły „Spróbuj z AI. Zostań, jeśli wygrywa” |
 | Potrzebne | Copilot Chat w przeglądarce albo w Teams, [mail ćwiczeniowy](../materialy/mail-cwiczeniowy.md) dla osób bez własnego zadania, dwie ankiety Teams |
@@ -30,7 +30,7 @@ Przykład trzeciej prośby: „Oczekiwanie: odpowiedź, po której nadawca wie, 
 
 ## Przebieg dla trenera
 
-- **Zegar (ten sam w notatkach slajdu):** 0–1 wprowadzenie; 1–3 próba 1; 3–4 ankieta 1; 4–5 próba 2; 5–9 próba 3; 9–10 ankieta 2; 10–13 omówienie; 13–14 zapas. Gdy się przeciąga: omówienie skrócone do wyniku ankiet i jednego głosu.
+- **Zegar (ten sam w notatkach slajdu):** 0–1 wprowadzenie; 1–3 próba 1; 3–4 ankieta 1; 4–5 próba 2; 5–9 próba 3; 9–10 ankieta 2; 10–13 omówienie (w talii v7 przy kadrze „Która wygrała częściej?”). Gdy się przeciąga: omówienie skrócone do wyniku ankiet i jednego głosu.
 - **Na start (minuta 0–1):** wklej blok „ćwiczenie” z [teksty-do-czatu.md](../materialy/teksty-do-czatu.md). Powiedz tezę: „Trzecia próba z zasadami, kontekstem i formą wygrywa częściej niż pierwsza. Może się okazać, że nie; wtedy powiem to na głos.” Przypomnij zasadę danych na dziś.
 - **W trakcie (minuta 1–10):** mów zegar na głos według listy wyżej. W minucie 5 przypomnij o nowej rozmowie i przykładzie z instrukcji. Kto skończy wcześniej, robi czwartą próbę albo sprawdza wynik zdanie po zdaniu: czy AI czegoś nie dopisało.
 - **Omówienie (minuta 10–13):** pokaż wyniki obu ankiet obok siebie. Powiedz, czy teza przetrwała. Zapytaj w czacie: „Co w trzeciej prośbie zrobiło największą różnicę?” Przeczytaj 2–3 odpowiedzi bez nazwisk. Jeśli dużo „przegrywa” po trzeciej próbie, to dobra wiadomość dla reguły: te zadania można odpuścić świadomie albo wrócić do nich w modułach 02–03.

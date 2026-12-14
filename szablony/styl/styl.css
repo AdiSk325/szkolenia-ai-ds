@@ -1,0 +1,51 @@
+/* Styl wizualny cyklu: zmienne dla talii HTML.
+   Opis i zasady użycia: docs/styl-wizualny.md. Te same kolory: styl_manim.py. */
+
+@font-face { font-family: "Inter"; font-weight: 400; src: local("Inter"), local("Inter Regular"); }
+@font-face { font-family: "Inter"; font-weight: 600; src: local("Inter SemiBold"), local("Inter Semi Bold"); }
+@font-face { font-family: "Inter"; font-weight: 700; src: local("Inter Bold"); }
+
+:root {
+  /* paleta projektu */
+  --granat: #0B1F42;
+  --granat-2: #13294F;
+  --granat-3: #1B3766;
+  --niebieski: #2870ED;
+  --niebieski-jasny: #7FB2FF;
+  --stal: #8493AD;
+  --mgla: #C9D3E6;
+  --biel: #FFFFFF;
+  /* znaczenia */
+  --cel: #FFB547;      /* bursztyn */
+  --wygrywa: #3DD9A8;  /* mięta */
+  --ryzyko: #FF7A66;   /* koral */
+
+  /* typografia, talia 1920×1080 */
+  --font: "Inter", system-ui, sans-serif;
+  --rozmiar-tytul: 68px;
+  --rozmiar-tekst: 44px;
+  --rozmiar-podpis: 26px;
+  --margines: 96px;
+}
+
+.slajd {
+  background: var(--granat);
+  color: var(--mgla);
+  font-family: var(--font);
+  font-size: var(--rozmiar-tekst);
+  padding: var(--margines);
+}
+.slajd h1, .slajd h2 { color: var(--biel); font-size: var(--rozmiar-tytul); font-weight: 600; line-height: 1.15; }
+.slajd .klucz   { color: var(--niebieski-jasny); font-weight: 600; }
+.slajd .liczba  { color: var(--biel); font-weight: 700; font-size: 200px; line-height: 1; }
+.slajd .podpis, .slajd .zrodlo { color: var(--stal); font-size: var(--rozmiar-podpis); }
+.slajd .karta   { background: var(--granat-2); border-left: 8px solid var(--niebieski); border-radius: 12px; padding: 24px 32px; }
+.slajd .cel     { color: var(--cel); }
+.slajd .wygrywa { color: var(--wygrywa); }
+.slajd .ryzyko  { color: var(--ryzyko); }
+.slajd .schemat-pogladowy { position: absolute; right: 32px; bottom: 24px; color: var(--stal); font-size: var(--rozmiar-podpis); }
+
+/* wersja jasna: handouty, one-pagery, druk */
+.jasny { background: var(--biel); color: var(--granat); }
+.jasny .klucz { color: var(--niebieski); }
+.jasny .podpis { color: var(--stal); }

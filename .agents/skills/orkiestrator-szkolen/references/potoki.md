@@ -16,6 +16,7 @@ Wejście: numer modułu w stanie „szkic”. Wyjście: konspekt, plan slajdów,
 
 1. Benchmark i źródła (`research-zrodel`, tryb „szukaj”): jak inni uczą tego tematu, 5–10 źródeł z oznaczeniami do `materialy/zrodla.md`.
 2. Konspekt (`redaktor-tresci`): zdanie „Po tym szkoleniu uczestnik…”, teza, agenda z czasami, kąt lidera, granica, kontrargument.
+2a. Szkielet fabuły (`redaktor-tresci`): jedna strona, cztery akty, metafora prowadząca, artefakt na wynos (A1, A4, A6). **Czeka na akceptację trenera**; slajdy powstają dopiero po niej.
 3. Pojęcia (`straznik-slownika`): nowe pojęcia do słownika, sekcja „Pojęcia ze słownika” w konspekcie.
 3a. Wędka (`research-zrodel`, tryb „wędka”, potem `redaktor-tresci`): brakujące pozycje do [biblioteki](../../../../docs/materialy-otwarte.md), sekcja „Dalej na własną rękę” w konspekcie (pięć kategorii, PL i EN). Benchmark z kroku 1 mówi, czego nie powielać.
 4. Ćwiczenia (`tworca-cwiczen`): po jednym na każdy cel, który da się sprawdzić na sali; test i klucz.

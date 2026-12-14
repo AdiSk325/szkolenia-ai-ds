@@ -1,3 +1,34 @@
+# Plan slajdów: 05. Chapter Leader z AI (v2)
+
+Wersja alternatywna: jedna opowieść z metaforą kartki na lodówce we wspólnej kuchni. Styl: [docs/styl-wizualny.md](../../../docs/styl-wizualny.md). Kolumny „Akt” i „Typ kadru” są dla prowadzącego (kryteria A1, A5). Prezentacja: [v2/](v2/) ([PDF](v2/prezentacja-v2.pdf), [notatki](v2/notatki-prowadzacego-v2.md)) i wersja żywa: https://claude.ai/artifact/EwHHLmDV4BMFZa3VPivm8Q. Appendix: kanarki (−19%), BCG 2026, polityka a kontrakt, przykład kontraktu, źródła.
+
+| # | Akt | Myśl slajdu | Typ kadru | Źródło | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Wstęp | Wspólna kuchnia. Każdy gotuje. Nikt nie pyta. | scena |  | v2 |
+| 2 | Wstęp | Raport Oli: co mówisz Oli? | narzędzie | zmyślony | v2 |
+| 3 | Wstęp | W danych nie ma zeszłego roku; Ola nie wiedziała, czy wolno | przed i po |  | v2 |
+| 4 | Budowanie | Kartka na lodówce pozwala mówić na głos | animacja „Po cichu” | Deloitte UK [raport] | v2 |
+| 5 | Budowanie | 15% i 55% przy wsparciu liderów | liczba | BCG 2025 [raport] | v2 |
+| 6 | Budowanie | Jedna kartka odpowiada na większość pytań | pytanie (teza) |  | v2 |
+| 7 | Budowanie | Moje użycie, pokazane pierwsze | przed i po |  | v2 |
+| 8 | Budowanie | Trzy pytania przy kuchennym stole | schemat |  | v2 |
+| 9 | Kulminacja | Napiszcie kartkę na lodówkę | ćwiczenie |  | v2 |
+| 10 | Kulminacja | Każde „nie” to brakujące zdanie | animacja „Sześć pytań” | schemat poglądowy | v2 |
+| 11 | Kulminacja | Czy Wasza kartka odpowiada jasno? | ćwiczenie |  | v2 |
+| 12 | Kulminacja | Wasz wynik: ? z 6 | wynik sali | [własny pomiar] | v2 |
+| 13 | Kulminacja | Te same kryteria, pytania o drogę | schemat |  | v2 |
+| 14 | Kulminacja | Winda dowozi wynik, schody budują nogi | animacja „Schody i winda” | Anthropic 2026 [badanie dostawcy] | v2 |
+| 15 | Kulminacja | Czego junior uczy się bez AI? | ćwiczenie |  | v2 |
+| 16 | Zakończenie | Gdzie lider nie używa AI | przed i po |  | v2 |
+| 17 | Zakończenie | Mierz zadania, nie ludzi | schemat |  | v2 |
+| 18 | Zakończenie | Kogo wysyłasz dalej? | narzędzie |  | v2 |
+| 19 | Zakończenie | Shopify i Duolingo: burza tylko przy jednym | historia | [doniesienie] | v2 |
+| 20 | Zakończenie | Na najbliższe 30 dni + szablon kartki | na wynos |  | v2 |
+| 21 | Zakończenie | Dalej na własną rękę | mapa | biblioteka | v2 |
+| 22 | Zakończenie | Tak napisze Ola, gdy na lodówce wisi kartka | klamra |  | v2 |
+
+---
+
 # Plan slajdów: 05. Chapter Leader z AI
 
 Prezentacja v1 jest w repo: [PDF](v1/prezentacja-v1.pdf), [HTML](v1/prezentacja-v1.html) i [notatki prowadzącego](v1/notatki-prowadzacego-v1.md). Wersja żywa: https://claude.ai/artifact/QnfE5hDSJVezPGTm9qtRT9. Slajd wspiera narrację (zasada 12, kryteria S7 i S8): bez czasu, numerów ćwiczeń, agendy i etykiet bloków; kolumna „Blok” jest dla prowadzącego, wyjaśnienia i zastrzeżenia są w notatkach, puenty na klik. Oznaczenie rodzaju źródła jest na slajdzie, pełne źródła w [materialy/zrodla.md](../materialy/zrodla.md).
