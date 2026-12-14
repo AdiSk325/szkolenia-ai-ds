@@ -1,7 +1,7 @@
 [
  {
   "karty": 0,
-  "pigulki": 1,
+  "pigulki": 0,
   "id": "tort",
   "kadr": "scena",
   "klasy": "zdjecie",
@@ -11,7 +11,7 @@
   "nachodzi": [],
   "tlo": true,
   "obrazy": 0,
-  "siatka": "....................TTT.....TTT.................",
+  "siatka": "....................TTTT....TTTT................",
   "maks": 120,
   "nr": 1,
   "uklad": "A",
@@ -245,7 +245,7 @@
   "nachodzi": [],
   "tlo": false,
   "obrazy": 0,
-  "siatka": "tttttttt........ttttttt.....ttt.................",
+  "siatka": "................ttttttt.ttttttt.....ttt.........",
   "maks": 56,
   "nr": 14,
   "uklad": "L",
