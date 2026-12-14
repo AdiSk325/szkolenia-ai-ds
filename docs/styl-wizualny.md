@@ -60,6 +60,7 @@ Różnorodność to kryterium A5: po pierwszych czterech slajdach uczestnik nie 
 | schemat odsłaniany | rysunek z prostych kształtów, kolejne części na klik | model, framework |
 | przed i po | dwa kadry obok siebie, ta sama rzecz dwa razy | dowód, porównanie prób |
 | liczba | jedna liczba w bieli, pod nią oznaczenie źródła | historia z badań, gdy liczba jest jej puentą |
+| cytat | jedno krótkie zdanie znanej osoby w bieli, na klik jedno zdanie komentarza; pod spodem oznaczenie źródła i informacja o tłumaczeniu | zaczepienie, które otwiera drzwi do wywiadu albo materiału z wędki. Rzadko: najwyżej jeden na szkolenie, tylko gdy pasuje do opowieści i źródło jest w `zrodla.md`, a materiał w sekcji „Dalej na własną rękę” |
 | historia | jedno zdjęcie-symbol albo rysunek i jedno zdanie: kto, co sprawdził, co wyszło | badania opowiedziane jak historia |
 | narzędzie | zrzut ekranu albo nagranie 30–90 s z jednym podświetleniem | szkolenie z narzędzia (S5) |
 | wynik sali | wynik ankiety albo czatu, zbiorczo i anonimowo | sprawdzenie tezy, omówienie |
