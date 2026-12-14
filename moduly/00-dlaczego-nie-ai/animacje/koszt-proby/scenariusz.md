@@ -1,13 +1,17 @@
-# Scenariusz: „Koszt próby” (około 85 s)
+# Scenariusz: „Koszt próby” (około 92 s)
 
-Do slajdu „Cukiernik pokaże Ci tort w sobotę” albo jako most między pokazem trzech prób a ćwiczeniem. Prowadzący mówi na żywo. Schemat poglądowy: czasy są przykładowe.
+Do slajdu „Cukiernik pokaże Ci tort w sobotę”. Prowadzący mówi na żywo albo milczy, a pod animacją gra motyw cyklu. Schemat poglądowy: czasy i myśli cukiernika są wymyślone dla przykładu.
 
-| Czas | Obraz | Narracja |
+Przekaz: prośba to instrukcja dla wykonawcy. U cukiernika dopisujesz ją raz w tygodniu, przy AI co kilkanaście sekund.
+
+| Czas | Obraz | Narracja (opcjonalna) |
 | --- | --- | --- |
-| 0:00–0:08 | „Ile kosztuje poprawka?” | Ile kosztuje poprawka? U cukiernika i przy AI. |
-| 0:08–0:20 | Oś tygodnia, dymek „Poproszę tort.” w poniedziałek | W poniedziałek zamawiam tort. Jednym zdaniem. |
-| 0:20–0:28 | Kropka jedzie do soboty | Czekam. Cały tydzień. |
-| 0:28–0:38 | Tort w sobotę, „orzechy?”, „na poprawkę za późno” | W sobotę odbieram. A tam orzechy, a jeden z gości ma alergię. Na poprawkę za późno. |
-| 0:38–0:62 | Oś minuty: trzy próby co 20 s, słupki rosną | Przy AI: dwadzieścia sekund, przeciętny. Czterdzieści, bliżej. Minuta i mam „Zosia 6, bez orzechów”. |
-| 0:62–0:72 | „jedna próba na tydzień · trzy próby na minutę” | Tam jedna próba na tydzień. Tu trzy na minutę. |
-| 0:72–0:85 | Puenta | Przy AI poprawka prawie nic nie kosztuje. Więc nie oceniaj po pierwszej. |
+| 0:00–0:06 | „Ile kosztuje poprawka?” | Ile kosztuje poprawka? |
+| 0:06–0:12 | Oś tygodnia, dymek „Poproszę tort.” w poniedziałek | W poniedziałek zamawiam tort. Jednym zdaniem. |
+| 0:12–0:36 | Kropka „cukiernik zgaduje” jedzie przez tydzień; co około 5 s nowa chmurka myśli: „Jaki tort? Biszkopt chyba.”, „Dla ilu osób? Weźmy na ośmioro.”, „Napis? Może „Sto lat”.”, „Orzechy pasują do wszystkiego.”, „Dinozaury? Nikt nie mówił.” | Cukiernik nie pyta. Zgaduje. Cały tydzień. |
+| 0:36–0:46 | Sobota: tort i koralowe błędy „na ośmioro, a gości dwanaścioro”, „orzechy w kremie”, „żadnego dinozaura”, „sobota: na poprawkę za późno” | W sobotę odbieram. Na poprawkę za późno. |
+| 0:46–0:78 | „AI: ta sama prośba, dopisywana w minutę”. Panel prośby zaczyna od „Poproszę tort.” i rośnie o cztery linie oznaczone kubełkami: kontekst, forma, zasady, oczekiwanie. Pasek jakości idzie od czerwieni przez żółć do zieleni, licznik 15/30/45/60 s, szkic tortu dostaje dinozaura, drugie piętro, „bez orzechów”, „Zosia 6”. Moje dymki: „Dorysuj dinozaura.”, „Wyżej, dwa piętra.” | Przy AI dopisuję prośbę na bieżąco. Kontekst, forma, zasady, oczekiwanie. Każda linia to część instrukcji. |
+| 0:78–0:86 | „prośba = instrukcja dla wykonawcy”, „cukiernia: jedna próba na tydzień · AI: poprawka co kilkanaście sekund” | Tam jedna próba na tydzień. Tu poprawka co kilkanaście sekund. |
+| 0:86–0:92 | Puenta: „Prompt to nie zaklęcie. To instrukcja, którą dopisujesz w minutę.” | Prompt to nie zaklęcie. To instrukcja dla wykonawcy, także dla agenta. |
+
+Render: `manim -qh scena.py KosztProby` (obraz `tort.jpg` obok sceny pochodzi z `materialy/obrazy/`). MP4 i wersja z muzyką leżą w plikach projektu, nie w repo.
