@@ -43,7 +43,8 @@ Zasady koloru:
 
 - Siatka 12 kolumn, margines 96 px. Dużo pustego miejsca: kadr zaczyna się prawie pusty i rośnie.
 - Podział „lewa i prawa”: po lewej to, co robi człowiek (prośba, kroki, decyzja), po prawej to, co się dzieje w wyniku (odpowiedź, wykres, przestrzeń możliwości). Pilot animacji pokazuje ten układ.
-- Bez logotypów, ikon z banków grafik i clipartów. Zdjęcia tylko na otwartej licencji, z autorem na slajdzie „Autorzy grafik” i w karcie źródeł. Schematy rysujemy prostymi kształtami (kropka, linia, okrąg, strzałka) w palecie projektu.
+- Bez logotypów, ikon z banków grafik, clipartów i obrazów generowanych przez AI. Schematy i ilustracje modeli rysujemy prostymi kształtami (kropka, linia, okrąg, strzałka) w palecie projektu.
+- Zdjęcia, dzieła i podstawy memów są prawdziwe, z otwartą licencją, realistyczne i apetyczne, nie „stockowe” (uścisk dłoni, robot, świecący mózg). Autor każdego zdjęcia jest na slajdzie „Autorzy grafik” i w karcie źródeł. Dobiera je skill [dobor-grafik](../.agents/skills/dobor-grafik/SKILL.md), a trener wybiera z kontaktówki; licencje i podpisy: kryterium D7.
 - Podpis „schemat poglądowy” w prawym dolnym rogu każdego naszego schematu (D5), kolorem stal.
 
 ## Ruch
