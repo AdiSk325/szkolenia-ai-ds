@@ -65,14 +65,16 @@ Talia slajdów nie ma ścieżki dźwiękowej biegnącej przez całą prezentacj�
 
 | Slajd | Klip | Tempo | Głośność |
 |---|---|---|---|
-| przestrzen | animacja „Przestrzeń odpowiedzi” z muzyką, 88,6 s | ♩ = 50 | −26 LUFS (pod głosem trenera) |
-| koszt | animacja „Koszt próby” z muzyką, 79,2 s | ♩ = 56 | −26 LUFS |
-| zostac | animacja „Zostać czy odpuścić” z muzyką, 85,5 s | ♩ = 52 | −26 LUFS |
-| cwiczenie | znak motywu w rogu, pętla ok. 100 s, start kliknięciem | ♩ = 44, drewno ciszej (`--drewno 0.75`) | −24 LUFS |
+| przestrzen | animacja „Przestrzeń odpowiedzi” z muzyką, 90,1 s | ♩ = 48 | −32 LUFS (pod głosem trenera) |
+| koszt | animacja „Koszt próby” z muzyką, 93,5 s | ♩ = 47 | −32 LUFS |
+| zostac | animacja „Zostać czy odpuścić” z muzyką, 85,5 s | ♩ = 52 | −32 LUFS |
+| cwiczenie | znak motywu w rogu, pętla ok. 100 s, start kliknięciem | ♩ = 44, drewno ciszej (`--drewno 0.75`) | −30 LUFS |
 
 ```bash
-python motyw_cyklu.py --wyjscie build-koszt --tempo 56
+python motyw_cyklu.py --wyjscie build-koszt --tempo 47
 python motyw_cyklu.py --wyjscie build-cw --tempo 44 --drewno 0.75
 ```
+
+Domyślna głośność od 14.12.2026 (prośba trenera: muzyka była za głośna względem prezentacji): klipy −32 LUFS, pętla do ćwiczenia −30 LUFS. Ścieżkę z muzyką dokleja się do klipu tak: `atrim` do długości klipu, `afade` na wejściu i 3 s na końcu, potem `loudnorm=I=-32:TP=-6:LRA=11`. `--tempo` przyjmuje tylko liczby całkowite (24 takty ≈ 4400/tempo s).
 
 Pliki źródłowe slajdów kick-offu są na gałęzi PR 12; zmiany w nich (atrybut `data-video-sound="on"` i nowe klipy) przeniesiemy do repo po jego scaleniu.
