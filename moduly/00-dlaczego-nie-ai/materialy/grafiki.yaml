@@ -87,12 +87,12 @@ kadry:
     zmiany: przycięte do kadru
     sprawdzone: '2026-12-14'
   - id: tort-6
-    status: kandydat
+    status: wybrany
     tytul: White naked wedding cake decorated with flowers
     autor: David Holifield
     zrodlo: Unsplash
     strona: https://unsplash.com/photos/white-and-brown-cake-with-green-leaf-on-top-sCsjtUwN8LA
-    plik: https://unsplash.com/photos/sCsjtUwN8LA/download
+    plik: https://images.unsplash.com/photo-1596567836640-3c13eb102106?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
     miniatura: https://images.unsplash.com/photo-1596567836640-3c13eb102106?w=600&q=70
     licencja: Unsplash
     unsplash_id: sCsjtUwN8LA
@@ -107,3 +107,88 @@ kadry:
   odrzucone:
   - strona: https://unsplash.com/photos/a-multi-layered-cake-is-decorated-with-cherries-RYnIioZsysE
     powod: Unsplash+ (płatna licencja, kłódka przy pobieraniu)
+
+- kadr: cukiernik-klamra
+  gdzie: talia
+  brief: "Cukiernik przy pracy, ręce i tort, bez twarzy; klamra: cukiernik pokaże tort w sobotę, AI za 20 sekund."
+  kandydaci:
+  - id: cukiernik-1
+    status: wybrany
+    tytul: "a person cutting a cake with a knife"
+    autor: Joanna Stołowicz
+    zrodlo: Unsplash
+    strona: https://unsplash.com/photos/a-person-cutting-a-cake-with-a-knife-tfTr4x5-4E8
+    plik: https://images.unsplash.com/photo-1670843840225-2ffcaf483c01?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+    miniatura: https://images.unsplash.com/photo-1670843840225-2ffcaf483c01?w=600&q=70
+    licencja: Unsplash
+    unsplash_id: tfTr4x5-4E8
+    premium: false
+    wymiary: 6732x4488
+    data: '2022-12-12'
+    punkty: {prawdziwosc: 2, apetyt: 2, czytelnosc: 2, tekst_paleta: 2, nie_banal: 2}
+    dlaczego: "Obejrzany; ręce kroją tort warstwowy na obrotnicy, jasne tło, autorka to polska fotografka jedzenia. Wybór trenera 14.12.2026."
+    zmiany: przycięte do kadru
+    sprawdzone: '2026-12-14'
+- kadr: witryna-scena
+  gdzie: talia
+  brief: "Witryna cukierni, wiele tortów do wyboru; scena „Poproszę tort.”: bez opisu dostajesz jeden z wielu."
+  kandydaci:
+  - id: witryna-1
+    status: wybrany
+    tytul: "Cakes (bakery display with fruit tarts)"
+    autor: Ulysse Pointcheval
+    zrodlo: Unsplash
+    strona: https://unsplash.com/photos/bakery-display-with-fruit-tarts-1WmlAiYgnoI
+    plik: https://images.unsplash.com/photo-1583338917451-face2751d8d5?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+    miniatura: https://images.unsplash.com/photo-1583338917451-face2751d8d5?w=600&q=70
+    licencja: Unsplash
+    unsplash_id: 1WmlAiYgnoI
+    premium: false
+    wymiary: 3429x5143
+    data: '2020-03-04'
+    punkty: {prawdziwosc: 2, apetyt: 2, czytelnosc: 2, tekst_paleta: 2, nie_banal: 2}
+    dlaczego: "Obejrzany; ciemna paryska witryna z tartami, ciemne tło zgrywa się z granatem. Wybór trenera 14.12.2026."
+    zmiany: przycięte do 16:9
+    sprawdzone: '2026-12-14'
+- kadr: poranek-mail
+  gdzie: talia
+  brief: "Poranek przy laptopie, blok z mailem w czacie; ekran pusty, bez logo."
+  kandydaci:
+  - id: poranek-1
+    status: wybrany
+    tytul: "White cup and MacBook"
+    autor: Alex Knight
+    zrodlo: Unsplash
+    strona: https://unsplash.com/photos/laptop-computer-beside-coffee-mug-j4uuKnN43_M
+    plik: https://images.unsplash.com/photo-1484788984921-03950022c9ef?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+    miniatura: https://images.unsplash.com/photo-1484788984921-03950022c9ef?w=600&q=70
+    licencja: Unsplash
+    unsplash_id: j4uuKnN43_M
+    premium: false
+    wymiary: 3500x2179
+    data: '2017-01-19'
+    punkty: {prawdziwosc: 2, apetyt: 1, czytelnosc: 2, tekst_paleta: 2, nie_banal: 1}
+    dlaczego: "Obejrzany; laptop i kawa na tarasie, ekran wyłączony, można na nim położyć zrzut narzędzia. Wybór trenera 14.12.2026."
+    zmiany: przycięte do kadru; logo producenta laptopa niewidoczne, sprawdzić po przycięciu
+    sprawdzone: '2026-12-14'
+- kadr: tablica-riemann
+  gdzie: talia
+  brief: "Prawdziwa tablica z matematyką; blok z Riemannem i Leanem."
+  kandydaci:
+  - id: tablica-1
+    status: wybrany
+    tytul: "Formulas on an old blackboard"
+    autor: Roman Mager
+    zrodlo: Unsplash
+    strona: https://unsplash.com/photos/written-equations-on-brown-wooden-board-5mZ_M06Fc9g
+    plik: https://images.unsplash.com/photo-1453733190371-0a9bedd82893?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+    miniatura: https://images.unsplash.com/photo-1453733190371-0a9bedd82893?w=600&q=70
+    licencja: Unsplash
+    unsplash_id: 5mZ_M06Fc9g
+    premium: false
+    wymiary: 3264x2448
+    data: '2016-01-25'
+    punkty: {prawdziwosc: 2, apetyt: 1, czytelnosc: 2, tekst_paleta: 2, nie_banal: 2}
+    dlaczego: "Obejrzany; stara, zapisana tablica w sali, ciepłe brązy; nie banał w rodzaju E=mc². Wybór trenera 14.12.2026."
+    zmiany: przycięte do 16:9, przyciemnione pod tekst
+    sprawdzone: '2026-12-14'
