@@ -10,7 +10,7 @@ Kick-off 30 min dla wszystkich zainteresowanych, jako jedna opowieść z metafor
 | 4 | budowanie | Piszemy do AI jak do wyszukiwarki | pytanie | ankieta [własny pomiar] | v7 |
 | 5 | budowanie | Każde zdanie prośby zawęża przestrzeń odpowiedzi | animacja | schemat poglądowy | v7 |
 | 6 | budowanie | Dowód, którego nikt nie przeczytał, sprawdził program | historia | Lean FRO 21.11.2026 [raport] | v7 |
-| 6a | budowanie | Nawet w matematyce kończy się era samotnych bohaterów; coś zyskujemy, coś tracimy | cytat | Numberphile 15.10.2026 [doniesienie] | v7, 2026-12-14 |
+| 6a | budowanie | Nawet w matematyce kończy się era samotnych bohaterów; to, co wydaje się wyjątkowe, często jest dobrze ułożonym procesem; coś zyskujemy, coś tracimy | cytat | Numberphile 15.10.2026 [doniesienie] | v7, 2026-12-14 |
 | 7 | budowanie | Zamówienie tortu to kontekst, forma, zasady, oczekiwanie | scena | | v7 |
 | 8 | kulminacja | Cztery pytania przed wysłaniem | schemat odsłaniany | | v7 |
 | 9 | kulminacja | Poprawka przy AI prawie nic nie kosztuje | animacja | schemat poglądowy | v7 |
