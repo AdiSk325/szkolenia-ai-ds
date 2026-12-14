@@ -128,4 +128,78 @@ class ScenaCyklu(Scene):
         self.play(*[FadeOut(m) for m in self.mobjects], run_time=1.0)
 
 
+
+
+# --- prośba, która rośnie ----------------------------------------------
+KUBELKI = {"kontekst": NIEBIESKI_JASNY, "forma": BIEL, "zasady": KORAL, "oczekiwanie": BURSZTYN}
+
+
+class PanelProsby(VGroup):
+    """Prośba do wykonawcy (cukiernika, AI), która rośnie o oznaczone części.
+
+    Pierwsza linia to zdanie startowe; każda kolejna ma etykietę kubełka
+    (kontekst, forma, zasady, oczekiwanie) w stałym kolorze.
+    Użycie w scenie: panel = PanelProsby("Poproszę tort.", szer=7.5);
+    self.play(FadeIn(panel)); self.play(*panel.dodaj("kontekst", "urodziny Zosi"))
+    """
+
+    def __init__(self, start, szer=7.5, rozmiar=26, tytul="prośba"):
+        super().__init__()
+        self.szer, self.rozmiar = szer, rozmiar
+        self.naglowek = tekst(tytul, 20, STAL)
+        self.start_txt = tekst(start, rozmiar + 4, BIEL)
+        self.linie = VGroup(self.start_txt)
+        self.tlo = self._tlo()
+        self.add(self.tlo, self.naglowek, self.linie)
+        self._ustaw()
+
+    def _tlo(self, h=None):
+        h = h or (self.linie.height + 0.95)
+        return RoundedRectangle(corner_radius=0.16, width=self.szer, height=h, fill_color=GRANAT_2,
+                                fill_opacity=1, stroke_color=GRANAT_3, stroke_width=2)
+
+    def _ustaw(self):
+        self.naglowek.next_to(self.tlo.get_corner(UL), DR, buff=0.18)
+        self.linie.next_to(self.naglowek, DOWN, buff=0.14, aligned_edge=LEFT)
+
+    def dodaj(self, kubelek, tresc):
+        """Zwraca animacje: tło rośnie, linia z etykietą wjeżdża na dół."""
+        kol = KUBELKI[kubelek]
+        et = tekst(kubelek, 18, kol, waga="BOLD")
+        tx = tekst(tresc, self.rozmiar, kol if kubelek != "forma" else MGLA)
+        if et.width + tx.width + 0.25 > self.szer - 0.6:
+            tx.scale_to_fit_width(self.szer - 0.85 - et.width)
+        linia = VGroup(et, tx).arrange(RIGHT, buff=0.2, aligned_edge=DOWN)
+        linia.next_to(self.linie, DOWN, buff=0.16, aligned_edge=LEFT)
+        rog = self.tlo.get_corner(UL)
+        nowe_tlo = self._tlo(self.tlo.height + linia.height + 0.16).move_to(rog, aligned_edge=UL)
+        self.linie.add(linia)
+        return [Transform(self.tlo, nowe_tlo), FadeIn(linia, shift=UP * 0.12)]
+
+
+class PasekJakosci(VGroup):
+    """Poziomy pasek: od czerwonego (przeciętny) przez żółty do zielonego (wie, co zrobić)."""
+
+    def __init__(self, szer=6.0, wys=0.32):
+        super().__init__()
+        self.szer = szer
+        self.rama = RoundedRectangle(corner_radius=wys / 2, width=szer, height=wys, stroke_color=GRANAT_3,
+                                     stroke_width=2, fill_color=GRANAT_2, fill_opacity=1)
+        self.wypelnienie = self._w(0.08)
+        self.opis = tekst("", 22, STAL)
+        self.add(self.rama, self.wypelnienie)
+
+    def _kolor(self, f):
+        return KORAL if f < 0.45 else (BURSZTYN if f < 0.85 else MIETA)
+
+    def _w(self, f):
+        w = max(self.szer * f, 0.2)
+        r = RoundedRectangle(corner_radius=0.14, width=w, height=self.rama.height - 0.08,
+                             fill_color=self._kolor(f), fill_opacity=1, stroke_width=0)
+        return r.move_to(self.rama.get_left() + RIGHT * (w / 2 + 0.04)) if hasattr(self, "rama") else r
+
+    def ustaw(self, f):
+        return Transform(self.wypelnienie, self._w(f))
+
+
 __all__ = [n for n in dir() if not n.startswith("_")]
