@@ -68,3 +68,8 @@ Szczegółowe pytania pogrupowane tematycznie są poniżej.
 - [ ] Gdzie zespoły mają trzymać wspólne skille i kto zatwierdza agentów z dostępem do danych albo z możliwością wysyłania wiadomości?
 - [ ] Test ćwiczeń 1 i 2 modułu 04 w Copilot Chat bez licencji Microsoft 365 Copilot (właściciel: Adrian); wynik do `moduly/04-skille-i-agenci-bez-kodu/materialy/klucze-trenera.md`.
 - [ ] Moduł 07 (twórcy, skille w kodzie) zostaje szkicem; czy budować go teraz na bazie 04 v1 i skilli z `.agents/skills/` jako żywego przykładu?
+
+## Dodane 14.12.2026 (dobór grafik)
+
+- [ ] Czy dział prawny lub marketing firmy ma zasady używania zdjęć z otwartych licencji (Pexels, Unsplash, CC BY, CC BY-SA) w materiałach wewnętrznych i w nagraniach? Skill `dobor-grafik` zakłada, że wolno, z podpisem autora; memy robimy tylko na otwartych zdjęciach i dziełach z domeny publicznej.
+- [ ] Gdzie pobierać pliki grafik: na komputerze trenera (`grafiki.py pobierz`) czy dodać hosty banków zdjęć do sieci środowiska chmurowego (lista w `.agents/skills/dobor-grafik/references/zrodla-grafik.md`)? Właściciel: Adrian.

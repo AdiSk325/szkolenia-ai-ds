@@ -22,6 +22,7 @@ Wejście: numer modułu w stanie „szkic”. Wyjście: konspekt, plan slajdów,
 4. Ćwiczenia (`tworca-cwiczen`): po jednym na każdy cel, który da się sprawdzić na sali; test i klucz.
 5. Plan slajdów i notatki (`redaktor-tresci`): `slajdy/README.md`, notatki prowadzącego.
 6. **Bramka 1** (`audytor-materialow`): brak blokujących.
+6a. Grafiki (`dobor-grafik`): dla kadrów typu scena, historia, cytat i mem brief, kandydaci w `materialy/grafiki.yaml`, kontaktówka; **wybór obrazu należy do trenera**. Do czasu wyboru slajd ma kadr bez obrazu, nie render zastępczy.
 7. Prezentacja (`tworca-pptx`): talia z planu, kontrola `sprawdz_pptx.py` bez błędów.
 8. **Bramka 2** (`krytyk-uczestnika` i `krytyk-trenera`, równolegle, każdy w czystym kontekście).
 9. Poprawki (`redaktor-tresci`, `tworca-cwiczen`, `tworca-pptx`) według raportów; powtórz tylko bramkę, która zgłosiła blokujące.

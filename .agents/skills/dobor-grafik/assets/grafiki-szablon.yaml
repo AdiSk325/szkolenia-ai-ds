@@ -1,0 +1,28 @@
+# Karta grafik modułu: moduly/NN-*/materialy/grafiki.yaml
+# Jedno źródło prawdy o każdym obrazie spoza naszych schematów: skąd, na jakiej licencji, kto wybrał.
+# Sprawdzenie: python .agents/skills/dobor-grafik/scripts/grafiki.py sprawdz <ten plik>
+modul: "NN"
+kadry:
+  - kadr: nazwa-slajdu-albo-sceny        # id slajdu z planu (data-id) albo sceny animacji
+    gdzie: talia                         # talia | animacja | handout
+    brief: "Co obraz robi w opowieści, co musi być widać, nastrój, kadrowanie, gdzie wejdzie tekst."
+    kandydaci:
+      - id: nazwa-1
+        status: kandydat                 # kandydat | wybrany | pobrany | odrzucony
+        tytul: "Tytuł albo opis ze strony"
+        autor: "Imię Nazwisko"
+        zrodlo: Pexels                   # Wikimedia Commons | Openverse | Pexels | Unsplash | Met | NASA | ...
+        strona: https://www.pexels.com/photo/...      # strona obrazu, z której przepisano dane
+        plik: https://images.pexels.com/photos/...    # adres pliku do pobrania
+        miniatura: ""                    # opcjonalnie mniejszy podgląd do kontaktówki; pusty = plik
+        licencja: Pexels                 # kod z references/licencje.md
+        wymiary: "4000x5334"
+        data: "2018-05-19"               # data zdjęcia albo publikacji ze strony
+        punkty: {prawdziwosc: 2, apetyt: 2, czytelnosc: 2, tekst_paleta: 1, nie_banal: 2}
+        dlaczego: "Jedno zdanie: co ten obraz daje kadrowi."
+        zmiany: "przycięte do 16:9"      # przycięte, przyciemnione, dodany tekst, duoton; pusty = bez zmian
+        sprawdzone: "2026-12-14"         # kiedy otwarto stronę i przepisano licencję
+        # po pobraniu skrypt dopisze: plik_lokalny, sha256
+    odrzucone:
+      - strona: https://unsplash.com/photos/...
+        powod: "Unsplash+ (płatny)"
