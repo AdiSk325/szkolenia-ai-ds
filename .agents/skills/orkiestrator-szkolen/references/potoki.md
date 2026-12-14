@@ -25,7 +25,7 @@ Wejście: numer modułu w stanie „szkic”. Wyjście: konspekt, plan slajdów,
 7. Prezentacja (`tworca-pptx`): talia z planu, kontrola `sprawdz_pptx.py` bez błędów.
 8. **Bramka 2** (`krytyk-uczestnika` i `krytyk-trenera`, równolegle, każdy w czystym kontekście).
 9. Poprawki (`redaktor-tresci`, `tworca-cwiczen`, `tworca-pptx`) według raportów; powtórz tylko bramkę, która zgłosiła blokujące.
-10. Opcjonalnie film (`scenarzysta-wideo`), jeśli moduł ma krótki film pomocniczy.
+10. Opcjonalnie film (`scenarzysta-wideo`), jeśli moduł ma krótki film pomocniczy, i animacje do kluczowych slajdów (`rezyser-animacji`): scenariusze trafiają do trenera razem z planem slajdów, render dopiero po jego akceptacji.
 11. One-pager (`redaktor-tresci`): `one-pagery/szkolenia/NN-*.md` zgodny z konspektem, z sekcją „Dalej na własną rękę”.
 12. Historia edycji, PR.
 

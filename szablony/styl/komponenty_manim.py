@@ -13,9 +13,13 @@ Szablon sceny:
     class MojaScena(ScenaCyklu):
         def construct(self):
             self.start()
+            self.beat("01-hak")        # id beatów jak w scenariusz.md
             ...
+            self.beat("05-puenta")
             self.puenta("Pierwsze zdanie.", "Drugie, mocniejsze.")
 """
+
+import os
 
 import numpy as np
 from manim import (
@@ -42,6 +46,17 @@ class ScenaCyklu(Scene):
         self.podpis = tekst("schemat poglądowy", 20, STAL).to_corner(DR, buff=0.25)
         if poglad:
             self.add(self.podpis)
+
+    def beat(self, beat_id):
+        """Początek beatu ze scenariusza (np. "03-pasek"); id jak w tabeli „Beaty”.
+
+        Każdy beat to osobna sekcja Manim, więc podgląd (`podglad.py`) mierzy
+        jego rzeczywisty czas i wycina kadr z jego końca. Zmienna środowiskowa
+        ANIMACJA_TYLKO="03-pasek,04-puenta" renderuje tylko wskazane beaty;
+        pozostałe są liczone bez renderowania, więc stan sceny się zgadza.
+        """
+        tylko = {b.strip() for b in os.environ.get("ANIMACJA_TYLKO", "").split(",") if b.strip()}
+        self.next_section(beat_id, skip_animations=bool(tylko) and beat_id not in tylko)
 
     # --- klocki ----------------------------------------------------------
     def dymek(self, s, rozmiar=34, kolor_tla=GRANAT_2, kolor=BIEL, szer=None):

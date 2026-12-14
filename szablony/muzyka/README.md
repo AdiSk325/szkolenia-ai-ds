@@ -75,6 +75,8 @@ python motyw_cyklu.py --wyjscie build-koszt --tempo 47
 python motyw_cyklu.py --wyjscie build-cw --tempo 44 --drewno 0.75
 ```
 
+Pod nowe animacje (domyślnie 45 s) muzykę dokleja skrypt `muzyka_pod_klip.py` skilla [rezyser-animacji](../../.agents/skills/rezyser-animacji/SKILL.md): wybiera formę i tempo do długości klipu. Formy skrócone to wycinki pełnej formy sklejone po kadencji w takcie 6: najkrótsza takty 1–6 + 21–24 (wstęp, motyw, koda; ok. 37 s przy ♩ = 50), krótka takty 1–6 + 17–24 (motyw dwa razy; 45 s przy ♩ ≈ 58).
+
 Domyślna głośność od 14.12.2026 (prośba trenera: muzyka była za głośna względem prezentacji): klipy −32 LUFS, pętla do ćwiczenia −30 LUFS. Ścieżkę z muzyką dokleja się do klipu tak: `atrim` do długości klipu, `afade` na wejściu i 3 s na końcu, potem `loudnorm=I=-32:TP=-6:LRA=11`. `--tempo` przyjmuje tylko liczby całkowite (24 takty ≈ 4400/tempo s).
 
 Pliki źródłowe slajdów kick-offu są na gałęzi PR 12; zmiany w nich (atrybut `data-video-sound="on"` i nowe klipy) przeniesiemy do repo po jego scaleniu.
