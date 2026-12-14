@@ -51,7 +51,7 @@ Zasady koloru:
 
 - Odsłona na klik albo w animacji: element pojawia się, gdy prowadzący o nim mówi (S8). Nic nie miga dla efektu.
 - Ruch ma znaczenie: coś rośnie, kurczy się, przesuwa w stronę celu. Jeśli ruch niczego nie tłumaczy, zostaje stały kadr.
-- Animacje (Manim Community, open source, Python) robimy na kluczowe momenty wątku, zwykle jedną na szkolenie: kulminację albo model, który trudno opowiedzieć słowami. Klip 60–120 s, bez dźwięku, prowadzący mówi na żywo albo nagrywa lektora. Pliki MP4 trzymamy poza repo (`.gitignore`), w repo jest skrypt sceny i scenariusz. Wzór: [pilot „Przestrzeń odpowiedzi”](../moduly/00-dlaczego-nie-ai/animacje/pilot-przestrzen-odpowiedzi/README.md).
+- Animacje (Manim Community, open source, Python) robimy na kluczowe momenty wątku, zwykle jedną na szkolenie: kulminację albo model, który trudno opowiedzieć słowami. Klip domyślnie 45 s (decyzja trenera z 14.12.2026; dłuższy tylko na jego wyraźne słowo dla danej animacji), z motywem cyklu w tle na −32 LUFS, prowadzący mówi na żywo albo milczy pod muzyką. Najpierw scenariusz w beatach, który trener akceptuje, potem podgląd z kadrami, na końcu render: skill [rezyser-animacji](../.agents/skills/rezyser-animacji/SKILL.md). Pliki MP4 trzymamy poza repo (`.gitignore`), w repo jest skrypt sceny i scenariusz. Wzór: [pilot „Przestrzeń odpowiedzi”](../moduly/00-dlaczego-nie-ai/animacje/pilot-przestrzen-odpowiedzi/README.md).
 
 ## Katalog kadrów
 

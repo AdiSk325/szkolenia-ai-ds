@@ -5,7 +5,7 @@ license: Proprietary
 metadata:
   projekt: szkolenia-ai-ds
   rola: orkiestrator
-  wersja: "1.1"
+  wersja: "1.2"
 ---
 
 # Orkiestrator szkoleń
@@ -45,6 +45,7 @@ Każdy krok potoku wykonuje jeden skill. Wywołuj skill po nazwie i przekaż mu 
 | `tworca-cwiczen` | nowe ćwiczenie, klucz, test ćwiczenia, poprawka ćwiczenia |
 | `tworca-pptx` | plik .pptx z planu slajdów, kontrola pptx |
 | `scenarzysta-wideo` | scenariusz krótkiego filmu do modułu |
+| `rezyser-animacji` | animacja Manim do slajdu: scenariusz, akceptacja trenera, podgląd, render (domyślnie 45 s) |
 | `straznik-slownika` | nowe pojęcia, kontrola słownika |
 | `audytor-materialow` | bramka: kompletność, spójność, źródła |
 | `krytyk-uczestnika` | bramka: przejście szkolenia oczami uczestnika |

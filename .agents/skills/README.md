@@ -12,6 +12,7 @@ Jedenaście skilli, które prowadzą pracę nad cyklem szkoleń AI: od researchu
    │ research-zrodel             │ tworca-cwiczen   │            │ audytor-materialow                │
    │ redaktor-tresci             │ tworca-pptx      │  ───────▶  │ krytyk-uczestnika                 │
    │ straznik-slownika           │ scenarzysta-wideo│  ◀───────  │ krytyk-trenera                    │
+   │                             │ rezyser-animacji │            │                                   │
    └─────────────────────────────┴──────────────────┘  raporty   └───────────────────────────────────┘
                                  │                         z ID kryteriów
                      docs/kryteria-jakosci.md  (jedno źródło reguł dla wszystkich)
@@ -26,6 +27,7 @@ Jedenaście skilli, które prowadzą pracę nad cyklem szkoleń AI: od researchu
 | [tworca-pptx](tworca-pptx/SKILL.md) | pptx z planu slajdów, kontrola pliku | `plan_do_specyfikacji.py`, `buduj_pptx.py`, `sprawdz_pptx.py` | `slajdy/vK/*.pptx` |
 | [scenarzysta-wideo](scenarzysta-wideo/SKILL.md) | scenariusze filmów do 5 minut | `czas_scenariusza.py` | `video/scenariusz.md`, `sceny.json` |
 | [dobor-grafik](dobor-grafik/SKILL.md) | prawdziwe grafiki z otwartą licencją do slajdów, memów i animacji, kontaktówka do wyboru | `grafiki.py` | `materialy/grafiki.yaml`, `materialy/grafiki/` |
+| [rezyser-animacji](rezyser-animacji/SKILL.md) | animacja Manim do slajdu: scenariusz w beatach → akceptacja trenera → podgląd z kadrami → render z muzyką; domyślnie 45 s | `sprawdz_scenariusz.py`, `podglad.py`, `muzyka_pod_klip.py` | `animacje/<slug>/scenariusz.md`, `scena.py`, MP4 w plikach projektu |
 | [straznik-slownika](straznik-slownika/SKILL.md) | żywy słownik pojęć | `sprawdz_slownik.py` | `docs/slownik.md` |
 | [audytor-materialow](audytor-materialow/SKILL.md) | bramka: kompletność i spójność | `audyt.py` | `przeglady/*-audyt.md` |
 | [krytyk-uczestnika](krytyk-uczestnika/SKILL.md) | bramka: szkolenie oczami uczestnika | (używa `audyt.py --pakiet uczestnik`) | `przeglady/*-krytyk-uczestnika.md` |
@@ -57,6 +59,7 @@ research-zrodel → redaktor-tresci (konspekt) → straznik-slownika → tworca-
 
 ## Dlaczego te dodatkowe skille
 
+- **rezyser-animacji**: render animacji trwa minuty, a poprawki po renderze mnożą ten czas. Skill przenosi rozmowę z trenerem na scenariusz i planszę kadrów z taniego podglądu, a skrypty pilnują, żeby nic nie renderowało się przed akceptacją. To inny format niż film z lektorem (`scenarzysta-wideo`): kilkadziesiąt sekund pod slajdem, bez głosu, z muzyką.
 - **straznik-slownika**: słownik jest wspólny dla wszystkich modułów i ma własne reguły (bez numerów wersji, polska nazwa pierwsza, kolumna „Moduł”). Bez właściciela rozjeżdża się z materiałami; pierwsze uruchomienie skryptu znalazło „Llama 3.1” w słowniku wbrew regule.
 - **scenarzysta-wideo**: krótkie filmy są stałym elementem kursu (pilot w module 01), mają własny format (sceny, narracja dla lektora, limit 5 minut) i własny potok renderowania.
 - **dobor-grafik**: obrazy generowane modelem wyglądały jak każda inna prezentacja, a piaskownica blokuje banki zdjęć. Skill rozdziela szukanie (działa wszędzie) od pobrania (komputer trenera albo poszerzona sieć), pilnuje licencji i podpisów (D7) i zostawia wybór obrazu trenerowi.

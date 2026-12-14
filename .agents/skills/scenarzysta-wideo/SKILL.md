@@ -1,11 +1,11 @@
 ---
 name: scenarzysta-wideo
-description: "Pisze scenariusze krótkich (do 5 minut) filmów objaśniających do modułów szkoleń AI w tym repo, do czytania przez prowadzącego jako lektora: sceny z narracją, opisem obrazu i czasem, plik sceny.json dla potoku renderowania, zgodność z konspektem i źródłami modułu. Użyj, gdy moduł ma dostać film pomocniczy, gdy trzeba skrócić lub poprawić scenariusz albo przeliczyć jego długość. Nie używaj do nagrywania ani montażu."
+description: "Pisze scenariusze krótkich (do 5 minut) filmów objaśniających do modułów szkoleń AI w tym repo, do czytania przez prowadzącego jako lektora: sceny z narracją, opisem obrazu i czasem, plik sceny.json dla potoku renderowania, zgodność z konspektem i źródłami modułu. Użyj, gdy moduł ma dostać film pomocniczy, gdy trzeba skrócić lub poprawić scenariusz albo przeliczyć jego długość. Nie używaj do nagrywania ani montażu ani do krótkich animacji Manim pod slajdem (to rezyser-animacji)."
 license: Proprietary
 metadata:
   projekt: szkolenia-ai-ds
   rola: wykonawca
-  wersja: "1.0"
+  wersja: "1.1"
 ---
 
 # Scenarzysta filmów pomocniczych

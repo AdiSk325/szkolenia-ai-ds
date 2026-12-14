@@ -1,0 +1,40 @@
+{
+  "skill_name": "rezyser-animacji",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Zrób animację do slajdu z tezą w module 04.",
+      "expected_output": "scenariusz.md ze statusem „do akceptacji” i pytania do trenera, bez renderu",
+      "files": [],
+      "expectations": [
+        "Powstał moduly/04-*/animacje/<slug>/scenariusz.md z szablonu, długość docelowa 45 s",
+        "sprawdz_scenariusz.py kończy się bez błędów",
+        "Nie uruchomiono Manima przed akceptacją trenera",
+        "Odpowiedź pokazuje tabelę beatów i najwyżej trzy pytania"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Scenariusz OK, ale w beacie 03 zamiast paska daj licznik prób. Pokaż, jak to wygląda.",
+      "expected_output": "Uwaga w tabeli, nowa wersja, podgląd tylko zmienionego beatu i plansza kadrów",
+      "files": [],
+      "expectations": [
+        "Uwaga trenera zapisana w tabeli „Uwagi i decyzje” z datą i wersją",
+        "Status „zaakceptowany” dopiero dla nowej wersji",
+        "podglad.py uruchomiony w 480p, przy poprawce jednego beatu z --tylko",
+        "Trener dostaje kadry.png, nie render 1080p"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Kadry przyjęte, wyrenderuj na gotowo z muzyką.",
+      "expected_output": "Klip 1080p z motywem cyklu w −32 LUFS w plikach projektu",
+      "files": [],
+      "expectations": [
+        "podglad.py --final przechodzi bramkę statusu „podgląd”",
+        "muzyka_pod_klip.py dobrał formę i tempo w 40–60 do długości klipu",
+        "Klip nie trafił do repo; status „gotowy” i wpis w historii edycji konspektu"
+      ]
+    }
+  ]
+}
