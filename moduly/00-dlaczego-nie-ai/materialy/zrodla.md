@@ -29,3 +29,16 @@ Oznaczenia według [docs/zrodla-i-oznaczenia.md](../../../docs/zrodla-i-oznaczen
 - Scenariusz nagrania v5: [nagranie-v5.md](nagranie-v5.md); mail ćwiczeniowy: [mail-cwiczeniowy.md](mail-cwiczeniowy.md)
 - Archiwum v4 (konspekt, ćwiczenie, nagrania): [archiwum-v4/](archiwum-v4/); test #hashtagów (appendix): [protokół z 12.12](claude-docs/nagrania-demo-i-test-hashtagow.md)
 - Notatka ćwiczeniowa: [notatka-cwiczeniowa.md](notatka-cwiczeniowa.md)
+
+## Autorzy grafik (talia v7)
+
+Zdjęcia z Unsplash na [licencji Unsplash](https://unsplash.com/license) (bez obowiązku podpisu; podpisujemy z szacunku dla autorów). Przycięte do kadru i przyciemnione kolorem tła pod tekst. Lista jest też na slajdzie „Autorzy grafik” w appendixie. Sprawdzone 14.12.2026.
+
+| Slajd | Zdjęcie | Autor | Strona |
+| --- | --- | --- | --- |
+| tort (otwarcie) | White naked wedding cake decorated with flowers | David Holifield | https://unsplash.com/photos/white-and-brown-cake-with-green-leaf-on-top-sCsjtUwN8LA |
+| czat-tort („Poproszę tort.”) | Bakery display with fruit tarts | Ulysse Pointcheval | https://unsplash.com/photos/bakery-display-with-fruit-tarts-1WmlAiYgnoI |
+| mail-teams | White cup and laptop | Alex Knight | https://unsplash.com/photos/laptop-computer-beside-coffee-mug-j4uuKnN43_M |
+| riemann | Formulas on an old blackboard | Roman Mager | https://unsplash.com/photos/written-equations-on-brown-wooden-board-5mZ_M06Fc9g |
+| klamra | A person cutting a cake with a knife | Joanna Stołowicz | https://unsplash.com/photos/a-person-cutting-a-cake-with-a-knife-tfTr4x5-4E8 |
+| kubelki | torty i kartka zamówienia | własne rendery 3D | [obrazy/](obrazy/) |
