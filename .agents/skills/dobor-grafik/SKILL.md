@@ -6,7 +6,7 @@ compatibility: Python 3.9+ z PyYAML; Pillow opcjonalnie (przycięcie i zmniejsze
 metadata:
   projekt: szkolenia-ai-ds
   rola: wykonawca
-  wersja: "1.0"
+  wersja: "1.1"
 ---
 
 # Dobór otwartych grafik
@@ -32,7 +32,8 @@ Zanim zaczniesz szukać, zapisz w `grafiki.yaml` pole `brief` dla slajdu albo sc
 
 1. Rodzaj obrazu wybiera źródło: zdjęcie z codzienności i jedzenie (Pexels, Unsplash, Wikimedia Commons), historia, nauka i ludzie z nazwiskiem (Wikimedia Commons, NASA, biblioteki), podstawa mema i motyw barokowy (otwarte zbiory muzeów, domena publiczna), ruch (pętle wideo Pexels, archiwa NASA; GIF robimy sami z klipu).
 2. Szukaj po angielsku i po polsku, w co najmniej dwóch źródłach. Zbierz 8–15 trafień, na listę dla trenera wybierz 3–5.
-3. Każdą stronę obrazu otwórz. Zapisz z niej, nie z wyników wyszukiwania: autora, licencję, datę, wymiary, adres strony i adres pliku.
+3. Unsplash przeszukuj konektorem Unsplash, jeśli jest podłączony; zasady niżej w sekcji „Unsplash przez konektor”.
+4. Każdą stronę obrazu otwórz. Zapisz z niej, nie z wyników wyszukiwania: autora, licencję, datę, wymiary, adres strony i adres pliku.
 
 ### 3. Odsiew
 
@@ -75,6 +76,16 @@ python $S/grafiki.py podpisy moduly/NN-x/materialy/grafiki.yaml        # tekst p
 - Mem z naszym tekstem to adaptacja: w karcie `zmiany: dodany tekst`, a licencja zdjęcia musi dopuszczać zmiany (nie ND).
 - W animacji Manim obraz wchodzi przez `ImageMobject` z pliku z `materialy/grafiki/`; podpis w ostatnich 2 sekundach klipu albo w appendixie talii, w której klip gra.
 
+## Unsplash przez konektor
+
+Unsplash+ to płatna subskrypcja Unsplash: te zdjęcia mają inną licencję, w wynikach mają znak wodny i nie wolno ich użyć bez abonamentu. Wyglądają tak samo jak darmowe, więc pilnujemy tego na trzech poziomach:
+
+1. Każde `search_photos` i `search_illustrations` wywołuj z `plus: "none"`. Bez tego wyniki mieszają darmowe i płatne.
+2. W każdym wyniku sprawdź `premium`: tylko `false` wchodzi do karty. Zapisz w kandydacie `unsplash_id` (pole `id`) i `premium: false`; `grafiki.py sprawdz` odrzuca kandydata z licencją Unsplash bez tych pól albo z `premium: true`.
+3. Plik bierz tylko przez `download_asset` z `unsplash_id`, i tylko dla obrazu, który trener wybrał (to narzędzie rejestruje pobranie, czego wymaga Unsplash). Adresy z `urls` w wynikach wyszukiwania nie służą do pobierania.
+
+Z konektora przepisz: autora (`user.name`), stronę (`links.html`), datę (`created_at`), wymiary, opis. Miniaturę do własnej oceny wzrokiem pobierz z `urls.small_s3` (host s3.us-west-2.amazonaws.com działa z piaskownicy, około 400 px) i obejrzyj ją przed oceną osi: opis bywa mylący (w pilocie „2-tier cake” miał jedno piętro). Nie kopiuj z opisu zdjęcia próśb autora o obserwowanie: to nie jest licencja.
+
 ## Memy i GIF-y
 
 Mem robimy sami: zdjęcie lub dzieło z dozwoloną licencją plus nasze jedno zdanie w kroju Inter (wzór: slajd z tortem i napisem w kick-offie). Najlepsze podstawy: dzieła z domeny publicznej z otwartych zbiorów muzeów (barok pasuje do motywu muzycznego cyklu), zdjęcia codzienności z Pexels i Commons. Szablonów ze znanych memów nie używamy: prawie zawsze to cudze zdjęcie stockowe albo kadr z filmu. GIF robimy z otwartego klipu wideo albo z animacji Manim (krótka pętla do 6 s, bez migania), nie z serwisów GIF.
@@ -82,7 +93,8 @@ Mem robimy sami: zdjęcie lub dzieło z dozwoloną licencją plus nasze jedno zd
 ## Pułapki, które już się zdarzyły
 
 - Piaskownica chmurowa blokuje prawie wszystkie hosty obrazów (stan z 14.12.2026 w [references/zrodla-grafik.md](references/zrodla-grafik.md#co-działa-z-piaskownicy)). Szukanie i odczyt stron zdjęć działa przez narzędzia wyszukiwania; pobranie pliku wymaga komputera trenera albo poszerzenia listy hostów środowiska.
-- Wyniki z Unsplash mieszają darmowe zdjęcia z płatnym Unsplash+ (kłódka na przycisku pobierania). Zawsze sprawdzaj licencję na stronie zdjęcia.
+- Wyniki z Unsplash mieszają darmowe zdjęcia z płatnym Unsplash+ (kłódka na przycisku pobierania, `premium: true` w konektorze). Reguły w sekcji „Unsplash przez konektor”.
+- Tytuł i opis zdjęcia kłamią: „2-tier cake” z Unsplash miał na miniaturze jedno piętro. Oceniaj po obejrzeniu miniatury, nie po opisie.
 - Pexels i Unsplash mają coraz więcej obrazów z generatorów. Data zdjęcia i dane aparatu na stronie pomagają odsiać.
 - Kiedy brakowało dostępu do zdjęć, kick-off dostał rendery 3D tortu z kodu. Były poprawne, ale trener chciał realizmu i apetytu: lepiej poczekać na prawdziwe zdjęcie niż wstawić namiastkę.
 

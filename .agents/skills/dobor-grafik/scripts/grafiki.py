@@ -87,6 +87,11 @@ def sprawdz(sciezka: Path) -> int:
                 bledy.append(f"{kid}: {lic} nie pozwala na zmiany, a karta podaje „{k['zmiany']}”")
             if ZAKAZANE.search(" ".join(str(k.get(p, "")) for p in ("licencja", "tytul", "strona"))):
                 bledy.append(f"{kid}: ślad licencji niekomercyjnej, osobistej albo Unsplash+")
+            if lic == "Unsplash" and k.get("status") != "odrzucony":
+                if k.get("premium") is not False:
+                    bledy.append(f"{kid}: Unsplash bez „premium: false” albo z premium: true (Unsplash+ jest płatny)")
+                if not k.get("unsplash_id"):
+                    bledy.append(f"{kid}: Unsplash bez unsplash_id (pobieranie tylko przez download_asset konektora)")
             if k.get("status") not in STATUSY:
                 bledy.append(f"{kid}: status „{k.get('status')}” spoza {sorted(STATUSY)}")
             p = k.get("punkty") or {}

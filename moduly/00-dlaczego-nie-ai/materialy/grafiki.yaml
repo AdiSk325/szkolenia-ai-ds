@@ -53,7 +53,7 @@ kadry:
     zmiany: przycięte do kadru
     sprawdzone: '2026-12-14'
   - id: tort-4
-    status: kandydat
+    status: odrzucony
     tytul: 2-tier cake on table beside candles
     autor: Alexandra Gornago
     zrodlo: Unsplash
@@ -63,8 +63,10 @@ kadry:
     licencja: Unsplash
     wymiary: ''
     data: '2018-09-15'
-    punkty: {prawdziwosc: 2, apetyt: 1, czytelnosc: 1, tekst_paleta: 2, nie_banal: 2}
-    dlaczego: Tort w scenie ze świecami, nastrój wieczoru; pasuje do klamry „cukiernik pokaże tort w sobotę”.
+    punkty: {prawdziwosc: 2, apetyt: 1, czytelnosc: 1, tekst_paleta: 1, nie_banal: 1}
+    unsplash_id: AquJhsgxams
+    premium: false
+    dlaczego: Na miniaturze tort ma jedno piętro i litery dekoracyjne w tle, mimo tytułu „2-tier”; nie spełnia briefu.
     zmiany: przycięte do kadru
     sprawdzone: '2026-12-14'
   - id: tort-5
@@ -79,8 +81,28 @@ kadry:
     wymiary: ''
     data: '2019-02-17'
     punkty: {prawdziwosc: 2, apetyt: 1, czytelnosc: 2, tekst_paleta: 2, nie_banal: 1}
-    dlaczego: Niebieski tort zgra się z granatem kadru; dobry kandydat na „tort przeciętny” z pierwszego slajdu.
+    unsplash_id: ygTzbTHgDnY
+    premium: false
+    dlaczego: Obejrzany na miniaturze; niebieski tort zgra się z granatem kadru; dobry kandydat na „tort przeciętny” z pierwszego slajdu.
     zmiany: przycięte do kadru
+    sprawdzone: '2026-12-14'
+  - id: tort-6
+    status: kandydat
+    tytul: White naked wedding cake decorated with flowers
+    autor: David Holifield
+    zrodlo: Unsplash
+    strona: https://unsplash.com/photos/white-and-brown-cake-with-green-leaf-on-top-sCsjtUwN8LA
+    plik: https://unsplash.com/photos/sCsjtUwN8LA/download
+    miniatura: https://images.unsplash.com/photo-1596567836640-3c13eb102106?w=600&q=70
+    licencja: Unsplash
+    unsplash_id: sCsjtUwN8LA
+    premium: false
+    wymiary: 5628x3658
+    data: '2020-08-04'
+    punkty: {prawdziwosc: 2, apetyt: 2, czytelnosc: 2, tekst_paleta: 2, nie_banal: 2}
+    dlaczego: Obejrzany na miniaturze; dwa piętra, widać biszkopt pod cienkim kremem, jeżyny i sukulent, ciepłe gładkie tło
+      z miejscem na tekst po prawej; poziomy kadr bez przycinania. Mój faworyt.
+    zmiany: przycięte do 16:9
     sprawdzone: '2026-12-14'
   odrzucone:
   - strona: https://unsplash.com/photos/a-multi-layered-cake-is-decorated-with-cherries-RYnIioZsysE

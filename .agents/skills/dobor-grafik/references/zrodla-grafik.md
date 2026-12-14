@@ -9,7 +9,7 @@ Gdzie szukać, na jakiej licencji jest to, co znajdziesz, i co z tego działa z 
 | Wikimedia Commons (commons.wikimedia.org) | ludzie z nazwiskiem, historia, nauka, miejsca, przedmioty codzienne, dzieła z domeny publicznej | CC0, PD, CC BY, CC BY-SA (każdy plik osobno) | wyszukiwarka z filtrem plików albo API `w/api.php?action=query&generator=search&gsrnamespace=6&prop=imageinfo&iiprop=url\|extmetadata` | licencja i autor w `extmetadata` (`LicenseShortName`, `Artist`); obrazy „wyróżnione” i „jakościowe” to dobra pierwsza półka |
 | Openverse (openverse.org) | jedna wyszukiwarka po Commons, Flickr CC, muzeach | CC i PD, filtr licencji komercyjnej i do modyfikacji | `api.openverse.org/v1/images/?q=…&license_type=commercial,modification` | pole `attribution` daje gotowy podpis; zawsze otwórz stronę źródłową (`foreign_landing_url`) |
 | Pexels (pexels.com) | jedzenie, biuro bez sztuczności, dłonie, przedmioty, pętle wideo | licencja Pexels | wyszukiwarka; API z kluczem | strona zdjęcia podaje autora, datę, aparat; podpis niewymagany |
-| Unsplash (unsplash.com) | jedzenie, światło, tekstury, miejsca | licencja Unsplash; **Unsplash+ jest płatny** | wyszukiwarka; API z kluczem | kłódka przy pobieraniu albo napis „Unsplash+ License” = odrzuć |
+| Unsplash (unsplash.com) | jedzenie, światło, tekstury, miejsca, ilustracje | licencja Unsplash; **Unsplash+ jest płatny** | **konektor Unsplash** (`search_photos` z `plus: "none"`, `download_asset`), bez konektora wyszukiwarka | `premium: true`, kłódka przy pobieraniu albo napis „Unsplash+ License” = odrzuć; zasady w SKILL.md |
 | Otwarte zbiory muzeów (Metropolitan Museum Open Access, Art Institute of Chicago, Rijksmuseum, National Gallery of Art, Biblioteka Narodowa Polona) | barok i dawne malarstwo jako podstawa mema i klamry, ryciny naukowe, mapy | CC0 albo domena publiczna (znacznik przy obiekcie) | wyszukiwarka zbioru z filtrem „open access” / „public domain” | dobrze pasuje do barokowego motywu muzycznego cyklu; sprawdź znacznik przy każdym obiekcie |
 | NASA (images.nasa.gov) | kosmos, Ziemia, skala | zwykle domena publiczna USA | wyszukiwarka i API `images-api.nasa.gov/search` | bez logo NASA na kadrze; zdjęcia astronautów to osoby z nazwiskiem |
 | Biblioteka Kongresu, archiwa narodowe | historia techniki, dawne biura, komputery | często domena publiczna, „no known restrictions” | wyszukiwarka z filtrem | „no known restrictions” zapisz dosłownie z datą |
@@ -35,6 +35,8 @@ Stan sprawdzony 14.12.2026 w chmurowej piaskownicy projektu (pobieranie przez `c
 | `curl` do registry.npmjs.org i raw.githubusercontent.com | działa: zestawy ikon (MIT, ISC) da się pobrać |
 | Wyszukiwarka asystenta (WebSearch) z `allowed_domains` = pexels.com, unsplash.com, commons.wikimedia.org, openverse.org | działa, zwraca strony zdjęć |
 | Odczyt strony zdjęcia (WebFetch) na pexels.com i unsplash.com | działa: autor, data, wymiary, licencja, adres pliku |
+| Konektor Unsplash (podłączony 14.12.2026) | działa: wyszukiwanie z filtrem `plus`, metadane, `download_asset` |
+| Miniatury Unsplash z `urls.small_s3` (s3.us-west-2.amazonaws.com, około 400 px) przez `curl` | działa: można obejrzeć kandydata przed oceną; pełny rozmiar z S3 zablokowany (403) |
 | Odczyt strony pliku na commons.wikimedia.org i API Openverse (WebFetch) | nie działa (błąd strony) |
 
 Wniosek: w piaskownicy szukasz, czytasz metadane i budujesz kontaktówkę (miniatury ładuje przeglądarka trenera, nie piaskownica). Plik pobiera się w jednym z trzech miejsc:

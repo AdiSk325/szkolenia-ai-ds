@@ -22,6 +22,7 @@ kadry:
         dlaczego: "Jedno zdanie: co ten obraz daje kadrowi."
         zmiany: "przycięte do 16:9"      # przycięte, przyciemnione, dodany tekst, duoton; pusty = bez zmian
         sprawdzone: "2026-12-14"         # kiedy otwarto stronę i przepisano licencję
+        # tylko Unsplash: unsplash_id: "sCsjtUwN8LA" i premium: false (z konektora albo strony zdjęcia)
         # po pobraniu skrypt dopisze: plik_lokalny, sha256
     odrzucone:
       - strona: https://unsplash.com/photos/...

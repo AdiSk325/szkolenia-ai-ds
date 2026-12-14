@@ -11,7 +11,7 @@ Używamy obrazów w materiałach wewnętrznych firmy (talia, nagranie, handout),
 | `CC-BY` | CC BY 2.0–4.0 | **wymagany**: autor, tytuł, licencja z linkiem, źródło, informacja o zmianach | tak, z informacją | podpis na slajdzie i w appendixie |
 | `CC-BY-SA` | CC BY-SA 2.0–4.0 | **wymagany** jak wyżej | tak, ale zmieniony obraz (mem, kolaż z obrazu) dziedziczy BY-SA | sam slajd z obrazem obok tekstu nie jest adaptacją; mem jest |
 | `Pexels` | licencja Pexels | niewymagany, dajemy w appendixie | tak | nie wolno: pokazywać rozpoznawalnych osób w złym świetle, sugerować poparcia osoby lub marki, sprzedawać niezmienionej kopii, wrzucać do innych banków |
-| `Unsplash` | licencja Unsplash (nie Unsplash+) | niewymagany, dajemy w appendixie | tak | nie wolno budować z nich konkurencyjnego serwisu |
+| `Unsplash` | licencja Unsplash (nie Unsplash+; w karcie `premium: false` i `unsplash_id`) | niewymagany, dajemy w appendixie | tak | nie wolno budować z nich konkurencyjnego serwisu |
 | `MIT`, `ISC` | ikony z pakietów npm | plik licencji pakietu w `materialy/grafiki/LICENCJE/` | tak | |
 
 ## Tylko bez zmian
