@@ -6,15 +6,16 @@ Wklejaj po kolei. Linki do ankiet i zapisów uzupełnia organizator przed spotka
 
 Dzień dobry! Zanim zaczniemy: trzy pytania, 30 sekund (ankieta w spotkaniu). Zaczynamy punktualnie, kończymy za 30 minut.
 
-## 2. Minuta 11: ćwiczenie
+## 2. Ćwiczenie: Twoje zadanie, ta sama rama
 
-Ćwiczenie: Trzy próby (14 min). Copilot Chat: copilot.cloud.microsoft (konto firmowe).
+Ćwiczenie (10 min). Copilot Chat: copilot.cloud.microsoft albo zakładka Copilot w Teams (konto firmowe).
 Zasada danych na dziś: bez nazwisk, danych klientów, ocen pracowników i umów.
-1. Wybierz proste zadanie z dzisiaj: mail, agenda, skrót dokumentu, plan dnia. Brak zadania: mail poniżej.
-2. Próba 1: poproś jednym zdaniem, jak kolegę. Oceń w ankiecie: lepiej, tak samo czy gorzej niż Ty?
-3. Próba 2: w tej samej rozmowie napisz, co jest nie tak.
-4. Próba 3: NOWA rozmowa (przycisk nowego czatu), prośba w czterech częściach: oczekiwanie, kontekst, forma, zasady. Oceń w drugiej ankiecie.
-Przykład próby 3: „Oczekiwanie: odpowiedź, po której nadawca wie, co dostanie do piątku. Kontekst: [mail]; pełnego raportu nie zdążymy. Forma: do 6 zdań. Zasady: nie obiecuj terminu; czego nie wiesz, napisz »do ustalenia«.”
+1. Wybierz proste zadanie z dzisiaj: mail, agenda, skrót dokumentu, notatka ze spotkania. Brak zadania: notatka ze spotkania (prompt i notatka poniżej) albo mail poniżej.
+2. Próba 1: poproś jednym zdaniem, jak zwykle.
+3. Próba 2: NOWA rozmowa, ta sama prośba w czterech osobnych, nazwanych linijkach: Kontekst, Forma, Zasady, Oczekiwanie.
+4. Porównaj: który wynik wysłałbyś bez poprawek? Wklej na czat jedną linijkę, która zrobiła największą różnicę.
+Przykład: „Kontekst: [mail]; pełnego raportu nie zdążymy. Forma: do 6 zdań. Zasady: nie obiecuj terminu; czego nie wiesz, napisz »do ustalenia«. Oczekiwanie: nadawca wie, co dostanie do piątku.”
+Prompt do notatki ze spotkania: materialy/prompt-notatka-ze-spotkania.md (wklej go tu w całości przed ćwiczeniem). Notatka do ćwiczenia: materialy/notatka-cwiczeniowa.md.
 
 Mail ćwiczeniowy (wymyślony):
 „Cześć, potrzebuję raportu kwartalnego z Waszego działu do piątku zamiast do środy przyszłego tygodnia, bo zarząd przesunął spotkanie. Wiem, że to krótko. Daj znać, czy dacie radę, a jeśli nie, to co możecie dać do piątku. Pozdrawiam, Kierownik działu planowania”

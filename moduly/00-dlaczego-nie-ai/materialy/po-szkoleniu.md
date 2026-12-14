@@ -22,6 +22,10 @@ Gotowe, gdy ____.
 
 Przykład: „Napisz odpowiedź na tego maila dla kierownika, żeby wiedział, co dostanie do piątku. Forma: najwyżej 5 zdań, uprzejmie, bez wstępów. Nie obiecuj terminów, których nie ma w mailu. Czego nie wiesz, oznacz »do ustalenia«. Gotowe, gdy kierownik nie musi dopytywać.”
 
+## Gotowy prompt: notatka ze spotkania
+
+Z transkrypcji spotkania Teams: podsumowanie, decyzje, tabela zadań i szkic maila do uczestników. Prompt i instrukcja krok po kroku: [prompt-notatka-ze-spotkania.md](prompt-notatka-ze-spotkania.md). Mail wysyłasz sam, po przeczytaniu.
+
 ## Zadanie na ten tydzień
 
 - Codziennie jedno zwykłe zadanie (mail, agenda, skrót dokumentu), trzy próby: jedno zdanie, poprawka, nowa rozmowa z czterema pytaniami.

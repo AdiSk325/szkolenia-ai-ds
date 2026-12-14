@@ -20,7 +20,7 @@ Konspekt trenera. Wersja 7 (2026-12-13): 30-minutowy kick-off dla wszystkich zai
 
 ## Teza do obalenia
 
-„W prostym codziennym zadaniu trzecia próba, z zasadami, kontekstem, formą i oczekiwaniem, wygrywa częściej niż pierwsza.” Sprawdzamy w ćwiczeniu 1 dwiema anonimowymi ankietami: ocena pierwszej próby i ocena trzeciej (wygrywa, remis, przegrywa). Teza upada, jeśli odsetek „wygrywa” po trzeciej próbie nie jest wyższy niż po pierwszej. Wtedy mówimy to na głos.
+„W prostym codziennym zadaniu prośba rozpisana na kontekst, formę, zasady i oczekiwanie daje wynik, który częściej wyślesz bez poprawek niż wynik jednego zdania.” Sprawdzamy w ćwiczeniu: każdy porównuje oba wyniki na swoim zadaniu i pisze na czacie, który wysłałby bez poprawek. Teza upada, jeśli na czacie przeważa jedno zdanie. Wtedy mówimy to na głos.
 
 ## Bohater i jego poniedziałek
 
@@ -40,24 +40,25 @@ Jeden wątek (kryteria A1–A8): oceniamy AI po pierwszym zdaniu, a dobra odpowi
 
 | Akt | Co się dzieje | Kadry |
 | --- | --- | --- |
-| Wstęp | Hak „Poproszę tort.”, czat „jaki tort dostanie…”, pokaz trzech prób przy mailu | scena, pytanie, przed i po |
-| Budowanie | Nawyk wyszukiwarki (ankieta „ile słów”), animacja „Przestrzeń odpowiedzi”, historia Riemanna, zdanie Terence'a Tao o końcu „ery bohaterów”, zamówienie tortu jako cztery elementy prośby | pytanie, animacja, liczba z historią, cytat, scena |
-| Kulminacja | Cztery pytania przed wysłaniem, animacja „Koszt próby”, ćwiczenie „Trzy próby” i wynik sali, który może obalić tezę | schemat odsłaniany, animacja, ćwiczenie, wynik sali |
+| Wstęp, blok 1: tort | Hak „Poproszę tort.”, czat „jaki tort…”, zamówienie, mem o pomieszanych kubełkach, animacja „Koszt próby” z puentą „Prompt to foremka” | scena, pytanie, mem, animacja |
+| Budowanie, blok 2: mail | Ta sama rama w Copilot Chat w Teams: „Napisz maila do zespołu.”, animacja „Przestrzeń odpowiedzi”, gotowy prompt do notatki ze spotkania | scena, animacja, szablon |
+| Budowanie, blok 3: matematyka | Skala: Riemann (dowód, którego nikt nie przeczytał), cytat Tao o erze przemysłowej, cztery etapy współczesnej matematyki (problem, Mathlib, Lean, weryfikator) | liczba z historią, cytat, schemat |
+| Kulminacja | „Jedna rama. Trzy skale.”: tort, mail i matematyka w tych samych czterech kubełkach; ćwiczenie na własnym zadaniu | tabela odsłaniana, ćwiczenie |
 | Zakończenie | Animacja „Zostać czy odpuścić” (granica), karta i szablon na jutro, wędka jako mapa, klamra do cukierni | animacja, przed i po, na wynos, mapa, klamra |
 
 **Animacje** (Manim, schematy poglądowe, bez dźwięku; prowadzący mówi według scenariusza): [Przestrzeń odpowiedzi](animacje/pilot-przestrzen-odpowiedzi/), [Koszt próby](animacje/koszt-proby/), [Zostać czy odpuścić](animacje/zostac-czy-odpuscic/). Pliki MP4 są poza repo, w plikach projektu `szkolenia-ai/animacje/00-kick-off/`.
 
-**Na wynos:** karta „Cztery pytania przed wysłaniem” (Dla kogo i po co? Jak ma wyglądać? Czego nie wolno? Po czym poznam, że gotowe?) i szablon prośby z lukami, wypełniany na szkoleniu własnym zadaniem. **Miara sukcesu:** liczba osób, które w ciągu tygodnia zgłoszą jedno zadanie z wynikiem wygrywa, remis albo przegrywa.
+**Na wynos:** [prompt do notatki ze spotkania](materialy/prompt-notatka-ze-spotkania.md) i karta „Cztery pytania przed wysłaniem” (Dla kogo i po co? Jak ma wyglądać? Czego nie wolno? Po czym poznam, że gotowe?) i szablon prośby z lukami, wypełniany na szkoleniu własnym zadaniem. **Miara sukcesu:** liczba osób, które w ciągu tygodnia zgłoszą jedno zadanie z wynikiem wygrywa, remis albo przegrywa.
 
 ## Agenda
 
 | Czas | Blok | Forma | Po co |
 | --- | --- | --- | --- |
 | 0:00–0:02 | Wstęp: „Poproszę tort.”, pytanie na czacie; obietnica i plan powiedziane | scena, czat | Hak i nazwany problem |
-| 0:02–0:04 | Pokaz: ten sam mail w trzech próbach | nagranie 90 s | Historia z przykładem |
-| 0:04–0:10 | Budowanie: ankieta „ile słów”, animacja „Przestrzeń odpowiedzi”, Riemann, cytat Tao, zamówienie tortu, cztery pytania | ankieta, animacja, kadry na klik | Dlaczego trzecia próba wygrywa |
-| 0:10–0:11 | Animacja „Koszt próby” | animacja | Iteruj, nie oceniaj po pierwszej |
-| 0:11–0:24 | Ćwiczenie 1: Trzy próby, dwie ankiety i wynik sali | ćwiczenie indywidualne | Sprawdza tezę |
+| 0:02–0:06 | Blok 1, tort: zamówienie, kubełki, animacja „Koszt próby” | scena, mem, animacja | Rama na metaforze |
+| 0:06–0:10 | Blok 2, mail: Copilot Chat w Teams, animacja „Przestrzeń odpowiedzi”, prompt do notatki ze spotkania | scena, animacja, szablon | Rama w prawdziwym narzędziu, artefakt na jutro |
+| 0:10–0:14 | Blok 3, matematyka: Riemann, Tao, cztery etapy, „Jedna rama. Trzy skale.” | kadry na klik | Skala i teza: rama ta sama, wypełnienie zależy od problemu |
+| 0:14–0:24 | Ćwiczenie: Twoje zadanie, ta sama rama | ćwiczenie indywidualne | Sprawdza tezę |
 | 0:24–0:27 | Animacja „Zostać czy odpuścić”, granica i dane, karta na jutro | animacja, kadry, czat | Granica i artefakt na wynos |
 | 0:27–0:30 | Wędka (ankieta „po który sięgniesz”), ten tydzień, klamra | mapa, ankieta, wezwanie | Wędka i pomiar |
 
@@ -65,7 +66,7 @@ Jeden wątek (kryteria A1–A8): oceniamy AI po pierwszym zdaniu, a dobra odpowi
 
 | # | Ćwiczenie | Czas | Forma | Sprawdza cel |
 | --- | --- | --- | --- | --- |
-| 1 | [Trzy próby](cwiczenia/cw-01-trzy-proby.md) | 13 min | indywidualnie, dwie anonimowe ankiety | 1, 2 |
+| 1 | [Twoje zadanie, ta sama rama](cwiczenia/cw-01-trzy-proby.md) (przebieg na kick-off v7 w notatce slajdu i w [tekstach do czatu](materialy/teksty-do-czatu.md)) | 10 min | indywidualnie, porównanie na czacie | 1, 2 |
 
 ## Kąt lidera
 
@@ -180,3 +181,5 @@ Wędka dla zainteresowanych (kryterium T9). Ten moduł jest wejściem do cyklu, 
 | 2026-12-14 | prośba właściciela | | | Tao w wywiadzie Numberphile (15.10.2026) powiedział o końcu „romantycznej ery matematyki, ery bohaterów”; to most od historii Riemanna do zamówienia | v7: slajd „tao” po Riemannie (30 s, do pominięcia przy opóźnieniu), źródło w zrodla.md (doniesienie, brzmienie z relacji i strony Tao), w wędce Numberphile zamiast dłuższego wywiadu u Dwarkesha; biblioteka MO dostała 15 pozycji popularyzatorów (Tao, Dragan, Mądry, Pachocki, Sidor, Kaiser, Zaremba, Duch, Przegalińska) i sekcję „Ludzie, których warto śledzić” |
 | 2026-12-14 | decyzja właściciela | | | Slajd z Tao zostaje w głównym przebiegu: analogia do naszej pracy, którą wielu uważa za „romantyczną” i niezastępowalną, a która często jest kwestią dobrze ułożonego procesu od początku do końca | notatki slajdu „tao” mówią tę analogię wprost; typ kadru „cytat” dopisany do katalogu w docs/styl-wizualny.md (rzadko, najwyżej jeden na szkolenie, z materiałem w wędce) |
 | 2026-12-14 | komentarze właściciela do talii v7 | | | Okładka i tort wyglądały sztucznie; brak ostrzeżenia przed mieszaniem kubełków; w animacjach słupki zamiast widocznej, rosnącej prośby | Realistyczne rendery dwupiętrowego tortu (`materialy/obrazy/`), slajd „kubełki” z memem o napisie na torcie, zamówienie bez słowa „napis”; „Koszt próby” z myślami cukiernika i prośbą rosnącą o kubełki, „Przestrzeń odpowiedzi” w tym samym wzorcu; puenty: prompt to instrukcja dla wykonawcy, także dla agenta |
+| 2026-12-14 | uwaga właściciela | | | Slajdy „Ten sam mail, trzy razy” i „Ile słów” nic nie wnosiły, a matematyka nie łączyła się z resztą; ankiety wyniku były niejasne | Trzy bloki tej samej ramy: tort (puenta „Prompt to foremka”), mail w Copilot Chat w Teams z gotowym promptem do notatki ze spotkania (`materialy/prompt-notatka-ze-spotkania.md`), matematyka (Riemann, Tao, cztery etapy) i slajd „Jedna rama. Trzy skale.”; ćwiczenie przepisane na „Twoje zadanie, ta sama rama”, slajd wyniku ankiet usunięty |
+| 2026-12-14 | uwaga właściciela | | | Tao i Riemann na dwóch slajdach rozbijały chronologię | Jeden slajd „riemann”: po lewej Tao (październik), po prawej oś czasu dowodu (17 mln linii, 25.11 skrócony do ok. 76 tys., 7.12 zapowiedź ośmiu kolejnych problemów); źródła w stopce, w appendixie i w `materialy/zrodla.md` |
