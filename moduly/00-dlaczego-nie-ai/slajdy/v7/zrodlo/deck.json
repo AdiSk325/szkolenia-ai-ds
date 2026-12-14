@@ -30,7 +30,6 @@
     "przestrzen",
     "prompt-spotkanie",
     "riemann",
-    "tao",
     "rama-matematyki",
     "jedna-rama",
     "cwiczenie",
@@ -54,7 +53,7 @@
       "start": "mail-teams"
     },
     "s3": {
-      "description": "Matematyka: Riemann, Tao i ta sama rama w skali przemysłowej; jedna rama dla trzech historii.",
+      "description": "Matematyka: Tao i dowód hipotezy Riemanna (od 17 mln do 76 tys. linii), cztery etapy; jedna rama dla trzech historii.",
       "start": "riemann"
     },
     "s4": {
