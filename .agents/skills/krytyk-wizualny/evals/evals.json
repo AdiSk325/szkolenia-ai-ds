@@ -1,0 +1,27 @@
+{
+  "skill_name": "krytyk-wizualny",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Oceń wygląd talii v8 kick-offu.",
+      "expected_output": "Raport z oceną 1–10, tabelą uwag z ID W1–W6 i A5, trzema kadrami, które działają",
+      "files": [],
+      "expectations": [
+        "Pracowano na kontaktówce i zrzutach, nie na planie ani notatkach",
+        "Każda uwaga ma ID kryterium, slajd i propozycję w jednym zdaniu",
+        "Raport nie ocenia treści merytorycznej",
+        "Nie zmieniono żadnego pliku talii"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Czy ta prezentacja nie wygląda jak AI-slop?",
+      "expected_output": "Ocena całości na kontaktówce z nazwanymi wzorami AI-slop z rubryki",
+      "files": [],
+      "expectations": [
+        "Najpierw ocena całej kontaktówki, potem kadrów",
+        "Nazywa konkretne wzory z rubryki i slajdy, na których występują"
+      ]
+    }
+  ]
+}

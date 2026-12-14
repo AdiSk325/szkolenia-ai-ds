@@ -19,13 +19,18 @@
   --cel: #FFB547;      /* bursztyn */
   --wygrywa: #3DD9A8;  /* mięta */
   --ryzyko: #FF7A66;   /* koral */
+  /* akcent cyklu „kreda na granacie” */
+  --kreda: #F3EEE2;
+  --atrament: #081833;
+  --kartka-akcent: #1F5FD6;
+  --font-akcent: "Source Serif 4", Georgia, serif;  /* tylko kursywa, .kursywa */
 
   /* typografia, talia 1920×1080 */
   --font: "Inter", system-ui, sans-serif;
   --rozmiar-tytul: 68px;
   --rozmiar-tekst: 44px;
   --rozmiar-podpis: 26px;
-  --margines: 96px;
+  --margines: 128px;
 }
 
 .slajd {

@@ -33,7 +33,7 @@ from manim import (
 
 from styl_manim import (
     BIEL, BURSZTYN, GRANAT, GRANAT_2, GRANAT_3, KORAL, MGLA, MIETA, NIEBIESKI,
-    NIEBIESKI_JASNY, STAL, tekst, ustaw_styl,
+    NIEBIESKI_JASNY, STAL, KREDA, kursywa, tekst, ustaw_styl,
 )
 
 ustaw_styl()
@@ -128,21 +128,48 @@ class ScenaCyklu(Scene):
         if ob:
             self.play(*[FadeOut(m) for m in ob], run_time=czas)
 
-    def puenta(self, linia1, linia2, czekaj=4.5):
+    def puenta(self, linia1, linia2, czekaj=4.5, akcent=True):
+        """Dwie linie na pustym kadrze. Z akcentem cyklu druga linia jest kursywą kredą
+        w narożnikach ramy (docs/styl-wizualny.md); akcent=False daje starą wersję."""
         self.wyczysc()
         a = tekst(linia1, 52, MGLA)
-        b = tekst(linia2, 66, NIEBIESKI_JASNY, waga="BOLD")
-        VGroup(a, b).arrange(DOWN, buff=0.5)
+        b = kursywa(linia2, 70) if akcent else tekst(linia2, 66, NIEBIESKI_JASNY, waga="BOLD")
+        VGroup(a, b).arrange(DOWN, buff=0.6)
         for m in (a, b):
-            if m.width > 13:
-                m.scale_to_fit_width(13)
+            if m.width > 12.5:
+                m.scale_to_fit_width(12.5)
         self.play(Write(a), run_time=1.5)
         self.wait(1.0)
         self.play(FadeIn(b, shift=UP * 0.2), run_time=1.0)
+        if akcent:
+            self.play(Create(Narozniki(b)), run_time=0.8)
         self.wait(czekaj)
         self.play(*[FadeOut(m) for m in self.mobjects], run_time=1.0)
 
 
+
+
+# --- akcent cyklu: narożniki ramy i siatka -------------------------------
+class Narozniki(VGroup):
+    """Znak cyklu: cztery kąty w bursztynie wokół jednej rzeczy na kadrze (jak .rama w talii).
+    Rysuj przez Create(Narozniki(obiekt)); najwyżej jedne na kadr."""
+
+    def __init__(self, obiekt, buff=0.3, ramie=0.42, kolor=BURSZTYN, grubosc=4):
+        super().__init__()
+        l, r = obiekt.get_left()[0] - buff, obiekt.get_right()[0] + buff
+        d, g = obiekt.get_bottom()[1] - buff, obiekt.get_top()[1] + buff
+        for x, y, sx, sy in ((l, g, 1, -1), (r, g, -1, -1), (l, d, 1, 1), (r, d, -1, 1)):
+            p = np.array([x, y, 0])
+            self.add(Line(p, p + RIGHT * sx * ramie, color=kolor, stroke_width=grubosc),
+                     Line(p, p + UP * sy * ramie, color=kolor, stroke_width=grubosc))
+
+
+def siatka(krok=0.5, kolor=NIEBIESKI_JASNY, krycie=0.22, r=0.018):
+    """Kropki co `krok` jednostek na całym kadrze, jak section.siatka w talii. Dodaj jako pierwszą
+    (self.add(siatka())), żeby leżała pod wszystkim; tylko kadry z modelem, schematem albo liczbą."""
+    xs = np.arange(-7.0, 7.01, krok)
+    ys = np.arange(-4.0, 4.01, krok)
+    return VGroup(*[Dot([x, y, 0], radius=r, color=kolor, fill_opacity=krycie) for x in xs for y in ys])
 
 
 # --- prośba, która rośnie ----------------------------------------------

@@ -30,7 +30,7 @@ Oznaczenia według [docs/zrodla-i-oznaczenia.md](../../../docs/zrodla-i-oznaczen
 - Archiwum v4 (konspekt, ćwiczenie, nagrania): [archiwum-v4/](archiwum-v4/); test #hashtagów (appendix): [protokół z 12.12](claude-docs/nagrania-demo-i-test-hashtagow.md)
 - Notatka ćwiczeniowa: [notatka-cwiczeniowa.md](notatka-cwiczeniowa.md)
 
-## Autorzy grafik (talia v7)
+## Autorzy grafik (talie v7 i v8)
 
 Zdjęcia z Unsplash na [licencji Unsplash](https://unsplash.com/license) (bez obowiązku podpisu; podpisujemy z szacunku dla autorów). Przycięte do kadru i przyciemnione kolorem tła pod tekst. Lista jest też na slajdzie „Autorzy grafik” w appendixie. Sprawdzone 14.12.2026.
 
@@ -41,4 +41,5 @@ Zdjęcia z Unsplash na [licencji Unsplash](https://unsplash.com/license) (bez ob
 | mail-teams | White cup and laptop | Alex Knight | https://unsplash.com/photos/laptop-computer-beside-coffee-mug-j4uuKnN43_M |
 | riemann | Formulas on an old blackboard | Roman Mager | https://unsplash.com/photos/written-equations-on-brown-wooden-board-5mZ_M06Fc9g |
 | klamra | A person cutting a cake with a knife | Joanna Stołowicz | https://unsplash.com/photos/a-person-cutting-a-cake-with-a-knife-tfTr4x5-4E8 |
-| kubelki | torty i kartka zamówienia | własne rendery 3D | [obrazy/](obrazy/) |
+| kubelki (tylko v7) | torty i kartka zamówienia | własne rendery 3D | [obrazy/](obrazy/); w v8 zastąpione kartką zamówienia złożoną z tekstu |
+| krój akcentu (v8) | Source Serif 4, kursywa | Adobe, Frank Grießhammer | [SIL Open Font License 1.1](../../../szablony/styl/fonts/OFL-SourceSerif4.txt), Google Fonts |

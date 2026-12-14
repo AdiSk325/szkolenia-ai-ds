@@ -6,7 +6,7 @@ Kolumna „Skrypt” mówi, czy kryterium sprawdza automat: `audyt` (`audytor-ma
 
 ## A. Atrakcyjność i narracja
 
-Kryteria trenera z 2026-12-13 („szkolenie jest atrakcyjne i skuteczne, gdy…”). Ocenia je krytyk uczestnika i krytyk trenera; skrypt ich nie sprawdza.
+Kryteria trenera z 2026-12-13 („szkolenie jest atrakcyjne i skuteczne, gdy…”). Ocenia je krytyk uczestnika i krytyk trenera; A5 mierzy też kontaktówka składacza talii, a ocenia krytyk wizualny.
 
 | ID | Kryterium | Skrypt |
 | --- | --- | --- |
@@ -14,10 +14,23 @@ Kryteria trenera z 2026-12-13 („szkolenie jest atrakcyjne i skuteczne, gdy…�
 | A2 | Mówienie prowadzącego to najwyżej 15–20 minut ciągiem, potem praktyka albo dyskusja; w kick-offie 30 min mówienia jest najwyżej połowa. W bloku mówienia co około 5 minut pytanie aktywizujące (czat, ankieta, reakcja) | |
 | A3 | W pierwszych 3 minutach uczestnik rozpoznaje swój problem i słyszy obietnicę, że wyjdzie z jego rozwiązaniem (obietnica powiedziana, nie wypisana: S6) | |
 | A4 | Na wynos od jutra: uczestnik wychodzi z artefaktem, którego użyje następnego dnia (prośba do skopiowania, pytania do rozmowy w zespole lub chapterze, szablon skilla, zadania albo historyjki), dopasowanym do możliwości i ograniczeń firmy, i zaczyna go wypełniać na szkoleniu. Konspekt podaje zadanie po szkoleniu, którego wykonanie da się policzyć (miara sukcesu) | |
-| A5 | Różnorodność kadrów: plan slajdów podaje typ kadru z [katalogu](styl-wizualny.md#katalog-kadrów); dwa kolejne slajdy główne nie mają tego samego typu, w każdych czterech kolejnych są co najmniej trzy typy. Po pierwszych czterech slajdach nie da się przewidzieć następnych | |
+| A5 | Różnorodność kadrów: plan slajdów podaje typ kadru z [katalogu](styl-wizualny.md#katalog-kadrów); dwa kolejne slajdy główne nie mają tego samego typu, w każdych czterech kolejnych są co najmniej trzy typy. Po pierwszych czterech slajdach nie da się przewidzieć następnych. Mierzone na obrazie: układ to odcisk siatki 8×6 wyrenderowanego slajdu, dwa slajdy o podobieństwie co najmniej 0,80 mają ten sam układ | audyt, kontaktówka |
 | A6 | Metafora prowadząca: jedna codzienna, uniwersalna metafora niesie wątek, wraca w kulminacji i w klamrze; w szkoleniach dla szerokiego grona motywy znane każdemu, w lekkim tonie i z umiarem | |
 | A7 | Dowody służą ciągłości opowieści: badanie opowiedziane jak historia (kto, co sprawdził, co wyszło, czego nie mówi), nie lista liczb; żadnej liczby „dla powagi” | |
 | A8 | Wygląd według [stylu wizualnego cyklu](styl-wizualny.md): paleta projektu, krój Inter, kadr rośnie razem z myślą; nie domyślny motyw narzędzia. Kluczowy model albo kulminacja ma kadr ruchomy (animacja lub odsłony) | |
+
+## W. Wygląd na obrazie
+
+Ocenia krytyk wizualny wyłącznie na wyrenderowanych slajdach i kontaktówce ([skladacz-talii](../.agents/skills/skladacz-talii/SKILL.md)). Talia, której nikt nie obejrzał jako obrazu, nie przechodzi bramki. Wzorce dobre i złe: [docs/wzorce/](wzorce/README.md).
+
+| ID | Kryterium | Skrypt |
+| --- | --- | --- |
+| W1 | W 2 sekundy wiadomo, gdzie patrzeć: jeden punkt skupienia i wyraźna hierarchia (wielki, średni, tekst) | |
+| W2 | Nic się nie nakłada, nie wychodzi poza kadr i nie leży na ruchliwej części zdjęcia | kontaktówka |
+| W3 | Kadr wykorzystuje przestrzeń: treść nie wisi w górnych 40% z pustym dołem, marginesy równe, elementy wyrównane | |
+| W4 | Jeden język obrazu: prawdziwe zdjęcia z gradientem albo proste kształty; bez renderów 3D, clipartów i kart „jak z generatora” (karty z etykietą albo dymki na więcej niż trzech slajdach głównych) | kontaktówka |
+| W5 | Akcent cyklu użyty zgodnie ze [stylem](styl-wizualny.md#akcent-cyklu-kreda-na-granacie): najwyżej jedna rama i jedna kursywa na kadr, siatka tylko pod model, liczbę albo mapę, kartka najwyżej raz na akt | |
+| W6 | Czytelne na pół ekranu laptopa (zrzut 960×540): kontrast, wielkość, ilość tekstu | |
 
 ## T. Treść i przekaz
 

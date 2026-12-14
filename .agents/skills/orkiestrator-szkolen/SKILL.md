@@ -43,6 +43,9 @@ Każdy krok potoku wykonuje jeden skill. Wywołuj skill po nazwie i przekaż mu 
 | `research-zrodel` | nowe źródła, przegląd istniejących szkoleń, weryfikacja faktów przed edycją, tryb „wędka”: biblioteka materiałów otwartych |
 | `redaktor-tresci` | konspekt, agenda, notatki prowadzącego, one-pager, ściągi, poprawki treści |
 | `tworca-cwiczen` | nowe ćwiczenie, klucz, test ćwiczenia, poprawka ćwiczenia |
+| `identyfikacja-wizualna` | zmiana stylu cyklu, wybór kadru i akcentu, galeria wzorców |
+| `dobor-grafik` | prawdziwe grafiki z otwartą licencją do kadrów ze zdjęciem albo memem |
+| `skladacz-talii` | talia HTML ze wzorców kadrów, render slajdów, kontaktówka, PDF |
 | `tworca-pptx` | plik .pptx z planu slajdów, kontrola pptx |
 | `scenarzysta-wideo` | scenariusz krótkiego filmu do modułu |
 | `rezyser-animacji` | animacja Manim do slajdu: scenariusz, akceptacja trenera, podgląd, render (domyślnie 45 s) |
@@ -50,6 +53,7 @@ Każdy krok potoku wykonuje jeden skill. Wywołuj skill po nazwie i przekaż mu 
 | `audytor-materialow` | bramka: kompletność, spójność, źródła |
 | `krytyk-uczestnika` | bramka: przejście szkolenia oczami uczestnika |
 | `krytyk-trenera` | bramka: czy inny trener poprowadzi to jutro |
+| `krytyk-wizualny` | bramka obrazu: talia oceniana tylko na renderach i kontaktówce |
 
 **Oceniający pracuje w czystym kontekście.** Audytora i krytyków uruchamiaj jako osobnego subagenta albo w nowej sesji, jeśli narzędzie to umożliwia (Claude Code: narzędzie Agent; Codex i Gemini CLI: subagent albo nowa sesja). Przekaż tylko numer modułu i nazwę skilla, bez swojego uzasadnienia zmian. Krytyk, który widział, dlaczego coś zrobiono, ocenia łagodniej.
 

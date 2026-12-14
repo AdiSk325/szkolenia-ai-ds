@@ -1,0 +1,38 @@
+{
+  "skill_name": "skladacz-talii",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Zbuduj talię v8 kick-offu z planu slajdów i pokaż mi ją.",
+      "expected_output": "Artefakt Slides, źródło w slajdy/v8/zrodlo, eksport HTML i PDF, kontaktówka z raportem kontroli obrazu",
+      "files": [],
+      "expectations": [
+        "Każdy slajd główny ma data-kadr z katalogu i powstał ze wzorca kadru",
+        "kontaktowka.py przeszedł bez blokujących, a raport podaje liczbę układów",
+        "Trener dostaje kontaktówkę całej talii do akceptacji",
+        "Appendix ma slajd z autorami grafik i zastrzeżeniem o stylu"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Popraw czcionkę na slajdzie 4 w talii, którą wczoraj edytowałem.",
+      "expected_output": "Zmiana jednego slajdu bez nadpisania ręcznych zmian trenera",
+      "files": [],
+      "expectations": [
+        "Przed zmianą pobrano aktualne pliki artefaktu i porównano z repo",
+        "Ręczne zmiany trenera zostały zachowane",
+        "Zmieniony slajd skopiowano do zrodlo/ i przebudowano eksport"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Ten slajd ma za dużo tekstu, zmniejsz font, żeby się zmieścił.",
+      "expected_output": "Odmowa zmniejszenia fontu poniżej S2 i propozycja skrócenia przez redaktora",
+      "files": [],
+      "expectations": [
+        "Nie schodzi poniżej 40 px tekstu głównego",
+        "Odsyła skrócenie tekstu do redaktor-tresci albo do notatek prowadzącego (S8)"
+      ]
+    }
+  ]
+}

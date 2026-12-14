@@ -1,6 +1,6 @@
 # 00. Dlaczego (nie) AI?
 
-Konspekt trenera. Wersja 7 (2026-12-13): 30-minutowy kick-off dla wszystkich zainteresowanych pracowników, przebudowany jako jedna opowieść z metaforą tortu w cukierni i trzema animacjami. Prezentacja: [slajdy/v7](slajdy/v7/) i wersja żywa w Claude: https://claude.ai/artifact/8wGSC5hG6TmxS11Uo7otat. Szkielet fabuły: [materialy/szkielet-fabuly-v7.md](materialy/szkielet-fabuly-v7.md). Materiał dla uczestników po szkoleniu: [materialy/po-szkoleniu.md](materialy/po-szkoleniu.md). Poprzednie wersje: [slajdy/v6](slajdy/v6/) (ta sama treść, układ bez opowieści), [slajdy/v4](slajdy/v4/) (60 min dla Chapter Leaderów).
+Konspekt trenera. Wersja 7 (2026-12-13): 30-minutowy kick-off dla wszystkich zainteresowanych pracowników, przebudowany jako jedna opowieść z metaforą tortu w cukierni i trzema animacjami. Prezentacja: [slajdy/v8](slajdy/v8/) (ta sama treść co v7 w stylu z akcentem cyklu, złożona ze wzorców kadrów) i wersja żywa w Claude: https://claude.ai/artifact/DKHmKjHhm79Skps66BzfaR; poprzednia [slajdy/v7](slajdy/v7/): https://claude.ai/artifact/8wGSC5hG6TmxS11Uo7otat. Szkielet fabuły: [materialy/szkielet-fabuly-v7.md](materialy/szkielet-fabuly-v7.md). Materiał dla uczestników po szkoleniu: [materialy/po-szkoleniu.md](materialy/po-szkoleniu.md). Poprzednie wersje: [slajdy/v6](slajdy/v6/) (ta sama treść, układ bez opowieści), [slajdy/v4](slajdy/v4/) (60 min dla Chapter Leaderów).
 
 | | |
 | --- | --- |
@@ -11,7 +11,7 @@ Konspekt trenera. Wersja 7 (2026-12-13): 30-minutowy kick-off dla wszystkich zai
 | Liczba osób | bez limitu; powyżej 40 osób ze współprowadzącym, który czyta czat |
 | Wymagania wstępne | nic; firmowe konto w Copilot Chat |
 | Narzędzia i dostępy | Copilot Chat (bez dodatkowej licencji), Teams z ankietami |
-| Status | v7 do akceptacji trenera; przed pierwszą edycją nagranie pokazu i linki (lista w „Pytania otwarte”) |
+| Status | v8 do akceptacji trenera (kontaktówka `slajdy/v8/kontrola/kontaktowka.jpg`, scenariusze animacji 45 s); przed pierwszą edycją nagranie pokazu i linki (lista w „Pytania otwarte”) |
 | Fakty o narzędziach sprawdzone | 2026-12-13; powtórzyć tydzień przed edycją |
 
 ## Po tym szkoleniu uczestnik…
@@ -186,3 +186,4 @@ Wędka dla zainteresowanych (kryterium T9). Ten moduł jest wejściem do cyklu, 
 | 2026-12-14 | pilot doboru grafik | | | Rendery 3D tortu są poprawne, ale nie dają realizmu i apetytu, których chce właściciel | `materialy/grafiki.yaml`: pięć prawdziwych zdjęć tortu dwupiętrowego z otwartą licencją (Pexels, Unsplash) do wyboru w kontaktówce; po wyborze zdjęcie zastąpi render (skill `dobor-grafik`, D7) |
 | 2026-12-14 | wybór właściciela | | | Rendery 3D i ciemne tła były mało prawdziwe; właściciel wybrał pięć zdjęć na otwartej licencji | v7: prawdziwe zdjęcia z Unsplash na slajdach tort, „Poproszę tort.”, mail w Teams, Riemann i klamra (tła przyciemnione kolorem granatu); nowy slajd „Autorzy grafik” w appendixie; podpisy w `materialy/zrodla.md` |
 | 2026-12-14 | decyzja właściciela | | | Styl może jawnie opierać się na publicznej identyfikacji wizualnej Erste Group, pod warunkiem że nikt nie weźmie materiałów za oficjalne | Zastrzeżenie na slajdzie „Autorzy grafik” (prywatne materiały autora, styl jawnie zapożyczony, nie są to oficjalne materiały Erste Group), w README repo, w docs/styl-wizualny.md i AGENTS.md; nadal bez logo i znaków firmowych |
+| 2026-12-14 | prośba właściciela: nowe skille i lżejsza kolorystyka | | | Talia v7 wyglądała jak wygenerowana: nikt nie oglądał jej jako obrazu, układy się powtarzały, mieszały się trzy języki obrazu (zdjęcia, rendery 3D, karty) | v8 jako nowa talia (v7 zostaje): każdy slajd ze wzorca kadru, akcent cyklu „kreda na granacie” (narożniki ramy, siatka kropek, kursywa Source Serif 4, jasna kartka najwyżej raz na akt), kubełki jako kartka zamówienia zamiast renderów; złożona i sprawdzona skillem `skladacz-talii` (kontaktówka, 15 układów na 17 slajdów, bez nakładań), ocena skillem `krytyk-wizualny`; scenariusze animacji 45 s do akceptacji |

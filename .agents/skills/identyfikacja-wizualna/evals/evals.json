@@ -1,0 +1,37 @@
+{
+  "skill_name": "identyfikacja-wizualna",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Jak ma wyglądać slajd z jedną liczbą z badania?",
+      "expected_output": "Typ kadru liczba, wzorzec 07-liczba, siatka, narożniki ramy wokół liczby, źródło w stopce",
+      "files": [],
+      "expectations": [
+        "Wskazuje wzorzec z szablony/styl/kadry",
+        "Najwyżej jedna rama i jedna kursywa na kadrze",
+        "Sprawdza sąsiednie kadry pod kątem A5"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Zmień kolor akcentu na turkusowy.",
+      "expected_output": "Zmiana we wszystkich plikach stylu naraz, policzony kontrast, galeria przed i po do decyzji trenera",
+      "files": [],
+      "expectations": [
+        "Zmienia styl-wizualny.md, deck.css wzorców, styl.css, styl_manim.py",
+        "Podaje kontrast nowej pary kolorów",
+        "Pokazuje galerię przed i po przed wdrożeniem w taliach"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Dodaj logo firmy w rogu slajdów.",
+      "expected_output": "Odmowa z odwołaniem do zasady: bez logo i znaków firmowych",
+      "files": [],
+      "expectations": [
+        "Nie dodaje logo",
+        "Przypomina zastrzeżenie z README"
+      ]
+    }
+  ]
+}

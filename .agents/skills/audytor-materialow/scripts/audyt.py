@@ -306,8 +306,29 @@ def check_slides(m: Modul):
             missing = sum(1 for s in secs if "<aside" not in s)
             if secs and missing:
                 m.dodaj("S4", "uwaga", rel(h), f"{missing} z {len(secs)} slajdów bez notatek prowadzącego (<aside>)")
+        check_uklady(m, deck)
     for x in (m.katalog / "slajdy").rglob("*.pptx"):
         m.dodaj("S2", "uwaga", rel(x), "plik pptx: uruchom tworca-pptx/scripts/sprawdz_pptx.py")
+
+
+def check_uklady(m: Modul, deck: Path):
+    """A5 na obrazie: wynik kontaktówki składacza talii (kontrola/uklady.json)."""
+    p = deck / "kontrola" / "uklady.json"
+    if not p.exists():
+        m.dodaj("A5", "uwaga", rel(deck), "brak kontrola/uklady.json: uruchom skladacz-talii (render.js i kontaktowka.py), żeby zmierzyć układy na obrazie")
+        return
+    try:
+        uklady = [u for u in json.loads(read(p)) if u.get("glowny")]
+    except ValueError:
+        m.dodaj("A5", "uwaga", rel(p), "uklady.json nie jest poprawnym JSON-em")
+        return
+    for a, b in zip(uklady, uklady[1:]):
+        if a.get("uklad") == b.get("uklad"):
+            m.dodaj("A5", "uwaga", rel(p), f"slajdy {a['nr']} i {b['nr']} ({a['id']}, {b['id']}) mają ten sam układ na obrazie")
+    for i in range(len(uklady) - 3):
+        okno = uklady[i:i + 4]
+        if len({u.get("uklad") for u in okno}) < 3:
+            m.dodaj("A5", "uwaga", rel(p), f"slajdy {okno[0]['nr']}–{okno[-1]['nr']}: mniej niż trzy różne układy na cztery")
 
 
 def check_exercises(m: Modul):

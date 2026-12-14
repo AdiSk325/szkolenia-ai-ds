@@ -23,9 +23,11 @@ Wejście: numer modułu w stanie „szkic”. Wyjście: konspekt, plan slajdów,
 5. Plan slajdów i notatki (`redaktor-tresci`): `slajdy/README.md`, notatki prowadzącego.
 6. **Bramka 1** (`audytor-materialow`): brak blokujących.
 6a. Grafiki (`dobor-grafik`): dla kadrów typu scena, historia, cytat i mem brief, kandydaci w `materialy/grafiki.yaml`, kontaktówka; **wybór obrazu należy do trenera**. Do czasu wyboru slajd ma kadr bez obrazu, nie render zastępczy.
-7. Prezentacja (`tworca-pptx`): talia z planu, kontrola `sprawdz_pptx.py` bez błędów.
+7. Talia (`skladacz-talii`): talia HTML ze [wzorców kadrów](../../../../szablony/styl/kadry/README.md), render każdego slajdu, kontaktówka i `kontrola/uklady.json` (W2, W4, A5 bez blokujących).
+7a. **Bramka obrazu** (`krytyk-wizualny`, czysty kontekst): tylko obrazy i kontaktówka; poprawki i ponowna kontaktówka, aż brak blokujących. Potem **kontaktówka idzie do akceptacji trenera** (jedno spojrzenie na całą talię).
+7b. Opcjonalnie pptx (`tworca-pptx`), gdy trener chce wersję do edycji; kontrola `sprawdz_pptx.py` bez błędów.
 8. **Bramka 2** (`krytyk-uczestnika` i `krytyk-trenera`, równolegle, każdy w czystym kontekście).
-9. Poprawki (`redaktor-tresci`, `tworca-cwiczen`, `tworca-pptx`) według raportów; powtórz tylko bramkę, która zgłosiła blokujące.
+9. Poprawki (`redaktor-tresci`, `tworca-cwiczen`, `skladacz-talii`, `tworca-pptx`) według raportów; powtórz tylko bramkę, która zgłosiła blokujące.
 10. Opcjonalnie film (`scenarzysta-wideo`), jeśli moduł ma krótki film pomocniczy, i animacje do kluczowych slajdów (`rezyser-animacji`): scenariusze trafiają do trenera razem z planem slajdów, render dopiero po jego akceptacji.
 11. One-pager (`redaktor-tresci`): `one-pagery/szkolenia/NN-*.md` zgodny z konspektem, z sekcją „Dalej na własną rękę”.
 12. Historia edycji, PR.
@@ -53,8 +55,8 @@ Wejście: moduł gotowy, data szkolenia. Cel: nic się nie zestarzało i nic nie
 ## D. Przegląd
 
 1. `audyt.py --modul NN` (automat).
-2. `audytor-materialow`, `krytyk-uczestnika`, `krytyk-trenera` równolegle, każdy w czystym kontekście.
-3. Zestawienie: jedna tabela z trzech raportów, posortowana po wadze, bez duplikatów (ten sam problem zgłoszony przez dwóch to jedna pozycja z dwoma ID).
+2. `audytor-materialow`, `krytyk-uczestnika`, `krytyk-trenera` i `krytyk-wizualny` (gdy talia ma render i kontaktówkę) równolegle, każdy w czystym kontekście.
+3. Zestawienie: jedna tabela z raportów, posortowana po wadze, bez duplikatów (ten sam problem zgłoszony przez dwóch to jedna pozycja z dwoma ID).
 4. Zapis w `przeglady/RRRR-MM-DD-zestawienie.md`. Bez poprawek, chyba że prośba je obejmuje.
 
 ## E. Plan pracy

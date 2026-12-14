@@ -1,0 +1,405 @@
+<!DOCTYPE html><html lang="pl"><head><meta charset="utf-8"><title>Dlaczego (nie) AI? Kick-off v8</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@1,8..60,400..600&display=swap"><style>/* Styl wizualny cyklu (docs/styl-wizualny.md): paleta projektu, Inter, akcent „kreda na granacie”. Baza każdej talii HTML: skopiuj jako deck.css. */
+section { padding:128px; background:radial-gradient(120% 95% at 28% 32%, #10285A 0%, #0B1F42 52%, #081833 100%); color:#C9D3E6; font-family:'Inter', Arial, sans-serif; font-size:44px; line-height:1.3; display:flex; flex-direction:column; }
+section.niebieski { background:#2870ED; color:#FBFCFF; }
+section.foot { padding:128px 128px 160px; }
+
+h1 { font-size:120px; line-height:1.02; font-weight:700; letter-spacing:-3px; color:#FFFFFF; margin:0; }
+h2 { font-size:72px; line-height:1.1; font-weight:600; letter-spacing:-1px; color:#FFFFFF; margin:0; }
+h3 { font-size:48px; line-height:1.15; font-weight:600; color:#FFFFFF; margin:0; }
+.niebieski h2, .niebieski h3 { color:#FBFCFF; }
+
+.tekst { font-size:44px; line-height:1.3; color:#C9D3E6; margin:0; }
+.niebieski .tekst { color:#FBFCFF; }
+.duzy { font-size:72px; line-height:1.12; font-weight:600; color:#FFFFFF; margin:0; }
+.wielki { font-size:120px; line-height:1.02; font-weight:700; letter-spacing:-3px; color:#FFFFFF; margin:0; }
+.liczba { font-size:200px; line-height:1; font-weight:700; letter-spacing:-6px; color:#FFFFFF; margin:0; }
+.klucz { color:#7FB2FF; }
+.cel { color:#FFB547; }
+.wygrywa { color:#3DD9A8; }
+.ryzyko { color:#FF7A66; }
+.stal { color:#8493AD; }
+.etykieta { font-size:32px; font-weight:600; color:#7FB2FF; margin:0; }
+.podpis { font-size:26px; line-height:1.3; color:#8493AD; margin:0; }
+.zrodlo { position:absolute; left:128px; bottom:64px; width:1664px; font-size:26px; color:#8493AD; margin:0; }
+.poglad { position:absolute; right:64px; bottom:40px; width:400px; text-align:right; font-size:26px; color:#8493AD; margin:0; }
+.niebieski .podpis { color:#E3ECFF; }
+
+.spacer { flex:1; }
+.row { display:flex; gap:48px; }
+.col { display:flex; flex-direction:column; gap:24px; }
+
+.dymek { background:#13294F; border:2px solid #1B3766; border-radius:36px; padding:40px 56px; }
+.dymek-ty { background:#2870ED; border-radius:36px; padding:40px 56px; }
+.dymek-ty p { color:#FBFCFF; }
+.karta { flex:1; background:#13294F; border-left:8px solid #2870ED; border-radius:12px; padding:40px 48px; display:flex; flex-direction:column; gap:12px; }
+.karta-cel { flex:1; background:#13294F; border-left:8px solid #FFB547; border-radius:12px; padding:40px 48px; display:flex; flex-direction:column; gap:12px; }
+.karta-ok { flex:1; background:#13294F; border-top:8px solid #3DD9A8; border-radius:12px; padding:36px 40px; display:flex; flex-direction:column; gap:16px; }
+.karta-stop { flex:1; background:#13294F; border-top:8px solid #FF7A66; border-radius:12px; padding:36px 40px; display:flex; flex-direction:column; gap:16px; }
+.kafel { flex:1; border:3px solid #1B3766; border-radius:20px; padding:40px; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; gap:8px; }
+.kafel .liczba-mala { font-size:96px; font-weight:700; line-height:1; color:#FFFFFF; margin:0; }
+.znacznik { width:88px; height:88px; border-radius:50%; border:5px solid #7FB2FF; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+.znacznik p { font-size:44px; font-weight:700; color:#7FB2FF; margin:0; }
+.znacznik.z1 { border-color:#FF7A66; } .znacznik.z1 p { color:#FF7A66; }
+.znacznik.z2 { border-color:#FFB547; } .znacznik.z2 p { color:#FFB547; }
+.znacznik.z3 { border-color:#3DD9A8; } .znacznik.z3 p { color:#3DD9A8; }
+.linia-zam { display:flex; gap:32px; align-items:baseline; border-bottom:2px dashed #1B3766; padding:20px 0; }
+.linia-zam .etykieta { width:260px; flex-shrink:0; }
+.wezel { background:#13294F; border:2px solid #1B3766; border-radius:16px; padding:24px 32px; display:flex; flex-direction:column; gap:6px; }
+.wezel .etykieta { font-size:28px; }
+.wezel p.tekst { font-size:40px; }
+.szablon { background:#13294F; border:2px dashed #7FB2FF; border-radius:16px; padding:36px 44px; }
+.szablon p { font-size:40px; line-height:1.45; color:#C9D3E6; margin:0; }
+.szablon .luka { color:#FFB547; font-weight:600; }
+
+/* odsłony: przed kliknięciem niewidoczne, po kliknięciu wjeżdżają */
+.fragment { opacity:0; }
+.fragment.visible { opacity:1; animation:wjazd 500ms ease-out both; }
+.rise { animation:wjazd 600ms ease-out both; animation-delay:calc(var(--i, 0) * 160ms); }
+@keyframes wjazd { from { opacity:0; transform:translateY(24px); } to { opacity:1; transform:translateY(0px); } }
+
+/* ---------- Akcent cyklu „kreda na granacie” (docs/styl-wizualny.md#akcent-cyklu) ---------- */
+/* 1. Siatka: delikatna kratka kropek jak płaszczyzna w animacjach; tylko kadry z modelem lub liczbą */
+section.siatka { background:
+  radial-gradient(circle, rgba(127,178,255,.22) 1.8px, transparent 2.4px) 0 0/64px 64px,
+  radial-gradient(120% 95% at 28% 32%, #10285A 0%, #0B1F42 52%, #081833 100%); }
+/* 2. Znak cyklu: narożniki ramy wokół JEDNEJ najważniejszej rzeczy na kadrze */
+.rama { --rk:#FFB547; --rd:40px; --rt:4px; position:relative; width:fit-content; box-sizing:border-box; padding:32px 44px; background:
+  linear-gradient(var(--rk),var(--rk)) left top/var(--rd) var(--rt) no-repeat,
+  linear-gradient(var(--rk),var(--rk)) left top/var(--rt) var(--rd) no-repeat,
+  linear-gradient(var(--rk),var(--rk)) right top/var(--rd) var(--rt) no-repeat,
+  linear-gradient(var(--rk),var(--rk)) right top/var(--rt) var(--rd) no-repeat,
+  linear-gradient(var(--rk),var(--rk)) left bottom/var(--rd) var(--rt) no-repeat,
+  linear-gradient(var(--rk),var(--rk)) left bottom/var(--rt) var(--rd) no-repeat,
+  linear-gradient(var(--rk),var(--rk)) right bottom/var(--rd) var(--rt) no-repeat,
+  linear-gradient(var(--rk),var(--rk)) right bottom/var(--rt) var(--rd) no-repeat; }
+.rama.niebieska { --rk:#7FB2FF; }
+/* 3. Kursywa kredą: jedno słowo albo puenta na kadrze, szeryfowa kursywa jak wzór na tablicy */
+.kursywa { font-family:'Source Serif 4', Georgia, serif; font-style:italic; font-weight:500; letter-spacing:0; color:#F3EEE2; }
+/* 4. Kartka: jasny kadr w kolorze kredy, najwyżej jeden na akt (teza, karta na wynos) */
+section.kartka { background:#F3EEE2; color:#13294F; }
+.kartka h1, .kartka h2, .kartka h3, .kartka .duzy, .kartka .wielki, .kartka .sredni { color:#0B1F42; }
+.kartka .tekst { color:#13294F; } .kartka .stal, .kartka .podpis, .kartka .zrodlo { color:#5A6884; }
+.kartka .klucz, .kartka .etykieta { color:#1F5FD6; } .kartka .kursywa { color:#0B1F42; }
+.kartka .rama { --rk:#1F5FD6; }
+.kartka .cel { color:#9A5B00; } .kartka .wygrywa { color:#0A7556; } .kartka .ryzyko { color:#C2412F; }
+
+/* Skala: trzy poziomy, nie dwa */
+.sredni { font-size:56px; line-height:1.16; font-weight:600; color:#FFFFFF; margin:0; }
+.maly { font-size:40px; line-height:1.3; color:#C9D3E6; margin:0; }
+
+/* Zdjęcie na cały kadr: zdjęcie żyje po prawej, tekst po lewej na gradiencie */
+section.zdjecie { isolation:isolate; }
+section.zdjecie > img.tlo { position:absolute; inset:0; width:1920px; height:1080px; object-fit:cover; z-index:-2; }
+section.zdjecie > .zaslona { position:absolute; inset:0; z-index:-1; background:linear-gradient(90deg, rgba(8,24,51,.95) 0%, rgba(8,24,51,.82) 34%, rgba(8,24,51,.25) 62%, rgba(8,24,51,0) 78%); }
+section.zdjecie > .zaslona.dol { background:linear-gradient(0deg, rgba(8,24,51,.95) 0%, rgba(8,24,51,.7) 34%, rgba(8,24,51,0) 64%); }
+.autor-foto { position:absolute; right:40px; bottom:28px; font-size:20px; color:rgba(243,238,226,.7); margin:0; }
+
+/* Oś czasu: historia w datach */
+.os { display:flex; flex-direction:column; gap:36px; border-left:4px solid #1B3766; padding-left:48px; }
+.os .punkt { position:relative; }
+.os .punkt::before { content:""; position:absolute; left:-62px; top:16px; width:20px; height:20px; border-radius:50%; background:#0B1F42; border:4px solid #7FB2FF; }
+.os .punkt.cel::before { border-color:#FFB547; }
+.os .data { font-size:30px; font-weight:600; color:#8493AD; margin:0 0 4px; letter-spacing:.5px; }
+
+/* Kroki ćwiczenia: duże numery, bez kart */
+.kroki { display:grid; grid-template-columns:96px 1fr; gap:28px 32px; align-items:baseline; }
+.kroki .nr { font-family:'Source Serif 4', Georgia, serif; font-style:italic; font-size:72px; line-height:1; color:#7FB2FF; margin:0; }
+
+/* Przed i po: dwie połowy kadru rozdzielone linią */
+.para { display:grid; grid-template-columns:1fr 1fr; gap:0; flex:1; }
+.para > div { padding:0 64px; display:flex; flex-direction:column; gap:28px; justify-content:center; }
+.para > div:first-child { padding-left:0; border-right:3px solid #1B3766; }
+section.zdjecie > .zaslona.prawa { background:linear-gradient(270deg, rgba(8,24,51,.95) 0%, rgba(8,24,51,.82) 34%, rgba(8,24,51,.25) 62%, rgba(8,24,51,0) 78%); }
+section.zdjecie > .zaslona.gora { background:linear-gradient(180deg, rgba(8,24,51,.95) 0%, rgba(8,24,51,.75) 34%, rgba(8,24,51,0) 66%); }
+section.zdjecie > .zaslona.cala { background:rgba(8,24,51,.74); }
+
+
+html,body{margin:0;padding:0;background:#222}
+section{width:1920px;height:1080px;box-sizing:border-box;position:relative;overflow:hidden;margin:0 auto 24px;page-break-after:always;break-after:page}
+aside{display:none!important}
+.rise{animation:none!important;opacity:1!important;transform:none!important}
+.fragment{opacity:1!important;animation:none!important}
+@page{size:1920px 1080px;margin:0}
+@media print{body{background:none}section{margin:0}}
+</style></head><body>
+<section id="tort" class="zdjecie" data-kadr="scena" lang="pl">
+<img class="tlo" src="zrodlo/obrazy/tort.jpg" alt="Dwupiętrowy biały tort bez lukru na bokach, ozdobiony sukulentem, białymi kwiatami i jeżynami">
+<div class="zaslona prawa"></div>
+<p class="etykieta rise" style="align-self:flex-end; width:760px">Dlaczego (nie) AI?</p>
+<div class="spacer"></div>
+<div class="dymek-ty rise" style="--i:1; align-self:flex-end; width:760px; box-sizing:border-box"><p class="wielki">Wymarzone urodziny!</p></div>
+<div class="spacer"></div>
+<p class="autor-foto">Fot. David Holifield, Unsplash</p>
+<aside>Minuta 0:00–1:00. Zacznij od sceny, nie od powitania. Powiedz to zdanie spokojnie, jakbyś stał przy ladzie w cukierni: „Poproszę tort.” Pauza. „Co dostanę?” Klik: zwykły tort, biszkopt, krem, „Sto lat”. „Cukiernik nie jest zły. Zrobił dokładnie to, o co poprosiłem: tort.” Dopiero teraz obietnica i plan, w dwóch zdaniach (na slajdzie ich nie ma): „Przez pół godziny sprawdzimy, dlaczego z AI robimy to samo co przy tej ladzie. Wyjdziecie z jednym swoim zadaniem zrobionym lepiej i kartą, której użyjecie jutro rano.” Przejście: „Zanim pójdziemy dalej, Wasza kolej.”</aside>
+</section>
+
+<section id="czat-tort" class="zdjecie" data-kadr="pytanie" lang="pl">
+<img class="tlo" src="zrodlo/obrazy/witryna.jpg" alt="Witryna cukierni z tartami owocowymi i ciastkami">
+<div class="zaslona"></div>
+<div class="spacer"></div>
+<p class="duzy rise" style="max-width:980px">Co wykona cukiernik, jeśli otrzyma zamówienie brzmiące <span class="kursywa">„poproszę tort”</span>?</p>
+<p class="tekst rise" style="--i:2; margin-top:48px; max-width:900px">Napiszcie na czacie, jaki tort chcecie zjeść w tym momencie!</p>
+<div class="spacer"></div>
+<p class="autor-foto">Fot. Ulysse Pointcheval, Unsplash</p>
+<aside>Minuta 1:00–2:00. Pytanie aktywizujące, 40 sekund ciszy na czacie. Przeczytaj na głos 3–4 odpowiedzi bez nazwisk („przeciętny”, „czekoladowy”, „jakiś”). Złap słowo, które oznacza przeciętny wynik, i powtórz je: „Właśnie. Przeciętny. Poprawny, tylko nie mój.” Most: „Z AI robimy dokładnie to samo. Jedno zdanie, przeciętna odpowiedź, i wyrok: to nie dla mnie. Zobaczmy, co cukiernik musiałby usłyszeć.” Jeśli czat milczy: podaj swoją odpowiedź i idź dalej, nie czekaj dłużej niż minutę.</aside>
+</section>
+
+<section id="zamowienie" class="siatka" data-kadr="schemat odsłaniany" lang="pl">
+<div class="row" style="gap:96px; align-items:center; flex:1">
+<div class="dymek-ty rise" style="width:520px; box-sizing:border-box; flex-shrink:0"><p class="duzy">Poproszę tort…</p></div>
+<div class="col rama" style="flex:1; gap:0; padding:24px 48px">
+<div class="linia-zam fragment"><p class="etykieta">kontekst</p><p class="tekst">urodziny Zosi, 6 lat, kocha dinozaury</p></div>
+<div class="linia-zam fragment"><p class="etykieta">forma</p><p class="tekst">dwa piętra, dla dwunastu osób</p></div>
+<div class="linia-zam fragment"><p class="etykieta">zasady</p><p class="tekst">bez orzechów</p></div>
+<div class="linia-zam fragment" style="border-bottom:none"><p class="etykieta" style="color:#FFB547">oczekiwanie</p><p class="tekst">sobota, 10:00, napis „Zosia 6”</p></div>
+</div>
+</div>
+<aside>Minuta 8:30–9:15. Wracamy do cukierni. Każda linijka na klik, gdy ją mówisz, jakbyś dyktował zamówienie: urodziny Zosi, sześć lat, kocha dinozaury (klik), dwa piętra dla dwunastu osób (klik), bez orzechów, bo jeden z gości ma alergię (klik), odbiór w sobotę o dziesiątej, napis „Zosia 6” (klik). Dopiero teraz nazwij cztery słowa po lewej stronie linijek: kontekst, forma, zasady, oczekiwanie. „To nie jest sztuka pisania promptów. To zwykłe zamówienie. Robicie je co tydzień, tylko nie przy AI.” Puenta na później, tu jej nie mów: tort z cukierni zobaczysz w sobotę; od AI za 20 sekund. Przejście: „A co, jeśli te cztery rzeczy się pomieszają?”</aside>
+</section>
+
+<section id="kubelki" data-kadr="przed i po" lang="pl">
+<div class="para" style="flex:0 0 auto; height:600px">
+<div><p class="etykieta stal">Kartka zamówienia</p>
+<div class="rise" style="background:#F3EEE2; border-radius:8px; padding:48px 56px; transform:rotate(-1.5deg); width:640px; box-sizing:border-box">
+<p class="kursywa" style="color:#13294F; font-size:48px; line-height:1.5; margin:0">tort, 2 piętra<br>Jan lat 7 bez alkoholu<br>sobota</p></div></div>
+<div class="fragment"><p class="etykieta">Napis na torcie</p>
+<p class="kursywa" style="font-size:72px; line-height:1.2; margin:0">„Gratulujemy!<br>Jan, 7 lat<br>bez alkoholu”</p></div>
+</div>
+<div class="spacer"></div>
+<p class="sredni fragment">Zasada wpadła do napisu. <span class="klucz">Każde zdanie do swojego kubełka.</span></p>
+<aside>Minuta 9:15–10:00. Popularny w Polsce mem, nie historia z badania: pokaż kartkę i przeczytaj ją na głos, tak jak przeczytałby ją cukiernik. „Tort, dwa piętra. Jan lat 7 bez alkoholu. Sobota.” Pauza. Klik: tort. Daj sali sekundę na śmiech. „Klient chciał tort bez alkoholu dla siedmioletniego Jana. Cukiernik dostał jedno zdanie, w którym napis i zasada stały obok siebie, i wybrał najciekawsze odczytanie.” Zasada (bez alkoholu) wpadła do oczekiwania (napis), bo nie miała osobnej linijki. Klik: „Każde zdanie do swojego kubełka.” Wróć jednym zdaniem do poprzedniego slajdu: kontekst to sytuacja, forma to kształt wyniku, zasady to granice, oczekiwanie to to, co ma dokładnie wyjść. AI robi ten sam błąd co cukiernik: gdy zasada stoi w środku treści, potrafi ją potraktować jak treść. Dlatego w prośbie piszcie zasady osobno, nazwane: „Zasady: …”. Obrazy to rendery poglądowe, nie zdjęcia. Przejście: „Ile kosztuje taka pomyłka u cukiernika, a ile przy AI?” Wersja v8: zamiast renderów 3D kartka i napis tekstem; żart działa tak samo.</aside>
+</section>
+
+<section id="koszt" data-kadr="animacja" style="padding:0" lang="pl">
+<img src="zrodlo/obrazy/plakat-koszt.jpg" data-video="/_blob/4e81405dc5d69898923367a03ce0d4f5" data-video-sound="on" data-video-loop="off" data-video-start="click" alt="Animacja: cukiernik przez tydzień zgaduje, co znaczy „Poproszę tort.”, i w sobotę jest za późno na poprawkę; przy AI prośba w minutę rośnie o kontekst, formę, zasady i oczekiwanie, a pasek jakości przechodzi z czerwieni do zieleni" style="width:1920px; height:1080px; object-fit:cover">
+<aside>Minuta 10:00–11:30. Animacja „Koszt próby”, około 93 sekund, pod spodem cicho motyw muzyczny cyklu (bez lektora); mówisz według animacje/koszt-proby/scenariusz.md. Klik uruchamia klip. To trzecie przesłanie kick-offu: iteruj, a prośbę traktuj jak instrukcję. Przy chmurkach cukiernika: „Cukiernik nie pyta. Zgaduje. Cały tydzień.” W sobotę: „Na poprawkę za późno.” Przy części z AI: „Tu dopisuję prośbę na bieżąco: kontekst, forma, zasady, oczekiwanie. Każda linia to część instrukcji.” Ostatnie zdania mówi klip: „Prompt to nie zaklęcie. To foremka. Wyznacza brzegi: AI zrobi to, co w środku, i nic poza nimi.” Dopowiedz: taką samą foremkę dostaje później agent. Czasy na osi są przykładowe (schemat poglądowy). Plan B: powiedz to w dwóch zdaniach przy kadrze startowym. Przejście: „Tort był metaforą. Teraz to, co robicie co tydzień: mail.”</aside>
+</section>
+
+<section id="mail-teams" data-kadr="scena" lang="pl">
+<p class="etykieta rise">Copilot Chat w Teams</p>
+<div class="spacer"></div>
+<div class="row" style="align-items:center; gap:72px">
+<div class="dymek-ty rise" style="--i:1; flex:1"><p class="duzy">Napisz maila do zespołu.</p></div>
+<img class="rise" style="--i:2; width:720px; height:456px; object-fit:cover; border-radius:16px" src="zrodlo/obrazy/poranek.jpg" alt="Laptop i filiżanka kawy na drewnianym blacie">
+</div>
+<div class="spacer"></div>
+<p class="sredni fragment">Koniec metafory. <span class="kursywa">Ta sama rama, prawdziwe narzędzie.</span></p>
+<aside>Około 2 minut po „Koszcie próby”. Przejście z cukierni do pracy: „Tort był metaforą. Teraz to, co robicie co tydzień: mail do zespołu po spotkaniu, w Copilot Chat w Teams.” Pokaż dymek i zapytaj czat: „Kto z Was tak zaczyna? Jednym zdaniem?” Nie oceniaj, to normalny start. Klik: „Koniec metafory. Ta sama rama, prawdziwe narzędzie.” Powiedz, że Copilot Chat jest w Teams w zakładce Copilot (albo w aplikacji Microsoft 365 Copilot i w przeglądarce); funkcje wbudowane w spotkania (podsumowanie spotkania, notatki) wymagają licencji Microsoft 365 Copilot albo Teams Premium, więc dziś pokazujemy drogę, która działa u wszystkich: prośba w czacie (dokumentacja Microsoft, sprawdzone 14.12.2026). Przejście: „Ile dobrych odpowiedzi jest na to jedno zdanie?” i klik w następny slajd z animacją.</aside>
+</section>
+
+<section id="przestrzen" data-kadr="animacja" style="padding:0" lang="pl">
+<img src="zrodlo/obrazy/plakat-przestrzen.jpg" data-video="/_blob/f58cbd8870106fbdadf233bd1e3b5fce" data-video-sound="on" data-video-loop="off" data-video-start="click" alt="Animacja: chmura kropek, czyli możliwych odpowiedzi na prośbę o maila do zespołu, kurczy się z każdą dopisaną linią prośby oznaczoną jako kontekst, forma, zasady albo oczekiwanie, pasek przechodzi z czerwieni do zieleni, a trzecia próba trafia w odpowiedź, której potrzebujesz" style="width:1920px; height:1080px; object-fit:cover">
+<aside>Minuta 5:00–7:00. Animacja „Przestrzeń odpowiedzi”, 90 sekund, pod spodem cicho motyw muzyczny cyklu (bez lektora): mówisz na żywo według scenariusza w animacje/pilot-przestrzen-odpowiedzi/scenariusz.md (około 150 słów, tempo spokojne). Klik uruchamia klip. Najważniejsze zdania: „Każda kropka to mail, który model mógłby napisać. Wszystkie poprawne, wszystkie jakieś.” Przy pierwszej próbie: „Poprawny mail, tylko nie Twój. I tu większość z nas mówi: to nie dla mnie.” Przy trzeciej: „Nie dlatego, że model nagle zmądrzał. Dlatego, że zostawiłeś mu mniej miejsca na zgadywanie.” Gdy panel prośby rośnie: „Każda linia trafia do swojego kubełka: kontekst, forma, zasady, oczekiwanie. Tak buduje się instrukcję.” Ostatnie zdania mówi klip: „Trzecia próba to nie upór. To dopisywanie instrukcji. Dziś dla czatu. Jutro dla agenta.” Zostaw je 3 sekundy w ciszy. Liczby kropek są poglądowe, nie z pomiaru; jeśli ktoś zapyta, powiedz to wprost. Plan B, gdy klip się nie odtwarza: narysuj to słowami na kadrze startowym w 30 sekund. Przejście: „Złóżmy to w jeden prompt, którego możecie użyć jutro.”</aside>
+</section>
+
+<section id="prompt-spotkanie" class="kartka" data-kadr="na wynos" lang="pl">
+<p class="etykieta">Notatka ze spotkania. Jeden prompt.</p>
+<div class="col rise" style="--i:1; margin-top:48px; gap:28px">
+<p class="tekst"><b style="color:#1F5FD6">Kontekst:</b> transkrypcja; czytają też nieobecni.</p>
+<p class="tekst"><b style="color:#0B1F42">Forma:</b> trzy zdania, decyzje, tabela zadań, szkic maila.</p>
+<p class="tekst"><b style="color:#C2412F">Zasady:</b> tylko to, co padło; brak terminu: „do ustalenia”.</p>
+<p class="tekst rama"><b style="color:#9A5B00">Oczekiwanie:</b> każdy wie, co robi do następnego.</p>
+</div>
+<div class="spacer"></div>
+<p class="sredni fragment">Gotowy prompt jest w materiałach. <span class="kursywa">Wklej i uzupełnij.</span></p>
+<aside>Około 1,5 minuty. To domknięcie bloku z mailem i pierwszy artefakt na jutro. Przeczytaj prompt linijka po linijce i przy każdej nazwij kubełek tym samym kolorem co w animacji. Podkreśl zasadę „do ustalenia”: to ona chroni przed zmyślonymi terminami i osobami. Jak z tego korzystać bez licencji Copilot w spotkaniach: włącz transkrypcję w spotkaniu Teams, po spotkaniu pobierz transkrypcję z zakładki „Podsumowanie” albo „Transkrypcja”, wklej ją do Copilot Chat razem z promptem. Copilot Chat przygotuje szkic maila; wysyłasz go Ty, po przeczytaniu. Kto ma licencję Microsoft 365 Copilot, może zadać ten sam prompt w Copilot w samym spotkaniu. Dane: tylko spotkania wewnętrzne, zgodnie z zasadami firmy; bez danych klientów. Pełny prompt: materialy/prompt-notatka-ze-spotkania.md (wklej go też na czat). Przejście, budujemy skalę: „Mail to małe zadanie. Ta sama rama działa przy problemie, nad którym matematycy pracowali ponad 160 lat.”</aside>
+</section>
+
+<section id="riemann" class="zdjecie foot" data-kadr="historia" lang="pl">
+<img class="tlo" src="zrodlo/obrazy/tablica.jpg" alt="Tablica z odręcznymi wzorami matematycznymi">
+<div class="zaslona cala"></div>
+<div class="row" style="gap:120px; align-items:flex-start">
+<div class="col rise" style="flex:1; gap:28px">
+<p class="etykieta">Terence Tao, październik 2026</p>
+<p class="duzy kursywa" style="font-weight:400">„Koniec romantycznej ery matematyki. Ery bohaterów.”</p>
+</div>
+<div class="col" style="flex:1; gap:28px">
+<p class="etykieta fragment" data-fragment-index="1">Uogólniona hipoteza Riemanna</p>
+<div class="os">
+<div class="punkt fragment" data-fragment-index="1"><p class="data">20 LISTOPADA</p><p class="tekst">dowód z Claude: <b style="color:#FFFFFF">17 mln linii</b></p></div>
+<div class="punkt fragment" data-fragment-index="2"><p class="data">25 LISTOPADA</p><p class="tekst">ten sam dowód: <b class="wygrywa">76 tys. linii</b></p></div>
+<div class="punkt cel fragment" data-fragment-index="3"><p class="data">7 GRUDNIA</p><p class="tekst">osiem kolejnych problemów, zapowiedź</p></div>
+</div>
+</div>
+</div>
+<div class="spacer"></div>
+<p class="sredni fragment" data-fragment-index="4">Matematyka przemysłowa <span class="klucz">już się dzieje.</span></p>
+<p class="zrodlo">Numberphile 15.10.2026 · Lean FRO i Mathlib 21.11.2026 · Rubinstein, Waterloo · Quanta 11.12.2026 · więcej w źródłach</p>
+<aside>Około 2 minut. Budujemy skalę: od tortu i maila do jednego z najtrudniejszych problemów matematyki. Lewa strona najpierw, chronologicznie: „Terence Tao, jeden z najwybitniejszych żyjących matematyków, w październiku powiedział mniej więcej tak: widzimy koniec romantycznej ery matematyki, ery bohaterów. Wchodzimy w erę przemysłową: duże zespoły, programy, sprawdzanie.” Mów „mniej więcej tak”: na slajdzie jest skrót i tłumaczenie za Business Insiderem i stroną Tao. Klik: „Miesiąc później. 20 listopada Levent Alpöge, matematyk pracujący w Anthropic, publikuje dowód uogólnionej hipotezy Riemanna zrobiony razem z Claude: około 17 milionów linii w Lean. Nikt tego nie przeczytał, ale dzień później Lean FRO i Mathlib potwierdziły, że program sprawdził każdy krok.” Klik: „Pięć dni później zespół z Anthropic, z Claude, skraca ten sam dowód do około 76 tysięcy linii (jest też wersja czytelna, około 300 tysięcy); 26 listopada ta wersja też przechodzi sprawdzenie. Zrozumienie rośnie, bo dowód da się już czytać.” Klik: „7 grudnia Alpöge ogłasza, że z anonimowym współpracownikiem, mocno korzystając z Claude, rozwiązał co najmniej osiem kolejnych ważnych problemów teorii liczb, w tym hipotezę abc.” Uczciwie, wprost: to zapowiedź; do 11 grudnia opublikował 41 sformalizowanych twierdzeń, ale nie dowody (Quanta). Recenzja matematyków jest otwarta. Klik: „Matematyka przemysłowa już się dzieje.” Sens dla sali: wielu z nas myśli o swojej pracy, że jest wyjątkowa i trochę romantyczna, a często to dobrze ułożony proces od początku do końca. NIE mów o „250 000 stron” (autor przyznał, że to żart) i nie mów, że „matematyka się skończyła”. Przejście: „Jak dziś powstaje taka matematyka? Te same cztery kubełki.”</aside>
+</section>
+
+<section id="rama-matematyki" class="siatka foot" data-kadr="schemat odsłaniany" lang="pl">
+<p class="sredni">Jak dziś powstaje matematyka</p>
+<div class="spacer"></div>
+<div style="display:grid; grid-template-columns:repeat(4,1fr); gap:48px; align-items:start; border-top:3px solid #1B3766; padding-top:48px">
+<div class="fragment"><p class="etykieta" style="color:#FFB547">oczekiwanie</p><p class="tekst" style="margin-top:12px">Trudny problem, zapisany co do znaku</p></div>
+<div class="fragment"><p class="etykieta">kontekst</p><p class="tekst" style="margin-top:12px">Baza sprawdzonej wiedzy: Mathlib</p></div>
+<div class="fragment"><p class="etykieta" style="color:#FFFFFF">forma</p><p class="tekst" style="margin-top:12px">Dowód w języku Lean</p></div>
+<div class="fragment rama" style="margin-top:-32px"><p class="etykieta" style="color:#FF7A66">zasady</p><p class="tekst" style="margin-top:12px">Lean sprawdza każdy krok. <span class="kursywa">Zawsze tak samo.</span></p></div>
+</div>
+<div class="spacer"></div>
+<p class="zrodlo">raport: Lean FRO i Mathlib, 21.11.2026 · udział AI: doniesienie</p>
+<aside>Około 1,5 minuty. Streszczenie Riemanna i Tao w czterech kartach, w kolejności, w jakiej powstaje praca. Oczekiwanie: twierdzenie było zapisane w Mathlib i sprawdzone przez ekspertów, zanim ktokolwiek zaczął dowód; wiadomo było co do znaku, co ma wyjść. Kontekst: Mathlib to wspólna baza sprawdzonej wiedzy, na której buduje się kolejne kroki. Forma: dowód w języku Lean, czyli w formie, którą da się sprawdzić programem. Zasady: jądro Lean przyjmuje albo odrzuca każdy krok, deterministycznie, tak samo za każdym razem; to ogranicznik, którego potrzebują też agenci. Puenta na głos: „AI nie zastąpiło tu ram. Pracowało w ramach i dlatego wynik dało się sprawdzić.” Uczciwie: komunikat nie opisuje, jak dokładnie powstał dowód; recenzja matematyków trwa. Przejście: „Zestawmy trzy historie obok siebie.”</aside>
+</section>
+
+<section id="jedna-rama" class="kartka" data-kadr="schemat odsłaniany" lang="pl">
+<p class="sredni">Jedna rama. Trzy skale.</p>
+<div style="display:grid; grid-template-columns:280px 1fr 1fr 1fr; column-gap:40px; row-gap:24px; margin-top:48px; align-items:baseline">
+<div></div>
+<p class="etykieta rise" style="--i:1">tort</p>
+<p class="etykieta fragment" data-fragment-index="1">mail</p>
+<p class="etykieta fragment" data-fragment-index="2">matematyka</p>
+<p class="etykieta" style="color:#1F5FD6">kontekst</p>
+<p class="tekst rise" style="--i:1">6 lat, dinozaury</p>
+<p class="tekst fragment" data-fragment-index="1">czytają nieobecni</p>
+<p class="tekst fragment" data-fragment-index="2">Mathlib</p>
+<p class="etykieta" style="color:#0B1F42">forma</p>
+<p class="tekst rise" style="--i:2">dwa piętra</p>
+<p class="tekst fragment" data-fragment-index="1">tabela zadań</p>
+<p class="tekst fragment" data-fragment-index="2">dowód w Lean</p>
+<p class="etykieta" style="color:#C2412F">zasady</p>
+<p class="tekst rise" style="--i:3">bez orzechów</p>
+<p class="tekst fragment" data-fragment-index="1">„do ustalenia”</p>
+<p class="tekst fragment" data-fragment-index="2">Lean sprawdza</p>
+<p class="etykieta" style="color:#9A5B00">oczekiwanie</p>
+<p class="tekst rise" style="--i:4">sobota, 10:00</p>
+<p class="tekst fragment" data-fragment-index="1">każdy wie, co robi</p>
+<p class="tekst fragment" data-fragment-index="2">twierdzenie</p>
+</div>
+<div class="spacer"></div>
+<p class="sredni fragment rama" data-fragment-index="3">Rama ta sama. <span class="kursywa">Wypełnienie zależy od problemu.</span></p>
+<aside>Około 1,5 minuty. Kulminacja i teza szkolenia. Kolumna tortu jest od razu, mail i matematyka wchodzą na klik. Powiedz: „Cukiernia, mail do zespołu i jeden z najtrudniejszych problemów matematyki. Za każdym razem te same cztery pytania: dla kogo i po co, jak ma wyglądać, czego nie wolno, po czym poznam, że gotowe.” Klik: „Rama ta sama. Wypełnienie zależy od problemu.” Dopowiedz: co włożysz w każdy kubełek, zależy od zadania i od narzędzi, które masz pod ręką: przy torcie rozmowa z cukiernikiem, przy mailu transkrypcja i Copilot Chat, w matematyce Mathlib i Lean. Zasady najmocniej działają, gdy sprawdza je coś twardego, jak Lean; przy mailu tym sprawdzeniem jesteś Ty. Tę ramę dostaniecie na karcie na jutro. Kontrargument powiedz sam: „Ktoś pomyśli: szybciej zrobię to sam. Może. Ocenisz po trzeciej próbie, nie po pierwszej.” Przejście do ćwiczenia: „Sprawdźcie to na swoim zadaniu.”</aside>
+</section>
+
+<section id="cwiczenie" data-rola="cwiczenie" data-kadr="ćwiczenie" lang="pl">
+<p class="sredni">Twoje zadanie. Ta sama rama.</p>
+<div class="spacer"></div>
+<div class="kroki" style="max-width:1300px">
+<p class="nr rise" style="--i:1">1</p><p class="tekst rise" style="--i:1">Jedno zdanie, jak zwykle.</p>
+<p class="nr rise" style="--i:2">2</p><p class="tekst rise" style="--i:2">Nowa rozmowa: cztery kubełki.</p>
+<p class="nr rise" style="--i:3">3</p><p class="tekst rise" style="--i:3">Porównaj. Który wynik wyślesz?</p>
+</div>
+<div class="spacer"></div>
+<p class="tekst stal" style="max-width:1250px">Nie masz zadania? <span class="kursywa" style="color:#F3EEE2">Notatka ze spotkania.</span></p>
+<aside>Około 10 minut, razem z omówieniem. To jedyna dłuższa praca własna w kick-offie: po niej każdy ma jeden prompt, który działa na jego zadaniu. Zegar mów na głos. Muzyka do pracy: po instrukcji kliknij znak w prawym dolnym rogu (motyw cyklu, cicho, w pętli); zatrzymaj przed omówieniem. 0–1: wklej do czatu blok „ćwiczenie” z materialy/teksty-do-czatu.md i zasadę danych na dziś: bez nazwisk, danych klientów, ocen pracowników i umów. Kto nie ma własnego zadania, bierze prompt „notatka ze spotkania” i syntetyczną transkrypcję z materiałów. 1–3: próba 1, jedno zdanie, tak jak zwykle. 3–7: nowa rozmowa, ta sama prośba rozpisana na kontekst, formę, zasady i oczekiwanie (osobne linijki, nazwane). 7–8: porównanie: który wynik wysłałbyś bez poprawek? 8–10: omówienie: poproś 2–3 osoby, żeby wkleiły na czat jedną linijkę, która zrobiła największą różnicę, i nazwij jej kubełek. Jeśli u kogoś wygrała pierwsza próba, to też wynik: to zadanie może zostać przy jednym zdaniu. Plan B w pliku ćwiczenia cwiczenia/cw-01-trzy-proby.md.</aside>
+</section>
+
+<section id="zostac" data-kadr="animacja" style="padding:0" lang="pl">
+<img src="zrodlo/obrazy/plakat-zostac.jpg" data-video="/_blob/4285874db161ef8753c10e9971fa195b" data-video-sound="on" data-video-loop="off" data-video-start="click" alt="Animacja: mapa zadań według tego, jak łatwo sprawdzić wynik i ile kosztuje błąd; mail i agenda trafiają do strefy zostań, decyzja o człowieku do strefy odpuść" style="width:1920px; height:1080px; object-fit:cover">
+<aside>Minuta 24:00–25:30. Animacja „Zostać czy odpuścić”, około 85 sekund, pod spodem cicho motyw muzyczny cyklu (bez lektora); mówisz według animacje/zostac-czy-odpuscic/scenariusz.md. Klik uruchamia klip. To granica reguły „Spróbuj z AI. Zostań, jeśli wygrywa”: dwa pytania zamiast „czy AI jest dobre”. Położenie zadań jest poglądowe: zaproś czat, żeby ktoś przesunął jedno zadanie po swojemu („u mnie liczby do raportu są w lewym górnym, bo nie mam z czym porównać”). Gwiazda to dowód z historii Riemanna: najdroższy możliwy błąd, a zostaje, bo sprawdzała go maszyna. Zasada danych na dziś, jeśli jeszcze nie padła: bez nazwisk, danych klientów, ocen pracowników i umów. Plan B: następny slajd pokazuje to samo jako dwie kolumny. Przejście: „Na jutro dostajecie jedną kartę.”</aside>
+</section>
+
+<section id="wygrywa-odpuszczam" data-kadr="przed i po" lang="pl">
+<p class="sredni">Gdzie zostaję, gdzie odpuszczam</p>
+<div class="para" style="margin-top:56px">
+<div class="rise" style="--i:1; justify-content:flex-start"><p class="etykieta wygrywa">Zostaję</p><p class="tekst">mail i odpowiedź</p><p class="tekst">agenda spotkania</p><p class="tekst">skrót długiego dokumentu</p></div>
+<div class="fragment" style="justify-content:flex-start"><p class="etykieta ryzyko">Odpuszczam</p><p class="tekst">trudna rozmowa</p><p class="tekst">decyzja o człowieku</p><p class="tekst">nauka od zera</p><p class="tekst">nazwiska, klienci, umowy</p></div>
+</div>
+<aside>Minuta 25:30–26:00, po animacji (albo zamiast niej, gdy klip nie działa). Granica reguły „Spróbuj z AI. Zostań, jeśli wygrywa”. Lewa kolumna: przykłady, gdzie trzecia próba zwykle wygrywa; poproś, żeby każdy dopisał w myślach swoje. Klik: prawa kolumna. Relacje i zaufanie (trudna rozmowa, feedback). Decyzje o ludziach: AI może pomóc przygotować, nie decyduje. Nauka od zera: gdy celem jest umiejętność, skrót ją zabiera. Dane: zasada na dziś, dopóki dział bezpieczeństwa nie zatwierdzi zasad zielone, żółte, czerwone: bez nazwisk, danych klientów, ocen pracowników i umów (pełne zasady w module 01). Jedno zdanie o narzędziu, jeśli ktoś pyta: Copilot Chat bez dodatkowej licencji działa w przeglądarce, aplikacji Microsoft 365 Copilot, Edge, Outlooku i Teams, ale od 15.04.2026 nie w Word, Excel i PowerPoint (szczegóły w appendixie). Przejście: „Na jutro dostajecie jedną kartę.”</aside>
+</section>
+
+<section id="na-wynos" class="kartka" data-kadr="na wynos" lang="pl">
+<p class="etykieta">Na jutro rano</p>
+<p class="sredni" style="margin-top:16px">Cztery pytania przed wysłaniem</p>
+<div class="spacer"></div>
+<div class="kroki" style="gap:20px 32px">
+<p class="nr">1</p><p class="tekst">Napisz <span class="kursywa">____</span> dla <span class="kursywa">____</span>, żeby <span class="kursywa">____</span>.</p>
+<p class="nr">2</p><p class="tekst">Forma: <span class="kursywa">____</span>.</p>
+<p class="nr">3</p><p class="tekst">Nie <span class="kursywa">____</span>. Czego nie wiesz: „do ustalenia”.</p>
+<p class="nr">4</p><p class="tekst rama">Gotowe, gdy <span class="kursywa">____</span>.</p>
+</div>
+<div class="spacer"></div>
+<aside>Minuta 26:00–27:00. Artefakt na wynos: karta i szablon prośby. Wklej do czatu blok „karta” z materialy/teksty-do-czatu.md (ten sam tekst do skopiowania). Poproś, żeby każdy wkleił szablon do swojej notatki albo do Copilot Chat i wypełnił pierwszą lukę swoim jutrzejszym zadaniem, teraz, 30 sekund. Jedno pytanie do zespołu dla liderów na sali: „Które zadanie sprawdzimy w tym tygodniu trzema próbami?” Przejście: „A jeśli chcecie iść dalej sami, nie musicie czekać na kolejne szkolenie.”</aside>
+</section>
+
+<section id="wedka" class="siatka" data-kadr="mapa" lang="pl">
+<p class="sredni">Dalej na własną rękę</p>
+<svg aria-label="Linie od zadania do pięciu rodzajów materiałów" width="1920" height="1080" style="position:absolute; left:0; top:0" viewBox="0 0 1920 1080"><g stroke="#1B3766" stroke-width="3" fill="none"><path d="M960 570 L560 400"/><path d="M960 570 L1360 400"/><path d="M960 570 L560 700"/><path d="M960 570 L1360 700"/><path d="M960 570 L960 850"/></g></svg>
+<div class="rise" style="--i:1; position:absolute; left:128px; top:300px; width:600px"><p class="etykieta">dostawca</p><p class="tekst">Microsoft Learn: Copilot Chat</p></div>
+<div class="rise" style="--i:2; position:absolute; left:1190px; top:300px; width:600px"><p class="etykieta">kurs · PL</p><p class="tekst">Elements of AI</p></div>
+<div class="rise" style="--i:3; position:absolute; left:128px; top:660px; width:600px"><p class="etykieta">podcast</p><p class="tekst">AI CODZIENNIE · Hard Fork</p></div>
+<div class="rise" style="--i:4; position:absolute; left:1190px; top:660px; width:600px"><p class="etykieta">wywiad</p><p class="tekst">Andrzej Dragan · Terence Tao</p></div>
+<div class="rise" style="--i:5; position:absolute; left:660px; top:860px; width:600px"><p class="etykieta">debata</p><p class="tekst">Czy AI pomoże Polsce? · Will AI Make Work Obsolete?</p></div>
+<p class="duzy kursywa rama" style="position:absolute; left:760px; top:500px; width:400px; text-align:center; margin:0">Twoje zadanie</p>
+<aside>Minuta 27:00–28:30. Mapa, nie lista: wszystko kręci się wokół Twojego zadania, nie wokół kursu. Wklej do czatu blok „dalej” z materialy/teksty-do-czatu.md (lista z linkami). Po jednym zdaniu na pozycję: Microsoft Learn, oficjalna ścieżka o narzędziu, które macie (interfejs po polsku, treść po angielsku). Elements of AI, bezpłatny kurs po polsku. AI CODZIENNIE, 3–4 minuty dziennie po polsku (czytane sklonowanym głosem); Hard Fork, tygodniowy komentarz po angielsku. Terence Tao w Numberphile, 20 minut: ten sam matematyk, którego zdanie o „erze bohaterów” słyszeliście, mówi, co AI zmienia w jego dziedzinie i co się traci; po polsku rozmowa z prof. Andrzejem Draganem. Debata Open to Debate o tym, czy AI zabierze pracę; po polsku panel „Czy sztuczna inteligencja pomoże Polsce?” z 2023 r. Opisy i zastrzeżenia: docs/materialy-otwarte.md i ściąga. Cykl w jednym zdaniu: „Kto chce więcej, zapisuje się na 01 AI 101, potem ścieżka.” Ankieta Teams (30 s): „Po który materiał sięgniesz najpierw?” Przejście: „Na koniec wracamy do cukierni.”</aside>
+</section>
+
+<section id="klamra" class="zdjecie" data-kadr="klamra" lang="pl">
+<img class="tlo" src="zrodlo/obrazy/cukiernik.jpg" alt="Cukiernik smaruje kremem biszkopt na obrotowej podstawie">
+<div class="zaslona gora" style="background:linear-gradient(180deg, rgba(8,24,51,.96) 0%, rgba(8,24,51,.85) 45%, rgba(8,24,51,0) 75%)"></div>
+<p class="duzy rise">Cukiernik pokaże Ci tort w sobotę.</p>
+<p class="wielki fragment" style="margin-top:32px">AI pokaże go za 20 sekund.</p>
+<div class="row" style="margin-top:24px; align-items:center; gap:72px">
+<p class="duzy fragment kursywa rama">I przyjmie poprawkę.</p>
+<p class="tekst fragment"><span class="cel">Jedno zadanie dziennie. Trzy próby.</span></p>
+</div>
+<div class="spacer"></div>
+<p class="autor-foto">Fot. Joanna Stołowicz, Unsplash</p>
+<aside>Minuta 28:30–30:00. Klamra i wezwanie do działania. Pierwsze zdanie powiedz powoli: „U cukiernika nie ma trzeciej próby. Tort zobaczysz w sobotę, kiedy na poprawkę jest za późno.” Klik: „AI pokaże go za 20 sekund. I przyjmie poprawkę.” Klik: wezwanie. Przez tydzień jedno zwykłe zadanie dziennie, trzy próby, z kartą czterech pytań; w piątek zgłoś jedno zadanie w ankiecie jednym kliknięciem: wygrywa, remis albo przegrywa (to nasza miara). Liderom jedno zdanie: „Dajcie zespołowi czas na trzy próby i pokażcie swoją; reszta jest na ścieżkach Chapter Leader i Product Owner.” Wklej do czatu ankietę „po” i link do zapisów na 01. Kończysz punktualnie. Pytania, na które nie starczyło czasu, zbierz i odpowiedz w wiadomości po spotkaniu; pytania o licencje i zasady firmy dopisz do listy pytań otwartych.</aside>
+</section>
+
+<section id="sep-app" lang="pl">
+<div class="spacer"></div>
+<h2 class="stal">Na pytania z sali</h2>
+<div class="spacer"></div>
+<aside>Appendix. Nie pokazujesz go w głównym przebiegu; przechodzisz tu tylko na pytanie z czatu.</aside>
+</section>
+
+<section id="copilot" class="foot" data-kadr="przed i po" lang="pl">
+<p class="sredni">Co ma Twój Copilot Chat, a czego nie</p>
+<div class="para" style="margin-top:56px">
+<div style="justify-content:flex-start"><p class="etykieta wygrywa">Ma</p><p class="tekst">przeglądarkę, aplikację Microsoft 365 Copilot i Edge</p><p class="tekst">Outlook i Teams: to, co masz otwarte; w Outlooku też skrzynka i kalendarz</p></div>
+<div style="justify-content:flex-start"><p class="etykieta ryzyko">Nie ma</p><p class="tekst">Copilota w Word, Excel, PowerPoint, OneNote</p><p class="tekst">plików firmy bez wklejenia albo wgrania</p></div>
+</div>
+<p class="zrodlo">dokumentacja · Microsoft, sprawdzone 13.12.2026</p>
+<aside>Appendix, na pytania z sali. Od 15.04.2026 Copilot Chat bez licencji Microsoft 365 Copilot nie działa w Word, Excel, PowerPoint i OneNote. Działa w przeglądarce (copilot.cloud.microsoft), w aplikacji Microsoft 365 Copilot, w Edge oraz w Outlooku i Teams, gdzie pracuje na treści, którą masz otwartą; w Outlooku Microsoft zostawił też funkcje skrzynki i kalendarza. Nie korzysta sam z danych firmy (plików w SharePoint, spotkań): trzeba je wkleić albo wgrać, i tu wracają zasady zielone, żółte, czerwone. Dzień przed szkoleniem sprawdź w swoim koncie, czy to aktualne; ustawienia administratora mogą się różnić. Źródła: Microsoft Learn, Copilot Chat overview (10.12.2026); komunikat MC1253858.</aside>
+</section>
+
+<section id="cykl" class="foot" lang="pl">
+<p class="sredni">Dokąd dalej po kick-offie</p>
+<div class="row" style="margin-top:64px; gap:24px; align-items:flex-end; height:480px">
+<div class="karta" style="height:200px; flex:1"><p class="etykieta">01</p><p class="tekst">Gdzie się myli</p></div>
+<div class="karta" style="height:270px; flex:1"><p class="etykieta">02 · 03</p><p class="tekst">Prośba i instrukcja</p></div>
+<div class="karta" style="height:340px; flex:1"><p class="etykieta">04</p><p class="tekst">Własny skill</p></div>
+<div class="karta" style="height:410px; flex:1"><p class="etykieta">06–10</p><p class="tekst">Kod, agenci, dane</p></div>
+<div class="karta-cel" style="height:480px; flex:1"><p class="etykieta cel">05 · 12</p><p class="tekst">Ty i zespół z AI</p></div>
+</div>
+<p class="zrodlo">A Każdy: 00–04 · B Chapter Leader: A, 05 · E Product Owner: A, 12 · C Twórca: A, 06, 07, 10 · D Dane: A, 06, 08–10 · schemat poglądowy</p>
+<aside>Appendix, na pytanie „co dalej po kick-offie?”. Każdy moduł dokłada szczebel do tego samego zadania: 01 jak działa AI i gdzie się myli, 02 i 03 prośby i stałe instrukcje, 04 pierwszy własny skill bez kodu. Ścieżki: A Każdy (kick-off i 01–04), B Chapter Leader (A i 05: zespół, kontrakt, miary), E Product Owner (A i 12: backlog, głos klienta), C Twórca (A, 06, 07, 10), D Dane (A, 06, 08, 09, 10); 11 do wyboru. Kadencja co 2 tygodnie. Opisy ścieżek w one-pagerach.</aside>
+</section>
+
+<section id="zrodla" lang="pl">
+<p class="sredni">Źródła i ich wiarygodność</p>
+<table style="margin-top:40px; width:1664px; font-size:26px; line-height:1.3; color:#C9D3E6; border-collapse:collapse">
+<tr><th style="width:42%; text-align:left; color:#7FB2FF; padding:12px 0">Źródło</th><th style="width:24%; text-align:left; color:#7FB2FF">Typ</th><th style="width:34%; text-align:left; color:#7FB2FF">Wiarygodność</th></tr>
+<tr><td>Harvard × BCG (Organization Science 2026)</td><td>badanie (recenzowane)</td><td>wysoka; starsze modele</td></tr>
+<tr><td>METR (2025); ETP Tao (arXiv)</td><td>badanie (preprint)</td><td>wysoka; małe próby lub autorzy z firm</td></tr>
+<tr><td>Lean FRO i Mathlib (21.11.2026); Rubinstein, Waterloo (17 mln i 76 tys. linii)</td><td>raport</td><td>wysoka co do weryfikacji</td></tr>
+<tr><td>Numberphile z Tao (15.10.2026); Quanta (11.12.2026, osiem problemów)</td><td>doniesienie</td><td>średnia; zapowiedź bez dowodów</td></tr>
+<tr><td>Scientific American</td><td>doniesienie</td><td>średnia</td></tr>
+<tr><td>Microsoft Learn: Copilot Chat (sprawdzone 13.12.2026)</td><td>dokumentacja</td><td>wysoka; zmienia się co kwartał</td></tr>
+<tr><td>Materiały na dalej: docs/materialy-otwarte.md</td><td>biblioteka cyklu</td><td>każda pozycja z zastrzeżeniem i datą</td></tr>
+</table>
+<div class="spacer"></div>
+<p class="podpis">Streszczenia i linki: materialy/zrodla.md w pakiecie trenera.</p>
+<aside>Hierarchia dowodów na widoku: sceptyk zobaczy, że wiemy, co jest czym. Animacja „Przestrzeń odpowiedzi” to schemat poglądowy, nie pomiar.</aside>
+</section>
+
+<section id="autorzy-grafik" lang="pl">
+<p class="sredni">Autorzy grafik</p>
+<table style="margin-top:40px; width:1664px; font-size:26px; line-height:1.3; color:#C9D3E6; border-collapse:collapse">
+<tr><th style="width:22%; text-align:left; color:#7FB2FF; padding:12px 0">Slajd</th><th style="width:44%; text-align:left; color:#7FB2FF">Zdjęcie</th><th style="width:34%; text-align:left; color:#7FB2FF">Autor i licencja</th></tr>
+<tr><td>Tort (otwarcie)</td><td>White naked wedding cake decorated with flowers</td><td>fot. David Holifield, Unsplash</td></tr>
+<tr><td>„Poproszę tort.”</td><td>Bakery display with fruit tarts</td><td>fot. Ulysse Pointcheval, Unsplash</td></tr>
+<tr><td>Mail w Teams</td><td>White cup and laptop</td><td>fot. Alex Knight, Unsplash</td></tr>
+<tr><td>Riemann</td><td>Formulas on an old blackboard</td><td>fot. Roman Mager, Unsplash</td></tr>
+<tr><td>Klamra</td><td>A person cutting a cake with a knife</td><td>fot. Joanna Stołowicz, Unsplash</td></tr>
+<tr><td>Kursywa-akcent</td><td>krój Source Serif 4</td><td>Adobe, SIL Open Font License</td></tr>
+</table>
+<p style="margin-top:48px; width:1664px; font-size:28px; line-height:1.4; color:#C9D3E6"><span style="color:#FFB547; font-weight:600">Zastrzeżenie.</span> Prywatne materiały autora. Styl wizualny (kolory, krój Inter) jawnie opiera się na publicznej identyfikacji wizualnej Erste Group. Treści i układy są pomysłem autora; to nie są oficjalne materiały Erste Group.</p>
+<div class="spacer"></div>
+<p class="podpis">Zdjęcia na licencji Unsplash (unsplash.com/license), przycięte, z gradientem pod tekstem. Linki: materialy/zrodla.md.</p>
+<aside>Lista autorów zdjęć. Licencja Unsplash nie wymaga podpisu, ale podajemy go z szacunku dla autorów. Zastrzeżenie o stylu: materiały nie są oficjalne, styl jest jawnie zapożyczony z publicznej identyfikacji wizualnej (komunikat prasowy Erste Group z 27.12.2022), bez logo i znaków firmowych.</aside>
+</section>
+
+</body></html>
