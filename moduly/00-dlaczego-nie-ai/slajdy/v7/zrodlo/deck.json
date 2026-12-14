@@ -23,17 +23,17 @@
   "order": [
     "tort",
     "czat-tort",
-    "kubelki",
     "zamowienie",
+    "kubelki",
     "koszt",
-    "trzy-proby",
-    "ile-slow",
+    "mail-teams",
     "przestrzen",
+    "prompt-spotkanie",
     "riemann",
     "tao",
-    "cztery-pytania",
+    "rama-matematyki",
+    "jedna-rama",
     "cwiczenie",
-    "wynik",
     "zostac",
     "wygrywa-odpuszczam",
     "na-wynos",
@@ -46,20 +46,20 @@
   ],
   "sections": {
     "s1": {
-      "description": "Wstęp: „Poproszę tort.” Oceniamy AI po pierwszym zdaniu.",
+      "description": "Tort: „Poproszę tort.”, kubełki i koszt poprawki. Prompt to foremka.",
       "start": "tort"
     },
     "s2": {
-      "description": "Budowanie: nawyk wyszukiwarki, przestrzeń odpowiedzi, Riemann, Tao, zamówienie tortu.",
-      "start": "ile-slow"
+      "description": "Mail w Copilot Chat w Teams: przestrzeń odpowiedzi i gotowy prompt do notatki ze spotkania.",
+      "start": "mail-teams"
     },
     "s3": {
-      "description": "Kulminacja: cztery pytania i trzy próby na własnym zadaniu.",
-      "start": "cztery-pytania"
+      "description": "Matematyka: Riemann, Tao i ta sama rama w skali przemysłowej; jedna rama dla trzech historii.",
+      "start": "riemann"
     },
     "s4": {
-      "description": "Zakończenie: granica, karta na jutro, wędka i klamra.",
-      "start": "zostac"
+      "description": "Ćwiczenie na własnym zadaniu, granica, karta na jutro, wędka i klamra.",
+      "start": "cwiczenie"
     },
     "s5": {
       "description": "Appendix: narzędzie, cykl i źródła.",
