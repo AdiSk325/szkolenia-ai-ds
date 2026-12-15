@@ -1,22 +1,22 @@
-# Plan slajdów: 00. Dlaczego (nie) AI? (v8)
+# Plan slajdów: 00. Dlaczego (nie) AI? (v9)
 
-Kick-off 30 min dla wszystkich zainteresowanych: trzy bloki jednej ramy (tort, mail w Copilot Chat w Teams, matematyka), potem ćwiczenie na własnym zadaniu i klamra. Styl: [docs/styl-wizualny.md](../../../docs/styl-wizualny.md) z akcentem cyklu „kreda na granacie”; każdy slajd jest zbudowany ze [wzorca kadru](../../../szablony/styl/kadry/README.md) i ma atrybut `data-kadr`. Kolumny „Akt”, „Typ kadru” i „Akcent” są dla prowadzącego (A1, A5, W5). Prezentacja: [v8/](v8/), kontaktówka [v8/kontrola/kontaktowka.jpg](v8/kontrola/kontaktowka.jpg), wersja żywa: https://claude.ai/artifact/DKHmKjHhm79Skps66BzfaR. 17 slajdów głównych na 30 minut przekracza budżet S3 świadomie: siedem z nich to kadry na kilkadziesiąt sekund (scena, pytanie, animacja). Poprzednie wersje: [v7/](v7/) (ta sama treść, styl przed akcentem cyklu), [v6/](v6/), [v5/](v5/), [v4/](v4/), [v3/](v3/), [archiwum-v1/](archiwum-v1/).
+Kick-off 30 min dla wszystkich zainteresowanych: trzy bloki jednej ramy (tort, mail w Copilot Chat w Teams, matematyka), potem ćwiczenie na własnym zadaniu i klamra. Styl: [docs/styl-wizualny.md](../../../docs/styl-wizualny.md) z akcentem cyklu „kreda na granacie”; każdy slajd jest zbudowany ze [wzorca kadru](../../../szablony/styl/kadry/README.md) i ma atrybut `data-kadr`. Kolumny „Akt”, „Typ kadru” i „Akcent” są dla prowadzącego (A1, A5, W5). Prezentacja: [v9/](v9/), kontaktówka [v9/kontrola/kontaktowka.jpg](v9/kontrola/kontaktowka.jpg), wersja żywa: https://claude.ai/artifact/Dd18PWJyaQ68ZB8QNW1yaz. v9 różni się od v8 slajdem 4 (model komunikacji zamiast żartu) i klipami 45 s na slajdach 7 i 13. 17 slajdów głównych na 30 minut przekracza budżet S3 świadomie: siedem z nich to kadry na kilkadziesiąt sekund (scena, pytanie, animacja). Poprzednie wersje: [v8/](v8/) (https://claude.ai/artifact/DKHmKjHhm79Skps66BzfaR), [v7/](v7/) (ta sama treść, styl przed akcentem cyklu), [v6/](v6/), [v5/](v5/), [v4/](v4/), [v3/](v3/), [archiwum-v1/](archiwum-v1/).
 
 | # | Akt | Myśl slajdu (jedno zdanie) | Typ kadru | Akcent | Status |
 | --- | --- | --- | --- | --- | --- |
 | 1 | wstęp | „Poproszę tort.” daje tort przeciętny, choć marzyło się o urodzinach | scena (zdjęcie) | | v8 |
 | 2 | wstęp | Co wykona cukiernik po zamówieniu „poproszę tort”? | pytanie (zdjęcie witryny) | kursywa | v8 |
 | 3 | wstęp | Zamówienie tortu to kontekst, forma, zasady, oczekiwanie | schemat odsłaniany | siatka, rama | v8 |
-| 4 | budowanie | Kartka zamówienia to nie napis na torcie: kubełki się mieszają | przed i po | kursywa | v8 |
-| 5 | budowanie | Poprawka przy AI prawie nic nie kosztuje; prompt to foremka | animacja | | v8 (klip 90 s; scenariusz 45 s do akceptacji) |
+| 4 | budowanie | Nieprecyzyjny komunikat: intencja nadawcy nie spotyka zrozumienia odbiorcy (model komunikacji, Shannon i Weaver); z AI tak samo | schemat odsłaniany | kursywa | v9 |
+| 5 | budowanie | Poprawka przy AI prawie nic nie kosztuje; prompt to foremka | animacja | | v8 (klip 90 s; scenariusz v3 45 s zaakceptowany, render po obrazie tortu) |
 | 6 | budowanie | Ta sama rama w mailu w Copilot Chat w Teams | scena (zdjęcie w ramce) | | v8 |
-| 7 | budowanie | Każde zdanie prośby zawęża przestrzeń odpowiedzi | animacja | | v8 (klip 90 s; scenariusz 45 s do akceptacji) |
+| 7 | budowanie | Każde zdanie prośby zawęża przestrzeń odpowiedzi | animacja | | v9 (klip 45 s) |
 | 8 | budowanie | Notatka ze spotkania: jeden gotowy prompt | na wynos | kartka | v8 |
 | 9 | kulminacja | Dowód hipotezy Riemanna: od 17 mln do 76 tys. linii, sprawdzony programem | historia (zdjęcie tablicy, oś czasu) | kursywa (Tao) | v8 |
 | 10 | kulminacja | Matematyka dziś: problem, Mathlib, Lean, jądro Lean | schemat odsłaniany | siatka, rama na „zasady” | v8 |
 | 11 | kulminacja | Jedna rama. Trzy skale. | schemat odsłaniany | kartka | v8 |
 | 12 | zakończenie | Twoje zadanie, ta sama rama | ćwiczenie (kroki) | | v8 |
-| 13 | zakończenie | Pytaj, czy umiesz sprawdzić wynik | animacja | | v8 (klip 90 s; scenariusz 45 s do akceptacji) |
+| 13 | zakończenie | Pytaj, czy umiesz sprawdzić wynik | animacja | | v9 (klip 45 s) |
 | 14 | zakończenie | Gdzie zostaję, gdzie odpuszczam | przed i po | | v8 |
 | 15 | zakończenie | Na jutro rano | na wynos (kroki na kartce) | kartka | v8 |
 | 16 | zakończenie | Dalej na własną rękę, wokół Twojego zadania | mapa | siatka, rama, kursywa | v8 |
@@ -30,7 +30,7 @@ Na pytania z sali: co ma Copilot Chat bez licencji, dokąd dalej po kick-offie, 
 
 ## Pliki
 
-`v8/prezentacja-v8.html`, `v8/prezentacja-v8.pdf` (odsłony pokazane w całości, animacje jako plakat), `v8/notatki-prowadzacego-v8.md`, kontrola obrazu w `v8/kontrola/` (zrzuty slajdów, kontaktówka, `uklady.json`, `kontrola-obrazu.md`), źródło w `v8/zrodlo/`. Składanie: skill `skladacz-talii`. Animacje: [../animacje/](../animacje/); pliki MP4 w plikach projektu `szkolenia-ai/animacje/00-kick-off/`.
+`v9/prezentacja-v9.html`, `v9/prezentacja-v9.pdf` (odsłony pokazane w całości, animacje jako plakat), `v9/notatki-prowadzacego-v9.md`, kontrola obrazu w `v9/kontrola/` (zrzuty slajdów, kontaktówka, `uklady.json`, `kontrola-obrazu.md`), źródło w `v9/zrodlo/`. Składanie: skill `skladacz-talii`. Animacje: [../animacje/](../animacje/); pliki MP4 w plikach projektu `szkolenia-ai/animacje/00-kick-off/`.
 
 ---
 
