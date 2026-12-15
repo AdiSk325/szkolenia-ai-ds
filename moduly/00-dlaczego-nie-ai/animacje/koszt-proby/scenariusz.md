@@ -6,7 +6,7 @@
 | Slajd | `koszt` (po kubełkach, przed blokiem z mailem) |
 | Klasa sceny | KosztProby |
 | Długość docelowa | 45 s |
-| Status | do akceptacji |
+| Status | zaakceptowany |
 | Wersja | 3 |
 | Muzyka | motyw cyklu, forma krótka, −32 LUFS |
 

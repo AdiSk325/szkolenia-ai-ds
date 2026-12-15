@@ -6,7 +6,7 @@
 | Slajd | `przestrzen` (blok z mailem, po kadrze „Copilot Chat w Teams”) |
 | Klasa sceny | PrzestrzenOdpowiedzi |
 | Długość docelowa | 45 s |
-| Status | zaakceptowany |
+| Status | podgląd |
 | Wersja | 2 |
 | Muzyka | motyw cyklu, forma krótka, −32 LUFS |
 

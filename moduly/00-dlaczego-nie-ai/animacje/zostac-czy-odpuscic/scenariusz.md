@@ -6,7 +6,7 @@
 | Slajd | `zostac` (po ćwiczeniu, przed kadrem „Gdzie zostaję, gdzie odpuszczam”) |
 | Klasa sceny | ZostacCzyOdpuscic |
 | Długość docelowa | 45 s |
-| Status | zaakceptowany |
+| Status | podgląd |
 | Wersja | 2 |
 | Muzyka | motyw cyklu, forma krótka, −32 LUFS |
 
