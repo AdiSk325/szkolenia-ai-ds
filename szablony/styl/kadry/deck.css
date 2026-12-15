@@ -103,7 +103,8 @@ section.zdjecie > .zaslona.dol { background:linear-gradient(0deg, rgba(8,24,51,.
 
 /* Kroki ćwiczenia: duże numery, bez kart */
 .kroki { display:grid; grid-template-columns:96px 1fr; gap:28px 32px; align-items:baseline; }
-.kroki .nr { font-family:'Source Serif 4', Georgia, serif; font-style:italic; font-size:72px; line-height:1; color:#7FB2FF; margin:0; }
+.kroki .nr { font-family:'Inter', sans-serif; font-style:normal; font-weight:700; font-size:64px; line-height:1; color:#7FB2FF; margin:0; }
+.kartka .kroki .nr { color:#1F5FD6; }
 
 /* Przed i po: dwie połowy kadru rozdzielone linią */
 .para { display:grid; grid-template-columns:1fr 1fr; gap:0; flex:1; }
@@ -112,3 +113,8 @@ section.zdjecie > .zaslona.dol { background:linear-gradient(0deg, rgba(8,24,51,.
 section.zdjecie > .zaslona.prawa { background:linear-gradient(270deg, rgba(8,24,51,.95) 0%, rgba(8,24,51,.82) 34%, rgba(8,24,51,.25) 62%, rgba(8,24,51,0) 78%); }
 section.zdjecie > .zaslona.gora { background:linear-gradient(180deg, rgba(8,24,51,.95) 0%, rgba(8,24,51,.75) 34%, rgba(8,24,51,0) 66%); }
 section.zdjecie > .zaslona.cala { background:rgba(8,24,51,.74); }
+
+/* Kod kubełków ramy (kontekst, forma, zasady, oczekiwanie): te same kolory i ta sama kolejność na każdym kadrze
+   i w animacjach (KUBELKI w szablony/styl/komponenty_manim.py) */
+.k-kontekst { color:#7FB2FF; } .k-forma { color:#FFFFFF; } .k-zasady { color:#FF7A66; } .k-oczekiwanie { color:#FFB547; }
+.kartka .k-kontekst { color:#1F5FD6; } .kartka .k-forma { color:#0B1F42; } .kartka .k-zasady { color:#C2412F; } .kartka .k-oczekiwanie { color:#9A5B00; }

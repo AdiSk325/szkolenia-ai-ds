@@ -12,6 +12,8 @@ Twoja sytuacja (kontekst do prośby): zespół ma w tym tygodniu zamknięcie mie
 
 ## Przykładowe prośby
 
+Ta sama kolejność co w ćwiczeniu (od talii v10):
+
 - **Próba 1:** „Odpowiedz na tego maila.”
-- **Próba 2 (ta sama rozmowa):** „Za długo. I nie obiecuj terminu, którego nie ustaliłem.”
-- **Próba 3 (nowa rozmowa):** „Oczekiwanie: odpowiedź na maila, po której nadawca wie, co dostanie do piątku. Kontekst: [wklej mail]; mamy zamknięcie miesiąca, pełnego raportu do piątku nie zrobimy, wstępne liczby bez komentarza tak. Forma: do 6 zdań, uprzejmie i konkretnie, po polsku. Zasady: nie obiecuj innego terminu pełnego raportu; zaproponuj 15 minut rozmowy; jeśli czegoś nie wiesz, napisz »do ustalenia«, nie zgaduj.”
+- **Próba 2 (nowa rozmowa, cztery nazwane linijki):** „Kontekst: [wklej mail]; mamy zamknięcie miesiąca, pełnego raportu do piątku nie zrobimy, wstępne liczby bez komentarza tak. Forma: do 6 zdań, uprzejmie i konkretnie, po polsku. Zasady: nie obiecuj innego terminu pełnego raportu; zaproponuj 15 minut rozmowy; jeśli czegoś nie wiesz, napisz »do ustalenia«, nie zgaduj. Oczekiwanie: nadawca wie, co dostanie do piątku.”
+- **Próba 3 (ta sama rozmowa, jedna poprawka, gdy zostanie czasu):** „Krócej. I bez przeprosin na początku.”

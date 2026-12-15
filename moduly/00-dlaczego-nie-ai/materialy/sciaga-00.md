@@ -1,4 +1,6 @@
-# Ściąga: Dlaczego (nie) AI?
+# Ściąga: Dlaczego (nie) AI? (zastąpiona)
+
+> Od talii v10 (15.12.2026) po spotkaniu wysyłamy jeden materiał: [po-szkoleniu.md](po-szkoleniu.md) (PDF: po-szkoleniu.pdf). Ta ściąga zostaje dla talii v4–v9 i nie jest aktualizowana; kolejność prób poniżej jest stara.
 
 Jedna strona na ten tydzień. Wszystkie linki są bezpłatne.
 

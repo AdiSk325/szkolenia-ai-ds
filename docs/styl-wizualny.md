@@ -23,6 +23,23 @@ Dlaczego narożniki ramy: cały cykl uczy jednej ramy (kontekst, forma, zasady, 
 
 Czego akcent nie robi: nie dodaje dekoracji, ikon, cieni ani gradientów na kartach; nie zmienia znaczenia kolorów; nie występuje dwa razy na jednym kadrze (dwie ramy, dwie kursywy) i nie trafia na każdy kadr, bo wtedy przestaje znaczyć.
 
+### Kod kubełków ramy
+
+Cztery kubełki ramy (kontekst, forma, zasady, oczekiwanie) mają w całym cyklu jeden kolor i jedną kolejność: na każdym kadrze, w karcie na wynos i w animacjach. Klasy `.k-kontekst`, `.k-forma`, `.k-zasady`, `.k-oczekiwanie` w `szablony/styl/kadry/deck.css`, słownik `KUBELKI` w `szablony/styl/komponenty_manim.py` (decyzja z 15.12.2026 po przeglądzie wizualnym v9, gdzie kubełki miały na czterech kadrach różne kolory).
+
+| Kubełek | Na granacie | Na kartce |
+| --- | --- | --- |
+| kontekst | niebieski jasny `#7FB2FF` | `#1F5FD6` |
+| forma | biel `#FFFFFF` | granat `#0B1F42` |
+| zasady | koral `#FF7A66` | `#C2412F` |
+| oczekiwanie | bursztyn `#FFB547` | `#9A5B00` |
+
+Obraz z generatora pojawia się tylko jako pokazany wynik pracy z AI, podpisany „obraz z generatora AI” (wyjątek w kryterium D7); nie zastępuje zdjęcia ani ilustracji.
+
+Wyjątek od kolejności tylko w animacji, gdy kolejność dopisywania coś pokazuje (np. tort rośnie od formy do napisu); kolory zostają te same.
+
+Numery kroków (`.kroki .nr`) są w kroju Inter, nie kursywą: kursywa zostaje dla jednej puenty na kadrze.
+
 ## Paleta projektu
 
 Granat jako tło, jeden niebieski akcent, chłodne szarości. Trzy kolory uzupełniające mają stałe znaczenie i nie są dekoracją.

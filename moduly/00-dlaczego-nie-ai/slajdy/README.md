@@ -1,4 +1,38 @@
-# Plan slajdów: 00. Dlaczego (nie) AI? (v9)
+# Plan slajdów: 00. Dlaczego (nie) AI? (v10)
+
+Kick-off 30 min dla wszystkich zainteresowanych, według [szkieletu fabuły v10](../materialy/szkielet-fabuly-v10.md): trzy bloki jednej ramy (tort, mail w Copilot Chat w Teams, matematyka), ćwiczenie na własnym zadaniu i klamra. Styl: [docs/styl-wizualny.md](../../../docs/styl-wizualny.md) z akcentem cyklu i kodem kubełków; każdy slajd jest zbudowany ze [wzorca kadru](../../../szablony/styl/kadry/README.md) i ma atrybut `data-kadr`. Kolumny „Akt”, „Typ kadru” i „Akcent” są dla prowadzącego (A1, A5, W5). Prezentacja: [v10/](v10/), kontaktówka [v10/kontrola/kontaktowka.jpg](v10/kontrola/kontaktowka.jpg), wersja żywa: https://claude.ai/artifact/TvfgPucpfEPh7zyLTejDJ8. 15 slajdów głównych na 30 minut przekracza budżet S3 świadomie: pięć z nich to kadry na kilkadziesiąt sekund (scena, pytanie, animacja). Poprzednie wersje: [v9/](v9/) (https://claude.ai/artifact/Dd18PWJyaQ68ZB8QNW1yaz), [v8/](v8/), [v7/](v7/), [v6/](v6/), [v5/](v5/), [v4/](v4/), [v3/](v3/), [archiwum-v1/](archiwum-v1/).
+
+| # | Akt | Minuta | Myśl slajdu (jedno zdanie) | Typ kadru | Akcent | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | wstęp | 0:00 | „Poproszę tort.” daje tort przeciętny, choć marzyło się o urodzinach | scena (zdjęcie) | kursywa | v10 |
+| 2 | wstęp | 1:00 | Co upiecze cukiernik, który usłyszy tylko „Poproszę tort.”? | pytanie (zdjęcie witryny) | | v10 (pytanie zgodne z mostem) |
+| 3 | wstęp | 2:00 | Wszystko zostało w głowie; poukładane to kontekst, forma, zasady, oczekiwanie | scena (chmurka, odsłony) | siatka | v10 (odsłony, kod kubełków, bez ramy) |
+| 4 | budowanie | 2:45 | Odbiorca, także model, czyta komunikat, nie myśli (model komunikacji Shannona i Weavera, uproszczony) | schemat odsłaniany | siatka | v10 (nowy, bez żartu) |
+| 5 | budowanie | 3:30 | Z AI przymierzasz tort, zanim ktoś go upiecze; prompt to foremka | animacja | | v10 (klip v4 45 s, podgląd do akceptacji) |
+| 6 | budowanie | 5:00 | Ta sama rama w mailu w Copilot Chat w Teams | scena (zdjęcie na spad) | | v10 |
+| 7 | budowanie | 6:00 | Każde zdanie prośby zawęża przestrzeń odpowiedzi | animacja | | v9 (klip 45 s), plakat v10 |
+| 8 | budowanie | 7:00 | Notatka ze spotkania: jeden gotowy prompt | na wynos | | v10 (granat zamiast kartki) |
+| 9 | kulminacja | 8:00 | Dowód hipotezy Riemanna: od 17 mln do 76 tys. linii, sprawdzony programem | historia (zdjęcie tablicy, oś czasu) | kursywa (Tao) | v10 (oznaczenia w stopce) |
+| 10 | kulminacja | 10:00 | Jedna rama. Trzy skale. | schemat odsłaniany | kartka, rama, kursywa | v10 (ankieta „kubełek”, teza) |
+| 11 | kulminacja | 12:00 | Twoje zadanie, ta sama rama | ćwiczenie (kroki i okno z kubełkami) | | v10 |
+| 12 | zakończenie | 22:00 | Pytaj, czy umiesz sprawdzić wynik; granica | animacja | | v9 (klip 45 s), plakat v10 |
+| 13 | zakończenie | 24:00 | Cztery pytania przed wysłaniem, w czterech linijkach | na wynos (kartka) | kartka, rama | v10 (jeden zapis ramy) |
+| 14 | zakończenie | 25:00 | Dalej na własną rękę, wokół Twojego zadania | mapa | siatka, rama, kursywa | v9 (pozycje z artefaktu) |
+| 15 | zakończenie | 26:00 | Cukiernik pokaże tort w sobotę, AI za 20 sekund | klamra (zdjęcie) | kursywa | v10 |
+
+Kod kubełków (te same kolory i kolejność na slajdach 3, 8, 10, 11, 13 i w animacjach): [docs/styl-wizualny.md](../../../docs/styl-wizualny.md#kod-kubełków-ramy). Źródła i oznaczenia każdego slajdu: stopki slajdów i [materialy/zrodla.md](../materialy/zrodla.md).
+
+## Appendix
+
+„Na pytania z sali”: gdzie zostaję, gdzie odpuszczam (plan B animacji), jak dziś powstaje matematyka (cztery etapy), co ma Copilot Chat bez licencji, dokąd dalej po kick-offie, źródła i ich wiarygodność, autorzy grafik i zastrzeżenie o stylu.
+
+## Pliki
+
+`v10/prezentacja-v10.html`, `v10/prezentacja-v10.pdf` (odsłony pokazane w całości, animacje jako plakat z klatką klipu), `v10/notatki-prowadzacego-v10.md`, kontrola obrazu w `v10/kontrola/`, źródło w `v10/zrodlo/` (zsynchronizowane z artefaktem). Składanie: skill `skladacz-talii`. Animacje: [../animacje/](../animacje/); pliki MP4 w plikach projektu `szkolenia-ai/animacje/00-kick-off/` i `szkolenia-ai/kick-off-v10/`.
+
+---
+
+## Poprzednio: plan v9
 
 Kick-off 30 min dla wszystkich zainteresowanych: trzy bloki jednej ramy (tort, mail w Copilot Chat w Teams, matematyka), potem ćwiczenie na własnym zadaniu i klamra. Styl: [docs/styl-wizualny.md](../../../docs/styl-wizualny.md) z akcentem cyklu „kreda na granacie”; każdy slajd jest zbudowany ze [wzorca kadru](../../../szablony/styl/kadry/README.md) i ma atrybut `data-kadr`. Kolumny „Akt”, „Typ kadru” i „Akcent” są dla prowadzącego (A1, A5, W5). Prezentacja: [v9/](v9/), kontaktówka [v9/kontrola/kontaktowka.jpg](v9/kontrola/kontaktowka.jpg), wersja żywa: https://claude.ai/artifact/Dd18PWJyaQ68ZB8QNW1yaz. v9 różni się od v8 slajdem 4 (model komunikacji zamiast żartu) i klipami 45 s na slajdach 7 i 13. 17 slajdów głównych na 30 minut przekracza budżet S3 świadomie: siedem z nich to kadry na kilkadziesiąt sekund (scena, pytanie, animacja). Poprzednie wersje: [v8/](v8/) (https://claude.ai/artifact/DKHmKjHhm79Skps66BzfaR), [v7/](v7/) (ta sama treść, styl przed akcentem cyklu), [v6/](v6/), [v5/](v5/), [v4/](v4/), [v3/](v3/), [archiwum-v1/](archiwum-v1/).
 
@@ -24,11 +58,11 @@ Kick-off 30 min dla wszystkich zainteresowanych: trzy bloki jednej ramy (tort, m
 
 Źródła i oznaczenia każdego slajdu: stopki slajdów i [materialy/zrodla.md](../materialy/zrodla.md).
 
-## Appendix
+### Appendix v9
 
 Na pytania z sali: co ma Copilot Chat bez licencji, dokąd dalej po kick-offie, źródła i ich wiarygodność, autorzy grafik i zastrzeżenie o stylu.
 
-## Pliki
+### Pliki v9
 
 `v9/prezentacja-v9.html`, `v9/prezentacja-v9.pdf` (odsłony pokazane w całości, animacje jako plakat), `v9/notatki-prowadzacego-v9.md`, kontrola obrazu w `v9/kontrola/` (zrzuty slajdów, kontaktówka, `uklady.json`, `kontrola-obrazu.md`), źródło w `v9/zrodlo/`. Składanie: skill `skladacz-talii`. Animacje: [../animacje/](../animacje/); pliki MP4 w plikach projektu `szkolenia-ai/animacje/00-kick-off/`.
 

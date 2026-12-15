@@ -1,12 +1,13 @@
-"""Animacja kick-offu: „Koszt próby” (45 s, scenariusz wersja 3).
+"""Animacja kick-offu: „Koszt próby” (45 s, scenariusz wersja 4).
 
 Cukiernia: „Poproszę tort.”, tydzień zgadywania, w sobotę zadowolony cukiernik
 oddaje zwykły tort, a klientka jest rozczarowana. „A można inaczej.”: z AI
 przymierzasz tort w rozmowie (szkic zmienia się z każdą linią prośby), a na końcu
 dostajesz precyzyjną treść zamówienia i obraz dokładnie tego tortu. Puenta obok nich.
 
-Obraz tortu: jeśli obok sceny leży `tort-zosi.png` (z generatora obrazów, prompt
-w scenariusz.md), scena go użyje; inaczej rysuje tort z kształtów.
+Obrazy tortu: cztery przymiarki `tort-etap-1..4.jpg` z generatora obrazów (trener,
+ChatGPT, prompt w scenariusz.md; wyjątek od D7 opisany w docs/kryteria-jakosci.md).
+Bez plików scena rysuje tort z kształtów.
 Podgląd i render: .agents/skills/rezyser-animacji/scripts/podglad.py <ten katalog> [--final]
 """
 import pathlib
@@ -17,7 +18,6 @@ from komponenty_manim import *  # noqa: E402,F401,F403
 from manim import Circle, Group, ImageMobject, Polygon  # noqa: E402
 
 TU = pathlib.Path(__file__).resolve().parent
-OBRAZ_TORTU = TU / "tort-zosi.png"
 ATRAMENT_TXT = "#13294F"
 
 ZAMOWIENIE = [
@@ -68,10 +68,17 @@ class KosztProby(ScenaCyklu):
             g.add(tekst("bez orzechów", 20, KORAL).next_to(talerz, DOWN, buff=0.12))
         return g.scale(skala)
 
+    def etap(self, nr, wys=3.6):
+        """Przymiarka tortu nr 1–4 z generatora obrazów (trener, ChatGPT, 15.12.2026); bez pliku: szkic z kształtów."""
+        plik = TU / f"tort-etap-{nr}.jpg"
+        if plik.exists():
+            return ImageMobject(str(plik)).set_height(wys)
+        cechy = [dict(pietra=2), dict(pietra=2, krem="#8FD8B5"), dict(pietra=2, dino=True, krem="#8FD8B5"),
+                 dict(pietra=2, dino=True, napis="Zosia 6", krem="#8FD8B5")][nr - 1]
+        return self.szkic(**cechy)
+
     def obraz_tortu(self):
-        if OBRAZ_TORTU.exists():
-            return ImageMobject(str(OBRAZ_TORTU)).set_height(4.2)
-        return self.szkic(pietra=2, dino=True, napis="Zosia 6", krem="#8FD8B5", skala=1.35)
+        return self.etap(4, wys=4.2)
 
     def kartka(self):
         linie = VGroup(*[tekst(s, 28 if g else 26, ATRAMENT_TXT, waga="BOLD" if g else "NORMAL") for s, g in ZAMOWIENIE])
@@ -139,34 +146,47 @@ class KosztProby(ScenaCyklu):
         self.play(AddTextLetterByLetter(inaczej, time_per_char=0.05), run_time=0.9)
         self.wait(2.1)
 
-        # 05-przymiarka (0:23–0:33)
+        # 05-przymiarka (0:23–0:33): prośba rośnie, obok kolejne przymiarki tortu z generatora obrazów
         self.beat("05-przymiarka")
-        panel = PanelProsby("Poproszę tort.", szer=6.6, rozmiar=26).move_to([-3.2, 0.6, 0])
-        pasek = PasekJakosci(szer=4.4).move_to([3.4, 2.6, 0])
-        szk = self.szkic().move_to([3.4, -0.4, 0])
-        self.play(FadeOut(inaczej), FadeOut(sklep), FadeIn(panel), FadeIn(pasek), FadeIn(szk), run_time=0.6)
-        kroki = [
-            ("kontekst", "6-latka, kocha dinozaury", 0.35, dict(dino=True)),
-            ("forma", "2 piętra, 12 osób", 0.6, dict(dino=True, pietra=2)),
-            ("zasady", "bez orzechów", 0.8, dict(dino=True, pietra=2, bez=True)),
-            ("oczekiwanie", "sobota 10:00, „Zosia 6”", 1.0, dict(dino=True, pietra=2, bez=True, napis="Zosia 6")),
+        panel = PanelProsby("Poproszę tort.", szer=6.6, rozmiar=26).move_to([-3.3, 0.6, 0])
+        pasek = PasekJakosci(szer=4.4).move_to([3.5, 2.75, 0])
+        szk = self.etap(1).move_to([3.5, -0.15, 0])
+        podpis = tekst("obrazy z generatora AI", 18, STAL).next_to(szk, DOWN, buff=0.15)
+        self.play(FadeOut(inaczej), FadeOut(sklep), FadeIn(panel), FadeIn(pasek), FadeIn(szk), FadeIn(podpis), run_time=0.6)
+        kroki = [  # kubełek, linia prośby, pasek, etap obrazu (None: obraz bez zmian)
+            ("forma", "2 piętra, 12 osób, zielony krem", 0.35, 2),
+            ("kontekst", "6-latka, kocha dinozaury", 0.6, 3),
+            ("zasady", "bez orzechów", 0.8, None),
+            ("oczekiwanie", "sobota 10:00, „Zosia 6”", 1.0, 4),
         ]
-        for kub, tr, f, cechy in kroki:
-            nowy = self.szkic(**cechy).move_to(szk, aligned_edge=DOWN)
-            self.play(*panel.dodaj(kub, tr), pasek.ustaw(f), Transform(szk, nowy), run_time=0.9)
+        for kub, tr, f, nr in kroki:
+            anim = [*panel.dodaj(kub, tr), pasek.ustaw(f)]
+            if nr:
+                nowy = self.etap(nr).move_to(szk)
+                anim += [FadeOut(szk), FadeIn(nowy)]
+            else:  # zasady nie widać na obrazie, a są w zamówieniu
+                nowy = szk
+                znak = tekst("bez orzechów", 24, KORAL, waga="BOLD").next_to(szk, UP, buff=0.12).align_to(szk, RIGHT)
+                anim.append(FadeIn(znak, shift=DOWN * 0.1))
+            self.play(*anim, run_time=0.9)
+            szk = nowy
             self.wait(1.38)
 
         # 06-zamowienie (0:33–0:39)
         self.beat("06-zamowienie")
         kartka = self.kartka().move_to([-3.4, 0.2, 0])
         obraz = self.obraz_tortu().move_to([3.4, 0.2, 0])
-        self.play(FadeOut(panel), FadeOut(pasek), FadeOut(szk), FadeIn(kartka, shift=UP * 0.2), run_time=0.9)
-        self.play(FadeIn(obraz), run_time=0.8)
+        podpis2 = tekst("obraz z generatora AI", 18, STAL).next_to(obraz, DOWN, buff=0.15)
+        self.play(FadeOut(panel), FadeOut(pasek), FadeOut(znak), FadeOut(podpis), FadeIn(kartka, shift=UP * 0.2),
+                  szk.animate.move_to([3.4, 0.2, 0]).set_height(obraz.height), run_time=0.9)
+        self.remove(szk)
+        self.add(obraz)
+        self.play(FadeIn(podpis2), run_time=0.8)
         self.wait(4.3)
 
         # 07-puenta (0:39–0:45)
         self.beat("07-puenta")
-        para = Group(kartka, obraz)
+        para = Group(kartka, obraz, podpis2)
         self.play(para.animate.scale(0.72).move_to([0, 1.25, 0]), run_time=0.8)
         a = tekst("Prompt to nie zaklęcie.", 44, MGLA)
         b = kursywa("To foremka.", 62)

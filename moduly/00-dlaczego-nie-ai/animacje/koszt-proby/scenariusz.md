@@ -7,7 +7,7 @@
 | Klasa sceny | KosztProby |
 | Długość docelowa | 45 s |
 | Status | zaakceptowany |
-| Wersja | 3 |
+| Wersja | 4 |
 | Muzyka | motyw cyklu, forma krótka, −32 LUFS |
 
 Status: `szkic` (piszę) → `do akceptacji` (trener czyta i komentuje) → `zaakceptowany` (wolno renderować) → `podgląd` (trener obejrzał kadry 480p i je przyjął) → `gotowy` (render 1080p z muzyką). Każda zmiana treści po akceptacji wraca do `do akceptacji` i podbija wersję.
@@ -30,13 +30,13 @@ Czas w formacie `m:ss–m:ss`. Tekst na ekranie w cudzysłowach „…”, każd
 | 02-tydzien | 0:04–0:11 | Pod ladą rysuje się oś tygodnia (pon → sob), kropka jedzie do soboty. Nad cukiernikiem dwie chmurki myśli, jedna po drugiej | „Biszkopt chyba?” „Na ośmioro?” | Cukiernik nie pyta. Zgaduje. Cały tydzień. | motyw |
 | 03-sobota | 0:11–0:19 | Sobota. Cukiernik z uśmiechem przesuwa po ladzie zwykły, jednopiętrowy tort z napisem „Sto lat”, nad nim dymek. Nad klientką chmurka, kolor koralu; jej sylwetka lekko opada | „Gotowe! Piękny, prawda?” „Ale… to nie ten.” | Cukiernik jest zadowolony. Zrobił dokładnie to, o co poproszono. Klientka nie. | motyw |
 | 04-inaczej | 0:19–0:23 | Cukiernia odjeżdża w lewo i maleje. Na środku pisze się jedno zdanie | „A można inaczej.” | A można inaczej. | motyw |
-| 05-przymiarka | 0:23–0:33 | Po lewej panel rozmowy: „Poproszę tort.” rośnie o cztery linie z etykietami kubełków (kontekst, forma, zasady, oczekiwanie), co około 2,5 s. Po prawej szkic tortu z kształtów zmienia się po każdej linii: pojawia się dinozaur, drugie piętro, przekreślony orzech, napis „Zosia 6”. Pasek jakości od czerwieni do zieleni | „6-latka, kocha dinozaury” „2 piętra, 12 osób” „bez orzechów” „sobota 10:00, „Zosia 6”” | Z AI przymierzasz tort, zanim ktokolwiek go upiecze. Dopisujesz, poprawiasz, patrzysz. | motyw |
-| 06-zamowienie | 0:33–0:39 | Panel rozmowy zamienia się w jasną kartkę zamówienia (kartka cyklu) po lewej. Po prawej obraz gotowego tortu dokładnie według kartki (patrz „Obraz tortu”) | Kartka: „Tort urodzinowy dla Zosi (6 lat)” „2 piętra, 12 porcji” „zielony krem, dinozaur na górze” „napis „Zosia 6”” „bez orzechów (alergia gościa)” „odbiór: sobota 10:00” | Na koniec AI pisze gotowe zamówienie. Cukiernik nie musi zgadywać. | koda |
+| 05-przymiarka | 0:23–0:33 | Po lewej panel rozmowy: „Poproszę tort.” rośnie o cztery linie z etykietami kubełków, co około 2,5 s. Po prawej przymiarka tortu: cztery obrazy z generatora (trener, ChatGPT), każdy po swojej linii: goły biszkopt na dwa piętra → zielony krem → dinozaur i odciski łap → napis „Zosia 6”. Przy „bez orzechów” obraz się nie zmienia, nad nim pojawia się napis w koralu: zasady nie widać, a są w zamówieniu. Pod obrazem podpis „obrazy z generatora AI”. Pasek jakości od czerwieni do zieleni | „2 piętra, 12 osób, zielony krem” „6-latka, kocha dinozaury” „bez orzechów” „sobota 10:00, „Zosia 6”” „obrazy z generatora AI” | Z AI przymierzasz tort, zanim ktokolwiek go upiecze. Dopisujesz, poprawiasz, patrzysz. | motyw |
+| 06-zamowienie | 0:33–0:39 | Panel rozmowy zamienia się w jasną kartkę zamówienia (kartka cyklu) po lewej. Ostatnia przymiarka przesuwa się na prawo i rośnie: obraz gotowego tortu dokładnie według kartki (patrz „Obraz tortu”), pod nim podpis „obraz z generatora AI” | Kartka: „Tort urodzinowy dla Zosi (6 lat)” „2 piętra, 12 porcji” „zielony krem, dinozaur na górze” „napis „Zosia 6”” „bez orzechów (alergia gościa)” „odbiór: sobota 10:00” | Na koniec AI pisze gotowe zamówienie. Cukiernik nie musi zgadywać. | koda |
 | 07-puenta | 0:39–0:45 | Kartka i obraz zostają, lekko przygasają i przesuwają się w górę. Pod nimi dwie linie: pierwsza w Inter, druga kursywą kredą z bursztynowymi narożnikami ramy | „Prompt to nie zaklęcie.” „To foremka.” | Prompt to nie zaklęcie. To foremka. | koda, wygaszenie |
 
 ## Obraz tortu
 
-W tym repo nie generujemy zdjęć. Dwie drogi, do wyboru trenera:
+Wybrana droga 1 (trener, 15.12.2026): cztery przymiarki z ChatGPT na jednej planszy 2×2, pocięte na `tort-etap-1.jpg` … `tort-etap-4.jpg` (720×480). Wyjątek od D7 dla obrazów z generatora pokazanych jako wynik pracy z AI: [docs/kryteria-jakosci.md](../../../../docs/kryteria-jakosci.md#d-dowody-i-źródła), wpis w `materialy/grafiki.yaml`. Poniżej opis obu dróg z wersji 3:
 
 1. **Obraz z generatora obrazów (zalecana, pasuje do opowieści):** trener wkleja treść zamówienia z beatu 06 do generatora obrazów (np. ChatGPT) i zapisuje wynik jako `tort-zosi.png` obok sceny. Scena wstawia go w beacie 06. W klipie to uczciwe: pokazujemy, że AI pomaga przymierzyć tort. Podpis w rogu: „obraz z generatora AI”. Prompt do skopiowania:
 
@@ -67,3 +67,4 @@ python .agents/skills/rezyser-animacji/scripts/muzyka_pod_klip.py <klip.mp4>    
 ```
 
 MP4 nie trafia do repo; ostatni render leży w plikach projektu `szkolenia-ai/animacje/00-kick-off/`.
+| 2026-12-15 | 4 | 05, 06 | Trener przysłał planszę z czterema etapami tortu z ChatGPT (goły biszkopt, zielony krem, dinozaur i łapy, „Zosia 6”): „Obrazy do pierwszej animacji”. Tort ma się dopracowywać krok po kroku | Beat 05: zamiast szkicu z kształtów cztery przymiarki z generatora, każda po swojej linii prośby; kolejność linii w tym klipie: forma, kontekst, zasady, oczekiwanie (tak rośnie tort; pytanie do trenera przy kadrach); przy zasadach obraz bez zmian i napis „bez orzechów”. Beat 06: ostatnia przymiarka jako obraz gotowego tortu, podpis „obraz z generatora AI”. Status zostaje „zaakceptowany”, bo zmianę zlecił trener; kadry 480p do jego akceptacji przed 1080p |

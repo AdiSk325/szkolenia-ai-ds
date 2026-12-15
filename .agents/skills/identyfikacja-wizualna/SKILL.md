@@ -29,7 +29,7 @@ Dlaczego narożniki ramy: cały cykl uczy jednej ramy (kontekst, forma, zasady, 
 
 1. Z planu slajdów weź typ kadru (katalog w stylu). Każdy typ ma wzorzec w [szablony/styl/kadry/](../../../szablony/styl/kadry/README.md); nowy slajd zaczyna się od kopii wzorca.
 2. Sprawdź sąsiadów: ten sam typ dwa razy z rzędu albo dwa typy na cztery kolejne łamie A5. Rytm całości: granat, zdjęcie, siatka, kartka przeplatają się.
-3. Zdjęcie tylko z kontaktówki `dobor-grafik` po wyborze trenera; zdjęcie żyje po jednej stronie, tekst po drugiej na gradiencie (`.zaslona`, `.prawa`, `.gora`, `.dol`); całe przyciemnienie (`.cala`) tylko pod schemat albo oś czasu. Bez renderów 3D i obrazów z generatorów.
+3. Zdjęcie tylko z kontaktówki `dobor-grafik` po wyborze trenera; zdjęcie żyje po jednej stronie, tekst po drugiej na gradiencie (`.zaslona`, `.prawa`, `.gora`, `.dol`); całe przyciemnienie (`.cala`) tylko pod schemat albo oś czasu. Bez renderów 3D i obrazów z generatorów (jedyny wyjątek: podpisany wynik pracy z AI pokazany w opowieści, kryterium D7).
 4. Ilustracja modelu: proste kształty i siatka, najlepiej animacja (`rezyser-animacji`).
 
 ## Zmiana stylu

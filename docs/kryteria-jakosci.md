@@ -55,7 +55,7 @@ Ocenia krytyk wizualny wyłącznie na wyrenderowanych slajdach i kontaktówce ([
 | D3 | Fakty o narzędziach (funkcje, licencje, nazwy) sprawdzone najwyżej 30 dni przed edycją; data w konspekcie | audyt |
 | D4 | Liczba z jednego źródła ma dopisek „jedno źródło”; badanie innego narzędzia, czasu lub grupy jest tak opisane | |
 | D5 | Schemat zrobiony przez nas jest podpisany „schemat poglądowy”; wykres z publikacji tylko z prawem do użycia | |
-| D7 | Każdy obraz spoza naszych schematów (zdjęcie, ilustracja, dzieło, podstawa mema, klip) ma wpis w `materialy/grafiki.yaml` modułu: autor, strona źródła, licencja z listy dozwolonych (bez NC, bez obrazów z generatorów), data sprawdzenia; CC BY i CC BY-SA mają podpis na slajdzie, a wszystkie obrazy w slajdzie „Autorzy grafik” w appendixie | grafiki |
+| D7 | Każdy obraz spoza naszych schematów (zdjęcie, ilustracja, dzieło, podstawa mema, klip) ma wpis w `materialy/grafiki.yaml` modułu: autor, strona źródła, licencja z listy dozwolonych (bez NC, bez obrazów z generatorów), data sprawdzenia; CC BY i CC BY-SA mają podpis na slajdzie, a wszystkie obrazy w slajdzie „Autorzy grafik” w appendixie. Jedyny wyjątek: obraz z generatora pokazany jako wynik pracy z AI, który jest treścią opowieści (np. przymiarka tortu w animacji), wygenerowany przez trenera, z podpisem „obraz z generatora AI” na kadrze, wpisem w `grafiki.yaml` (licencja `generator-trenera`, narzędzie, prompt) i w „Autorach grafik”; nigdy jako ilustracja zastępująca zdjęcie (decyzja trenera z 15.12.2026) | grafiki |
 | D6 | Pozycja w bibliotece materiałów otwartych jest bezpłatna albo wymaga tylko darmowej rejestracji, otwarta przez nas, z zastrzeżeniem i datą sprawdzenia nie starszą niż 90 dni przed edycją | audyt |
 
 ## S. Slajdy

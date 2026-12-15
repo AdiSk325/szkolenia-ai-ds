@@ -10,13 +10,13 @@
 
 ## Główny cel
 
-Po tym szkoleniu uczestnik spróbował AI w jednym prostym zadaniu ze swojego dnia co najmniej trzy razy, za trzecim razem z zasadami, kontekstem, formą i oczekiwaniem, ocenił, czy AI w tym zadaniu wygrywa, i wybrał z listy bezpłatnych materiałów jeden, od którego zacznie szukać dalej.
+Po tym szkoleniu uczestnik zrobił jedno proste zadanie ze swojego dnia w Copilot Chat dwa razy: najpierw jednym zdaniem, potem w nowej rozmowie z kontekstem, formą, zasadami i oczekiwaniem w osobnych linijkach; ocenił, który wynik wysłałby bez poprawek, i wybrał z listy bezpłatnych materiałów jeden, od którego zacznie szukać dalej.
 
 ## Tematyka
 
 - AI trzeba doświadczyć w najprostszych zadaniach dnia: mail, agenda, skrót dokumentu
 - Świadomie sprawdzać, gdzie pomaga, a gdzie odpuszczam
-- Iterować: oceniać po trzeciej próbie, nie po pierwszej
+- Iterować: oceniać po porównaniu, nie po pierwszym zdaniu
 - Zasady, kontekst, forma i oczekiwanie: czego uczy historia dowodu hipotezy Riemanna z AI
 - Gdzie szukać dalej: pięć rodzajów bezpłatnych materiałów, po polsku i po angielsku
 
@@ -35,13 +35,14 @@ Trudna rozmowa i feedback, decyzje o ludziach, nauka od zera, dane, których nie
 
 ## Co wynosisz
 
-- Jedno swoje zadanie zrobione z AI w trzech próbach i ocenę, czy AI w nim wygrywa
-- Przepis na trzecią prośbę: oczekiwanie, kontekst, forma, zasady
+- Jedno swoje zadanie zrobione z AI w dwóch próbach i ocenę, który wynik wyślesz
+- Kartę na jutro: kontekst, forma, zasady, oczekiwanie, w czterech linijkach do wypełnienia
 - Ściągę z listą bezpłatnych materiałów na dalej
 
 ## Przygotuj przed szkoleniem
 
 - Jedno proste zadanie z dnia (mail, agenda, skrót dokumentu) bez nazwisk i danych klientów
+- Otwarty i zalogowany Copilot Chat (copilot.cloud.microsoft albo zakładka Copilot w Teams)
 
 ## Dalej na własną rękę
 
@@ -51,7 +52,9 @@ Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: [b
 - **PL** [Elements of AI: Podstawy sztucznej inteligencji](https://www.elementsofai.pl/): jak działa AI, we własnym tempie
 - **PL** [AI CODZIENNIE](https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig): 3–4 minuty dziennie
 - **EN** [Terence Tao w Numberphile: No More Heroes](https://www.youtube.com/watch?v=bAnwMdfcMVw): 20 minut z matematykiem o tym, co AI zmienia w jego dziedzinie i co się traci
+- **PL** [prof. Andrzej Dragan w didaskaliach](https://www.youtube.com/watch?v=QalHlv3LbuY): szeroka rozmowa o AI po polsku
 - **EN** [Will AI Make Work Obsolete? (Open to Debate)](https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work): obie strony sporu o AI i pracę
+- **PL** [Czy sztuczna inteligencja pomoże Polsce?](https://www.youtube.com/watch?v=xioRP0tHigU): polski panel z różnymi zdaniami (2023)
 
 Konspekt trenera: [moduly/00-dlaczego-nie-ai](../../moduly/00-dlaczego-nie-ai/README.md)
 
