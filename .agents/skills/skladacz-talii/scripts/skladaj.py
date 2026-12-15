@@ -52,6 +52,8 @@ def main():
 
         def blob(m):
             k = m.group(1)
+            if k in zasoby and zasoby[k].startswith("pliki-projektu:"):
+                return m.group(0)  # klip: plik jest w plikach projektu Claude, nie w repo
             if k in zasoby:
                 return f"{rel_src}/{zasoby[k]}"
             if k not in wideo:

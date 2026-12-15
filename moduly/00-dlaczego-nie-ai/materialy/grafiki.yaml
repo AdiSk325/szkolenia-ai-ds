@@ -192,3 +192,21 @@ kadry:
     dlaczego: "Obejrzany; stara, zapisana tablica w sali, ciepłe brązy; nie banał w rodzaju E=mc². Wybór trenera 14.12.2026."
     zmiany: przycięte do 16:9, przyciemnione pod tekst
     sprawdzone: '2026-12-14'
+- kadr: koszt-proby-przymiarki
+  gdzie: animacja koszt-proby, beaty 05 i 06
+  brief: "Tort dla Zosi przymierzany krok po kroku z AI: goły biszkopt, zielony krem, dinozaur i łapy, napis „Zosia 6”. Obraz ma być pokazanym wynikiem pracy z AI (wyjątek D7), nie ilustracją."
+  kandydaci:
+  - id: przymiarki-1
+    status: wybrany
+    tytul: "Krok po kroku: zielony tort dinozaur (plansza 2×2)"
+    autor: trener (Adrian), ChatGPT
+    zrodlo: generator obrazów ChatGPT, prompt z animacje/koszt-proby/scenariusz.md
+    strona: animacje/koszt-proby/scenariusz.md
+    plik: animacje/koszt-proby/tort-etap-1.jpg, tort-etap-2.jpg, tort-etap-3.jpg, tort-etap-4.jpg
+    licencja: generator-trenera
+    wymiary: 1536x1024 (plansza), cięte na 4 × 720x480
+    data: '2026-12-15'
+    punkty: {prawdziwosc: 1, apetyt: 2, czytelnosc: 2, tekst_paleta: 2, nie_banal: 2}
+    dlaczego: "Przysłane przez trenera 15.12.2026 do animacji „Koszt próby”. W klipie z podpisem „obraz z generatora AI”: pokazujemy, że z AI można przymierzyć tort, zanim ktoś go upiecze."
+    zmiany: plansza pocięta na cztery kadry 720×480 (bez białych pasów)
+    sprawdzone: '2026-12-15'

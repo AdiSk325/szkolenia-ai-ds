@@ -1,32 +1,34 @@
 # 00. Dlaczego (nie) AI?
 
-**Pół godziny, po którym spróbujesz AI w jednym prostym zadaniu i wiesz, gdzie szukać dalej.**
+**Pół godziny, po którym poprowadzisz jedno swoje zadanie jako rozmowę z AI i sprawdzisz, czy wygrało z pisaniem samemu.**
 
 | | |
 | --- | --- |
 | Dla kogo | Wszyscy zainteresowani pracownicy; kick-off otwarty, bez zapisu na ścieżkę |
-| Czas i forma | 30 min online (Teams), jedno ćwiczenie przy własnym komputerze |
+| Czas i forma | 30 min online (Teams): pokaz na żywo w Copilot Chat, jedno ćwiczenie przy własnym komputerze |
 | Wymagania | Nic; firmowe konto w Copilot Chat |
 
 ## Główny cel
 
-Po tym szkoleniu uczestnik spróbował AI w jednym prostym zadaniu ze swojego dnia co najmniej trzy razy, za trzecim razem z zasadami, kontekstem, formą i oczekiwaniem, ocenił, czy AI w tym zadaniu wygrywa, i wybrał z listy bezpłatnych materiałów jeden, od którego zacznie szukać dalej.
+Po tym szkoleniu uczestnik poprowadził jedno proste zadanie ze swojego dnia jako jedną rozmowę w Copilot Chat: jasna prośba w czterech częściach (kontekst, forma, zasady, cel), co najmniej dwie uwagi w tej samej rozmowie i sprawdzenie wyniku; uczciwie ocenił, czy wynik był lepszy od tego, co napisałby sam.
 
-## Tematyka
+## O czym mówimy
 
-- AI trzeba doświadczyć w najprostszych zadaniach dnia: mail, agenda, skrót dokumentu
-- Świadomie sprawdzać, gdzie pomaga, a gdzie odpuszczam
-- Iterować: oceniać po trzeciej próbie, nie po pierwszej
-- Zasady, kontekst, forma i oczekiwanie: czego uczy historia dowodu hipotezy Riemanna z AI
-- Gdzie szukać dalej: pięć rodzajów bezpłatnych materiałów, po polsku i po angielsku
+> AI pomoże Ci w bardzo wielu zadaniach. Dobry wynik to jednak nie tylko siła modelu, ale Twoja praca: jasne oczekiwania, precyzyjna komunikacja, iterowanie i sprawdzenie.
+
+- W jakich zadaniach z Twojego tygodnia AI może pomóc: od maila i formuły w Excelu po streszczenie regulaminu
+- Dlaczego jedno zdanie daje ogólnik i co zrobić, żeby AI dostało to, co masz w głowie
+- Cztery części prośby: kontekst, forma, zasady, cel
+- Poprawianie w tej samej rozmowie: pierwsza odpowiedź rzadko jest od razu tą właściwą
+- Sprawdzanie wyniku: zawsze, ale nie zawsze tak samo
 
 ## Jak to wygląda
 
-Zaczynamy w cukierni: „Poproszę tort.” Ta sama rama wraca w mailu w Copilot Chat i w dowodzie z matematyki. Potem 10 minut ćwiczenia na Twoim zadaniu: najpierw jednym zdaniem, potem w czterech kubełkach, i jedna anonimowa ankieta. Teza, którą sprawdzamy: „W prostym codziennym zadaniu prośba rozpisana na kontekst, formę, zasady i oczekiwanie daje wynik, który częściej wyślesz bez poprawek niż wynik jednego zdania.” Wychodzisz z gotowym promptem do notatki ze spotkania i kartą czterech pytań.
+Zaczynamy w piątek o 16:40, od maila z ustaleniami ze spotkania. Prowadzący prowadzi na żywo jedną rozmowę z Copilotem przez całe szkolenie: od jednego zdania i ogólnika, przez jasną prośbę, do maila do wysłania po dwóch uwagach. Potem 9 minut na Twoje zadanie i anonimowa ankieta: czy wynik po rozmowie był lepszy od tego, co napisałbyś sam. Wynik sali pokazujemy, nawet jeśli wypadnie przeciw nam.
 
-## Gdzie AI nie pomaga
+## Czego nie oddajesz AI
 
-Trudna rozmowa i feedback, decyzje o ludziach, nauka od zera, dane, których nie wolno wklejać.
+Decyzji o człowieku (ocena, zatrudnienie, kara) i danych, których nie wolno wkleić. Wynik sprawdzasz zawsze; im większa odpowiedzialność, tym mocniej.
 
 ## Miejsce w cyklu
 
@@ -35,13 +37,14 @@ Trudna rozmowa i feedback, decyzje o ludziach, nauka od zera, dane, których nie
 
 ## Co wynosisz
 
-- Jedno swoje zadanie zrobione z AI w trzech próbach i ocenę, czy AI w nim wygrywa
-- Przepis na trzecią prośbę: oczekiwanie, kontekst, forma, zasady
-- Ściągę z listą bezpłatnych materiałów na dalej
+- Jedno swoje zadanie zrobione w rozmowie z AI i uczciwą ocenę, czy wygrało z pisaniem samemu
+- Kartę na jutro: trzy kroki (jasna prośba w czterech częściach, uwagi w tej samej rozmowie, sprawdzenie)
+- Jedną stronę po szkoleniu: przykład całej rozmowy, jak sprawdzać wynik, materiały na dalej
 
 ## Przygotuj przed szkoleniem
 
 - Jedno proste zadanie z dnia (mail, agenda, skrót dokumentu) bez nazwisk i danych klientów
+- Otwarty i zalogowany Copilot Chat (zakładka Copilot w Teams albo copilot.cloud.microsoft)
 
 ## Dalej na własną rękę
 
@@ -51,7 +54,9 @@ Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: [b
 - **PL** [Elements of AI: Podstawy sztucznej inteligencji](https://www.elementsofai.pl/): jak działa AI, we własnym tempie
 - **PL** [AI CODZIENNIE](https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig): 3–4 minuty dziennie
 - **EN** [Terence Tao w Numberphile: No More Heroes](https://www.youtube.com/watch?v=bAnwMdfcMVw): 20 minut z matematykiem o tym, co AI zmienia w jego dziedzinie i co się traci
+- **PL** [prof. Andrzej Dragan w didaskaliach](https://www.youtube.com/watch?v=QalHlv3LbuY): szeroka rozmowa o AI po polsku
 - **EN** [Will AI Make Work Obsolete? (Open to Debate)](https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work): obie strony sporu o AI i pracę
+- **PL** [Czy sztuczna inteligencja pomoże Polsce?](https://www.youtube.com/watch?v=xioRP0tHigU): polski panel z różnymi zdaniami (2023)
 
 Konspekt trenera: [moduly/00-dlaczego-nie-ai](../../moduly/00-dlaczego-nie-ai/README.md)
 

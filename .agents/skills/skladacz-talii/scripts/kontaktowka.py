@@ -11,6 +11,9 @@
    A5  różnorodność układów zmierzona na obrazie: odcisk układu (siatka 8×6: tekst, obraz,
        tło-zdjęcie, jasny kadr) dwóch kolejnych slajdów głównych nie może być prawie taki sam,
        a w każdych czterech kolejnych muszą być co najmniej trzy różne układy.
+   A5  prawie identyczny obraz dwóch slajdów głównych, także niesąsiednich (np. trzy plakaty
+       animacji w tym samym kadrze): miniatura 32×18 w skali szarości, średnia różnica < 5 (v9: plakaty 2,6–4,7; różne slajdy tekstowe od 5,8).
+   Etykieta aktu pod miniaturą, gdy sekcja ma data-akt (krytyk wizualny widzi granice aktów, W5).
    Wynik maszynowy: uklady.json (czyta go audyt.py dla A5).
 
 Użycie:
@@ -19,6 +22,7 @@ Użycie:
 """
 import argparse
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -54,6 +58,35 @@ def grupy(uklady, idx):
     return nr, len(wzorce)
 
 
+def akty(html_path):
+    """id slajdu -> wartość data-akt z sekcji talii (jeśli jest)."""
+    txt = Path(html_path).read_text(encoding="utf-8")
+    out = {}
+    for tag in re.findall(r"<section\b[^>]*>", txt):
+        i = re.search(r'\bid="([^"]+)"', tag)
+        a = re.search(r'\bdata-akt="([^"]+)"', tag)
+        if i and a:
+            out[i.group(1)] = a.group(1)
+    return out
+
+
+def odcisk(png):
+    im = Image.open(png).convert("L").resize((32, 18))
+    return list(im.tobytes())
+
+
+def prawie_te_same(pngs, glowne, prog=5.0):
+    """Pary slajdów głównych o prawie identycznym obrazie (średnia różnica jasności < prog)."""
+    od = {i: odcisk(pngs[i]) for i in glowne}
+    pary = []
+    for x in range(len(glowne)):
+        for y in range(x + 1, len(glowne)):
+            a, b = od[glowne[x]], od[glowne[y]]
+            if sum(abs(p - q) for p, q in zip(a, b)) / len(a) < prog:
+                pary.append((glowne[x], glowne[y]))
+    return pary
+
+
 def appendix_od(zrodlo):
     if not zrodlo:
         return None
@@ -64,7 +97,8 @@ def appendix_od(zrodlo):
     return None
 
 
-def kontaktowka(out, uklady, grupa):
+def kontaktowka(out, uklady, grupa, akt=None):
+    akt = akt or {}
     pngs = sorted(out.glob("[0-9][0-9]-*.png"))
     cols, tw, th = 4, 480, 270
     rows = (len(pngs) + cols - 1) // cols
@@ -81,6 +115,8 @@ def kontaktowka(out, uklady, grupa):
         u = uklady[k]
         g = grupa.get(k)
         etyk = f"{u['nr']}. {u['id']}  ·  {u['slowa']} sł." + (f"  ·  układ {chr(65 + g)}" if g is not None else "  ·  appendix")
+        if akt.get(u["id"]):
+            etyk += f"  ·  {akt[u['id']]}"
         dr.text((x, y + th + 8), etyk, fill="#ddd", font=font)
     sheet.save(out / "kontaktowka.jpg", quality=85)
 
@@ -108,7 +144,8 @@ def main():
         u["uklad"] = chr(65 + grupa[i]) if i in grupa else None
         u["glowny"] = i in grupa
     (out / "uklady.json").write_text(json.dumps(uklady, ensure_ascii=False, indent=1), encoding="utf-8")
-    kontaktowka(out, uklady, grupa)
+    akt = akty(a.html)
+    kontaktowka(out, uklady, grupa, akt)
 
     uw = []
     for i, u in enumerate(uklady):
@@ -136,6 +173,14 @@ def main():
         okno = glowne[k:k + 4]
         if len({grupa[i] for i in okno}) < 3:
             uw.append(("A5", "ważne", uklady[okno[0]], f"slajdy {uklady[okno[0]]['nr']}–{uklady[okno[-1]]['nr']}: tylko {len({grupa[i] for i in okno})} różne układy na cztery"))
+
+    pngs = sorted(out.glob("[0-9][0-9]-*.png"))
+    if len(pngs) == len(uklady):
+        for x, y in prawie_te_same(pngs, glowne):
+            if y - x > 1:
+                uw.append(("A5", "ważne", uklady[y], f"prawie ten sam obraz co slajd {uklady[x]['nr']} ({uklady[x]['id']}); widz pomyśli, że to powtórka"))
+    if glowne and not akt:
+        uw.append(("W5", "uwaga", uklady[glowne[0]], "sekcje bez data-akt: kontaktówka nie pokazuje granic aktów (kartka najwyżej raz na akt)"))
 
     L = ["# Kontrola obrazu talii\n",
          f"Źródło: `{a.html}`. Slajdy główne: {len(glowne)}, różnych układów: {ile}"

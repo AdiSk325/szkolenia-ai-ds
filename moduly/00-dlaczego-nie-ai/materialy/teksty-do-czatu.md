@@ -1,37 +1,31 @@
-# Teksty do czatu spotkania (kick-off 00, v8)
+# Teksty do czatu spotkania (kick-off 00, v11)
 
-Wklejaj po kolei. Linki do ankiet i zapisów uzupełnia organizator przed spotkaniem (lista w „Pytania otwarte” konspektu); do tego czasu ankiety robimy w spotkaniu Teams.
+Wklejaj po kolei; nazwy bloków są te same co w notatkach slajdów. Linki do ankiet i zapisów uzupełnia organizator przed spotkaniem (lista w „Pytania otwarte” konspektu); do tego czasu ankiety robimy w spotkaniu Teams. Wszystkie dane w przykładach są zmyślone.
 
-## 1. Minuta 0: ankieta „przed”
+## 1. Przed startem (dwie minuty przed czasem)
 
-Dzień dobry! Zanim zaczniemy: trzy pytania, 30 sekund (ankieta w spotkaniu). Zaczynamy punktualnie, kończymy za 30 minut.
+Dzień dobry! Za chwilę zaczynamy, kończymy po 30 minutach. Otwórz od razu Copilot Chat (zakładka Copilot w Teams albo copilot.cloud.microsoft) i zaloguj się kontem firmowym: przyda się w ćwiczeniu. W trakcie będzie kilka ankiet, każda to jedno kliknięcie.
 
-## 2. Ćwiczenie: Twoje zadanie, ta sama rama
+## Ankiety (prowadzący uruchamia w Teams w podanej minucie)
 
-Wklej trzy wiadomości po kolei: 2a przed ćwiczeniem, 2b zaraz po niej (dla osób bez własnego zadania), 2c po kroku 3.
+| Minuta | Beat | Pytanie | Odpowiedzi |
+| --- | --- | --- | --- |
+| 1:30 | 1. Piątek 16:40 | Ile razy skreśliłeś AI po pierwszej odpowiedzi? | nigdy / raz / często |
+| 2:00 | 2. Tydzień | Do czego użyłeś AI w ostatnim tygodniu? | do niczego / do maila lub tekstu / do czegoś więcej |
+| 10:00 | 7. Przewidywanie | Czy teraz mail jest do wysłania? | tak / nie |
+| 23:00 | 11. Ćwiczenie | Czy wynik po rozmowie jest lepszy od tego, co w tym czasie napisałbyś sam? | lepszy / tak samo / gorszy |
+| 27:00 | 14. Klamra | Czy jutro spróbujesz z jednym zadaniem? | tak / nie wiem / nie |
 
-### 2a. Instrukcja
+## Pokaz 2: jasna prośba (minuta 8:00, ten sam tekst co na przekładce)
 
-Ćwiczenie (10 min). Copilot Chat: copilot.cloud.microsoft albo zakładka Copilot w Teams (konto firmowe).
-Zasada danych na dziś: bez nazwisk, danych klientów, ocen pracowników i umów.
-1. Wybierz proste zadanie z dzisiaj: mail, agenda, skrót dokumentu, notatka ze spotkania. Nie masz zadania? Weź notatkę ze spotkania z następnej wiadomości albo mail poniżej.
-2. Próba 1: poproś jednym zdaniem, jak zwykle.
-3. Próba 2: NOWA rozmowa, ta sama prośba w czterech osobnych, nazwanych linijkach: Kontekst, Forma, Zasady, Oczekiwanie.
-4. Porównaj i zagłosuj w ankiecie: który wynik wysłałbyś bez poprawek?
-5. Zostało Ci czasu? Próba 3: w tej samej rozmowie jedna poprawka („krócej”, „bez obietnic”). Tak wygląda tydzień po szkoleniu: trzy próby, ocena po trzeciej.
-Przykład: „Kontekst: [mail]; pełnego raportu nie zdążymy. Forma: do 6 zdań. Zasady: nie obiecuj terminu; czego nie wiesz, napisz »do ustalenia«. Oczekiwanie: nadawca wie, co dostanie do piątku.”
-
-Mail ćwiczeniowy (wymyślony):
-„Cześć, potrzebuję raportu kwartalnego z Waszego działu do piątku zamiast do środy przyszłego tygodnia, bo zarząd przesunął spotkanie. Wiem, że to krótko. Daj znać, czy dacie radę, a jeśli nie, to co możecie dać do piątku. Pozdrawiam, Kierownik działu planowania”
-Twoja sytuacja: zamknięcie miesiąca, pełnego raportu do piątku nie zrobicie, wstępne liczby tak, innego terminu sam nie obiecasz.
-
-### 2b. Notatka ze spotkania (dla osób bez własnego zadania)
-
-Próba 1: wklej notatkę i poproś jednym zdaniem, np. „Zrób z tego podsumowanie”. Próba 2: nowa rozmowa, gotowy prompt poniżej, a pod nim ta sama notatka.
-
-Notatka (wymyślona):
 ```
-spotkanie chaptera, pon 9:00
+Kontekst: ustalenia z dzisiejszego spotkania zespołu; czytają też osoby, których nie było.
+Forma: krótki mail, trzy punkty: co ustalono, kto co robi, do kiedy.
+Zasady: tylko to, co jest w notatkach; czego nie wiadomo, oznacz „do ustalenia”.
+Cel: po przeczytaniu każdy wie, co robi do czwartku.
+
+Notatki ze spotkania (zmyślone):
+spotkanie zespołu, pt 15:00
 - Ania (produkt) chce przesunąć wdrożenie o tydzień?? czeka na decyzję klienta
 - Marek: testy regresji, ile zajmą – do środy da znać
 - ryzyko: moduł płatności, ostatnio 2 błędy po wdrożeniu
@@ -41,64 +35,71 @@ spotkanie chaptera, pon 9:00
 - pytanie: czy robimy demo dla zarządu przed czy po wdrożeniu
 ```
 
-Gotowy prompt (zachowaj go, przyda się po każdym spotkaniu):
-```
-Kontekst: poniżej jest transkrypcja spotkania [nazwa zespołu] z [data]. Notatkę przeczytają też osoby, których na spotkaniu nie było, więc pisz tak, żeby zrozumiały ją bez kontekstu.
-
-Forma:
-1. Podsumowanie w trzech zdaniach.
-2. Decyzje: lista, jedna decyzja w linijce.
-3. Zadania: tabela z kolumnami „co”, „kto”, „do kiedy”.
-4. Pytania otwarte: lista.
-5. Szkic maila do uczestników: temat i treść, najwyżej 150 słów, ton rzeczowy, na końcu tabela zadań.
-
-Zasady:
-- Używaj tylko tego, co padło w transkrypcji. Nie dopowiadaj.
-- Jeśli nie wiadomo, kto albo do kiedy, wpisz „do ustalenia”. Nie zgaduj osób ani dat.
-- Nie cytuj rozmów prywatnych i dygresji niezwiązanych z tematem spotkania.
-- Jeśli coś w transkrypcji jest niejasne, dopisz to do pytań otwartych.
-
-Oczekiwanie: po przeczytaniu maila każdy uczestnik wie, co robi do następnego spotkania i do kiedy.
-
-Transkrypcja:
-[wklej tutaj]
-```
-
-### 2c. Po kroku 3: jedna linijka
-
-Wklej na czat jedną linijkę ze swojej drugiej prośby, która zrobiła największą różnicę. Bez nazw własnych.
-
-## 3. Minuta 26: karta na jutro
+## Pokaz 3: uwagi (minuta 10:45)
 
 ```
-Cztery pytania przed wysłaniem prośby do AI:
-1. Dla kogo i po co?
-2. Jak ma wyglądać?
-3. Czego nie wolno?
-4. Po czym poznam, że gotowe?
+Uwaga 1: zacznij od decyzji, która czeka na czwartek.
+Uwaga 2: krócej, każdy punkt w jednym zdaniu.
+```
 
-Szablon (skopiuj i wypełnij luki swoim jutrzejszym zadaniem):
-Napisz ____ dla ____, żeby ____.
+Czat do sali: Jaką uwagę dałbyś teraz?
+
+## Ćwiczenie (minuta 15:00)
+
+Twoje zadanie, jedna rozmowa (9 minut). Copilot Chat: zakładka Copilot w Teams albo copilot.cloud.microsoft, konto firmowe.
+Zasada danych na dziś: bez nazwisk, danych klientów, ocen pracowników i umów.
+1. Wybierz proste zadanie z dzisiaj: mail, agenda, skrót dokumentu, notatka. Napisz do Copilota jedno zdanie, jak zwykle.
+2. W tej samej rozmowie dopisz cztery części prośby, każdą w osobnej linijce. Skopiuj i wypełnij:
+Kontekst: dla kogo i po co? ____
+Forma: jak ma wyglądać? ____
+Zasady: czego nie wolno? ____; czego nie wiesz, napisz „do ustalenia”.
+Cel: po czym poznasz, że gotowe? ____
+3. Przeczytaj odpowiedź i daj co najmniej dwie uwagi, w tej samej rozmowie.
+4. Sprawdź wynik tak, jak wymaga tego zadanie (mail: oczami adresata; liczby: ze źródłem). Zagłosuj w ankiecie: lepszy, tak samo czy gorszy od tego, co w tym czasie napisałbyś sam?
+
+Nie masz zadania? Odpowiedz na ten mail (zmyślony):
+„Cześć, potrzebuję raportu kwartalnego z Waszego działu do piątku zamiast do środy przyszłego tygodnia, bo zarząd przesunął spotkanie. Wiem, że to krótko. Daj znać, czy dacie radę, a jeśli nie, to co możecie dać do piątku. Pozdrawiam, Kierownik działu planowania”
+Twoja sytuacja: zamknięcie miesiąca, pełnego raportu do piątku nie zrobicie, wstępne liczby bez komentarza tak, innego terminu sam nie obiecasz.
+
+## Wynik sali (minuta 24:00)
+
+Napiszcie jednym zdaniem: jaka uwaga zmieniła u Was najwięcej? A jeśli AI przegrało: dlaczego? Bez nazw własnych; kto nie chce, nie pisze.
+
+## Karta (minuta 26:00)
+
+```
+Na jutro: jedno zadanie dziennie
+1. Jasne oczekiwania, precyzyjna komunikacja: kontekst, forma, zasady, cel.
+2. Iterowanie: przeczytaj i powiedz, co poprawić, w tej samej rozmowie.
+3. Sprawdzenie: tak, jak wymaga tego zadanie.
+
+Do skopiowania:
+Kontekst: ____ dla ____, żeby ____.
 Forma: ____.
-Nie ____. Czego nie wiesz, oznacz „do ustalenia”.
-Gotowe, gdy ____.
-
-Zasada: oceniaj po trzeciej próbie, nie po pierwszej.
+Zasady: nie ____; czego nie wiesz, napisz „do ustalenia”.
+Cel: gotowe, gdy ____.
 ```
 
-## 4. Minuta 27: dalej na własną rękę
+Czat: Jakie zadanie jutro?
 
-Bezpłatnie, na start (więcej w ściądze po spotkaniu):
+## 6. Wiadomość po spotkaniu (tego samego dnia)
+
+Dziękuję za dzisiejsze pół godziny. W załączniku jedna strona na ten tydzień (po-szkoleniu.pdf): karta na jutro, cztery części prośby z przykładami, jak sprawdzać wynik, przykład całej rozmowy i materiały na dalej.
+
+Zadanie na tydzień: codziennie jedno zwykłe zadanie prowadź jako rozmowę z Copilotem i sprawdź wynik. W piątek jedno kliknięcie w ankiecie: AI wygrało, remis albo przegrało z pisaniem samemu [link do piątkowej ankiety]. Przypomnę w piątek rano.
+
+Dalej na własną rękę (bezpłatnie):
 - Microsoft Learn, ścieżka o Copilot Chat (PL/EN): https://learn.microsoft.com/pl-pl/training/paths/explore-microsoft-365-copilot-business-chat
 - Elements of AI, kurs po polsku: https://www.elementsofai.pl/
-- AI CODZIENNIE, podcast 3–4 min (PL): https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig
+- AI CODZIENNIE, podcast 3–4 min (PL; czyta go sklonowany głos): https://rephonic.com/podcasts/ai-codziennie-czyli-co-slychac-w-sztucznej-intelig
 - Hard Fork, podcast (EN): https://podcasts.apple.com/us/podcast/id1528594034
 - Terence Tao w Numberphile, „No More Heroes”, 20 min (EN): https://www.youtube.com/watch?v=bAnwMdfcMVw
 - prof. Andrzej Dragan w didaskaliach, rozmowa (PL): https://www.youtube.com/watch?v=QalHlv3LbuY
 - Will AI Make Work Obsolete?, debata (EN): https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work
-- Czy sztuczna inteligencja pomoże Polsce?, panel (PL): https://www.youtube.com/watch?v=xioRP0tHigU
-Ankieta: po który sięgniesz najpierw? (kurs Microsoft, Elements of AI, podcast, wywiad, debata, żaden)
+- Czy sztuczna inteligencja pomoże Polsce?, panel z 2023 r. (PL): https://www.youtube.com/watch?v=xioRP0tHigU
 
-## 5. Minuta 29: ankieta „po” i co dalej
+Zapisy na 01 AI 101 (jak działa AI i gdzie się myli): [link do zapisów]. Odpowiedzi na pytania z czatu: poniżej.
 
-Trzy pytania, minuta (ankieta w spotkaniu). Ten tydzień: jedno zwykłe zadanie dziennie, trzy próby. Chcesz więcej: zapisy na 01 AI 101 (link w wiadomości po spotkaniu). Ściągę z linkami wyślemy po spotkaniu.
+## 7. Przypomnienie w piątek rano
+
+Dzień dobry! Jedno kliknięcie: w tym tygodniu AI wygrało, zremisowało czy przegrało z pisaniem samemu? [link do piątkowej ankiety]. Jedno zdanie w komentarzu, przy jakim zadaniu, bardzo pomoże.

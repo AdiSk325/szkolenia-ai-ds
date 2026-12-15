@@ -51,7 +51,7 @@ class KosztProby(ScenaCyklu):
 | `hak(zdanie, pytanie)` | pierwsze zdanie pisane litera po literze, opcjonalnie pytanie pod nim |
 | `puenta(linia1, linia2, czekaj)` | czyści kadr, dwie linie puenty; `czekaj` steruje długością beatu |
 | `dymek`, `karta`, `znacznik`, `licznik`, `kropki`, `cel`, `os`, `tytul` | elementy kadru w palecie projektu |
-| `PanelProsby(start)` + `.dodaj(kubelek, tresc)` | prośba rośnie o linie z kubełkami: kontekst, forma, zasady, oczekiwanie |
+| `PanelProsby(start)` + `.dodaj(czesc, tresc)` | prośba rośnie o linie z częściami prośby: kontekst, forma, zasady, oczekiwanie |
 | `PasekJakosci()` + `.ustaw(f)` | pasek od koralu przez bursztyn do mięty |
 | `wyczysc()` | wygasza wszystko oprócz podpisu |
 

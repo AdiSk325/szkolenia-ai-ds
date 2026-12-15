@@ -37,6 +37,7 @@ Pliki jednej animacji: `moduly/NN-*/animacje/<slug>/` z `scenariusz.md` (źród�
 1. Ustaw status `do akceptacji` i pokaż trenerowi scenariusz: tabelę beatów i najwyżej trzy pytania (np. dwie wersje puenty do wyboru). W projekcie Claude możesz dać go jako dokument do komentowania; źródłem prawdy zostaje `scenariusz.md`, więc każdą uwagę przenieś do repo.
 2. Każdą uwagę zapisz w tabeli „Uwagi i decyzje” (data, wersja, beat, uwaga, co zmieniono), popraw scenariusz, podbij wersję, uruchom kontrolę i pokaż tylko zmienione beaty.
 3. Status `zaakceptowany` ustawiasz dopiero po wyraźnym „OK” trenera dla tej wersji. Bez tego nie renderujesz nic, nawet podglądu; skrypt podglądu tego pilnuje.
+4. **Zmiana zamówiona przez trenera** (np. dał obrazy do konkretnego beatu i powiedział, co mają pokazać): wprowadzasz ją w nowej wersji scenariusza z wpisem w dzienniku decyzji „zmiana zlecona przez trenera (data, jego słowa)” i zostawiasz status `zaakceptowany`, więc wolno zrobić podgląd 480p. Wszystko, co dodajesz od siebie poza zamówieniem (inna kolejność, nowy napis), wypisujesz w pytaniach do trenera przy planszy kadrów; render 1080p dopiero po jego akceptacji kadrów.
 
 ## Etap 3. Scena i podgląd
 
