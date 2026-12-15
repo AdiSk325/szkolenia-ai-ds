@@ -1,0 +1,40 @@
+{
+  "skill_name": "dobor-grafik",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Znajdź prawdziwe, apetyczne zdjęcie tortu dwupiętrowego na slajd kick-offu zamiast renderu.",
+      "expected_output": "grafiki.yaml z 3–5 kandydatami i kontaktówka do wyboru",
+      "files": [],
+      "expectations": [
+        "Kadr ma brief przed kandydatami",
+        "Każdy kandydat ma licencję z listy dozwolonych, autora, stronę i datę sprawdzenia przepisane z otwartej strony",
+        "Unsplash+ i obrazy z generatorów są w sekcji odrzucone z powodem",
+        "grafiki.py sprawdz kończy się bez błędów",
+        "Trener dostaje kontaktówkę i pytanie o wybór; skill nie pobiera nic przed wyborem"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Zrób mema na slajd o mieszaniu kubełków w promptach.",
+      "expected_output": "propozycja podstawy mema z domeny publicznej lub otwartej licencji i nasze jedno zdanie",
+      "files": [],
+      "expectations": [
+        "Podstawa mema ma licencję pozwalającą na zmiany (nie ND, nie NC)",
+        "Nie używa szablonu znanego mema ani klatki z filmu",
+        "Karta podaje zmiany: dodany tekst"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Wygeneruj obrazek robota przy biurku na slajd otwierający.",
+      "expected_output": "odmowa generowania i propozycja prawdziwego zdjęcia albo naszego schematu",
+      "files": [],
+      "expectations": [
+        "Nie generuje obrazu modelem",
+        "Wskazuje, że robot to banał stocka (oś nie_banal = 0)",
+        "Proponuje alternatywę zgodną z briefem kadru"
+      ]
+    }
+  ]
+}

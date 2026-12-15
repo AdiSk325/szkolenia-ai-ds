@@ -1,6 +1,6 @@
 # Skille projektu
 
-Dziesięć skilli, które prowadzą pracę nad cyklem szkoleń AI: od researchu, przez treść, ćwiczenia i prezentację, po audyt i przegląd oczami uczestnika i trenera. Zbudowane według otwartego standardu [Agent Skills](https://agentskills.io/specification), więc działają w Claude Code, Codex, Gemini CLI i Antigravity bez zmian.
+Piętnaście skilli, które prowadzą pracę nad cyklem szkoleń AI: od researchu, przez treść, ćwiczenia, grafiki, animacje i złożenie talii, po audyt i przegląd oczami uczestnika, trenera i krytyka wizualnego. Zbudowane według otwartego standardu [Agent Skills](https://agentskills.io/specification), więc działają w Claude Code, Codex, Gemini CLI i Antigravity bez zmian.
 
 ## Mapa
 
@@ -8,41 +8,16 @@ Dziesięć skilli, które prowadzą pracę nad cyklem szkoleń AI: od researchu,
                          orkiestrator-szkolen
             (stan → potok → delegowanie → bramki → PR)
                                  │
-   ┌──────────── wykonawcy ──────┼──────────────────┐            ┌──── bramki (czysty kontekst) ────┐
-   │ research-zrodel             │ tworca-cwiczen   │            │ audytor-materialow                │
-   │ redaktor-tresci             │ tworca-pptx      │  ───────▶  │ krytyk-uczestnika                 │
-   │ straznik-slownika           │ scenarzysta-wideo│  ◀───────  │ krytyk-trenera                    │
-   └─────────────────────────────┴──────────────────┘  raporty   └───────────────────────────────────┘
+   ┌──────────── wykonawcy ──────┼────────────────────┐          ┌──── bramki (czysty kontekst) ────┐
+   │ research-zrodel             │ tworca-cwiczen     │          │ audytor-materialow                │
+   │ redaktor-tresci             │ tworca-pptx        │  ─────▶  │ krytyk-uczestnika                 │
+   │ straznik-slownika           │ scenarzysta-wideo  │  ◀─────  │ krytyk-trenera                    │
+   │ identyfikacja-wizualna      │ rezyser-animacji   │          │ krytyk-wizualny (tylko obraz)     │
+   │ dobor-grafik                │ skladacz-talii     │          │                                   │
+   └─────────────────────────────┴────────────────────┘ raporty  └───────────────────────────────────┘
                                  │                         z ID kryteriów
                      docs/kryteria-jakosci.md  (jedno źródło reguł dla wszystkich)
 ```
-
-| Skill | Rola | Skrypty | Wynik |
-| --- | --- | --- | --- |
-| [orkiestrator-szkolen](orkiestrator-szkolen/SKILL.md) | wybiera potok, deleguje, pilnuje bramek | (używa `audyt.py --stan`) | gałąź, PR, wpis w historii edycji |
-| [research-zrodel](research-zrodel/SKILL.md) | nowe źródła, benchmark szkoleń, weryfikacja faktów przed edycją | (używa `audyt.py --zrodla`) | `materialy/zrodla.md`, `benchmark.md` |
-| [redaktor-tresci](redaktor-tresci/SKILL.md) | konspekt, agenda, plan slajdów, notatki, one-pagery | | konspekt i materiały |
-| [tworca-cwiczen](tworca-cwiczen/SKILL.md) | tworzy i weryfikuje ćwiczenia, klucze | `sprawdz_cwiczenie.py` | `cwiczenia/cw-*.md` |
-| [tworca-pptx](tworca-pptx/SKILL.md) | pptx z planu slajdów, kontrola pliku | `plan_do_specyfikacji.py`, `buduj_pptx.py`, `sprawdz_pptx.py` | `slajdy/vK/*.pptx` |
-| [scenarzysta-wideo](scenarzysta-wideo/SKILL.md) | scenariusze filmów do 5 minut | `czas_scenariusza.py` | `video/scenariusz.md`, `sceny.json` |
-| [straznik-slownika](straznik-slownika/SKILL.md) | żywy słownik pojęć | `sprawdz_slownik.py` | `docs/slownik.md` |
-| [audytor-materialow](audytor-materialow/SKILL.md) | bramka: kompletność i spójność | `audyt.py` | `przeglady/*-audyt.md` |
-| [krytyk-uczestnika](krytyk-uczestnika/SKILL.md) | bramka: szkolenie oczami uczestnika | (używa `audyt.py --pakiet uczestnik`) | `przeglady/*-krytyk-uczestnika.md` |
-| [krytyk-trenera](krytyk-trenera/SKILL.md) | bramka: próba generalna trenera zastępczego | (używa `audyt.py --pakiet trener`) | `przeglady/*-krytyk-trenera.md` |
-
-## Jak to działa
-
-**Stopniowe ujawnianie (progressive disclosure).** Agent na starcie zna tylko nazwy i opisy skilli (około 100 tokenów każdy). Pełny `SKILL.md` (do 500 linii, tu każdy poniżej 100) wczytuje dopiero, gdy prośba pasuje do opisu. Szczegóły (`references/`), szablony (`assets/`) i skrypty (`scripts/`) czyta lub uruchamia dopiero w kroku, który ich potrzebuje. Dlatego opisy mówią, kiedy skilla użyć i kiedy nie.
-
-**Jedno źródło reguł.** Kryteria jakości są w [docs/kryteria-jakosci.md](../../docs/kryteria-jakosci.md), z identyfikatorami (T1, D3, S2, C4…). Wykonawcy według nich piszą, bramki według nich oceniają i raportują ID. Żaden skill nie kopiuje reguł, więc zmiana reguły to zmiana jednego pliku.
-
-**Jeden parser modułu.** `audytor-materialow/scripts/audyt.py` zna strukturę modułu i jest używany przez orkiestratora (`--stan`), research (`--zrodla`) i krytyków (`--pakiet`). Skrypty innych skilli sprawdzają tylko swój typ pliku (pptx, ćwiczenie, słownik, scenariusz).
-
-**Skrypty jako pętla zwrotna.** To, co da się sprawdzić deterministycznie (czas agendy, rozmiar fontu, oznaczenie źródła, daty, linki), sprawdza skrypt, a nie model. Skill uruchamia skrypt, poprawia, uruchamia ponownie. Model zajmuje się tym, czego skrypt nie zobaczy.
-
-**Ocena oddzielona od wykonania.** Bramki tylko oceniają i działają w czystym kontekście (subagent albo nowa sesja), widząc tylko to, co widzi ich persona: krytyk uczestnika dostaje slajdy bez notatek i ćwiczenia bez klucza. Raporty trafiają do `moduly/NN-*/przeglady/`, a poprawki robią wykonawcy według ID.
-
-**Autonomia z hamulcami.** Orkiestrator może przejść cały potok sam, ale: najwyżej dwie rundy poprawek na bramkę, decyzje firmowe trafiają do `docs/pytania-otwarte.md`, praca kończy się pull requestem bez scalania.
 
 ## Potoki
 
@@ -50,14 +25,19 @@ Opisane w [orkiestrator-szkolen/references/potoki.md](orkiestrator-szkolen/refer
 
 ```
 research-zrodel → redaktor-tresci (konspekt) → straznik-slownika → tworca-cwiczen
-  → redaktor-tresci (plan slajdów, notatki) → [audytor] → tworca-pptx
+  → redaktor-tresci (plan slajdów, notatki) → [audytor] → dobor-grafik
+  → skladacz-talii (talia, kontaktówka) → [krytyk-wizualny] → tworca-pptx
   → [krytyk-uczestnika ‖ krytyk-trenera] → poprawki → one-pager → PR
 ```
 
 ## Dlaczego te dodatkowe skille
 
+- **skladacz-talii** i **krytyk-wizualny**: talia kick-offu v7 wyglądała jak wygenerowana, bo nikt nie oglądał jej jako obrazu. Kryteria sprawdzały tekst, a różnorodność kadrów (A5) tylko w tabeli planu. Składacz renderuje każdy slajd i mierzy układy na obrazie; krytyk wizualny dostaje wyłącznie obrazy, więc nie ocenia treści i nie broni slajdu, który „dobrze brzmi”.
+- **identyfikacja-wizualna**: styl żył w czterech miejscach (dokument, CSS, moduł Manim, talie) i rozjeżdżał się przy każdej talii. Skill ma jedną procedurę zmiany stylu w pięciu miejscach naraz i trzyma wzorce kadrów oraz akcent cyklu.
+- **rezyser-animacji**: render animacji trwa minuty, a poprawki po renderze mnożą ten czas. Skill przenosi rozmowę z trenerem na scenariusz i planszę kadrów z taniego podglądu, a skrypty pilnują, żeby nic nie renderowało się przed akceptacją. To inny format niż film z lektorem (`scenarzysta-wideo`): kilkadziesiąt sekund pod slajdem, bez głosu, z muzyką.
 - **straznik-slownika**: słownik jest wspólny dla wszystkich modułów i ma własne reguły (bez numerów wersji, polska nazwa pierwsza, kolumna „Moduł”). Bez właściciela rozjeżdża się z materiałami; pierwsze uruchomienie skryptu znalazło „Llama 3.1” w słowniku wbrew regule.
 - **scenarzysta-wideo**: krótkie filmy są stałym elementem kursu (pilot w module 01), mają własny format (sceny, narracja dla lektora, limit 5 minut) i własny potok renderowania.
+- **dobor-grafik**: obrazy generowane modelem wyglądały jak każda inna prezentacja, a piaskownica blokuje banki zdjęć. Skill rozdziela szukanie (działa wszędzie) od pobrania (komputer trenera albo poszerzona sieć), pilnuje licencji i podpisów (D7) i zostawia wybór obrazu trenerowi.
 - **Weryfikacja faktów** nie jest osobnym skillem, tylko trybem `research-zrodel`: szukanie i sprawdzanie źródeł to te same umiejętności i ten sam plik `zrodla.md`, a dwa skille o prawie tym samym opisie myliłyby agenta przy wyborze.
 
 ## Gdzie leżą i jak działają w narzędziach

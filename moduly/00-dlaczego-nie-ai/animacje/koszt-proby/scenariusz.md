@@ -1,17 +1,57 @@
-# Scenariusz: „Koszt próby” (około 93 s)
+# Scenariusz animacji: „Koszt próby”
 
-Do slajdu „Cukiernik pokaże Ci tort w sobotę”. Prowadzący mówi na żywo albo milczy, a pod animacją gra motyw cyklu. Schemat poglądowy: czasy i myśli cukiernika są wymyślone dla przykładu.
+| Pole | Wartość |
+| --- | --- |
+| Moduł | 00 |
+| Slajd | `koszt` (po kubełkach, przed blokiem z mailem) |
+| Klasa sceny | KosztProby |
+| Długość docelowa | 45 s |
+| Status | do akceptacji |
+| Wersja | 2 |
+| Muzyka | motyw cyklu, forma krótka, −32 LUFS |
 
-Przekaz: prośba to instrukcja dla wykonawcy; dobry prompt jak foremka wyznacza brzegi tego, co ma być zrobione. U cukiernika dopisujesz ją raz w tygodniu, przy AI co kilkanaście sekund.
+Status: `szkic` (piszę) → `do akceptacji` (trener czyta i komentuje) → `zaakceptowany` (wolno renderować) → `podgląd` (trener obejrzał kadry 480p i je przyjął) → `gotowy` (render 1080p z muzyką). Każda zmiana treści po akceptacji wraca do `do akceptacji` i podbija wersję.
 
-| Czas | Obraz | Narracja (opcjonalna) |
-| --- | --- | --- |
-| 0:00–0:06 | „Ile kosztuje poprawka?” | Ile kosztuje poprawka? |
-| 0:06–0:12 | Oś tygodnia, dymek „Poproszę tort.” w poniedziałek | W poniedziałek zamawiam tort. Jednym zdaniem. |
-| 0:12–0:36 | Kropka „cukiernik zgaduje” jedzie przez tydzień; co około 5 s nowa chmurka myśli: „Jaki tort? Biszkopt chyba.”, „Dla ilu osób? Weźmy na ośmioro.”, „Napis? Może „Sto lat”.”, „Orzechy pasują do wszystkiego.”, „Dinozaury? Nikt nie mówił.” | Cukiernik nie pyta. Zgaduje. Cały tydzień. |
-| 0:36–0:46 | Sobota: tort i koralowe błędy „na ośmioro, a gości dwanaścioro”, „orzechy w kremie”, „żadnego dinozaura”, „sobota: na poprawkę za późno” | W sobotę odbieram. Na poprawkę za późno. |
-| 0:46–0:78 | „AI: ta sama prośba, dopisywana w minutę”. Panel prośby zaczyna od „Poproszę tort.” i rośnie o cztery linie oznaczone kubełkami: kontekst, forma, zasady, oczekiwanie. Pasek jakości idzie od czerwieni przez żółć do zieleni, licznik 15/30/45/60 s, szkic tortu dostaje dinozaura, drugie piętro, „bez orzechów”, „Zosia 6”. Moje dymki: „Dorysuj dinozaura.”, „Wyżej, dwa piętra.” | Przy AI dopisuję prośbę na bieżąco. Kontekst, forma, zasady, oczekiwanie. Każda linia to część instrukcji. |
-| 0:78–0:86 | „prośba = instrukcja dla wykonawcy”, „cukiernia: jedna próba na tydzień · AI: poprawka co kilkanaście sekund” | Tam jedna próba na tydzień. Tu poprawka co kilkanaście sekund. |
-| 0:86–0:93 | Puenta: „Prompt to nie zaklęcie.”, „To foremka.”, „Wyznacza brzegi: AI zrobi to, co w środku, i nic poza nimi.” | Prompt to nie zaklęcie. To foremka: wyznacza brzegi tego, co ma być zrobione. Taką samą foremkę dostaje potem agent. |
+## Jedna myśl
 
-Render: `manim -qh scena.py KosztProby` (obraz `tort.jpg` obok sceny pochodzi z `materialy/obrazy/`). MP4 i wersja z muzyką leżą w plikach projektu, nie w repo.
+Po tej animacji uczestnik widzi, że u cukiernika poprawka kosztuje tydzień, a przy AI kilkanaście sekund, więc prośbę dopisuje się na bieżąco jak instrukcję dla wykonawcy.
+
+Puenta na ekranie: „Prompt to nie zaklęcie.” „To foremka.”
+
+Czego klip nie pokazuje: prawdziwego czatu, nazw narzędzi ani czasu odpowiedzi konkretnego modelu (czasy są poglądowe).
+
+## Beaty
+
+Czas w formacie `m:ss–m:ss`. Tekst na ekranie w cudzysłowach „…”, każdy napis osobno. Narracja jest opcjonalna (prowadzący mówi na żywo albo milczy pod muzyką).
+
+| ID | Czas | Obraz i ruch | Tekst na ekranie | Narracja (opcjonalna) | Muzyka |
+| --- | --- | --- | --- | --- | --- |
+| 01-hak | 0:00–0:04 | Pusty granat, pytanie pisane litera po literze na środku | „Ile kosztuje poprawka?” | Ile kosztuje poprawka? | wstęp |
+| 02-tydzien | 0:04–0:16 | Od lewej rysuje się oś tygodnia (pon → sob). Dymek „Poproszę tort.” w poniedziałek. Kropka „cukiernik” jedzie wzdłuż osi; nad nią po kolei trzy chmurki myśli, każda gaśnie przed następną | „Poproszę tort.” „Biszkopt chyba?” „Na ośmioro?” „Orzechy pasują do wszystkiego.” | Cukiernik nie pyta. Zgaduje. Cały tydzień. | motyw |
+| 03-sobota | 0:16–0:21 | Kropka dojeżdża do soboty, oś ciemnieje; pod nią koralowy napis | „Sobota: na poprawkę za późno.” | W sobotę na poprawkę jest za późno. | motyw |
+| 04-kontekst-forma | 0:21–0:29 | Oś tygodnia odjeżdża w górę i maleje. Po lewej panel prośby: pod „Poproszę tort.” dochodzą dwie linie z etykietami kubełków. Po prawej pasek jakości przechodzi z czerwieni w żółć, licznik 15 s, 30 s | „AI: ta sama prośba, dopisywana w minutę” „6-latka, dinozaury” „dwa piętra, 12 osób” | Przy AI dopisuję prośbę na bieżąco: kontekst, forma. | motyw |
+| 05-zasady-oczekiwanie | 0:29–0:36 | Dwie kolejne linie z etykietami kubełków; pasek dochodzi do zieleni, licznik 45 s, 60 s | „bez orzechów” „sobota 10:00, „Zosia 6”” | Zasady, oczekiwanie. Każda linia to część instrukcji. | motyw |
+| 06-porownanie | 0:36–0:40 | Pod osią i panelem jedno zdanie porównania, oba elementy przygasają | „Tydzień na próbę albo kilkanaście sekund.” | Tam tydzień na próbę. Tu kilkanaście sekund. | koda |
+| 07-puenta | 0:40–0:45 | Pusty kadr. Pierwsza linia w Inter; druga kursywą (Source Serif 4, kreda), wokół niej rysują się bursztynowe narożniki ramy | „Prompt to nie zaklęcie.” „To foremka.” | Prompt to nie zaklęcie. To foremka. | koda, wygaszenie |
+
+## Pytania do trenera
+
+1. Zdanie „Wyznacza brzegi: AI zrobi to, co w środku, i nic poza nimi.” było w klipie 90 s trzecią linią puenty. W 45 s proponuję je powiedzieć na żywo, a na ekranie zostawić dwie linie. Zgoda?
+2. Trzy chmurki cukiernika zamiast pięciu (wypadły „Napis?” i „Dinozaury?”). Która ma wrócić, jeśli któraś?
+
+## Uwagi i decyzje
+
+| Data | Wersja | Beat | Uwaga trenera | Co zmieniono |
+| --- | --- | --- | --- | --- |
+| 2026-12-14 | 1 | całość | Klip 90 s z myślami cukiernika i prośbą rosnącą o kubełki (komentarze do talii v7) | Wersja 1: około 93 s, w talii v7 i v8 do czasu akceptacji wersji 2 |
+| 2026-12-14 | 2 | całość | Animacje domyślnie 45 s, scenariusz przed renderem (decyzja trenera 20:11) | Skrót do 45 s: trzy chmurki zamiast pięciu, sobota w jednym beacie, porównanie w jednym zdaniu, puenta w dwóch liniach z akcentem cyklu (kursywa i narożniki ramy). `scena.py` jest jeszcze wersją 1; dostosuję go i zrobię podgląd 480p po akceptacji |
+
+## Render
+
+```bash
+python .agents/skills/rezyser-animacji/scripts/podglad.py moduly/00-dlaczego-nie-ai/animacje/koszt-proby            # 480p + kadry beatów
+python .agents/skills/rezyser-animacji/scripts/podglad.py moduly/00-dlaczego-nie-ai/animacje/koszt-proby --final     # 1080p30
+python .agents/skills/rezyser-animacji/scripts/muzyka_pod_klip.py <klip.mp4>                                          # motyw cyklu pod klip
+```
+
+MP4 nie trafia do repo; ostatni render leży w plikach projektu `szkolenia-ai/animacje/00-kick-off/`.

@@ -22,7 +22,7 @@ Po tym szkoleniu uczestnik spróbował AI w jednym prostym zadaniu ze swojego dn
 
 ## Jak to wygląda
 
-Zaczynamy od nagrania: ta sama prośba w trzech próbach. Potem 14 minut ćwiczenia na Twoim zadaniu i dwie anonimowe ankiety. Teza, którą sprawdzamy: „W prostym codziennym zadaniu trzecia próba, z zasadami, kontekstem, formą i oczekiwaniem, wygrywa częściej niż pierwsza.”
+Zaczynamy w cukierni: „Poproszę tort.” Ta sama rama wraca w mailu w Copilot Chat i w dowodzie z matematyki. Potem 10 minut ćwiczenia na Twoim zadaniu: najpierw jednym zdaniem, potem w czterech kubełkach, i jedna anonimowa ankieta. Teza, którą sprawdzamy: „W prostym codziennym zadaniu prośba rozpisana na kontekst, formę, zasady i oczekiwanie daje wynik, który częściej wyślesz bez poprawek niż wynik jednego zdania.” Wychodzisz z gotowym promptem do notatki ze spotkania i kartą czterech pytań.
 
 ## Gdzie AI nie pomaga
 
@@ -54,3 +54,5 @@ Bezpłatne materiały, od których warto zacząć po szkoleniu. Pełna lista: [b
 - **EN** [Will AI Make Work Obsolete? (Open to Debate)](https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work): obie strony sporu o AI i pracę
 
 Konspekt trenera: [moduly/00-dlaczego-nie-ai](../../moduly/00-dlaczego-nie-ai/README.md)
+
+_Zastrzeżenie: prywatne materiały autora. Styl wizualny jawnie opiera się na publicznej identyfikacji wizualnej Erste Group; treści i układy są pracą autora. To nie są oficjalne materiały Erste Group ani żadnej spółki z grupy._

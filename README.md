@@ -4,6 +4,8 @@ Repozytorium trenera. Zawiera plan cyklu 13 komplementarnych szkoleń o AI, od 3
 
 **Stan:** szkielet (grudzień 2026). Każdy moduł ma konspekt w wersji roboczej do dopracowania. Gotowe w pełni jest szkolenie 00 „Dlaczego (nie) AI?”: 30-minutowy kick-off dla wszystkich (prezentacja v5, notatki i materiały w `moduly/00-dlaczego-nie-ai/`). Każde szkolenie kończy się sekcją „Dalej na własną rękę” z [biblioteki materiałów otwartych](docs/materialy-otwarte.md).
 
+> **Zastrzeżenie.** To prywatne repozytorium autora. Styl wizualny (kolory, krój Inter, układy) jawnie opiera się na publicznej identyfikacji wizualnej Erste Group ([komunikat prasowy, 27.12.2022](https://www.erstegroup.com/en/news-media/press-releases/2022/12/27/new-brand-identity-erste-group)). Treści, układy i pomysły na szkolenia są prywatną pracą autora. To nie są oficjalne materiały Erste Group ani żadnej spółki z grupy i nie wyrażają ich stanowiska. Nie używamy logo ani innych znaków firmowych.
+
 ## Od czego zacząć
 
 | Plik | Po co |

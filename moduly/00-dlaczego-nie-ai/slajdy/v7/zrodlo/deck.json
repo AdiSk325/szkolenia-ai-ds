@@ -41,7 +41,8 @@
     "sep-app",
     "copilot",
     "cykl",
-    "zrodla"
+    "zrodla",
+    "autorzy-grafik"
   ],
   "sections": {
     "s1": {
@@ -61,7 +62,7 @@
       "start": "cwiczenie"
     },
     "s5": {
-      "description": "Appendix: narzędzie, cykl i źródła.",
+      "description": "Appendix: narzędzie, cykl, źródła i autorzy grafik.",
       "start": "sep-app"
     }
   },

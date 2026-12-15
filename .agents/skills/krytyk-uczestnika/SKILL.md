@@ -39,7 +39,7 @@ Sprawdzaj szczególnie: pierwszą minutę (U1), każdą instrukcję ćwiczenia w
 
 Sprawdź atrakcyjność (grupa A), bo nuda jest najczęstszym powodem, dla którego uczestnik online odpływa:
 
-- **Przewidywalność (A5):** po obejrzeniu czterech pierwszych slajdów zapisz, czego spodziewasz się dalej. Potem sprawdź. Jeśli zgadłeś resztę, to uwaga ważna.
+- **Przewidywalność (A5):** po obejrzeniu czterech pierwszych slajdów zapisz, czego spodziewasz się dalej. Potem sprawdź. Jeśli zgadłeś resztę, to uwaga ważna. Jeśli talia ma `slajdy/vK/kontrola/kontaktowka.jpg` i zrzuty slajdów, oglądaj je, a nie tylko HTML: uczestnik widzi obraz. Czytelność na pół ekranu (U6) oceniaj na zrzucie zmniejszonym do 960×540.
 - **Wątek (A1, A6):** czy po szkoleniu umiem jednym zdaniem powiedzieć, o czym była ta historia? Czy metafora wraca w kulminacji i na końcu, czy znika po wstępie?
 - **Mówienie (A2):** zaznacz w przejściu każdy odcinek, w którym tylko słucham dłużej niż 15 minut, i każde 5 minut bez pytania do mnie.
 - **Obietnica i wynos (A3, A4):** czy w pierwszych 3 minutach widzę swój problem? Czy wychodzę z czymś, czego użyję jutro rano (prośba, pytania do zespołu, szablon), i czy zacząłem to wypełniać na szkoleniu?

@@ -1,0 +1,26 @@
+{
+  "title": "Wzorce kadrów cyklu",
+  "faces": {
+    "inter": {
+      "family": "Inter",
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+    },
+    "serif": {
+      "family": "Source Serif 4",
+      "href": "https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@1,8..60,400;1,8..60,500;1,8..60,600&display=swap"
+    }
+  },
+  "order": [
+    "01-scena",
+    "02-pytanie",
+    "03-zdjecie",
+    "04-cytat",
+    "05-os-czasu",
+    "06-przed-i-po",
+    "07-liczba",
+    "08-schemat",
+    "09-kartka",
+    "10-kroki"
+  ],
+  "sections": {}
+}

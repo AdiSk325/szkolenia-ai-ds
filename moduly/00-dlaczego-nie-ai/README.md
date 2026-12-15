@@ -1,17 +1,17 @@
 # 00. Dlaczego (nie) AI?
 
-Konspekt trenera. Wersja 7 (2026-12-13): 30-minutowy kick-off dla wszystkich zainteresowanych pracowników, przebudowany jako jedna opowieść z metaforą tortu w cukierni i trzema animacjami. Prezentacja: [slajdy/v7](slajdy/v7/) i wersja żywa w Claude: https://claude.ai/artifact/8wGSC5hG6TmxS11Uo7otat. Szkielet fabuły: [materialy/szkielet-fabuly-v7.md](materialy/szkielet-fabuly-v7.md). Materiał dla uczestników po szkoleniu: [materialy/po-szkoleniu.md](materialy/po-szkoleniu.md). Poprzednie wersje: [slajdy/v6](slajdy/v6/) (ta sama treść, układ bez opowieści), [slajdy/v4](slajdy/v4/) (60 min dla Chapter Leaderów).
+Konspekt trenera. Wersja 8 (2026-12-14; treść z wersji 7 z 2026-12-13): 30-minutowy kick-off dla wszystkich zainteresowanych pracowników, przebudowany jako jedna opowieść z metaforą tortu w cukierni i trzema animacjami. Prezentacja: [slajdy/v8](slajdy/v8/) (ta sama treść co v7 w stylu z akcentem cyklu, złożona ze wzorców kadrów) i wersja żywa w Claude: https://claude.ai/artifact/DKHmKjHhm79Skps66BzfaR; poprzednia [slajdy/v7](slajdy/v7/): https://claude.ai/artifact/8wGSC5hG6TmxS11Uo7otat. Szkielet fabuły: [materialy/szkielet-fabuly-v7.md](materialy/szkielet-fabuly-v7.md). Materiał dla uczestników po szkoleniu: [materialy/po-szkoleniu.md](materialy/po-szkoleniu.md). Poprzednie wersje: [slajdy/v6](slajdy/v6/) (ta sama treść, układ bez opowieści), [slajdy/v4](slajdy/v4/) (60 min dla Chapter Leaderów).
 
 | | |
 | --- | --- |
 | Poziom | Start |
 | Ścieżki | wejście do wszystkich ścieżek (A, B, C, D, E); otwarte także dla osób, które nie zapiszą się na cykl |
 | Czas | 30 min |
-| Forma | online (Teams), opowieść z trzema animacjami, jedno ćwiczenie przy własnym komputerze, trzy anonimowe ankiety; mówienia około 16 minut, najdłuższy odcinek 11 minut |
+| Forma | online (Teams), opowieść z trzema animacjami, jedno ćwiczenie przy własnym komputerze, cztery krótkie ankiety (jedna w ćwiczeniu); mówienia około 16 minut, najdłuższy odcinek 11 minut |
 | Liczba osób | bez limitu; powyżej 40 osób ze współprowadzącym, który czyta czat |
 | Wymagania wstępne | nic; firmowe konto w Copilot Chat |
 | Narzędzia i dostępy | Copilot Chat (bez dodatkowej licencji), Teams z ankietami |
-| Status | v7 do akceptacji trenera; przed pierwszą edycją nagranie pokazu i linki (lista w „Pytania otwarte”) |
+| Status | v8 do akceptacji trenera (kontaktówka `slajdy/v8/kontrola/kontaktowka.jpg`, scenariusze animacji 45 s); przed pierwszą edycją nagranie pokazu i linki (lista w „Pytania otwarte”) |
 | Fakty o narzędziach sprawdzone | 2026-12-13; powtórzyć tydzień przed edycją |
 
 ## Po tym szkoleniu uczestnik…
@@ -30,7 +30,7 @@ Osoba z dowolnego działu, która widziała kilka filmów o AI, ma firmowe konto
 
 Uczestnik potrafi:
 
-1. zrobić jedno proste zadanie z dnia w Copilot Chat w trzech próbach: prośba, poprawka, prośba z zasadami, kontekstem, formą i oczekiwaniem
+1. zrobić jedno proste zadanie z dnia w Copilot Chat w kolejnych próbach: najpierw jednym zdaniem, potem w nowej rozmowie z kontekstem, formą, zasadami i oczekiwaniem (na sali dwie próby, w tygodniu po szkoleniu trzy)
 2. ocenić wynik według reguły „Spróbuj z AI. Zostań, jeśli wygrywa” i nazwać jedną sytuację, w której świadomie nie użyje AI
 3. wybrać z pięciu kategorii (dostawcy, kursy, podcasty, wywiady, debaty) jeden bezpłatny materiał, od którego zacznie szukać dalej
 
@@ -66,7 +66,7 @@ Jeden wątek (kryteria A1–A8): oceniamy AI po pierwszym zdaniu, a dobra odpowi
 
 | # | Ćwiczenie | Czas | Forma | Sprawdza cel |
 | --- | --- | --- | --- | --- |
-| 1 | [Twoje zadanie, ta sama rama](cwiczenia/cw-01-trzy-proby.md) (przebieg na kick-off v7 w notatce slajdu i w [tekstach do czatu](materialy/teksty-do-czatu.md)) | 10 min | indywidualnie, porównanie na czacie | 1, 2 |
+| 1 | [Twoje zadanie, ta sama rama](cwiczenia/cw-01-trzy-proby.md) (ta sama wersja w notatce slajdu 12 i w [tekstach do czatu](materialy/teksty-do-czatu.md), bloki 2a–2c) | 10 min | indywidualnie, porównanie na czacie | 1, 2 |
 
 ## Kąt lidera
 
@@ -117,16 +117,16 @@ Wędka dla zainteresowanych (kryterium T9). Ten moduł jest wejściem do cyklu, 
     - „po” (minuta 0:28, 3 pytania): jak pewnie czujesz się w pracy z AI (1–5); czy w tym tygodniu zrobisz trzy próby przy zwykłym zadaniu (tak, może, nie); ocena spotkania (1–5) i jedno zdanie, co zmienić
     - po 30 dniach: dwa pierwsze pytania „przed” jeszcze raz
 - Ankieta w trakcie (cel 3): „Po który materiał sięgniesz najpierw?” z odpowiedziami: kurs Microsoft, Elements of AI, podcast, wywiad, debata, żaden
-- Ćwiczenie sprawdzające tezę: dwie anonimowe ankiety w ćwiczeniu 1 (pierwsza i trzecia próba); wynik zbiorczy zapisany w „Historii edycji”
+- Ćwiczenie sprawdzające tezę: jedna anonimowa ankieta w ćwiczeniu 1 („Który wynik wyślesz bez poprawek?”: próba 1, próba 2, remis, żaden); wynik zbiorczy zapisany w „Historii edycji”
 - Miara po 30 dniach: odsetek uczestników, którzy deklarują użycie AI w zwykłym zadaniu co najmniej raz w tygodniu i oceniają po więcej niż jednej próbie; liczba zapisów na 01 z tej edycji
 
 ## Przygotowanie trenera
 
 - Tydzień przed: sprawdzić fakty o Copilot Chat (notatki slajdu „gdzie-nie” i appendix „copilot”) i status historii z Riemannem; sprawdzić, czy linki z sekcji „Dalej na własną rękę” działają (pozycje starsze niż 90 dni sprawdza `research-zrodel`).
 - Zaproszenie: jedno zdanie celu, prośba o przyniesienie jednego prostego zadania z dnia (mail, agenda, skrót dokumentu) bez nazwisk i danych klientów, informacja, że potrzebne jest firmowe konto w Copilot Chat.
-- Dzień wcześniej: test nagrania pokazu w udostępnianiu ekranu Teams z dźwiękiem; Copilot Chat zalogowany w przeglądarce (plan B); pięć ankiet przygotowanych w spotkaniu Teams, w kolejności: „przed” (3 pytania, minuta 0), „Próba 1” i „Próba 3” (wygrywa, remis, przegrywa; anonimowe, minuty 13 i 19), „Po który materiał sięgniesz najpierw?” (minuta 26), „po” (3 pytania, minuta 28).
-- Jedno nagranie według [scenariusza nagrania v5](materialy/nagranie-v5.md).
-- Teksty do wklejenia w czacie, w kolejności: [teksty-do-czatu.md](materialy/teksty-do-czatu.md) (ankieta „przed”, ćwiczenie z przykładem i mailem, materiały „dalej”, ankieta „po” i zapisy).
+- Dzień wcześniej: test dźwięku klipów w udostępnianiu ekranu Teams (udostępnij z dźwiękiem; klipy grają w artefakcie Claude, w lokalnym HTML i PDF są tylko plakaty); Copilot Chat zalogowany w przeglądarce (plan B); cztery ankiety przygotowane w spotkaniu Teams, w kolejności: „przed” (3 pytania, minuta 0), „Który wynik wyślesz bez poprawek?” (próba 1, próba 2, remis, żaden; anonimowa, minuta około 21), „Po który materiał sięgniesz najpierw?” (minuta 27), „po” (3 pytania, minuta 29).
+- Talia v8 nie ma nagrania pokazu: narzędzie pokazuje ćwiczenie. Scenariusz nagrania z v5 ([nagranie-v5.md](materialy/nagranie-v5.md)) zostaje jako opcja, jeśli zdecydujesz się na pokaz (pytania otwarte).
+- Teksty do wklejenia w czacie, w kolejności: [teksty-do-czatu.md](materialy/teksty-do-czatu.md) (ankieta „przed”, ćwiczenie w trzech blokach: instrukcja z mailem, notatka ze spotkania z gotowym promptem, linijka po porównaniu; karta na jutro, materiały „dalej”, ankieta „po” i zapisy).
 - Po spotkaniu: wiadomość do uczestników ze [ściągą w PDF](materialy/sciaga-00.pdf) (linki są pełnymi adresami) i odpowiedziami na pytania z czatu.
 - Zasada danych na dziś, dopóki dział bezpieczeństwa nie zatwierdzi zasad zielone, żółte, czerwone: bez nazwisk, danych klientów, ocen pracowników i umów; w razie wątpliwości mail ćwiczeniowy.
 - Powyżej 40 osób: współprowadzący czyta czat, wkleja teksty i uruchamia ankiety.
@@ -134,7 +134,7 @@ Wędka dla zainteresowanych (kryterium T9). Ten moduł jest wejściem do cyklu, 
 ## Materiały
 
 - Plan slajdów: [slajdy/README.md](slajdy/README.md)
-- Prezentacja: [slajdy/v6/](slajdy/v6/) (HTML, PDF, notatki prowadzącego, źródło w `zrodlo/`)
+- Prezentacja: [slajdy/v8/](slajdy/v8/) (HTML, PDF, notatki prowadzącego, kontrola obrazu w `kontrola/`, źródło w `zrodlo/`)
 - Ćwiczenie: [cwiczenia/cw-01-trzy-proby.md](cwiczenia/cw-01-trzy-proby.md)
 - Mail ćwiczeniowy: [materialy/mail-cwiczeniowy.md](materialy/mail-cwiczeniowy.md); notatka z poprzedniej wersji: [materialy/notatka-cwiczeniowa.md](materialy/notatka-cwiczeniowa.md)
 - Ściąga dla uczestnika: [materialy/sciaga-00.md](materialy/sciaga-00.md)
@@ -146,8 +146,8 @@ Wędka dla zainteresowanych (kryterium T9). Ten moduł jest wejściem do cyklu, 
 | Ryzyko | Plan B |
 | --- | --- |
 | Nagranie pokazu nie działa albo go nie ma | Pokaz na żywo w Copilot Chat na mailu ćwiczeniowym, te same trzy prośby z notatek slajdu; jeśli i to zawiedzie, slajd z trzema prośbami i opowiedziany wynik w dwóch zdaniach |
-| Start opóźniony o 5 minut | Riemann jednym zdaniem, slajd z cytatem Tao pominięty, granica jednym przykładem; ćwiczenie i wędka w całości |
-| Start opóźniony o 10 minut | Pokaz tylko jako slajd z trzema prośbami (bez nagrania), Riemann jednym zdaniem, cytat Tao pominięty, granica pominięta (zasada danych w instrukcji ćwiczenia), ćwiczenie bez próby 2 (10 min), wędka jako link w czacie i 30 s ankiety |
+| Start opóźniony o 5 minut | Animacja „Zostać czy odpuścić” pominięta, Riemann jednym zdaniem (bez osi czasu), granica jednym przykładem; ćwiczenie i wędka w całości |
+| Start opóźniony o 10 minut | Animacje „Przestrzeń odpowiedzi” i „Zostać czy odpuścić” pominięte (zdanie puenty powiedziane przy następnym slajdzie), Riemann jednym zdaniem, granica pominięta (zasada danych w instrukcji ćwiczenia), ćwiczenie bez próby 3 i z omówieniem skróconym do wyniku ankiety, wędka jako link w czacie |
 | Pokaz idzie na żywo zamiast z nagrania (3–4 min) | Riemann skrócony do 2 minut (bez pytania do czatu); reszta bez zmian |
 | Spotkanie jako town hall (bez ankiet w spotkaniu i z ograniczonym czatem) | Ankiety jako jeden formularz Forms z linkiem w Q&A, z pięcioma sekcjami; teksty do czatu wklejane w Q&A przez współprowadzącego; omówienie ćwiczenia na wynikach formularza |
 | „U nas AI jest zakazane” albo „mój dział nie ma dostępu” | Nie rozstrzygamy na sali zasad działu: obowiązują zasady Twojego działu. Ćwiczenie możesz zrobić na mailu ćwiczeniowym albo tylko napisać trzy prośby i zobaczyć wynik trenera. Pytanie trafia do listy pytań otwartych dla działu bezpieczeństwa |
@@ -183,3 +183,7 @@ Wędka dla zainteresowanych (kryterium T9). Ten moduł jest wejściem do cyklu, 
 | 2026-12-14 | komentarze właściciela do talii v7 | | | Okładka i tort wyglądały sztucznie; brak ostrzeżenia przed mieszaniem kubełków; w animacjach słupki zamiast widocznej, rosnącej prośby | Realistyczne rendery dwupiętrowego tortu (`materialy/obrazy/`), slajd „kubełki” z memem o napisie na torcie, zamówienie bez słowa „napis”; „Koszt próby” z myślami cukiernika i prośbą rosnącą o kubełki, „Przestrzeń odpowiedzi” w tym samym wzorcu; puenty: prompt to instrukcja dla wykonawcy, także dla agenta |
 | 2026-12-14 | uwaga właściciela | | | Slajdy „Ten sam mail, trzy razy” i „Ile słów” nic nie wnosiły, a matematyka nie łączyła się z resztą; ankiety wyniku były niejasne | Trzy bloki tej samej ramy: tort (puenta „Prompt to foremka”), mail w Copilot Chat w Teams z gotowym promptem do notatki ze spotkania (`materialy/prompt-notatka-ze-spotkania.md`), matematyka (Riemann, Tao, cztery etapy) i slajd „Jedna rama. Trzy skale.”; ćwiczenie przepisane na „Twoje zadanie, ta sama rama”, slajd wyniku ankiet usunięty |
 | 2026-12-14 | uwaga właściciela | | | Tao i Riemann na dwóch slajdach rozbijały chronologię | Jeden slajd „riemann”: po lewej Tao (październik), po prawej oś czasu dowodu (17 mln linii, 25.11 skrócony do ok. 76 tys., 7.12 zapowiedź ośmiu kolejnych problemów); źródła w stopce, w appendixie i w `materialy/zrodla.md` |
+| 2026-12-14 | pilot doboru grafik | | | Rendery 3D tortu są poprawne, ale nie dają realizmu i apetytu, których chce właściciel | `materialy/grafiki.yaml`: pięć prawdziwych zdjęć tortu dwupiętrowego z otwartą licencją (Pexels, Unsplash) do wyboru w kontaktówce; po wyborze zdjęcie zastąpi render (skill `dobor-grafik`, D7) |
+| 2026-12-14 | wybór właściciela | | | Rendery 3D i ciemne tła były mało prawdziwe; właściciel wybrał pięć zdjęć na otwartej licencji | v7: prawdziwe zdjęcia z Unsplash na slajdach tort, „Poproszę tort.”, mail w Teams, Riemann i klamra (tła przyciemnione kolorem granatu); nowy slajd „Autorzy grafik” w appendixie; podpisy w `materialy/zrodla.md` |
+| 2026-12-14 | decyzja właściciela | | | Styl może jawnie opierać się na publicznej identyfikacji wizualnej Erste Group, pod warunkiem że nikt nie weźmie materiałów za oficjalne | Zastrzeżenie na slajdzie „Autorzy grafik” (prywatne materiały autora, styl jawnie zapożyczony, nie są to oficjalne materiały Erste Group), w README repo, w docs/styl-wizualny.md i AGENTS.md; nadal bez logo i znaków firmowych |
+| 2026-12-14 | prośba właściciela: nowe skille i lżejsza kolorystyka | | | Talia v7 wyglądała jak wygenerowana: nikt nie oglądał jej jako obrazu, układy się powtarzały, mieszały się trzy języki obrazu (zdjęcia, rendery 3D, karty) | v8 jako nowa talia (v7 zostaje): każdy slajd ze wzorca kadru, akcent cyklu „kreda na granacie” (narożniki ramy, siatka kropek, kursywa Source Serif 4, jasna kartka najwyżej raz na akt), kubełki jako kartka zamówienia zamiast renderów; złożona i sprawdzona skillem `skladacz-talii` (kontaktówka, 15 układów na 17 slajdów, bez nakładań), ocena skillem `krytyk-wizualny`; scenariusze animacji 45 s do akceptacji |

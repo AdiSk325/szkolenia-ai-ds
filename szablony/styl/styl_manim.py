@@ -28,7 +28,12 @@ BURSZTYN = "#FFB547"      # cel, „ta odpowiedź, której potrzebujesz”
 MIETA = "#3DD9A8"         # wygrywa, działa
 KORAL = "#FF7A66"         # przegrywa, ryzyko, uwaga
 
+# Akcent cyklu „kreda na granacie” (docs/styl-wizualny.md#akcent-cyklu-kreda-na-granacie)
+KREDA = "#F3EEE2"         # kursywa-puenta, rzadko
+ATRAMENT = "#081833"      # zasłony, rogi tła
+
 FONT = "Inter"
+FONT_AKCENT = "Source Serif 4"   # tylko kursywą, szablony/styl/fonts/
 
 
 def ustaw_styl():
@@ -41,7 +46,13 @@ def tekst(s, rozmiar=36, kolor=MGLA, waga="NORMAL", **kw):
     return Text(s, font=FONT, font_size=rozmiar, color=kolor, weight=waga, **kw)
 
 
+def kursywa(s, rozmiar=40, kolor=KREDA, **kw):
+    """Jedno słowo albo puenta szeryfową kursywą (akcent cyklu). Najwyżej jedna na kadr."""
+    return Text(s, font=FONT_AKCENT, font_size=rozmiar, color=kolor, slant="ITALIC", **kw)
+
+
 __all__ = [
     "GRANAT", "GRANAT_2", "GRANAT_3", "NIEBIESKI", "NIEBIESKI_JASNY", "STAL",
-    "MGLA", "BIEL", "BURSZTYN", "MIETA", "KORAL", "FONT", "ustaw_styl", "tekst",
+    "MGLA", "BIEL", "BURSZTYN", "MIETA", "KORAL", "KREDA", "ATRAMENT", "FONT", "FONT_AKCENT",
+    "ustaw_styl", "tekst", "kursywa",
 ]
