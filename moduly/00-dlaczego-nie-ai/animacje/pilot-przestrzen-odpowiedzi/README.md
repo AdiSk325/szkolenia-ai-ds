@@ -1,14 +1,14 @@
 # Pilot animacji: „Przestrzeń odpowiedzi”
 
-Klip około 90 s do kick-offu 00, w stylu cyklu ([docs/styl-wizualny.md](../../../../docs/styl-wizualny.md)). Pokazuje, dlaczego trzecia próba wygrywa z pierwszą: każdy element prośby (kontekst, forma, zasady, oczekiwanie) wycina część możliwych odpowiedzi, aż zostaje mało miejsca na zgadywanie. To kadr kulminacji ze [szkieletu fabuły](../../materialy/szkielet-fabuly-v7.md).
+Klip 45 s do kick-offu 00 (talia v11, slajd „zawezanie”), w stylu cyklu ([docs/styl-wizualny.md](../../../../docs/styl-wizualny.md)). Wersja 3, „Każde zdanie zawęża”: chmura możliwych odpowiedzi kurczy się z każdą częścią prośby (kontekst, forma, zasady, cel); po czterech częściach trafienie jest blisko, nie w punkt, a cel przesuwa się, gdy autor widzi wynik; dwie uwagi domykają. Puenta: „Każde zdanie zawęża. Każda uwaga też.” Beat 8 [szkieletu fabuły v11](../../materialy/szkielet-fabuly-v11.md).
 
-Status: pilot techniczny (2026-12-13), czeka na ocenę trenera. Liczby kropek są poglądowe, nie z pomiaru; kadr ma podpis „schemat poglądowy” (D5).
+Status: scenariusz zaakceptowany (zmiana zamówiona przez trenera 2026-12-15), podgląd 480p z kadrami do akceptacji; 1080p z muzyką po akceptacji kadrów. Liczby kropek są poglądowe, nie z pomiaru; kadr ma podpis „schemat poglądowy” (D5).
 
 ## Pliki
 
 - `scena.py`: scena w Manim Community (Python, open source). Kolory i krój z [szablony/styl/styl_manim.py](../../../../szablony/styl/styl_manim.py).
 - [scenariusz.md](scenariusz.md): narracja do przeczytania przez prowadzącego, z czasami.
-- Render MP4 nie trafia do repo (`.gitignore`); ostatni render leży w plikach projektu: `szkolenia-ai/pilot-manim/przestrzen-odpowiedzi-pilot.mp4`.
+- Render MP4 nie trafia do repo (`.gitignore`); ostatni render leży w plikach projektu: `szkolenia-ai/kick-off-v11/kazde-zdanie-zaweza-v3-podglad-480p.mp4` (i plansza kadrów `-kadry.png`).
 
 ## Render
 

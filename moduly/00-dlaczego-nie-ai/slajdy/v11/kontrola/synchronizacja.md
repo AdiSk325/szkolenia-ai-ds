@@ -1,0 +1,5 @@
+# Synchronizacja z artefaktem
+
+| Data | Z artefaktu do repo | Tylko w repo |
+| --- | --- | --- |
+| 2026-12-15 11:37 | bez różnic | – |

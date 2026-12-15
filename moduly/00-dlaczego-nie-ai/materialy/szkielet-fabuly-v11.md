@@ -1,6 +1,6 @@
 # Szkielet fabuły: 00. Dlaczego (nie) AI? (v11, trzecia wersja)
 
-Status: **do akceptacji** (2026-12-15). Bramka szkieletu: `przeglady/2026-12-15-krytyk-narracji-szkielet-v11-c.md` (do poprawy, 7/10, 1 blokujące: trzy różne zestawy słów na „Twoją pracę” i „oczekiwanie” jako część prośby obok „jasnych oczekiwań” w zdaniu; poprawione: czwarta część prośby to „cel”, karta używa słów zdania; reszta ważnych poprawiona albo w „Do decyzji”). Poprzedni szkielet: [v10](szkielet-fabuly-v10.md) (krytyk narracji 4/10). Wcześniejsze wersje v11 są w historii git: pierwsza („szkic, nie werdykt”) odrzucona przez trenera 10:47; druga (zdanie „…dobry wynik powstaje w rozmowie…”, krytyk 6→7/10) poprawiona przez trenera 12:09: jego zdanie główne, weryfikacja jako teza uniwersalna, bez klipu „Koszt próby”, mocniejszy klip o zawężaniu, przekładki pod pokaz na żywo zamiast klipów.
+Status: **zaakceptowany** (2026-12-15 12:20, Adrian: zdanie z „i sprawdzenie”, czwarta część prośby „cel”, „Przygotuj kolejną wersję prezentacji”). Bramka szkieletu: `przeglady/2026-12-15-krytyk-narracji-szkielet-v11-c.md` (do poprawy, 7/10, 1 blokujące: trzy różne zestawy słów na „Twoją pracę” i „oczekiwanie” jako część prośby obok „jasnych oczekiwań” w zdaniu; poprawione: czwarta część prośby to „cel”, karta używa słów zdania; reszta ważnych poprawiona albo w „Do decyzji”). Poprzedni szkielet: [v10](szkielet-fabuly-v10.md) (krytyk narracji 4/10). Wcześniejsze wersje v11 są w historii git: pierwsza („szkic, nie werdykt”) odrzucona przez trenera 10:47; druga (zdanie „…dobry wynik powstaje w rozmowie…”, krytyk 6→7/10) poprawiona przez trenera 12:09: jego zdanie główne, weryfikacja jako teza uniwersalna, bez klipu „Koszt próby”, mocniejszy klip o zawężaniu, przekładki pod pokaz na żywo zamiast klipów.
 
 ## Wejście od trenera
 
@@ -14,9 +14,9 @@ Uwagi do drugiej wersji (12:09): weryfikacja wyniku jest potrzebna za każdym ra
 
 ## Zdanie główne
 
-> **AI pomoże Ci w bardzo wielu zadaniach. Dobry wynik to jednak nie tylko siła modelu, ale wynik Twojej pracy: jasne oczekiwania, precyzyjna komunikacja, iterowanie.**
+> **AI pomoże Ci w bardzo wielu zadaniach. Dobry wynik to jednak nie tylko siła modelu, ale Twoja praca: jasne oczekiwania, precyzyjna komunikacja, iterowanie i sprawdzenie.**
 
-Zdanie trenera, dosłownie. Akt 1 to „w bardzo wielu zadaniach”; akt 2 „jasne oczekiwania, precyzyjna komunikacja”; akt 3 „iterowanie” i jego ostatni krok, sprawdzenie wyniku (teza uniwersalna trenera, patrz „Do decyzji” 1).
+Zdanie trenera; „i sprawdzenie” i „Twoja praca” zamiast „wynik Twojej pracy” zaakceptował 12:20. Akt 1 to „w bardzo wielu zadaniach”; akt 2 „jasne oczekiwania, precyzyjna komunikacja”; akt 3 „iterowanie” i jego ostatni krok, sprawdzenie wyniku (teza uniwersalna trenera, patrz „Do decyzji” 1).
 
 Stawka: kto ocenia AI po jednym zdaniu i pierwszej odpowiedzi, uznaje, że „model jest słaby”, i sam robi to, w czym AI by mu pomogło; kto przyjmuje odpowiedź bez sprawdzenia, podpisuje się pod cudzym błędem.
 
@@ -48,7 +48,7 @@ Piątek, 16:40. Po spotkaniu trzeba wysłać wszystkim maila z ustaleniami. Otwi
 
 Do czego używacie AI? Większość: do maila albo do niczego. A w zwykłym tygodniu jest formuła w Excelu, streszczenie trzydziestu stron regulaminu, lista pytań do klienta, plan prezentacji. W każdym z tych zadań AI może pomóc. A w listopadzie matematycy z pomocą AI zapisali dowód twierdzenia tak, że komputer sprawdził każdy krok, i skrócili go z siedemnastu milionów linii do około siedemdziesięciu sześciu tysięcy.
 
-Skoro technologia ta sama, co dzieli ich dowód od mojego ogólnika? To zdanie jest odpowiedzią: AI pomoże Ci w bardzo wielu zadaniach. Dobry wynik to jednak nie tylko siła modelu, ale wynik Twojej pracy: jasne oczekiwania, precyzyjna komunikacja, iterowanie.
+Skoro technologia ta sama, co dzieli ich dowód od mojego ogólnika? To zdanie jest odpowiedzią: AI pomoże Ci w bardzo wielu zadaniach. Dobry wynik to jednak nie tylko siła modelu, ale Twoja praca: jasne oczekiwania, precyzyjna komunikacja, iterowanie i sprawdzenie.
 
 Zacznijmy od komunikacji. Między tym, co chcę powiedzieć, a tym, co druga strona rozumie, ginie wszystko, czego nie powiedziałem. Ja wiedziałem, kto był na spotkaniu, co ustaliliśmy i że czytają to też nieobecni. Napisałem jedno zdanie. AI zwykle nie dopyta, tylko od razu odpowie, a luki wypełni najbardziej typową odpowiedzią. Ogólnik to nie słabość modelu, to średnia ze wszystkich maili świata.
 
@@ -131,7 +131,7 @@ Jedno wezwanie: od jutra jedno zadanie dziennie prowadź jako rozmowę i sprawd�
 
 | Stała | Wartość | Zakazane warianty |
 | --- | --- | --- |
-| Zdanie główne | „AI pomoże Ci w bardzo wielu zadaniach. Dobry wynik to jednak nie tylko siła modelu, ale wynik Twojej pracy: jasne oczekiwania, precyzyjna komunikacja, iterowanie.” | szkic, nie werdykt; to nie zaklęcie; foremka; powstaje w rozmowie |
+| Zdanie główne | „AI pomoże Ci w bardzo wielu zadaniach. Dobry wynik to jednak nie tylko siła modelu, ale Twoja praca: jasne oczekiwania, precyzyjna komunikacja, iterowanie i sprawdzenie.” | pierwsza odpowiedź to szkic; to nie zaklęcie; foremka; powstaje w rozmowie |
 | Części prośby | cztery części prośby: kontekst (dla kogo, po co), forma (jak ma wyglądać), zasady (czego nie wolno), cel (co ma być gotowe i po czym poznasz, że jest dobrze); ta kolejność | kubełki; kubełek; kubełkach; szablon promptu; oczekiwanie jako nazwa części (słowo „oczekiwania” należy do zdania głównego) |
 | Model rozmowy | co chcę powiedzieć → co piszę → co AI rozumie | Shannon i Weaver na slajdzie (tylko w notatce i źródłach) |
 | Iterowanie | uwagi w tej samej rozmowie; w ćwiczeniu co najmniej dwie. Jedno zdanie na start pokazu i ćwiczenia to punkt odniesienia na dziś; prowadzący mówi to wprost, od jutra zaczynasz od jasnej prośby | trzy próby; trzecia próba; dwa ruchy; nowa rozmowa; nowy czat |
@@ -156,7 +156,7 @@ Każdy materiał uczestnika i trenera mówi to samo co szkielet (N4). Po akcepta
 | `materialy/scenariusz-pokazu.md` (nowy) | Dosłowne prośby i uwagi trzech pokazów, notatki ze spotkania (syntetyczne), czego się spodziewać, co zrobić, gdy Copilot odpowie inaczej, zrzuty jako plan B |
 | `materialy/mail-cwiczeniowy.md`, `prompt-notatka-ze-spotkania.md` | Przykład jako rozmowa, nie jako jedna pełna prośba |
 | `animacje/pilot-przestrzen-odpowiedzi/scenariusz.md` | Wersja 3 „Każde zdanie zawęża” do akceptacji przed podglądem (napisana razem z tym szkieletem) |
-| `animacje/koszt-proby/` | Poza talią v11 (decyzja trenera 12:09); scenariusz i kadry zostają w repo |
+| `animacje/archiwum/koszt-proby/`, `animacje/archiwum/zostac-czy-odpuscic/` | Poza talią v11 (decyzje trenera 10:09 i 12:09); scenariusze i kadry w archiwum |
 | `README.md` (konspekt) | Cel, teza, agenda według scenorysu, kontrargument, pomiar |
 
 ## Lista cięć

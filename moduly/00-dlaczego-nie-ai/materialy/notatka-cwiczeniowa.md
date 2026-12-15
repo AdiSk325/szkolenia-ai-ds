@@ -1,9 +1,9 @@
-# Notatka ćwiczeniowa (dane syntetyczne)
+# Notatka ze spotkania do pokazu (dane syntetyczne)
 
-Dla osób, które w ćwiczeniu 1 nie mają własnego materiału albo dostępu. Notatka jest zmyślona; imiona i projekt nie istnieją.
+Notatka do pokazu na żywo w kick-offie (beaty 1, 6 i 9, [scenariusz pokazu](scenariusz-pokazu.md)). Jest zmyślona; imiona i projekt nie istnieją. Prowadzący wkleja ją w Copilot Chat razem z jasną prośbą (pokaz 2), nie w pierwszym zdaniu. W ćwiczeniu uczestnicy bez własnego zadania biorą [mail ćwiczeniowy](mail-cwiczeniowy.md), żeby nie powtarzać pokazu.
 
 ```
-spotkanie chaptera, pon 9:00
+spotkanie zespołu, pt 15:00
 - Ania (produkt) chce przesunąć wdrożenie o tydzień?? czeka na decyzję klienta
 - Marek: testy regresji, ile zajmą – do środy da znać
 - ryzyko: moduł płatności, ostatnio 2 błędy po wdrożeniu
@@ -13,4 +13,4 @@ spotkanie chaptera, pon 9:00
 - pytanie: czy robimy demo dla zarządu przed czy po wdrożeniu
 ```
 
-Przykładowa prośba: „Zamień tę notatkę na tabelę: zadanie, kto, kiedy. Jeśli nie wiadomo kto albo kiedy, napisz »brak«. Pod tabelą wypisz pytania otwarte.”
+Czego szukać w dobrej odpowiedzi: „do ustalenia” przy pisaniu do klienta (nie wiadomo kto) i przy demo dla zarządu (pytanie otwarte), żadnych wymyślonych dat ani osób, decyzja w czwartek wyraźnie widoczna.

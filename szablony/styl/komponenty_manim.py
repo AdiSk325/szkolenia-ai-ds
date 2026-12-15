@@ -192,7 +192,7 @@ def siatka(krok=0.5, kolor=NIEBIESKI_JASNY, krycie=0.22, r=0.018):
 
 
 # --- prośba, która rośnie ----------------------------------------------
-CZESCI = {"kontekst": NIEBIESKI_JASNY, "forma": BIEL, "zasady": KORAL, "oczekiwanie": BURSZTYN}
+CZESCI = {"kontekst": NIEBIESKI_JASNY, "forma": BIEL, "zasady": KORAL, "cel": BURSZTYN, "oczekiwanie": BURSZTYN}
 KUBELKI = CZESCI  # stara nazwa, zostaje dla scen v7–v10
 
 
@@ -200,7 +200,7 @@ class PanelProsby(VGroup):
     """Prośba do wykonawcy (cukiernika, AI), która rośnie o oznaczone części.
 
     Pierwsza linia to zdanie startowe; każda kolejna ma etykietę części prośby
-    (kontekst, forma, zasady, oczekiwanie) w stałym kolorze.
+    (kontekst, forma, zasady, cel) w stałym kolorze.
     Użycie w scenie: panel = PanelProsby("Poproszę tort.", szer=7.5);
     self.play(FadeIn(panel)); self.play(*panel.dodaj("kontekst", "urodziny Zosi"))
     """
@@ -224,9 +224,10 @@ class PanelProsby(VGroup):
         self.naglowek.next_to(self.tlo.get_corner(UL), DR, buff=0.18)
         self.linie.next_to(self.naglowek, DOWN, buff=0.14, aligned_edge=LEFT)
 
-    def dodaj(self, czesc, tresc):
-        """Zwraca animacje: tło rośnie, linia z etykietą wjeżdża na dół."""
-        kol = CZESCI[czesc]
+    def dodaj(self, czesc, tresc, kolor=None):
+        """Zwraca animacje: tło rośnie, linia z etykietą wjeżdża na dół.
+        `kolor` dla linii spoza czterech części prośby (np. „uwaga 1” w kolorze mięty)."""
+        kol = kolor or CZESCI[czesc]
         et = tekst(czesc, 18, kol, waga="BOLD")
         tx = tekst(tresc, self.rozmiar, kol if czesc != "forma" else MGLA)
         if et.width + tx.width + 0.25 > self.szer - 0.6:

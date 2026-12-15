@@ -1,0 +1,120 @@
+/* Styl wizualny cyklu (docs/styl-wizualny.md): paleta projektu, Inter, akcent „kreda na granacie”. Baza każdej talii HTML: skopiuj jako deck.css. */
+section { padding:128px; background:radial-gradient(120% 95% at 28% 32%, #10285A 0%, #0B1F42 52%, #081833 100%); color:#C9D3E6; font-family:'Inter', Arial, sans-serif; font-size:44px; line-height:1.3; display:flex; flex-direction:column; }
+section.niebieski { background:#2870ED; color:#FBFCFF; }
+section.foot { padding:128px 128px 160px; }
+
+h1 { font-size:120px; line-height:1.02; font-weight:700; letter-spacing:-3px; color:#FFFFFF; margin:0; }
+h2 { font-size:72px; line-height:1.1; font-weight:600; letter-spacing:-1px; color:#FFFFFF; margin:0; }
+h3 { font-size:48px; line-height:1.15; font-weight:600; color:#FFFFFF; margin:0; }
+.niebieski h2, .niebieski h3 { color:#FBFCFF; }
+
+.tekst { font-size:44px; line-height:1.3; color:#C9D3E6; margin:0; }
+.niebieski .tekst { color:#FBFCFF; }
+.duzy { font-size:72px; line-height:1.12; font-weight:600; color:#FFFFFF; margin:0; }
+.wielki { font-size:120px; line-height:1.02; font-weight:700; letter-spacing:-3px; color:#FFFFFF; margin:0; }
+.liczba { font-size:200px; line-height:1; font-weight:700; letter-spacing:-6px; color:#FFFFFF; margin:0; }
+.klucz { color:#7FB2FF; }
+.cel { color:#FFB547; }
+.wygrywa { color:#3DD9A8; }
+.ryzyko { color:#FF7A66; }
+.stal { color:#8493AD; }
+.etykieta { font-size:32px; font-weight:600; color:#7FB2FF; margin:0; }
+.podpis { font-size:26px; line-height:1.3; color:#8493AD; margin:0; }
+.zrodlo { position:absolute; left:128px; bottom:64px; width:1664px; font-size:26px; color:#8493AD; margin:0; }
+.poglad { position:absolute; right:64px; bottom:40px; width:400px; text-align:right; font-size:26px; color:#8493AD; margin:0; }
+.niebieski .podpis { color:#E3ECFF; }
+
+.spacer { flex:1; }
+.row { display:flex; gap:48px; }
+.col { display:flex; flex-direction:column; gap:24px; }
+
+.dymek { background:#13294F; border:2px solid #1B3766; border-radius:36px; padding:40px 56px; }
+.dymek-ty { background:#2870ED; border-radius:36px; padding:40px 56px; }
+.dymek-ty p { color:#FBFCFF; }
+.karta { flex:1; background:#13294F; border-left:8px solid #2870ED; border-radius:12px; padding:40px 48px; display:flex; flex-direction:column; gap:12px; }
+.karta-cel { flex:1; background:#13294F; border-left:8px solid #FFB547; border-radius:12px; padding:40px 48px; display:flex; flex-direction:column; gap:12px; }
+.karta-ok { flex:1; background:#13294F; border-top:8px solid #3DD9A8; border-radius:12px; padding:36px 40px; display:flex; flex-direction:column; gap:16px; }
+.karta-stop { flex:1; background:#13294F; border-top:8px solid #FF7A66; border-radius:12px; padding:36px 40px; display:flex; flex-direction:column; gap:16px; }
+.kafel { flex:1; border:3px solid #1B3766; border-radius:20px; padding:40px; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; gap:8px; }
+.kafel .liczba-mala { font-size:96px; font-weight:700; line-height:1; color:#FFFFFF; margin:0; }
+.znacznik { width:88px; height:88px; border-radius:50%; border:5px solid #7FB2FF; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+.znacznik p { font-size:44px; font-weight:700; color:#7FB2FF; margin:0; }
+.znacznik.z1 { border-color:#FF7A66; } .znacznik.z1 p { color:#FF7A66; }
+.znacznik.z2 { border-color:#FFB547; } .znacznik.z2 p { color:#FFB547; }
+.znacznik.z3 { border-color:#3DD9A8; } .znacznik.z3 p { color:#3DD9A8; }
+.linia-zam { display:flex; gap:32px; align-items:baseline; border-bottom:2px dashed #1B3766; padding:20px 0; }
+.linia-zam .etykieta { width:260px; flex-shrink:0; }
+.wezel { background:#13294F; border:2px solid #1B3766; border-radius:16px; padding:24px 32px; display:flex; flex-direction:column; gap:6px; }
+.wezel .etykieta { font-size:28px; }
+.wezel p.tekst { font-size:40px; }
+.szablon { background:#13294F; border:2px dashed #7FB2FF; border-radius:16px; padding:36px 44px; }
+.szablon p { font-size:40px; line-height:1.45; color:#C9D3E6; margin:0; }
+.szablon .luka { color:#FFB547; font-weight:600; }
+
+/* odsłony: przed kliknięciem niewidoczne, po kliknięciu wjeżdżają */
+.fragment { opacity:0; }
+.fragment.visible { opacity:1; animation:wjazd 500ms ease-out both; }
+.rise { animation:wjazd 600ms ease-out both; animation-delay:calc(var(--i, 0) * 160ms); }
+@keyframes wjazd { from { opacity:0; transform:translateY(24px); } to { opacity:1; transform:translateY(0px); } }
+
+/* ---------- Akcent cyklu „kreda na granacie” (docs/styl-wizualny.md#akcent-cyklu) ---------- */
+/* 1. Siatka: delikatna kratka kropek jak płaszczyzna w animacjach; tylko kadry z modelem lub liczbą */
+section.siatka { background:
+  radial-gradient(circle, rgba(127,178,255,.22) 1.8px, transparent 2.4px) 0 0/64px 64px,
+  radial-gradient(120% 95% at 28% 32%, #10285A 0%, #0B1F42 52%, #081833 100%); }
+/* 2. Znak cyklu: narożniki ramy wokół JEDNEJ najważniejszej rzeczy na kadrze */
+.rama { --rk:#FFB547; --rd:40px; --rt:4px; position:relative; width:fit-content; box-sizing:border-box; padding:32px 44px; background:
+  linear-gradient(var(--rk),var(--rk)) left top/var(--rd) var(--rt) no-repeat,
+  linear-gradient(var(--rk),var(--rk)) left top/var(--rt) var(--rd) no-repeat,
+  linear-gradient(var(--rk),var(--rk)) right top/var(--rd) var(--rt) no-repeat,
+  linear-gradient(var(--rk),var(--rk)) right top/var(--rt) var(--rd) no-repeat,
+  linear-gradient(var(--rk),var(--rk)) left bottom/var(--rd) var(--rt) no-repeat,
+  linear-gradient(var(--rk),var(--rk)) left bottom/var(--rt) var(--rd) no-repeat,
+  linear-gradient(var(--rk),var(--rk)) right bottom/var(--rd) var(--rt) no-repeat,
+  linear-gradient(var(--rk),var(--rk)) right bottom/var(--rt) var(--rd) no-repeat; }
+.rama.niebieska { --rk:#7FB2FF; }
+/* 3. Kursywa kredą: jedno słowo albo puenta na kadrze, szeryfowa kursywa jak wzór na tablicy */
+.kursywa { font-family:'Source Serif 4', Georgia, serif; font-style:italic; font-weight:500; letter-spacing:0; color:#F3EEE2; }
+/* 4. Kartka: jasny kadr w kolorze kredy, najwyżej jeden na akt (teza, karta na wynos) */
+section.kartka { background:#F3EEE2; color:#13294F; }
+.kartka h1, .kartka h2, .kartka h3, .kartka .duzy, .kartka .wielki, .kartka .sredni { color:#0B1F42; }
+.kartka .tekst { color:#13294F; } .kartka .stal, .kartka .podpis, .kartka .zrodlo { color:#5A6884; }
+.kartka .klucz, .kartka .etykieta { color:#1F5FD6; } .kartka .kursywa { color:#0B1F42; }
+.kartka .rama { --rk:#1F5FD6; }
+.kartka .cel { color:#9A5B00; } .kartka .wygrywa { color:#0A7556; } .kartka .ryzyko { color:#C2412F; }
+
+/* Skala: trzy poziomy, nie dwa */
+.sredni { font-size:56px; line-height:1.16; font-weight:600; color:#FFFFFF; margin:0; }
+.maly { font-size:40px; line-height:1.3; color:#C9D3E6; margin:0; }
+
+/* Zdjęcie na cały kadr: zdjęcie żyje po prawej, tekst po lewej na gradiencie */
+section.zdjecie { isolation:isolate; }
+section.zdjecie > img.tlo { position:absolute; inset:0; width:1920px; height:1080px; object-fit:cover; z-index:-2; }
+section.zdjecie > .zaslona { position:absolute; inset:0; z-index:-1; background:linear-gradient(90deg, rgba(8,24,51,.95) 0%, rgba(8,24,51,.82) 34%, rgba(8,24,51,.25) 62%, rgba(8,24,51,0) 78%); }
+section.zdjecie > .zaslona.dol { background:linear-gradient(0deg, rgba(8,24,51,.95) 0%, rgba(8,24,51,.7) 34%, rgba(8,24,51,0) 64%); }
+.autor-foto { position:absolute; right:40px; bottom:28px; font-size:20px; color:rgba(243,238,226,.7); margin:0; }
+
+/* Oś czasu: historia w datach */
+.os { display:flex; flex-direction:column; gap:36px; border-left:4px solid #1B3766; padding-left:48px; }
+.os .punkt { position:relative; }
+.os .punkt::before { content:""; position:absolute; left:-62px; top:16px; width:20px; height:20px; border-radius:50%; background:#0B1F42; border:4px solid #7FB2FF; }
+.os .punkt.cel::before { border-color:#FFB547; }
+.os .data { font-size:30px; font-weight:600; color:#8493AD; margin:0 0 4px; letter-spacing:.5px; }
+
+/* Kroki ćwiczenia: duże numery, bez kart */
+.kroki { display:grid; grid-template-columns:96px 1fr; gap:28px 32px; align-items:baseline; }
+.kroki .nr { font-family:'Inter', sans-serif; font-style:normal; font-weight:700; font-size:64px; line-height:1; color:#7FB2FF; margin:0; }
+.kartka .kroki .nr { color:#1F5FD6; }
+
+/* Przed i po: dwie połowy kadru rozdzielone linią */
+.para { display:grid; grid-template-columns:1fr 1fr; gap:0; flex:1; }
+.para > div { padding:0 64px; display:flex; flex-direction:column; gap:28px; justify-content:center; }
+.para > div:first-child { padding-left:0; border-right:3px solid #1B3766; }
+section.zdjecie > .zaslona.prawa { background:linear-gradient(270deg, rgba(8,24,51,.95) 0%, rgba(8,24,51,.82) 34%, rgba(8,24,51,.25) 62%, rgba(8,24,51,0) 78%); }
+section.zdjecie > .zaslona.gora { background:linear-gradient(180deg, rgba(8,24,51,.95) 0%, rgba(8,24,51,.75) 34%, rgba(8,24,51,0) 66%); }
+section.zdjecie > .zaslona.cala { background:rgba(8,24,51,.74); }
+
+/* Kolory czterech części prośby (kontekst, forma, zasady, cel): te same kolory i ta sama kolejność na każdym kadrze
+   i w animacjach (CZESCI w szablony/styl/komponenty_manim.py) */
+.k-kontekst { color:#7FB2FF; } .k-forma { color:#FFFFFF; } .k-zasady { color:#FF7A66; } .k-cel, .k-oczekiwanie { color:#FFB547; }
+.kartka .k-kontekst { color:#1F5FD6; } .kartka .k-forma { color:#0B1F42; } .kartka .k-zasady { color:#C2412F; } .kartka .k-cel, .kartka .k-oczekiwanie { color:#9A5B00; }

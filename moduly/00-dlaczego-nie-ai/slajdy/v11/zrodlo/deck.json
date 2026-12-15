@@ -1,0 +1,74 @@
+{
+ "v": 5,
+ "attachments": {},
+ "cover": "piatek",
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-15T11:40:00Z"
+ },
+ "designSystems": [],
+ "faces": {
+  "inter": {
+   "family": "Inter",
+   "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+  },
+  "source-serif-4": {
+   "family": "Source Serif 4",
+   "href": "https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@1,8..60,400..600&display=swap"
+  }
+ },
+ "format": {
+  "shared": [
+   "project/deck.css"
+  ],
+  "v": 1
+ },
+ "lists": "css",
+ "order": [
+  "piatek",
+  "tydzien",
+  "dowod",
+  "zdanie",
+  "rozmowa",
+  "cukiernik",
+  "jasna-prosba",
+  "przewidywanie",
+  "zawezanie",
+  "uwagi",
+  "sprawdzenie",
+  "cwiczenie",
+  "wynik",
+  "na-jutro",
+  "klamra",
+  "sep-app",
+  "riemann",
+  "copilot",
+  "cykl",
+  "wedka",
+  "zrodla",
+  "autorzy-grafik"
+ ],
+ "sections": {
+  "s1": {
+   "description": "AI pomoże w bardzo wielu zadaniach: piątek 16:40 i ogólnik na żywo, tydzień pracy, dowód sprawdzony przez komputer, zdanie główne.",
+   "start": "piatek"
+  },
+  "s2": {
+   "description": "Jasne oczekiwania, precyzyjna komunikacja: co ginie po drodze, cukiernik, cztery części prośby w tej samej rozmowie na żywo.",
+   "start": "rozmowa"
+  },
+  "s3": {
+   "description": "Iterowanie i sprawdzenie: przewidywanie sali, klip o zawężaniu, uwagi na żywo z zegarem, sprawdzanie zależne od zadania, ćwiczenie i wynik sali.",
+   "start": "przewidywanie"
+  },
+  "s4": {
+   "description": "Na jutro i klamra: karta trzech kroków, piątek 16:45.",
+   "start": "na-jutro"
+  },
+  "s5": {
+   "description": "Appendix: historia dowodu, Copilot Chat bez licencji, cykl, dalej na własną rękę, źródła, autorzy grafik i zastrzeżenie o stylu.",
+   "start": "sep-app"
+  }
+ },
+ "title": "Dlaczego (nie) AI? Kick-off v11"
+}

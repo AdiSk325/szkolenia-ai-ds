@@ -1,4 +1,38 @@
-# Plan slajdów: 00. Dlaczego (nie) AI? (v10)
+# Plan slajdów: 00. Dlaczego (nie) AI? (v11)
+
+Kick-off 30 min dla wszystkich zainteresowanych, według [szkieletu fabuły v11](../materialy/szkielet-fabuly-v11.md): zdanie główne „AI pomoże Ci w bardzo wielu zadaniach. Dobry wynik to jednak nie tylko siła modelu, ale Twoja praca: jasne oczekiwania, precyzyjna komunikacja, iterowanie i sprawdzenie.”, trzy akty i klamra od piątkowego maila do piątkowego maila. Trzy przekładki przed pokazami na żywo w Copilot Chat (jedna rozmowa, [scenariusz pokazu](../materialy/scenariusz-pokazu.md)). Styl: [docs/styl-wizualny.md](../../../docs/styl-wizualny.md) z akcentem cyklu i kolorami czterech części prośby; każdy slajd jest zbudowany ze [wzorca kadru](../../../szablony/styl/kadry/README.md) i ma atrybuty `data-kadr` i `data-akt`. Prezentacja: [v11/](v11/), kontaktówka [v11/kontrola/kontaktowka.jpg](v11/kontrola/kontaktowka.jpg), wersja żywa: https://claude.ai/artifact/8anVC6XZYeLJsu6NMU71MX. 15 slajdów głównych przekracza budżet S3 świadomie: trzy przekładki stoją kilka sekund (potem ekran Copilota), a pytanie i animacja po kilkadziesiąt sekund.
+
+| # | Akt | Minuta | Myśl slajdu (jedno zdanie) | Typ kadru | Akcent | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 1. wiele zadań | 0:00 | Piątek 16:40: jedno zdanie do Copilota daje ogólnik | przekładka (zdjęcie) | | v11 (pokaz 1) |
+| 2 | 1. wiele zadań | 2:00 | W zadaniach z całego tygodnia AI może pomóc | schemat odsłaniany (tydzień) | siatka | v11 |
+| 3 | 1. wiele zadań | 3:00 | Dowód sprawdzony przez komputer: 17 000 000 → 76 000 linii | liczba (zdjęcie tablicy) | | v11 (źródła w stopce) |
+| 4 | 1. wiele zadań | 4:00 | Model ten sam; co nas dzieli? Zdanie główne | pytanie (jasna kartka) | kartka, rama | v11 |
+| 5 | 2. jasna prośba | 5:00 | Między tym, co chcę powiedzieć, a tym, co AI rozumie, ginie wszystko, czego nie napisałem | schemat odsłaniany | siatka | v11 (prosty model rozmowy) |
+| 6 | 2. jasna prośba | 6:30 | „Poproszę tort.” Pytania cukiernika to cztery części prośby | scena (zdjęcie) | kursywa | v11 |
+| 7 | 2. jasna prośba | 8:00 | Ta sama rozmowa: kontekst, forma, zasady, cel i notatki | przekładka | | v11 (pokaz 2) |
+| 8 | 3. iterowanie i sprawdzenie | 10:00 | Czy teraz mail jest do wysłania? | pytanie | kursywa | v11 (ankieta) |
+| 9 | 3. iterowanie i sprawdzenie | 10:45 | Każde zdanie zawęża. Każda uwaga też. | animacja | | v11 (klip v3 45 s, podgląd 480p do akceptacji) |
+| 10 | 3. iterowanie i sprawdzenie | 11:30 | Dwie uwagi w tej samej rozmowie i mail gotowy | przekładka | | v11 (pokaz 3) |
+| 11 | 3. iterowanie i sprawdzenie | 13:30 | Zawsze sprawdzasz; jak, zależy od zadania i odpowiedzialności | schemat odsłaniany (skala) | siatka | v11 |
+| 12 | 3. iterowanie i sprawdzenie | 15:00 | Twoje zadanie, jedna rozmowa | ćwiczenie | | v11 |
+| 13 | 3. iterowanie i sprawdzenie | 24:00 | Ten sam model na całej sali | pytanie (wynik ankiety) | kursywa | v11 |
+| 14 | zakończenie | 26:00 | Na jutro: jasna prośba, uwagi, sprawdzenie | na wynos (jasna kartka) | kartka, rama | v11 |
+| 15 | zakończenie | 26:45 | Piątek 16:45: model ten sam, inny wynik, bo była Twoja praca | klamra (zdjęcie) | kursywa | v11 |
+
+Kolory czterech części prośby (te same na slajdach 6, 7, 12, 14 i w animacji): [docs/styl-wizualny.md](../../../docs/styl-wizualny.md). Źródła i oznaczenia: stopki slajdów i [materialy/zrodla.md](../materialy/zrodla.md).
+
+## Appendix
+
+„Na pytania z sali”: dowód hipotezy Riemanna (Tao, oś czasu), co ma Copilot Chat bez licencji, dokąd dalej po kick-offie (cykl), dalej na własną rękę, źródła i ich wiarygodność, autorzy grafik i zastrzeżenie o stylu.
+
+## Pliki
+
+`v11/prezentacja-v11.html`, `v11/prezentacja-v11.pdf` (odsłony w całości, animacja jako plakat), `v11/notatki-prowadzacego-v11.md`, kontrola obrazu w `v11/kontrola/`, źródło w `v11/zrodlo/` (zsynchronizowane z artefaktem: `v11/kontrola/synchronizacja.md`). Składanie: skill `skladacz-talii`. Animacja: [../animacje/pilot-przestrzen-odpowiedzi/](../animacje/pilot-przestrzen-odpowiedzi/); MP4 w plikach projektu `szkolenia-ai/kick-off-v11/`.
+
+---
+
+## Poprzednio: plan v10
 
 Kick-off 30 min dla wszystkich zainteresowanych, według [szkieletu fabuły v10](../materialy/szkielet-fabuly-v10.md): trzy bloki jednej ramy (tort, mail w Copilot Chat w Teams, matematyka), ćwiczenie na własnym zadaniu i klamra. Styl: [docs/styl-wizualny.md](../../../docs/styl-wizualny.md) z akcentem cyklu i kodem kubełków; każdy slajd jest zbudowany ze [wzorca kadru](../../../szablony/styl/kadry/README.md) i ma atrybut `data-kadr`. Kolumny „Akt”, „Typ kadru” i „Akcent” są dla prowadzącego (A1, A5, W5). Prezentacja: [v10/](v10/), kontaktówka [v10/kontrola/kontaktowka.jpg](v10/kontrola/kontaktowka.jpg), wersja żywa: https://claude.ai/artifact/TvfgPucpfEPh7zyLTejDJ8. 15 slajdów głównych na 30 minut przekracza budżet S3 świadomie: pięć z nich to kadry na kilkadziesiąt sekund (scena, pytanie, animacja). Poprzednie wersje: [v9/](v9/) (https://claude.ai/artifact/Dd18PWJyaQ68ZB8QNW1yaz), [v8/](v8/), [v7/](v7/), [v6/](v6/), [v5/](v5/), [v4/](v4/), [v3/](v3/), [archiwum-v1/](archiwum-v1/).
 
@@ -115,4 +149,4 @@ Kadry na pytania z sali, z v4: oś czasu matematyki (Tao, Erdős, Riemann), posz
 
 ## Pliki
 
-`v6/prezentacja-v6.html`, `v6/prezentacja-v6.pdf` (odsłony pokazane w całości), `v6/notatki-prowadzacego-v6.md`, źródło w `v6/zrodlo/` (deck.json, deck.css, slides/*.html). Nagranie pokazu według [scenariusza](../materialy/nagranie-v5.md).
+`v6/prezentacja-v6.html`, `v6/prezentacja-v6.pdf` (odsłony pokazane w całości), `v6/notatki-prowadzacego-v6.md`, źródło w `v6/zrodlo/` (deck.json, deck.css, slides/*.html). Nagranie pokazu według [scenariusza](../materialy/archiwum/nagranie-v5.md).

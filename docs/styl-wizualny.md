@@ -19,20 +19,20 @@ Sama paleta firmowa daje poprawny, ale cudzy wygląd: tak wygląda każda prezen
 | **Kursywa kredą** | Source Serif 4 kursywą w kolorze kredy `#F3EEE2` | jedno słowo albo jedna puenta na kadrze, cytat w całości | `.kursywa` / `kursywa("…")` |
 | **Kartka** | jasny kadr w kolorze kredy z granatowym tekstem: przełamanie granatu | najwyżej jeden na akt: teza, karta na wynos, wzór do skopiowania | `section.kartka` |
 
-Dlaczego narożniki ramy: cały cykl uczy jednej ramy (kontekst, forma, zasady, oczekiwanie), a narożniki ramy pokazują ją bez słowa. Uczestnik po kilku kadrach wie, że to, co w narożnikach, jest do zapamiętania. Tło granatowe dostało też lekkie światło (gradient od `#10285A` w lewej górnej części do `#081833` w rogach), żeby kadr nie był płaską plamą.
+Dlaczego narożniki ramy: cały cykl uczy jednej ramy (kontekst, forma, zasady, cel), a narożniki ramy pokazują ją bez słowa. Uczestnik po kilku kadrach wie, że to, co w narożnikach, jest do zapamiętania. Tło granatowe dostało też lekkie światło (gradient od `#10285A` w lewej górnej części do `#081833` w rogach), żeby kadr nie był płaską plamą.
 
 Czego akcent nie robi: nie dodaje dekoracji, ikon, cieni ani gradientów na kartach; nie zmienia znaczenia kolorów; nie występuje dwa razy na jednym kadrze (dwie ramy, dwie kursywy) i nie trafia na każdy kadr, bo wtedy przestaje znaczyć.
 
 ### Kolory czterech części prośby
 
-Cztery części prośby (kontekst, forma, zasady, oczekiwanie) mają w całym cyklu jeden kolor i jedną kolejność: na każdym kadrze, w karcie na wynos i w animacjach. Klasy `.k-kontekst`, `.k-forma`, `.k-zasady`, `.k-oczekiwanie` w `szablony/styl/kadry/deck.css`, słownik `CZESCI` (dawniej `KUBELKI`) w `szablony/styl/komponenty_manim.py` (decyzja z 15.12.2026 po przeglądzie wizualnym v9, gdzie części prośby miały na czterech kadrach różne kolory).
+Cztery części prośby (kontekst, forma, zasady, cel; do 15.12.2026 czwarta nazywała się „oczekiwanie”) mają w całym cyklu jeden kolor i jedną kolejność: na każdym kadrze, w karcie na wynos i w animacjach. Klasy `.k-kontekst`, `.k-forma`, `.k-zasady`, `.k-cel` (alias `.k-oczekiwanie`) w `szablony/styl/kadry/deck.css`, słownik `CZESCI` (dawniej `KUBELKI`) w `szablony/styl/komponenty_manim.py` (decyzja z 15.12.2026 po przeglądzie wizualnym v9, gdzie części prośby miały na czterech kadrach różne kolory).
 
 | Część prośby | Na granacie | Na kartce |
 | --- | --- | --- |
 | kontekst | niebieski jasny `#7FB2FF` | `#1F5FD6` |
 | forma | biel `#FFFFFF` | granat `#0B1F42` |
 | zasady | koral `#FF7A66` | `#C2412F` |
-| oczekiwanie | bursztyn `#FFB547` | `#9A5B00` |
+| cel | bursztyn `#FFB547` | `#9A5B00` |
 
 Obraz z generatora pojawia się tylko jako pokazany wynik pracy z AI, podpisany „obraz z generatora AI” (wyjątek w kryterium D7); nie zastępuje zdjęcia ani ilustracji.
 
