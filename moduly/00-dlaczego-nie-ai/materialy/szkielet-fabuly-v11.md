@@ -181,6 +181,10 @@ Każdy materiał uczestnika i trenera mówi to samo co szkielet (N4). Po akcepta
 
 Mówienie: około 14 minut, z czego około 5,5 minuty to pokazy na żywo (beaty 1, 6, 9). Najdłużej bez pytania do sali: około 2 minut (beaty 6 i 9 mają pytanie w czacie). Slajdy główne: 14 w tym 3 przekładki (budżet S3 to około 7; przekładki trwają kilka sekund, potem ekran Copilota). Zapas: 1 minuta. Ankiety: 5 (beaty 1, 2, 7, 11, 14), każda jedno kliknięcie w Teams.
 
+## Zmiany po bramce talii (2026-12-15)
+
+Krytyk narracji talii v11 (7/10, 1 blokujące) wskazał, że klip i pokaz na żywo pokazywały dwie wersje tej samej rozmowy, a klip przed pokazem 3 zdradzał jego puentę. Zmiany: klip ma dokładnie cztery części i dwie uwagi z pokazu i stoi po pokazie 3 jako podsumowanie (beaty 8 i 9 zamienione miejscami: 10:45–12:45 uwagi na żywo, 12:45–13:30 klip); cel w jasnej prośbie to „po przeczytaniu każdy wie, co robi do czwartku” (nie „bez poprawek”, co kłóciło się z aktem 3); slajd wyniku sali pyta „Co u Was zmieniło wynik?” zamiast ogłaszać wniosek przed liczbami. Raporty: `przeglady/2026-12-15-krytyk-narracji-talia-v11.md` i runda 2.
+
 ## Do decyzji trenera
 
 1. **Zdanie główne.** Krytyk wskazał dwie rzeczy: sprawdzenia nie ma w zdaniu, choć ma własny beat i jest na karcie, a słowo „wynik” pada dwa razy. Propozycja: „AI pomoże Ci w bardzo wielu zadaniach. Dobry wynik to jednak nie tylko siła modelu, ale Twoja praca: jasne oczekiwania, precyzyjna komunikacja, iterowanie i sprawdzenie.” Zostawić Twoje zdanie dosłownie czy przyjąć tę zmianę?

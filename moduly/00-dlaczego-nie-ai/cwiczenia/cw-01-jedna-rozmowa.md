@@ -16,7 +16,7 @@ Tekst do wklejenia: blok „Ćwiczenie” z [teksty-do-czatu.md](../materialy/te
 
 1. Wybierz proste zadanie z dzisiaj: mail, agenda, skrót dokumentu, notatka. Napisz do Copilota jedno zdanie, jak zwykle. Bez nazwisk, danych klientów, ocen pracowników i umów.
 2. W tej samej rozmowie dopisz cztery części prośby, każdą w osobnej linijce: kontekst, forma, zasady, cel.
-3. Przeczytaj odpowiedź i daj co najmniej dwie uwagi, w tej samej rozmowie.
+3. Przeczytaj odpowiedź i daj co najmniej dwie uwagi, w tej samej rozmowie (mało czasu: jedna).
 4. Sprawdź wynik tak, jak wymaga tego zadanie, i zagłosuj: lepszy, tak samo czy gorszy od tego, co w tym czasie napisałbyś sam?
 
 Brak zadania: odpowiedź na mail ćwiczeniowy (w bloku „Ćwiczenie”, też w [materiale](../materialy/mail-cwiczeniowy.md)). Gotowej prośby nie dajemy: cztery części piszesz sam.
@@ -31,7 +31,7 @@ Brak zadania: odpowiedź na mail ćwiczeniowy (w bloku „Ćwiczenie”, też w 
 
 ## Przebieg dla trenera
 
-- **Zegar (ten sam w notatce slajdu; w szkoleniu minuta 15:00–24:00):** 0–1 wklejasz blok „Ćwiczenie”, mówisz zasadę danych i: „Jedno zdanie na start to tylko punkt odniesienia na dziś. Od jutra zaczynacie od razu od jasnej prośby.”; 1–2 jedno zdanie; 2–5 jasna prośba; 5–7 co najmniej dwie uwagi; 7–8 sprawdzenie; 8–9 ankieta. Na głos w minucie 2, 5 i 7: „Teraz cztery części”, „Teraz uwagi”, „Teraz sprawdź”. Muzyka do pracy w pętli, zatrzymaj przed ankietą.
+- **Zegar (ten sam w notatce slajdu; w szkoleniu minuta 15:00–24:00):** 0–1 wklejasz blok „Ćwiczenie” (ze szkieletem czterech części do skopiowania), mówisz zasadę danych i: „Jedno zdanie na start to tylko punkt odniesienia na dziś. Od jutra zaczynacie od razu od jasnej prośby.”; 1–2 jedno zdanie; 2–5 jasna prośba; 5–7 co najmniej dwie uwagi; 7–8 sprawdzenie; 8–9 ankieta. Na głos w minucie 2, 5 i 7: „Teraz cztery części”, „Teraz uwagi”, „Teraz sprawdź”. Muzyka do pracy w pętli, zatrzymaj przed ankietą.
 - **Podczas pracy:** czytaj czat; gdy ktoś pisze, że „nie wie, co dopisać”, odeślij do pytań cukiernika: dla kogo i po co, jak ma wyglądać, czego nie wolno, po czym poznasz, że gotowe.
 - **Omówienie:** w beacie „Wynik sali” (24:00–26:00, notatka slajdu „wynik”). Jeśli przeważy „tak samo” albo „gorszy”, mówisz to na głos i pytasz, czego zabrakło.
 

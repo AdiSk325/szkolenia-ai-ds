@@ -1,6 +1,6 @@
 # Scenariusz pokazu na żywo (kick-off 00, v11)
 
-Jedna rozmowa w Copilot Chat w Teams, prowadzona z przerwami przez całe szkolenie: pokaz 1 (beat 1, minuta 0:00), pokaz 2 (beat 6, minuta 8:00), pokaz 3 (beat 9, minuta 11:30). Uczestnik widzi, że model się nie zmienia, zmienia się praca. Przed każdym pokazem jest w talii przekładka z dosłownym tekstem prośby; ten sam tekst jest w [tekstach do czatu](teksty-do-czatu.md). Dane są syntetyczne: [notatka do pokazu](notatka-cwiczeniowa.md).
+Jedna rozmowa w Copilot Chat w Teams, prowadzona z przerwami przez całe szkolenie: pokaz 1 (beat 1, minuta 0:00), pokaz 2 (beat 6, minuta 8:00), pokaz 3 (beat 9, minuta 10:45; klip „Każde zdanie zawęża” po nim, jako podsumowanie). Uczestnik widzi, że model się nie zmienia, zmienia się praca. Przed każdym pokazem jest w talii przekładka z dosłownym tekstem prośby; ten sam tekst jest w [tekstach do czatu](teksty-do-czatu.md). Dane są syntetyczne: [notatka do pokazu](notatka-cwiczeniowa.md).
 
 ## Przygotowanie (dzień wcześniej i 15 minut przed)
 
@@ -33,7 +33,7 @@ Przekładka: cztery linijki i „+ notatki ze spotkania”. Wklej w tej samej ro
 Kontekst: ustalenia z dzisiejszego spotkania zespołu; czytają też osoby, których nie było.
 Forma: krótki mail, trzy punkty: co ustalono, kto co robi, do kiedy.
 Zasady: tylko to, co jest w notatkach; czego nie wiadomo, oznacz „do ustalenia”.
-Cel: mail do wysłania dziś, bez poprawek.
+Cel: po przeczytaniu każdy wie, co robi do czwartku.
 ```
 
 Pod spodem notatka do pokazu. Włącz zegar. Czego się spodziewać: mail w trzech punktach, Marek i testy do środy, Ola od czwartku z dokumentacją, „do ustalenia” przy liście do klienta i przy demo dla zarządu, decyzja o terminie w czwartek. Czytaj na głos tylko listę „kto co robi” i miejsca „do ustalenia”. Przewiń w górę do ogólnika: „Model ten sam. Co się zmieniło?” (czat).
@@ -43,7 +43,7 @@ Gdy Copilot odpowie inaczej:
 - **Pominie „do ustalenia”**: zostaw na uwagę w pokazie 3.
 - **Odpowiedź od razu idealna**: powiedz to uczciwie, w ankiecie przewidywania (beat 7) część sali powie „tak” i będzie miała rację; w pokazie 3 daj uwagę o kolejności (uwaga 1), bo kolejność to Twój wybór, nie błąd modelu.
 
-## Pokaz 3: uwagi (beat 9, 11:30–13:30)
+## Pokaz 3: uwagi (beat 9, 10:45–12:45)
 
 Przeczytaj odpowiedź z pokazu 2 oczami adresata: „Dobra. Ale teraz widzę, że najważniejsza jest decyzja w czwartek, a punkty są za długie.” Wpisz po kolei:
 
@@ -55,7 +55,7 @@ Uwaga 1: zacznij od decyzji, która czeka na czwartek.
 Uwaga 2: krócej, każdy punkt w jednym zdaniu.
 ```
 
-Czat: „Jaką uwagę dałbyś teraz?” Jeśli z sali przyjdzie sensowna uwaga, wpisz ją jako trzecią. Podaj czas od początku pokazu 2 (na próbie: wpisz tu swój wynik, zwykle 3–4 minuty) i wynik ankiety przewidywania.
+Czat: „Jaką uwagę dałbyś teraz?” Jeśli z sali przyjdzie sensowna uwaga, wpisz ją jako trzecią. Podaj czas samej pracy w Copilocie od wklejenia jasnej prośby (bez ankiety przewidywania; wynik z próby generalnej wpisz w notatce slajdu) i wynik ankiety przewidywania.
 
 Gdy Copilot odpowie inaczej:
 - **Zmieni treść przy skracaniu** (np. zgubi „do ustalenia”): pokaż to i daj uwagę „Wróć »do ustalenia« przy liście do klienta”. To przejście do beatu 10: „Dlatego zawsze sprawdzam.”

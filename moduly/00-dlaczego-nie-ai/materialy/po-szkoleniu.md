@@ -19,7 +19,7 @@ To pytania, które zadałby cukiernik, gdy mówisz „Poproszę tort”. AI zwyk
 | Kontekst | Dla kogo i po co? | ustalenia z dzisiejszego spotkania; czytają też osoby, których nie było |
 | Forma | Jak ma wyglądać? | krótki mail, trzy punkty: co ustalono, kto co robi, do kiedy |
 | Zasady | Czego nie wolno? | tylko to, co jest w notatkach; czego nie wiadomo, oznacz „do ustalenia” |
-| Cel | Po czym poznasz, że gotowe? | mail do wysłania dziś, bez poprawek |
+| Cel | Po czym poznasz, że gotowe? | po przeczytaniu każdy wie, co robi do czwartku |
 
 Do skopiowania:
 
@@ -55,7 +55,29 @@ Nie oddajesz AI decyzji o człowieku (ocena, zatrudnienie, kara). **Zasada danyc
 
 ## Gotowy przykład: notatka ze spotkania
 
-Pełna prośba do notatki ze spotkania Teams (podsumowanie, decyzje, tabela zadań, szkic maila) zbudowana z tych samych czterech części: [prompt-notatka-ze-spotkania.md](prompt-notatka-ze-spotkania.md). Działa bez licencji Microsoft 365 Copilot (na wklejonej transkrypcji). Po pierwszej odpowiedzi daj uwagi i sprawdź tabelę zadań ze spotkaniem.
+Pełna prośba do notatki ze spotkania Teams (podsumowanie, decyzje, tabela zadań, szkic maila) zbudowana z tych samych czterech części. Działa bez licencji Microsoft 365 Copilot: w spotkaniu włącz transkrypcję (uprzedź uczestników), po spotkaniu skopiuj jej tekst, wklej prośbę i pod nią transkrypcję. Po pierwszej odpowiedzi daj uwagi i sprawdź tabelę zadań ze spotkaniem; mail wyślij sam.
+
+```
+Kontekst: poniżej jest transkrypcja spotkania [nazwa zespołu] z [data]. Notatkę przeczytają też osoby, których na spotkaniu nie było, więc pisz tak, żeby zrozumiały ją bez kontekstu.
+
+Forma:
+1. Podsumowanie w trzech zdaniach.
+2. Decyzje: lista, jedna decyzja w linijce.
+3. Zadania: tabela z kolumnami „co”, „kto”, „do kiedy”.
+4. Pytania otwarte: lista.
+5. Szkic maila do uczestników: temat i treść, najwyżej 150 słów, ton rzeczowy, na końcu tabela zadań.
+
+Zasady:
+- Używaj tylko tego, co padło w transkrypcji. Nie dopowiadaj.
+- Jeśli nie wiadomo, kto albo do kiedy, wpisz „do ustalenia”. Nie zgaduj osób ani dat.
+- Nie cytuj rozmów prywatnych i dygresji niezwiązanych z tematem spotkania.
+- Jeśli coś w transkrypcji jest niejasne, dopisz to do pytań otwartych.
+
+Cel: po przeczytaniu maila każdy uczestnik wie, co robi do następnego spotkania i do kiedy.
+
+Transkrypcja:
+[wklej tutaj]
+```
 
 ## Zadanie na ten tydzień
 

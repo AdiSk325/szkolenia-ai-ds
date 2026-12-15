@@ -22,7 +22,7 @@ Dzień dobry! Za chwilę zaczynamy, kończymy po 30 minutach. Otwórz od razu Co
 Kontekst: ustalenia z dzisiejszego spotkania zespołu; czytają też osoby, których nie było.
 Forma: krótki mail, trzy punkty: co ustalono, kto co robi, do kiedy.
 Zasady: tylko to, co jest w notatkach; czego nie wiadomo, oznacz „do ustalenia”.
-Cel: mail do wysłania dziś, bez poprawek.
+Cel: po przeczytaniu każdy wie, co robi do czwartku.
 
 Notatki ze spotkania (zmyślone):
 spotkanie zespołu, pt 15:00
@@ -35,7 +35,7 @@ spotkanie zespołu, pt 15:00
 - pytanie: czy robimy demo dla zarządu przed czy po wdrożeniu
 ```
 
-## Pokaz 3: uwagi (minuta 11:30)
+## Pokaz 3: uwagi (minuta 10:45)
 
 ```
 Uwaga 1: zacznij od decyzji, która czeka na czwartek.
@@ -49,8 +49,12 @@ Czat do sali: Jaką uwagę dałbyś teraz?
 Twoje zadanie, jedna rozmowa (9 minut). Copilot Chat: zakładka Copilot w Teams albo copilot.cloud.microsoft, konto firmowe.
 Zasada danych na dziś: bez nazwisk, danych klientów, ocen pracowników i umów.
 1. Wybierz proste zadanie z dzisiaj: mail, agenda, skrót dokumentu, notatka. Napisz do Copilota jedno zdanie, jak zwykle.
-2. W tej samej rozmowie dopisz cztery części prośby, każdą w osobnej linijce: Kontekst, Forma, Zasady, Cel.
-3. Przeczytaj odpowiedź i daj co najmniej dwie uwagi, w tej samej rozmowie.
+2. W tej samej rozmowie dopisz cztery części prośby, każdą w osobnej linijce. Skopiuj i wypełnij:
+Kontekst: dla kogo i po co? ____
+Forma: jak ma wyglądać? ____
+Zasady: czego nie wolno? ____; czego nie wiesz, napisz „do ustalenia”.
+Cel: po czym poznasz, że gotowe? ____
+3. Przeczytaj odpowiedź i daj co najmniej dwie uwagi, w tej samej rozmowie (mało czasu: jedna).
 4. Sprawdź wynik tak, jak wymaga tego zadanie (mail: oczami adresata; liczby: ze źródłem). Zagłosuj w ankiecie: lepszy, tak samo czy gorszy od tego, co w tym czasie napisałbyś sam?
 
 Nie masz zadania? Odpowiedz na ten mail (zmyślony):

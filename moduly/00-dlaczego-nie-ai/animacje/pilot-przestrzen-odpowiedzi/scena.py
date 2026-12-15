@@ -64,22 +64,25 @@ class PrzestrzenOdpowiedzi(ScenaCyklu):
         self.play(FadeIn(siatka_), LaggedStart(*[GrowFromCenter(d) for d in self.kropki_], lag_ratio=0.004),
                   run_time=1.8)
         cel = self.krzyzyk(CEL)
-        cel_opis = tekst("Twój mail", 26, BURSZTYN).next_to(cel, DOWN, buff=0.35)
-        self.play(Create(cel), FadeIn(cel_opis), run_time=0.6)
+        # legenda poza chmurą (krytyk wizualny 15.12: etykiety przy kropkach kolidowały)
+        leg_cel = VGroup(self.krzyzyk(ORIGIN).scale(0.6), tekst("Twój mail", 24, BURSZTYN)).arrange(RIGHT, buff=0.3)
+        leg_odp = VGroup(Circle(radius=0.13, color=BIEL, stroke_width=5), tekst("odpowiedź AI", 24, BIEL)).arrange(RIGHT, buff=0.38)
+        legenda = VGroup(leg_cel, leg_odp).arrange(RIGHT, buff=0.8).to_corner(DL, buff=0.6)
+        odp_opis = VGroup()
+        self.play(Create(cel), FadeIn(leg_cel), run_time=0.6)
         i1 = int(np.argmin(np.linalg.norm(P - SRODEK, axis=1)))
         odp = Circle(radius=0.13, color=BIEL, stroke_width=5).move_to(P[i1])
-        odp_opis = tekst("odpowiedź", 24, BIEL).next_to(odp, LEFT, buff=0.25)
-        self.play(GrowFromCenter(odp), FadeIn(odp_opis), run_time=0.5)
+        self.play(GrowFromCenter(odp), FadeIn(leg_odp), run_time=0.5)
         self.wait(2.6)
 
         ciecia = [
             ("kontekst", "czytają też nieobecni",
              lambda p: p[0] > 2.4, Line([2.4, 3.1, 0], [2.4, -3.2, 0])),
-            ("forma", "3 punkty, kto co robi",
+            ("forma", "3 punkty: co, kto, do kiedy",
              lambda p: p[1] < 0.9, Line([1.3, 0.9, 0], [6.8, 0.9, 0])),
-            ("zasady", "tylko to, co padło na spotkaniu",
+            ("zasady", "tylko z notatek, reszta „do ustalenia”",
              lambda p: p[1] < -0.55 * (p[0] - 3.4) + 0.4, Line([2.2, 1.06, 0], [6.8, -1.47, 0])),
-            ("cel", "do wysłania dziś",
+            ("cel", "każdy wie, co robi do czwartku",
              lambda p: np.linalg.norm(p - CEL) < 1.25, Circle(radius=1.25).move_to(CEL)),
         ]
 
@@ -95,16 +98,16 @@ class PrzestrzenOdpowiedzi(ScenaCyklu):
         self.beat("04-blisko")
         self.play(Indicate(odp, color=BIEL, scale_factor=1.4), run_time=0.6)
         nowy = self.krzyzyk(CEL_2)
-        self.play(Transform(cel, nowy), cel_opis.animate.next_to(nowy, DOWN, buff=0.35), run_time=1.0)
-        napis = tekst("Blisko. Ale teraz widzisz, czego chcesz.", 30, BURSZTYN)
-        napis.to_edge(DOWN, buff=1.0).shift(RIGHT * 2.2)
+        self.play(Transform(cel, nowy), run_time=1.0)
+        napis = tekst("Blisko. Ale teraz widzisz, czego chcesz.", 28, BURSZTYN)
+        napis.next_to(legenda, UP, buff=0.4).align_to(legenda, LEFT)
         self.play(FadeIn(napis, shift=UP * 0.1), run_time=0.6)
         self.wait(3.8)
 
         # 05-uwagi (0:30–0:38)
         self.beat("05-uwagi")
         self.play(FadeOut(napis), run_time=0.3)
-        uwagi = [("uwaga 1", "krócej", 0.75), ("uwaga 2", "bez terminu, który nie padł", 0.35)]
+        uwagi = [("uwaga 1", "zacznij od decyzji na czwartek", 0.75), ("uwaga 2", "krócej, punkt w jednym zdaniu", 0.35)]
         for et, tresc, r in uwagi:
             self.play(*panel.dodaj(et, tresc, kolor=MIETA), run_time=0.6)
             kolo = Circle(radius=r).move_to(CEL_2).set_stroke(MIETA, 3)
@@ -113,8 +116,7 @@ class PrzestrzenOdpowiedzi(ScenaCyklu):
             anim = [self.kropki_[i].animate.set_opacity(0.08) for i in np.where(self.zywe & ~nowe)[0]]
             self.zywe = nowe
             cel_odp = CEL_2 if r < 0.5 else CEL_2 + np.array([-0.3, -0.25, 0])
-            self.play(*anim, FadeOut(kolo), odp.animate.move_to(cel_odp),
-                      odp_opis.animate.next_to(cel_odp, LEFT, buff=0.75), run_time=0.9)
+            self.play(*anim, FadeOut(kolo), odp.animate.move_to(cel_odp), run_time=0.9)
         rama = Narozniki(cel, buff=0.3, ramie=0.25)
         self.play(Create(rama), run_time=0.6)
         self.wait(2.4)
@@ -145,4 +147,4 @@ class PrzestrzenOdpowiedzi(ScenaCyklu):
         odl = np.linalg.norm(P[kand] - cel, axis=1)
         j = kand[np.argmin(np.abs(odl - teraz * ulamek))] if ulamek > 0 else None
         dokad = P[j] if j is not None else cel
-        self.play(odp.animate.move_to(dokad), opis.animate.next_to(dokad, LEFT, buff=0.25), run_time=0.45)
+        self.play(odp.animate.move_to(dokad), run_time=0.45)

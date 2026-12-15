@@ -45,7 +45,7 @@ Szkielet: [materialy/szkielet-fabuly-v11.md](materialy/szkielet-fabuly-v11.md) (
 | --- | --- | --- | --- |
 | 1. AI pomoże w bardzo wielu zadaniach | Piątek 16:40, jedno zdanie na żywo i ogólnik; tydzień zadań i dowód matematyczny sprawdzony przez komputer (17 000 000 → 76 000 linii); pytanie „co nas dzieli?” i zdanie główne | 1–4 | przekładka, siatka, liczba, zdanie |
 | 2. Jasne oczekiwania, precyzyjna komunikacja | Co ginie po drodze (prosty model rozmowy); „Poproszę tort.” i pytania cukiernika jako cztery części prośby; ta sama rozmowa z jasną prośbą na żywo | 5–7 | schemat, scena, przekładka |
-| 3. Iterowanie i sprawdzenie | Przewidywanie (ankieta), klip „Każde zdanie zawęża”, dwie uwagi na żywo z zegarem; zawsze sprawdzasz, jak zależy od zadania i odpowiedzialności; ćwiczenie na własnym zadaniu; wynik sali | 8–13 | pytanie, animacja, przekładka, skala, ćwiczenie, wynik |
+| 3. Iterowanie i sprawdzenie | Przewidywanie (ankieta), dwie uwagi na żywo z zegarem, klip „Każde zdanie zawęża” jako podsumowanie; zawsze sprawdzasz, jak zależy od zadania i odpowiedzialności; ćwiczenie na własnym zadaniu; wynik sali | 8–13 | pytanie, animacja, przekładka, skala, ćwiczenie, wynik |
 | Zakończenie | Karta na jutro słowami zdania głównego; klamra: piątek 16:45, mail wysłany | 14–15 | na wynos (jasna kartka), klamra |
 
 **Animacja** (Manim, schemat poglądowy, 45 s, cicho motyw cyklu): [Każde zdanie zawęża](animacje/pilot-przestrzen-odpowiedzi/) (scenariusz wersja 3, podgląd 480p do akceptacji kadrów). Klipy „Koszt próby” i „Zostać czy odpuścić” są poza talią v11 (decyzje trenera 2026-12-15); scenariusze zostają w repo.
@@ -61,8 +61,8 @@ Powitanie w czacie dwie minuty przed startem (blok 1 tekstów do czatu). Minuty 
 | 0:02–0:05 | Tydzień zadań (ankieta „Do czego użyłeś AI?”), dowód 17 000 000 → 76 000, pytanie i zdanie główne (slajdy 2–4) | siatka, liczba, zdanie | Szerokość zastosowań, duża pętla |
 | 0:05–0:08 | Co ginie po drodze; cukiernik (czat „O co zapyta cukiernik?”) (slajdy 5–6) | schemat, scena, czat | Cztery części prośby z doświadczenia sali |
 | 0:08–0:10 | Ta sama rozmowa z jasną prośbą, na żywo (slajd 7) | przekładka, pokaz, czat | Jasna prośba w działaniu |
-| 0:10–0:11:30 | Przewidywanie (ankieta) i klip „Każde zdanie zawęża” 45 s (slajdy 8–9) | pytanie, animacja | Obraz zawężania i iterowania |
-| 0:11:30–0:13:30 | Dwie uwagi na żywo z zegarem (slajd 10) | przekładka, pokaz, czat | Iterowanie; odpowiedź na „szybciej sam” |
+| 0:10–0:12:45 | Przewidywanie (ankieta) i dwie uwagi na żywo z zegarem (slajdy 8–9) | pytanie, przekładka, pokaz, czat | Iterowanie; odpowiedź na „szybciej sam” |
+| 0:12:45–0:13:30 | Klip „Każde zdanie zawęża” 45 s jako podsumowanie rozmowy (slajd 10) | animacja | Obraz zawężania i iterowania |
 | 0:13:30–0:15 | Zawsze sprawdzasz: skala od maila do dowodu (slajd 11) | skala, czat | Sprawdzenie; odpowiedź na „zmyśla” |
 | 0:15–0:24 | Ćwiczenie: Twoje zadanie, jedna rozmowa, ankieta (slajd 12) | ćwiczenie indywidualne, ankieta | Kulminacja: zdanie na zadaniu uczestnika |
 | 0:24–0:26 | Wynik sali (slajd 13) | wynik ankiety, czat | Zamknięcie pętli z 0:05, uczciwie |

@@ -12,8 +12,8 @@ Kick-off 30 min dla wszystkich zainteresowanych, według [szkieletu fabuły v11]
 | 6 | 2. jasna prośba | 6:30 | „Poproszę tort.” Pytania cukiernika to cztery części prośby | scena (zdjęcie) | kursywa | v11 |
 | 7 | 2. jasna prośba | 8:00 | Ta sama rozmowa: kontekst, forma, zasady, cel i notatki | przekładka | | v11 (pokaz 2) |
 | 8 | 3. iterowanie i sprawdzenie | 10:00 | Czy teraz mail jest do wysłania? | pytanie | kursywa | v11 (ankieta) |
-| 9 | 3. iterowanie i sprawdzenie | 10:45 | Każde zdanie zawęża. Każda uwaga też. | animacja | | v11 (klip v3 45 s, podgląd 480p do akceptacji) |
-| 10 | 3. iterowanie i sprawdzenie | 11:30 | Dwie uwagi w tej samej rozmowie i mail gotowy | przekładka | | v11 (pokaz 3) |
+| 9 | 3. iterowanie i sprawdzenie | 10:45 | Dwie uwagi w tej samej rozmowie i mail gotowy | przekładka | | v11 (pokaz 3) |
+| 10 | 3. iterowanie i sprawdzenie | 12:45 | Każde zdanie zawęża. Każda uwaga też. | animacja | | v11 (klip v3 45 s jako podsumowanie pokazu, podgląd 480p do akceptacji) |
 | 11 | 3. iterowanie i sprawdzenie | 13:30 | Zawsze sprawdzasz; jak, zależy od zadania i odpowiedzialności | schemat odsłaniany (skala) | siatka | v11 |
 | 12 | 3. iterowanie i sprawdzenie | 15:00 | Twoje zadanie, jedna rozmowa | ćwiczenie | | v11 |
 | 13 | 3. iterowanie i sprawdzenie | 24:00 | Ten sam model na całej sali | pytanie (wynik ankiety) | kursywa | v11 |
