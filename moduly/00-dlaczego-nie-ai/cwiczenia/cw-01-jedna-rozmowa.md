@@ -16,7 +16,7 @@ Tekst do wklejenia: blok „Ćwiczenie” z [teksty-do-czatu.md](../materialy/te
 
 1. Wybierz proste zadanie z dzisiaj: mail, agenda, skrót dokumentu, notatka. Napisz do Copilota jedno zdanie, jak zwykle. Bez nazwisk, danych klientów, ocen pracowników i umów.
 2. W tej samej rozmowie dopisz cztery części prośby, każdą w osobnej linijce: kontekst, forma, zasady, cel.
-3. Przeczytaj odpowiedź i daj co najmniej dwie uwagi, w tej samej rozmowie (mało czasu: jedna).
+3. Przeczytaj odpowiedź i daj co najmniej dwie uwagi, w tej samej rozmowie.
 4. Sprawdź wynik tak, jak wymaga tego zadanie, i zagłosuj: lepszy, tak samo czy gorszy od tego, co w tym czasie napisałbyś sam?
 
 Brak zadania: odpowiedź na mail ćwiczeniowy (w bloku „Ćwiczenie”, też w [materiale](../materialy/mail-cwiczeniowy.md)). Gotowej prośby nie dajemy: cztery części piszesz sam.
@@ -47,7 +47,7 @@ Odsetek „lepszy”, „tak samo”, „gorszy”, zbiorczo dla grupy. Teza (zd
 
 - Copilot Chat nie działa u uczestnika: pisze jasną prośbę i dwie uwagi w notatniku i patrzy na pokaz prowadzącego; w ankiecie nie głosuje.
 - Ankieta nie działa: głos w czacie jednym słowem (lepszy, tak samo, gorszy); współprowadzący liczy.
-- Grupa nie zdąży: po minucie 7 prowadzący mówi „Sprawdź to, co masz, i zagłosuj”; uwagi mogą być jedną.
+- Grupa nie zdąży: w minucie 6 prowadzący mówi „Druga uwaga może być jednym słowem, np. »krócej«”, a w minucie 7 „Sprawdź to, co masz, i zagłosuj”.
 - Mała grupa (do 8 osób): zamiast ankiety każdy mówi jednym zdaniem, jaka uwaga zmieniła najwięcej i czy wynik był lepszy od pisania samemu.
 
 ## Pytania otwarte

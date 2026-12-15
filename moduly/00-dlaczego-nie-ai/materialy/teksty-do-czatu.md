@@ -54,7 +54,7 @@ Kontekst: dla kogo i po co? ____
 Forma: jak ma wyglądać? ____
 Zasady: czego nie wolno? ____; czego nie wiesz, napisz „do ustalenia”.
 Cel: po czym poznasz, że gotowe? ____
-3. Przeczytaj odpowiedź i daj co najmniej dwie uwagi, w tej samej rozmowie (mało czasu: jedna).
+3. Przeczytaj odpowiedź i daj co najmniej dwie uwagi, w tej samej rozmowie.
 4. Sprawdź wynik tak, jak wymaga tego zadanie (mail: oczami adresata; liczby: ze źródłem). Zagłosuj w ankiecie: lepszy, tak samo czy gorszy od tego, co w tym czasie napisałbyś sam?
 
 Nie masz zadania? Odpowiedz na ten mail (zmyślony):

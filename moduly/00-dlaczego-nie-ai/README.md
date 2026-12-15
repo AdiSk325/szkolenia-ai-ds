@@ -156,7 +156,7 @@ Wędka dla zainteresowanych (kryterium T9). Ten moduł jest wejściem do cyklu, 
 | Klip się nie odtwarza | Puenta powiedziana przy plakacie: „Każde zdanie zawęża. Każda uwaga też.” |
 | Start opóźniony o 2 minuty | Zjada zapas i część pytań na końcu; nic nie skracasz |
 | Start opóźniony o 5 minut | Tydzień bez ankiety (siatka i jedno zdanie), pokaz 3 z jedną uwagą, ćwiczenie 8 min |
-| Start opóźniony o 10 minut | Jak wyżej, plus: „Co ginie po drodze” jednym zdaniem, klip pominięty (puenta słowami), ćwiczenie 7 min (jedna uwaga), wynik sali jednym zdaniem |
+| Start opóźniony o 10 minut | Jak wyżej, plus: „Co ginie po drodze” jednym zdaniem, klip pominięty (puenta słowami), ćwiczenie 7 min (druga uwaga jednym słowem), wynik sali jednym zdaniem |
 | Spotkanie jako town hall (bez ankiet w spotkaniu i z ograniczonym czatem) | Ankiety jako jeden formularz Forms z linkiem w Q&A; teksty do czatu wkleja współprowadzący; wynik sali z formularza |
 | „U nas AI jest zakazane” albo „mój dział nie ma dostępu” | Obowiązują zasady Twojego działu. Ćwiczenie możesz zrobić na mailu ćwiczeniowym albo napisać prośbę i uwagi w notatniku i patrzeć na pokaz. Pytanie trafia do listy pytań otwartych dla działu bezpieczeństwa |
 | Pytanie „Czy AI zabierze nam pracę?” | Nie odpowiadamy prognozą: „Nie wiem i nikt tego dziś uczciwie nie wie; jest o tym dobra debata, link w wiadomości po spotkaniu [MO-B1, obie strony].” Pytania o plany firmy: do listy pytań otwartych |
