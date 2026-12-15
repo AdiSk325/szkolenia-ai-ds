@@ -15,6 +15,9 @@ Każde pytanie ma odpowiedź „tak” albo „nie” i dowód (slajd, minuta, c
 | N9 | Czy najsilniejszy zarzut sceptyka pada głośno i dostaje odpowiedź przed ćwiczeniem? | ważne |
 | N10 | Czy jest jedno wezwanie, jedna liczba, jeden artefakt i najwyżej dwa slajdy główne po ćwiczeniu, które podsumowują? | ważne |
 | N11 | (tryb szkielet) Czy szkielet ma zdanie główne, opowieść w trzy minuty, Story Spine, scenorys z „i dlatego” i „bo”, stałe opowieści i listę cięć? | blokujące |
+| N12 | Czy krzywa napięcia rośnie do kulminacji, a druga połowa jest mocniejsza i czytelniejsza niż pierwsza? | blokujące |
+| N13 | Czy jest pętla otwarta na początku i zamknięta w kulminacji oraz zaskoczenie w każdym akcie? | ważne |
+| N14 | Czy zdanie główne rozumiem za pierwszym razem jako osoba spoza projektu, a nazwy są zwykłą polszczyzną? | blokujące (zdanie), ważne (nazwa) |
 | A1 | Czy cztery akty są rozpoznawalne bez etykiet, a kulminacja broni zdania głównego? | ważne |
 | A3 | Czy obietnica pada w pierwszych 3 minutach i jest konkretna? | ważne |
 | A6 | Czy metafora jest prawdziwa, trwa najwyżej dwa beaty i wraca raz? | ważne |
@@ -29,3 +32,6 @@ Każde pytanie ma odpowiedź „tak” albo „nie” i dowód (slajd, minuta, c
 - Najbardziej efektowny slajd to fascynacja autora, która nic nie zmienia w tygodniu uczestnika.
 - Trzy zakończenia z rzędu i liczba, która na każdym jest inna.
 - O narzędziu się mówi, ale narzędzia przy pracy nie widać.
+- Im dalej, tym mniej czytelnie i słabiej: najładniejsze kadry na początku, tabele i gęsty tekst na końcu.
+- Zdanie główne brzmi zgrabnie dla autora, ale trener musi zapytać, co znaczy.
+- Nazwy-kalki („kubełki” na części prośby), których nikt tak nie używa po polsku.

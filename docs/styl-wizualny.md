@@ -23,11 +23,11 @@ Dlaczego narożniki ramy: cały cykl uczy jednej ramy (kontekst, forma, zasady, 
 
 Czego akcent nie robi: nie dodaje dekoracji, ikon, cieni ani gradientów na kartach; nie zmienia znaczenia kolorów; nie występuje dwa razy na jednym kadrze (dwie ramy, dwie kursywy) i nie trafia na każdy kadr, bo wtedy przestaje znaczyć.
 
-### Kod kubełków ramy
+### Kolory czterech części prośby
 
-Cztery kubełki ramy (kontekst, forma, zasady, oczekiwanie) mają w całym cyklu jeden kolor i jedną kolejność: na każdym kadrze, w karcie na wynos i w animacjach. Klasy `.k-kontekst`, `.k-forma`, `.k-zasady`, `.k-oczekiwanie` w `szablony/styl/kadry/deck.css`, słownik `KUBELKI` w `szablony/styl/komponenty_manim.py` (decyzja z 15.12.2026 po przeglądzie wizualnym v9, gdzie kubełki miały na czterech kadrach różne kolory).
+Cztery części prośby (kontekst, forma, zasady, oczekiwanie) mają w całym cyklu jeden kolor i jedną kolejność: na każdym kadrze, w karcie na wynos i w animacjach. Klasy `.k-kontekst`, `.k-forma`, `.k-zasady`, `.k-oczekiwanie` w `szablony/styl/kadry/deck.css`, słownik `CZESCI` (dawniej `KUBELKI`) w `szablony/styl/komponenty_manim.py` (decyzja z 15.12.2026 po przeglądzie wizualnym v9, gdzie części prośby miały na czterech kadrach różne kolory).
 
-| Kubełek | Na granacie | Na kartce |
+| Część prośby | Na granacie | Na kartce |
 | --- | --- | --- |
 | kontekst | niebieski jasny `#7FB2FF` | `#1F5FD6` |
 | forma | biel `#FFFFFF` | granat `#0B1F42` |

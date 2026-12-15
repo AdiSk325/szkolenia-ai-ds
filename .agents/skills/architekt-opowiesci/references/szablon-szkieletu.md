@@ -10,6 +10,8 @@ Odrzucone kandydatury: 1. „…” (dlaczego) 2. „…” (dlaczego)
 
 Obietnica tytułu „…”: odpowiada na nią beat …
 
+Test kolegi (kto przeczytał, co zrozumiał): …
+
 ## Bohater
 
 Kim jest (persona, rola), jego „co jest” w jednym konkretnym obrazie z tygodnia, czego chce, co mu przeszkadza.
@@ -43,8 +45,18 @@ Kim jest (persona, rola), jego „co jest” w jednym konkretnym obrazie z tygod
 
 ## Scenorys
 
-| Min | Beat | Myśl jednym zdaniem | I dlatego (do poprzedniego) | Bo (do zdania głównego) | Uczestnik widzi | Uczestnik robi |
-| --- | --- | --- | --- | --- | --- | --- |
+| Min | Beat | Myśl jednym zdaniem | I dlatego (do poprzedniego) | Bo (do zdania głównego) | Uczestnik widzi | Uczestnik robi | Napięcie 1–5 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+
+Krzywa napięcia (jedna linijka, np. 2-3-3-4-3-4-5-5-4): rośnie do kulminacji w beacie …
+
+## Pętle i zaskoczenia
+
+| Pętla | Otwieram (beat) | Przypominam | Zamykam |
+| --- | --- | --- | --- |
+
+| Akt | Uczestnik przewiduje | Zaskoczenie |
+| --- | --- | --- |
 
 ## Zakończenie
 

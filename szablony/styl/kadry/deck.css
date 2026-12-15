@@ -114,7 +114,7 @@ section.zdjecie > .zaslona.prawa { background:linear-gradient(270deg, rgba(8,24,
 section.zdjecie > .zaslona.gora { background:linear-gradient(180deg, rgba(8,24,51,.95) 0%, rgba(8,24,51,.75) 34%, rgba(8,24,51,0) 66%); }
 section.zdjecie > .zaslona.cala { background:rgba(8,24,51,.74); }
 
-/* Kod kubełków ramy (kontekst, forma, zasady, oczekiwanie): te same kolory i ta sama kolejność na każdym kadrze
+/* Kolory czterech części prośby (kontekst, forma, zasady, oczekiwanie): te same kolory i ta sama kolejność na każdym kadrze
    i w animacjach (KUBELKI w szablony/styl/komponenty_manim.py) */
 .k-kontekst { color:#7FB2FF; } .k-forma { color:#FFFFFF; } .k-zasady { color:#FF7A66; } .k-oczekiwanie { color:#FFB547; }
 .kartka .k-kontekst { color:#1F5FD6; } .kartka .k-forma { color:#0B1F42; } .kartka .k-zasady { color:#C2412F; } .kartka .k-oczekiwanie { color:#9A5B00; }
