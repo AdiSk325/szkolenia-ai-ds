@@ -1,146 +1,187 @@
-# Szkielet fabuły: 00. Dlaczego (nie) AI? (v11)
+# Szkielet fabuły: 00. Dlaczego (nie) AI? (v11, druga wersja)
 
-Status: **do akceptacji** (2026-12-15). Bramka szkieletu: runda 1 `przeglady/2026-12-15-krytyk-narracji-szkielet-v11.md` (do poprawy, 6/10, 3 blokujące), runda 2 `przeglady/2026-12-15-krytyk-narracji-szkielet-v11-runda-2.md` (do poprawy, 7/10, 2 blokujące: cztery kubełki w pokazie i reguła trzech pytań; obie poprawione po rundzie 2, trzeciej rundy nie robimy zgodnie z orkiestratorem, decyzja należy do trenera). Poprzedni szkielet: [v10](szkielet-fabuly-v10.md), odrzucony przez krytyka narracji (4/10: sprzeczne polecenia, ta sama rama siedem razy, uczestnik dopiero w 5. minucie, Riemann i Shannon bez decyzji uczestnika). Zdanie główne wybrał trener na karcie decyzji 2026-12-15.
+Status: **do akceptacji** (2026-12-15). Bramka szkieletu: runda 1 `przeglady/2026-12-15-krytyk-narracji-szkielet-v11-b.md` (do poprawy, 6/10, 2 blokujące: kulminacja z przesądzoną ankietą i pokaz bez startu od jednego zdania; „trudna rozmowa” sprzeczna z one-pagerem; poprawione), runda 2 `przeglady/2026-12-15-krytyk-narracji-szkielet-v11-b-runda-2.md` (do poprawy, 7/10, 1 blokujące: przykłady z aktu 1 nie przechodziły testu z beatu 10, trzy brzmienia tej samej reguły, karta bez wyboru zadania; poprawione po rundzie 2; trzeciej rundy nie robimy, reszta ważnych w „Do decyzji trenera”). Poprzedni szkielet: [v10](szkielet-fabuly-v10.md) (krytyk narracji 4/10). Pierwszą wersję szkieletu v11 (zdanie „Pierwsza odpowiedź AI to szkic, nie werdykt…”) trener odrzucił 2026-12-15 10:47: zdanie niezrozumiałe, „kubełki” to nie polskie słowo w tym znaczeniu, prezentacja słabnie ku końcowi. Jest w historii git. Ta wersja wychodzi od trzech perspektyw trenera.
+
+## Trzy perspektywy trenera (wejście)
+
+Słowami trenera, 2026-12-15:
+
+1. AI może pomóc w naprawdę szerokim zakresie działań i prac.
+2. Praca z AI polega na zawężaniu i doprecyzowaniu oczekiwań, zgodnie z modelem komunikacji.
+3. Iterowanie jest wbudowane w proces pracy z AI: nie dostaniesz od razu idealnie dopasowanego wyniku; poprawiaj, zgłaszaj uwagi, sam buduj swoje rozumienie.
+
+Każda perspektywa to jeden akt. Zdanie główne mówi, jak przechodzą jedna w drugą.
 
 ## Zdanie główne
 
-> **Pierwsza odpowiedź AI to szkic, nie werdykt: kto ocenia AI po jednym zdaniu, skreśla narzędzie, zanim zobaczy, co potrafi, a wystarczy spojrzeć na szkic, dopisać to, czego brakuje, i ocenić drugą wersję tam, gdzie umiesz ją sprawdzić.**
+> **AI pomoże Ci w wielu zadaniach, ale dobry wynik powstaje w rozmowie: mówisz jasno, czego chcesz, i poprawiasz.**
 
-Stawka: uczestnik, który ocenia po pierwszej odpowiedzi, zostaje z przekonaniem „AI się do tego nie nadaje” i pisze sam to, co dostałby w dwóch ruchach.
+18 słów, bez metafory. Akt 1 to „w wielu zadaniach”, akt 2 „mówisz jasno, czego chcesz”, akt 3 „powstaje w rozmowie… i poprawiasz”.
+
+Stawka: kto ocenia AI po pierwszej odpowiedzi na jedno zdanie, dostaje ogólnik, uznaje, że „to nie dla mnie”, i sam robi to, w czym AI by mu pomogło.
+
+Da się z nim nie zgodzić: „AI pomaga tylko w prostych tekstach” (akt 1 odpowiada), „wystarczy dobrze napisać prompt” (akt 3 odpowiada), „poprawianie AI trwa dłużej niż pisanie samemu” (opór, beaty 8 i 9 oraz ankieta kulminacji).
 
 Odrzucone kandydatury:
-1. „Dobra prośba to cztery kubełki.” Odpada, bo to lekcja pisania promptu, nie odpowiedź na tytuł, i każe pisać wszystko przed wysłaniem, co kłóci się z ceną próby bliską zeru.
-2. „Wybierz zadanie, w którym AI wygra.” Odpada jako zdanie główne, bo bez umiejętności poprawiania szkicu uczestnik i tak oceni AI po pierwszej odpowiedzi. Zostaje jako beat oporu (gdzie szkic się nie opłaca).
 
-Obietnica tytułu „Dlaczego (nie) AI?”: „dlaczego tak” odpowiada pokaz i ćwiczenie (beaty 3, 8), „dlaczego nie” odpowiadają badanie i trzy pytania wyboru zadania (beaty 6, 7), przed ćwiczeniem.
+1. „Z AI się rozmawia: najpierw doprecyzuj, czego chcesz, potem poprawiaj wynik, aż będzie Twój.” Odpada, bo gubi perspektywę 1: sceptyk, który nie wierzy, że AI w ogóle pomoże w jego pracy, nie ma powodu słuchać dalej.
+2. „AI zrobi dużo więcej, niż myślisz, jeśli przestaniesz oczekiwać idealnej odpowiedzi na pierwsze pytanie.” Odpada, bo gubi perspektywę 2: nie mówi, co zrobić zamiast czekać na ideał.
+
+Obietnica tytułu „Dlaczego (nie) AI?”: „dlaczego tak” to akt 1 (szerokość) i kulminacja (własne zadanie), „dlaczego nie” to ogólnik z jednego zdania (beat 1), beat 10 (gdzie się nie opłaca, z przykładami) i uczciwa ankieta kulminacji (czy rozmowa z AI wygrała z pisaniem samemu).
+
+Test kolegi: zdanie zbudowane z trzech zdań trenera jego słowami („w wielu zadaniach”, „doprecyzować, czego chcesz”, „poprawiaj”); sprawdza je krytyk narracji, który odtwarza zdanie bez znajomości tego pliku, i trener przy akceptacji.
 
 ## Bohater
 
-Pracownik korporacji, który ma Copilot Chat w Teams i Outlooku, raz albo dwa razy spróbował, dostał ogólnik i wrócił do pisania samemu. Jego „co jest”: piątek, 16:40, ma wysłać ludziom ze spotkania maila z ustaleniami (każdy na sali był na spotkaniu, po którym ktoś musiał to zrobić). Wpisuje do Copilota jedno zdanie, dostaje uprzejmy ogólnik, myśli „szybciej sam napiszę” i pisze sam do 17:10. Chce wyjść o czasie i nie wyjść na kogoś, kto „nie ogarnia AI”. Przeszkadza mu to, że ocenia narzędzie po pierwszej odpowiedzi. Najtrudniejsza wersja tej osoby: „wiem najlepiej, próbowałem, ono zmyśla” i jednocześnie „nie wiem, od czego zacząć”.
+Pracownik korporacji (każdy dział, nie tylko kierownik), który ma Copilot Chat w Teams i Outlooku. Spróbował raz albo dwa, dostał ogólnik, wrócił do pisania samemu. Jego „co jest” w jednym obrazie: piątek, 16:40, po spotkaniu ma wysłać wszystkim maila z ustaleniami. Wpisuje do Copilota jedno zdanie, dostaje uprzejmy ogólnik, który mógłby wysłać każdy do każdego, myśli „szybciej sam napiszę” i pisze sam do 17:10. Chce wyjść o czasie. Przeszkadza mu przekonanie, że AI albo od razu trafia, albo się nie nadaje. Najtrudniejsza wersja tej osoby: „próbowałem, daje ogólniki i zmyśla” i jednocześnie „nie wiem, od czego zacząć”.
 
 ## Story Spine
 
 | Krok | Szkolenie |
 | --- | --- |
-| Pewnego razu… | uczestnik dostał od Copilota ogólnik na jedno zdanie i uznał, że AI się do tego nie nadaje |
-| Każdego dnia… | pisze maile, notatki i podsumowania sam, bo „szybciej niż poprawiać AI” |
-| Aż pewnego dnia… | widzi na żywo, jak ta sama prośba po jednej dopisce daje maila do wysłania |
-| I dlatego… | rozumie, że pierwsza odpowiedź to szkic i że cztery kubełki to lista tego, czego w szkicu zwykle brakuje |
-| I dlatego… | wie, że szkic jest tani (20 sekund zamiast tygodnia u cukiernika), ale opłaca się tylko tam, gdzie wynik sprawdzi w minutę |
-| Aż w końcu… | robi to sam na swoim zadaniu: szkic, jedna dopiska, porównanie; w ankiecie widzi, ile osób wyśle drugą wersję bez poprawek |
-| I od tamtej pory… | przez tydzień robi jedno zadanie dziennie w dwóch ruchach i w piątek klika: wygrywa, remis, przegrywa |
+| Pewnego razu… | uczestnik używał AI najwyżej do maila, a po jednym ogólniku uznał, że to nie dla niego |
+| Każdego dnia… | robi sam maile, notatki, streszczenia, formuły i przygotowania, w których AI mogłoby pomóc |
+| Aż pewnego dnia… | dostaje ogólnik i zaraz potem widzi, że ta sama technologia pomaga w zadaniach od formuły w Excelu po dowód matematyczny; pyta: co nas dzieli? |
+| I dlatego… | rozumie z modelu komunikacji, że AI dostaje tylko to, co napisał, i luki wypełnia najbardziej przeciętną odpowiedzią; uczy się mówić jasno, czego chce, w czterech częściach prośby |
+| I dlatego… | odkrywa, że nawet dobra prośba nie daje od razu ideału, bo on sam dopiero przy pierwszej wersji widzi, czego chce; poprawianie jest częścią pracy, a próba kosztuje sekundy |
+| Aż w końcu… | robi to sam na swoim zadaniu: prośba, odpowiedź, uwagi w tej samej rozmowie; w ankiecie sala widzi, czy rozmowa z AI wygrała z pisaniem samemu |
+| I od tamtej pory… | przez tydzień jedno zadanie dziennie prowadzi jako rozmowę, a w piątek klika: wygrywa, remis, przegrywa |
 
 ## Opowieść w trzy minuty
 
-Piątek, 16:40. Po spotkaniu musisz wysłać wszystkim maila z ustaleniami. Otwierasz Copilota w Teams i piszesz jedno zdanie: „Napisz maila z ustaleniami ze spotkania.” Dostajesz uprzejmy ogólnik, który mógłby wysłać każdy, do każdego. Myślisz: szybciej sam napiszę. I piszesz sam, do 17:10.
+Piątek, 16:40. Po spotkaniu musisz wysłać wszystkim maila z ustaleniami. Otwierasz Copilota w Teams i piszesz jedno zdanie: „Napisz maila z ustaleniami ze spotkania.” Dostajesz uprzejmy ogólnik, który mógłby wysłać każdy, do każdego. Myślisz: szybciej sam napiszę. Ilu z Was skreśliło AI właśnie tak, po pierwszej odpowiedzi?
 
-Większość z nas oceniła AI dokładnie tak: po pierwszej odpowiedzi. Tymczasem pierwsza odpowiedź to szkic, nie werdykt.
+A do czego w ogóle używacie AI? Większość odpowie: do maila. Albo do niczego. Tymczasem w zwykłym tygodniu jest formuła w Excelu, której nie pamiętasz, streszczenie trzydziestu stron regulaminu z numerami stron, które sprawdzisz, lista pytań do klienta, plan prezentacji. W każdym z tych zadań AI może pomóc. A w listopadzie matematycy z pomocą AI zapisali dowód twierdzenia tak, że komputer sprawdził każdy krok, a potem skrócili go z siedemnastu milionów linii do mniej niż stu tysięcy. Nie uwierzyli AI na słowo: sprawdzała ich maszyna.
 
-Zobaczmy to na żywo. Ta sama prośba, jedno zdanie, ten sam ogólnik. Ale tym razem nie oceniamy, tylko patrzymy, czego brakuje. Nie wie, że czytają go też ci, których nie było. Nie wie, że ma być krótko: trzy punkty i kto co robi. Nie wie, że nie wolno wpisać terminu, który nie padł. Nie wie, że ma być gotowy do wysłania dziś, bez poprawek. Dopisujemy to w tej samej rozmowie, cztery krótkie linijki, i wklejamy nasze notatki ze spotkania. Druga wersja nadaje się do wysłania, a cały pokaz trwał krócej niż minuta. Co wolno wkleić do firmowego Copilota, mówią zasady firmy; prowadzący mówi to jednym zdaniem przy pokazie.
+Ta sama technologia: im dowód, mnie ogólnik. Co nas dzieli? Do końca spotkania zobaczycie i sprawdzicie sami. Zdanie, które to streszcza: AI pomoże Ci w wielu zadaniach, ale dobry wynik powstaje w rozmowie: mówisz jasno, czego chcesz, i poprawiasz.
 
-To, co dopisaliśmy, ma cztery nazwy: kontekst, forma, zasady, oczekiwanie. To nie jest szablon do wypełnienia przed pierwszą prośbą. To lista tego, czego w szkicu zwykle brakuje: patrzysz na nią po pierwszej odpowiedzi i pytasz, którego z czterech zabrakło.
+Zacznijmy od „mówisz jasno”. W każdej rozmowie coś ginie między tym, co chcę powiedzieć, a tym, co druga strona rozumie. Ja wiedziałem, kto był na spotkaniu, co ustaliliśmy i że czytają to też nieobecni. Napisałem jedno zdanie. AI zwykle nie dopyta, tylko od razu odpowie, a luki wypełni najbardziej typową odpowiedzią. Ogólnik to nie głupota maszyny, to średnia ze wszystkich maili świata.
 
-„Dwa ruchy zamiast jednego? To więcej roboty.” Nie, bo ruch kosztuje kilkanaście sekund. Cukiernik, który usłyszy „Poproszę tort.”, dopyta przy ladzie, a jeśli nie dopyta, swój błąd zobaczysz dopiero w sobotę. AI nie dopyta, tylko od razu pokaże szkic. Dlatego tu nie musisz wszystkiego przewidzieć z góry: drugi ruch jest tańszy niż pół godziny pisania samemu.
+Powiedzcie w cukierni: „Poproszę tort.” O co zapyta cukiernik? Dla kogo i na jaką okazję. Ile osób, ile pięter. Czy bez orzechów. Na kiedy i co ma być napisane. Te pytania już znacie. To cztery części prośby: kontekst, forma, zasady, oczekiwanie. Każda, którą dopiszesz, odcina odpowiedzi, których nie chcesz.
 
-Ale ocenić drugą wersję możesz tylko tam, gdzie umiesz ją sprawdzić. Badacze dali kilkuset konsultantom zadania, część w zasięgu AI, część tuż za nim. W pierwszych z AI pracowali lepiej, w drugich częściej się mylili, bo przyjmowali odpowiedź, która brzmiała dobrze. Badanie nie mówi, gdzie ta granica leży w Twojej pracy, i dotyczy starszego modelu. Dlatego nasza reguła, nie wynik badania: przed szkicem trzy pytania. Czy sprawdzisz wynik w minutę? Czy pomyłka jest tania? Czy wiesz, jak wygląda dobry wynik? Trzy razy tak: próbuj. Pomyłka droga i nie sprawdzisz: pisz sam. W pozostałych: próbuj i sprawdzaj każdy fakt u źródła. Decyzja o człowieku, trudna rozmowa, dane, których nie wolno wkleić: to „pisz sam”.
+Czy dobrze uporządkowana prośba da od razu mail do wysłania? Nie. I to nie wada AI. Klientka zobaczy tort w sobotę i dopiero wtedy wie, co by zmieniła. Ty widzisz pierwszą wersję po kilkunastu sekundach i dopiero przy niej wiesz, czego chcesz: krócej, bez terminu, który nie padł, z jednym zdaniem dla nieobecnych. Mówisz to w tej samej rozmowie. Zobaczmy to na żywo, z zegarem.
 
-Teraz Ty. Weź zadanie, które przeszło trzy pytania; jeśli nie masz, weź notatkę ze spotkania z przykładowej transkrypcji. Napisz jedno zdanie. Spójrz na szkic. Dopisz, czego brakuje, w tej samej rozmowie. Porównaj. Którą wersję wyślesz bez poprawek?
+Czy zawsze się opłaca? Tylko tam, gdzie umiesz sprawdzić wynik, a pomyłka jest tania, tak jak matematyków sprawdzała maszyna. Decyzję o człowieku i dane, których nie wolno wkleić, robisz sam.
 
-Od jutra, po każdej pierwszej odpowiedzi, jedno pytanie: czego brakuje? W piątek, 16:45, mail z ustaleniami jest wysłany. A jedno kliknięcie w ankiecie powie, czy zostać przy AI. Cukiernik pokaże Ci tort w sobotę. AI pokaże szkic od razu. Oceń drugą wersję.
+Teraz Wy. Swoje zadanie: zacznijcie od jednego zdania, potem uporządkujcie prośbę i dajcie dwie uwagi. Czy to, co macie po dziesięciu minutach, jest lepsze od tego, co napisalibyście sami? Powiedzcie uczciwie.
+
+Od jutra jedno zadanie dziennie prowadźcie jako rozmowę, a w piątek zaznaczcie, czy AI wygrało z pisaniem samemu. Piątek, 16:45. Mail z ustaleniami wysłany. Ta sama technologia, inny wynik, bo tym razem była rozmowa.
 
 ## Co jest / co mogłoby być
 
 | Co jest | Co mogłoby być |
 | --- | --- |
-| Jedno zdanie, ogólnik, „szybciej sam napiszę” | Jedno zdanie, szkic, jedna dopiska, mail do wysłania |
-| „AI się do tego nie nadaje”, ocena po pierwszej odpowiedzi | „Czego w tym szkicu brakuje?”, ocena po drugiej |
-| „Ono zmyśla”, więc nigdzie | Trzy pytania mówią, gdzie szkic się opłaca, a gdzie nie |
-| Piątek, 17:10, mail pisany samemu | Piątek, 16:45, mail wysłany; jedno kliknięcie w ankiecie |
+| Jedno zdanie i ogólnik: „AI się nie nadaje” | Ogólnik to sygnał: AI nie dostało tego, co mam w głowie |
+| AI to „do maila”, a i to słabo | AI pomaga w zadaniach z całego tygodnia, tam, gdzie umiesz sprawdzić wynik |
+| Czekam na idealną odpowiedź za pierwszym razem | Pierwsza wersja pokazuje mi, czego chcę; poprawiam w tej samej rozmowie |
+| Piątek, 17:10, mail pisany samemu | Piątek, 16:45, mail wysłany; w piątkowej ankiecie: wygrywa |
 
 ## Metafora, opór, chwila do zapamiętania
 
-- **Metafora: tort u cukiernika**, jeden beat (5) i jedno zdanie w klamrze. Klip „Koszt próby” (45 s, już zaakceptowany: przymiarki tortu). Gdzie metafora jest nieprawdziwa i jak to wykorzystujemy: prawdziwy cukiernik dopyta przy ladzie, bo jego pomyłka kosztuje tydzień i tort; dlatego u cukiernika wszystko ustalasz z góry. AI nie dopyta, ale jego pomyłka kosztuje kilkanaście sekund, więc dopytujesz Ty, patrząc na szkic. Notatka do beatu 5 zamyka wniosek „więc lepiej wszystko z góry” wprost: z góry wtedy, gdy próba jest droga.
-- **Opór sceptyka słowami sceptyka:** „Próbowałem. Ono zmyśla. Szybciej sam napiszę.” Dwie części, dwie odpowiedzi przed ćwiczeniem: „szybciej sam” odpowiada pokaz (dwa ruchy w niecałą minutę, powiedziane głośno) i beat 5; „zmyśla” odpowiadają beaty 6 i 7: masz rację tam, gdzie wyniku nie sprawdzisz, a kryterium wyboru między „pisz sam” a „sprawdzaj” to koszt pomyłki.
-- **Chwila do zapamiętania:** pokaz na żywo w Copilot Chat w Teams (beat 3): ta sama prośba przed i po jednej dopisce, obok siebie. Plan B: nagranie pokazu z ekranu trenera (to samo konto, ta sama prośba), wgrane do talii jako klip.
+- **Metafora: tort u cukiernika**, dwa beaty i zdanie w klamrze. Beat 5: pytania cukiernika układają się w cztery części prośby (dla kogo i okazja = kontekst; ile osób, ile pięter = forma; bez orzechów = zasady; na kiedy i jaki napis = oczekiwanie, czyli co ma być gotowe i kiedy uznasz, że jest dobrze). Beat 8: klip „Koszt próby” (45 s, cztery etapy tortu z tablicy trenera): klientka widzi tort w sobotę, za późno na poprawki; AI pokazuje pierwszą wersję po kilkunastu sekundach. Gdzie metafora jest nieprawdziwa i jak to wykorzystujemy: cukiernik dopyta, AI zwykle nie, tylko od razu odpowiada; to jest lekcja aktu 2.
+- **Opór sceptyka słowami sceptyka:** „Próbowałem. Daje ogólniki, zmyśla, szybciej sam napiszę.” Trzy części, trzy odpowiedzi przed ćwiczeniem: „ogólniki” w beacie 4 (typowa odpowiedź na brak informacji), „szybciej sam” w beacie 9 (pokaz z zegarem) i w ankiecie kulminacji, która pyta wprost, czy AI wygrało z pisaniem samemu, „zmyśla” w beacie 10 (próbuj tam, gdzie umiesz sprawdzić; matematyków sprawdzała maszyna, Ciebie sprawdzasz Ty).
+- **Chwila do zapamiętania:** pokaz na żywo w Copilot Chat w Teams (beat 9): piątkowy mail od tego samego jednego zdania co w beacie 1, przez uporządkowaną prośbę, do dwóch uwag, wszystko w jednej rozmowie; pierwsza i ostatnia wersja obok siebie, zegar w rogu. Plan B: nagranie tego samego pokazu z konta trenera, wgrane do talii jako klip.
 
 ## Scenorys
 
-| Min | Beat | Myśl jednym zdaniem | I dlatego (do poprzedniego) | Bo (do zdania głównego) | Uczestnik widzi | Uczestnik robi |
-| --- | --- | --- | --- | --- | --- | --- |
-| 0:00–1:30 | 1. Piątek 16:40 | Jedno zdanie do Copilota daje ogólnik i kończy się „szybciej sam napiszę”. | otwarcie | pokazuje ocenę po pierwszej odpowiedzi | scena: laptop, Teams, godzina | ankieta: „Ile razy skreśliłeś AI po pierwszej odpowiedzi?” (nigdy, raz, często) |
-| 1:30–2:30 | 2. Zdanie | Pierwsza odpowiedź to szkic, nie werdykt. | i dlatego nazywamy błąd z beatu 1 | to jest zdanie główne | jedno zdanie na całym ekranie | słucha obietnicy: za 20 minut wyśle coś, co dziś napisałby sam |
-| 2:30–5:00 | 3. Pokaz | Ta sama prośba po jednej dopisce (cztery krótkie linijki i wklejone notatki ze spotkania) w tej samej rozmowie daje maila do wysłania, w niecałą minutę. | i dlatego sprawdzamy to na żywo | dowód, że druga wersja jest inna niż pierwsza | Copilot Chat w Teams na żywo: szkic i druga wersja obok siebie; jedno zdanie o tym, co wolno wkleić | czat: „Którą wysłałbyś?” |
-| 5:00–6:00 | 4. Czego brakowało | Cztery dopisane linijki to cztery kubełki: lista tego, czego w szkicu zwykle brakuje, do zajrzenia po pierwszej odpowiedzi. | i dlatego nazywamy to, co dopisaliśmy | daje narzędzie do drugiego ruchu | cztery linijki z pokazu (czytają też nieobecni; trzy punkty, kto co robi; bez terminu, który nie padł; gotowe do wysłania dziś), każdą odsłania nazwa kubełka | czat: „Którego zabrakło w Twoim ostatnim mailu?” |
-| 6:00–7:00 | 5. Tort | Dwa ruchy to nie więcej roboty: u cukiernika pomyłka kosztuje tydzień, więc ustalasz z góry; w AI kosztuje sekundy, więc poprawiasz po szkicu. | ale czy dwa ruchy to nie strata czasu? | odpowiada, dlaczego warto ocenić dopiero drugą wersję | klip „Koszt próby” (45 s) | ogląda |
-| 7:00–9:00 | 6. Granica | Badanie: w zadaniach w zasięgu AI ludzie pracowali lepiej, tuż za granicą częściej się mylili, bo przyjmowali odpowiedź, która brzmiała dobrze; nie mówi, gdzie granica leży u Ciebie. | ale ocenić drugą wersję da się tylko tam, gdzie umiesz ją sprawdzić | druga część zdania głównego: „tam, gdzie umiesz ją sprawdzić” | historia badania na jednym kadrze, dwie strony granicy, zdanie „czego nie mówi” | czat: „Gdzie AI u Ciebie zmyśla?” |
-| 9:00–10:30 | 7. Trzy pytania | Nasza reguła: sprawdzisz w minutę, pomyłka tania, wiesz, jak wygląda dobry wynik. Trzy razy tak: próbuj; pomyłka droga i nie sprawdzisz: pisz sam; w pozostałych: próbuj i sprawdzaj fakty u źródła. | i dlatego wybieramy zadanie, zanim zaczniemy | wskazuje, gdzie ocena drugiej wersji jest możliwa | trzy pytania, przykłady tak (mail, notatka, skrót dokumentu) i „pisz sam” (decyzja o człowieku, trudna rozmowa, dane, których nie wolno wkleić) | czat: jedno swoje zadanie, które przechodzi trzy pytania |
-| 10:30–21:00 | 8. Ćwiczenie | Twoje zadanie w dwóch ruchach: szkic jednym zdaniem, dopiska w tej samej rozmowie, porównanie. | aż w końcu robisz to sam | zdanie główne sprawdzone na zadaniu uczestnika | instrukcja w trzech krokach; zapasowe zadanie: notatka z przykładowej transkrypcji (w czacie tylko transkrypcja i pierwsze zdanie, bez gotowego promptu) | robi, potem ankieta: „Którą wersję wyślesz bez poprawek: szkic czy drugą?” |
-| 21:00–23:00 | (bez slajdu) Wyniki | Ankieta pokazuje salę: ile osób wyśle drugą wersję. | i dlatego widać to na liczbach sali | potwierdzenie albo obalenie zdania | wynik ankiety w Teams | 1–2 osoby mówią, gdzie druga wersja przegrała i które z trzech pytań to przewidziało. Jeśli większość wybierze szkic, prowadzący mówi to wprost: na tej sali teza nie przeszła; pyta, czy zadania przeszły trzy pytania, i zapisuje wynik w pomiarze |
-| 23:00–24:30 | 9. Na jutro | Od jutra po każdej pierwszej odpowiedzi jedno pytanie: czego brakuje? Karta to cztery kubełki do zajrzenia po szkicu. Piątkowa ankieta to pomiar, nie drugie wezwanie. | i dlatego zabierasz to na jutro | zdanie główne jako nawyk | jasna kartka: „Po pierwszej odpowiedzi zapytaj: czego brakuje?” i cztery kubełki | zapisuje jutrzejsze zadanie w czacie |
-| 24:30–25:30 | 10. Klamra | Piątek, 16:45: mail z ustaleniami wysłany. Cukiernik pokaże tort w sobotę, AI szkic od razu: oceń drugą wersję. | i od tamtej pory | nowa rzeczywistość bohatera z beatu 1 | ta sama scena co w beacie 1, inna godzina; zdanie o cukierniku jako ostatnia linijka | ankieta „po” |
-| 25:30–28:00 | (appendix) Pytania | Pytania z sali. | | | slajd „Na pytania z sali” | pyta |
+| Min | Beat | Myśl jednym zdaniem | I dlatego (do poprzedniego) | Bo (do zdania głównego) | Uczestnik widzi | Uczestnik robi | Napięcie 1–5 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Akt 1. AI pomoże w wielu zadaniach** | | | | | | | |
+| 0:00–1:30 | 1. Piątek 16:40 | Jedno zdanie do Copilota daje ogólnik i kończy się „szybciej sam napiszę”. | otwarcie | pokazuje ocenę po pierwszej odpowiedzi | Teams, godzina 16:40, jedno zdanie i ogólnik | ankieta: „Ile razy skreśliłeś AI po pierwszej odpowiedzi?” (nigdy / raz / często) | 3 |
+| 1:30–4:00 | 2. Tydzień i skala | W zadaniach z całego tygodnia AI może pomóc, a matematykom pomogło zapisać dowód, który maszyna sprawdziła krok po kroku. | ale czy AI w ogóle nadaje się do czegoś więcej niż mail? | „w wielu zadaniach” | najpierw ankieta „Do czego użyłeś AI w ostatnim tygodniu?”; potem siatka tygodnia, zadania zapalają się dzień po dniu (formuła, którą sprawdzisz na danych; streszczenie regulaminu z numerami stron; pytania do klienta; plan prezentacji; mail); przy każdym widać, jak sprawdzisz wynik; na końcu jedna liczba 17 000 000 → 76 000 linii ze zdjęciem tablicy i źródłem, opowiedziana jako historia: kto, co sprawdził, czego nie mówi | ankieta, czat: „Które z tych robisz w tym tygodniu?” | 4 |
+| 4:00–5:00 | 3. Pytanie i zdanie | Ta sama technologia: im dowód, mnie ogólnik. Co nas dzieli? | i dlatego pytamy, czego zabrakło w piątek | otwiera dużą pętlę; zdanie główne pada pierwszy raz | dwa kadry obok siebie (ogólnik z beatu 1 i liczba z beatu 2), potem zdanie główne na całym ekranie | słucha obietnicy: za 20 minut sprawdzi to na swoim zadaniu | 3 |
+| **Akt 2. Mówisz jasno, czego chcesz** | | | | | | | |
+| 5:00–6:30 | 4. Co ginie po drodze | Między tym, co chcę powiedzieć, a tym, co AI rozumie, ginie wszystko, czego nie napisałem; AI zwykle nie dopyta i luki wypełni najbardziej typową odpowiedzią. | i dlatego szukamy, gdzie ginie informacja | wyjaśnia, dlaczego trzeba „mówić jasno” | prosty model rozmowy: co chcę powiedzieć → co piszę → co AI rozumie; nad pierwszym piątkowa wiedza, nad drugim jedno zdanie | słucha; ogólnik dostaje wyjaśnienie (zaskoczenie aktu 2: to średnia, nie głupota) | 3 |
+| 6:30–8:00 | 5. Cukiernik | „Poproszę tort.” Cukiernik dopyta o cztery rzeczy, które sami znacie; AI nie dopyta, więc dopowiadasz sam. | i dlatego sprawdzamy, co robi człowiek, który dopytuje | „mówisz jasno, czego chcesz” | zdjęcie tortu, zdanie zamówienia; pytania sali wypisywane na żywo i układane w cztery grupy | czat: „O co zapyta cukiernik?” Sala sama tworzy cztery części | 4 |
+| 8:00–9:00 | 6. Każda część zawęża | Każda dopisana część prośby odcina odpowiedzi, których nie chcesz: kontekst, forma, zasady, oczekiwanie. | i dlatego nazywamy to, co sala wymyśliła | cztery części prośby to „jasno” | klip (45 s, plik `pilot-przestrzen-odpowiedzi`): chmura możliwych odpowiedzi kurczy się z każdą częścią; pytania sali przypięte do nazw | ogląda | 4 |
+| **Akt 3. Dobry wynik powstaje w rozmowie** | | | | | | | |
+| 9:00–10:00 | 7. Przewidywanie | Czy dobrze uporządkowana prośba da od razu mail do wysłania? | ale czy dobra prośba wystarczy? | „powstaje w rozmowie” | najpierw tylko pytanie i ankieta; dopiero po głosowaniu jedno zdanie: „Nie da. I to nie jest wada.” | ankieta: tak / nie (przewidywanie, wynik wraca w beacie 9) | 4 |
+| 10:00–11:00 | 8. Koszt próby | Klientka zobaczy tort w sobotę, za późno na poprawki; Ty pierwszą wersję po kilkunastu sekundach i dopiero przy niej wiesz, czego chcesz. | i dlatego poprawianie to część pracy, a nie porażka | „i poprawiasz” | klip „Koszt próby” (45 s), cztery etapy tortu | ogląda (zaskoczenie aktu 3: poprawiamy, bo my też nie wiemy wszystkiego z góry) | 4 |
+| 11:00–13:30 | 9. Pokaz na żywo | Piątkowy mail w jednej rozmowie: to samo jedno zdanie co w beacie 1, uporządkowana prośba, dwie uwagi, wersja do wysłania w ok. 2 minuty. | i dlatego sprawdzamy to na żywo z zegarem | całe zdanie główne w jednej rozmowie | Copilot Chat w Teams na żywo; zegar w rogu; pierwsza i ostatnia wersja obok siebie; wynik przewidywania z beatu 7; jedno zdanie o tym, co wolno wkleić | czat: „Jaką uwagę dałbyś teraz?” Prowadzący wpisuje jedną z sali | 5 |
+| 13:30–14:30 | 10. Gdzie się opłaca | Rozmowa z AI ma sens tam, gdzie umiesz sprawdzić wynik i pomyłka jest tania; decyzję o człowieku i dane, których nie wolno wkleić, robisz sam. | ale nie wszędzie | granica zdania „w wielu zadaniach” | trzy pytania (umiesz sprawdzić wynik? pomyłka tania? wiesz, jak wygląda dobry wynik?) i lista „robisz sam” | czat: jedno swoje zadanie do ćwiczenia | 3 |
+| 14:30–24:00 | 11. Ćwiczenie | Twoje zadanie jako rozmowa: jedno zdanie, potem uporządkowana prośba, potem co najmniej dwie uwagi; porównujesz z tym, co napisałbyś sam. | aż w końcu robisz to sam | zdanie główne na zadaniu uczestnika | instrukcja w trzech krokach; zapasowe zadanie: notatka z przykładowej transkrypcji (w czacie transkrypcja, bez gotowej prośby) | robi; ankieta: „Czy wynik po rozmowie jest lepszy od tego, co w tym czasie napisałbyś sam?” (lepszy / tak samo / gorszy) | 5 |
+| 24:00–26:00 | 12. Wynik sali | Wynik ankiety zamyka pętlę z beatu 3: co dzieli ogólnik od dobrego wyniku, widać w pierwszej i ostatniej odpowiedzi uczestników. | i dlatego widać to na liczbach sali | potwierdzenie albo obalenie zdania na tej sali | wynik ankiety w Teams | 1–2 osoby mówią, jaka uwaga zmieniła najwięcej, i jedna, u której AI przegrało, dlaczego. Jeśli większość wybierze „gorszy” albo „tak samo”, prowadzący mówi wprost, że na tej sali teza nie przeszła, i pyta, czy zadania przeszły trzy pytania z beatu 10 | 5 |
+| 26:00–26:45 | 13. Na jutro | Od jutra jedno zadanie dziennie prowadź jako rozmowę. | i od tamtej pory | zdanie główne jako nawyk | jasna kartka: cztery kroki (wybierz zadanie, którego wynik umiesz sprawdzić; uporządkuj prośbę; przeczytaj odpowiedź; powiedz, co poprawić) | zapisuje jutrzejsze zadanie w czacie | 3 |
+| 26:45–27:15 | 14. Klamra | Piątek, 16:45, mail wysłany: ta sama technologia, inny wynik, bo była rozmowa. | i od tamtej pory | nowa rzeczywistość bohatera z beatu 1 | scena z beatu 1, godzina 16:45; ostatnia linijka: zdanie główne | ankieta „po” | 3 |
+| 27:15–29:00 | (appendix) Pytania | | | | slajd „Na pytania z sali” | pyta | |
 
-Zapas: 2 minuty (28:00–30:00). Materiał po szkoleniu i wędka idą w wiadomości po spotkaniu (teksty do czatu), nie w talii i nie w obietnicy.
+Krzywa napięcia: 3-4-3 | 3-4-4 | 4-4-5-3-5-5 | 3-3. Każdy akt kończy się wyżej, niż zaczął, akt 3 jest najwyżej; kulminacja w beatach 11–12 (własna praca i uczciwy wynik sali, który może wypaść przeciw tezie). Spadek w beacie 10 to jedna chwila ulgi przed kulminacją; zakończenie jest celowo spokojne, a najprostsze kadry (jasna kartka, jedna scena) stoją w ostatniej ćwiartce.
+
+Forma rośnie z treścią: akt 1 to scena, ankieta, siatka i jedna liczba; akt 2 prosty schemat, zdjęcie, pytania sali i pierwsza animacja; akt 3 przewidywanie sali, druga animacja, pokaz na żywo z zegarem, praca uczestników i wynik sali na żywo.
+
+## Pętle i zaskoczenia
+
+| Pętla | Otwieram (beat) | Przypominam | Zamykam |
+| --- | --- | --- | --- |
+| Ta sama technologia, dwa różne wyniki: co je dzieli? | 3 | 6 („to pierwsza połowa odpowiedzi”), 9 | 12 (wynik sali) |
+| O co zapyta cukiernik? | 5 | | 6 (nazwy czterech części) |
+| Czy dobra prośba da od razu mail do wysłania? (przewidywanie sali) | 7 | 8 | 9 (pokaz z zegarem i wynik przewidywania) |
+| Ilu z Was skreśliło AI po pierwszej odpowiedzi? | 1 | | 14 (klamra: ten sam piątek, inny wynik) |
+
+| Akt | Uczestnik przewiduje | Zaskoczenie |
+| --- | --- | --- |
+| 1 | AI to narzędzie do maili, i to słabe | Ta sama technologia w zadaniach całego tygodnia i w dowodzie, który sprawdziła maszyna |
+| 2 | Ogólnik, bo AI jest głupie | Ogólnik to typowa odpowiedź na brak informacji; cztery części prośby sala zna z cukierni |
+| 3 | Dobra prośba da od razu idealny wynik | Nie da i nie musi: przy pierwszej wersji dopiero wiesz, czego chcesz; poprawka kosztuje sekundy |
 
 ## Zakończenie
 
-Jedno wezwanie: po pierwszej odpowiedzi zapytaj, czego brakuje. Jedna liczba: dwa ruchy (opis tego, co robisz; w ćwiczeniu i na karcie; klamra nie dokłada innej). Artefakt: karta „Po pierwszej odpowiedzi zapytaj: czego brakuje?” z czterema kubełkami (cztery pozycje; trzy pytania wyboru zadania są w materiale po szkoleniu, nie na karcie). Piątkowa ankieta „wygrywa, remis, przegrywa” jest zapowiedziana w beacie 9 jako pomiar (czy zostać przy AI, reguła cyklu), nie jako drugie wezwanie. Nowa rzeczywistość: piątek, 16:45, mail z ustaleniami wysłany; ma własny kadr w klamrze.
+Jedno wezwanie: od jutra jedno zadanie dziennie prowadź jako rozmowę (pada w opowieści w trzy minuty, w beacie 13 i na karcie). Jedna liczba: jedno zadanie dziennie przez tydzień. Artefakt: karta na jutro, cztery kroki („Wybierz zadanie, którego wynik umiesz sprawdzić. Uporządkuj prośbę: kontekst, forma, zasady, oczekiwanie. Przeczytaj odpowiedź: czego brakuje? Powiedz AI, co poprawić, w tej samej rozmowie.”). Piątkowa ankieta „AI wygrało, remis, przegrało z pisaniem samemu” to pomiar tego samego wezwania, nie drugie wezwanie. Nowa rzeczywistość: piątek, 16:45, mail wysłany; scena z beatu 1, inna godzina, osobny kadr.
 
 ## Stałe opowieści
 
 | Stała | Wartość | Zakazane warianty |
 | --- | --- | --- |
-| Zdanie główne | „Pierwsza odpowiedź to szkic.” | to nie zaklęcie; foremka; cztery kubełki dają wynik |
-| Liczba ruchów | dwa: szkic i dopiska | trzy próby; trzecia próba; 3 próby; trzecia odpowiedź |
-| Gdzie dopisujesz | w tej samej rozmowie | nowa rozmowa; nowej rozmowie; nowy czat |
-| Kubełki (kolejność) | Kontekst, Forma, Zasady, Oczekiwanie | |
-| Wybór zadania | trzy pytania: sprawdzisz w minutę, pomyłka tania, wiesz, jak wygląda dobry wynik; trzy razy tak: próbuj; pomyłka droga i nie sprawdzisz: pisz sam; w pozostałych: próbuj i sprawdzaj fakty u źródła | |
-| Rola karty | lista braków do zajrzenia po pierwszej odpowiedzi | wklej kartę |
-| Hak | mail z ustaleniami ze spotkania | grafik dyżurów; w cukierni zaczynamy |
-| Ankieta tygodniowa | wygrywa, remis, przegrywa | |
-
-Reguła cyklu „Spróbuj z AI. Zostań, jeśli wygrywa” zostaje i nie konkuruje z trzema pytaniami: trzy pytania mówią, gdzie spróbować, piątkowa ankieta mówi, czy zostać.
+| Zdanie główne | „AI pomoże Ci w wielu zadaniach, ale dobry wynik powstaje w rozmowie: mówisz jasno, czego chcesz, i poprawiasz.” | szkic, nie werdykt; to nie zaklęcie; foremka |
+| Części prośby | cztery części prośby: kontekst (dla kogo, po co), forma (jak ma wyglądać), zasady (czego nie wolno), oczekiwanie (co ma być gotowe i kiedy uznasz, że jest dobrze); ta kolejność | kubełki; kubełek; kubełkach; szablon promptu |
+| Model rozmowy | co chcę powiedzieć → co piszę → co AI rozumie | Shannon i Weaver na slajdzie (tylko w notatce i źródłach) |
+| Poprawianie | uwagi w tej samej rozmowie; w ćwiczeniu co najmniej dwie. Jedno zdanie na start pokazu i ćwiczenia to tylko punkt odniesienia na dziś; prowadzący mówi to wprost, od jutra zaczynasz od uporządkowanej prośby | trzy próby; trzecia próba; dwa ruchy; nowa rozmowa; nowy czat |
+| Kiedy się opłaca | trzy pytania: umiesz sprawdzić wynik, pomyłka tania, wiesz, jak wygląda dobry wynik | sprawdzisz w minutę; umiem sprawdzić |
+| Czego AI nie robi za Ciebie | decyzja o człowieku, dane, których nie wolno wkleić | trudna rozmowa (jako zakaz; przygotowanie pytań do rozmowy jest w tygodniu pracy) |
+| Artefakt | karta na jutro: wybierz zadanie, którego wynik umiesz sprawdzić; uporządkuj prośbę; przeczytaj odpowiedź; powiedz, co poprawić | karta czterech pytań; wklej kartę |
+| Hak i klamra | piątek, 16:40 → 16:45, mail z ustaleniami | grafik dyżurów; w cukierni zaczynamy |
+| Ankieta tygodniowa | AI wygrało, remis, przegrało z pisaniem samemu | |
 
 ## Zakres v11: co zmienia się poza talią
 
-Każdy materiał uczestnika mówi to samo co szkielet (N4). Do przepisania przez `redaktor-tresci` po akceptacji:
+Każdy materiał uczestnika i trenera mówi to samo co szkielet (N4). Po akceptacji przepisuje `redaktor-tresci`:
 
 | Plik | Co się zmienia |
 | --- | --- |
-| `one-pagery/szkolenia/00-dlaczego-nie-ai.md` | Lead: „Pół godziny, po którym ocenisz AI po drugiej odpowiedzi, a nie po pierwszej, i będziesz wiedzieć, w których zadaniach to się opłaca.” Cel, teza, „jak to wygląda” (piątek 16:40, pokaz, ćwiczenie w dwóch ruchach), tematyka bez Riemanna i cukierni na otwarcie, „co wynosisz” = karta braków i trzy pytania; bez obietnicy wyboru materiału (wędka zostaje w sekcji „Dalej na własną rękę”, T9) |
-| `cwiczenia/cw-01-*.md` | Dwa ruchy w tej samej rozmowie; zapasowe zadanie bez gotowego promptu |
-| `materialy/mail-cwiczeniowy.md` | Przykład: pierwsze zdanie i dopiska w tej samej rozmowie (dziś: nowa rozmowa i trzecia próba) |
-| `materialy/nagranie-v5.md` | Oznaczyć jako zastąpione; nowy scenariusz nagrania pokazu z beatu 3 (plan B) |
-| `materialy/notatka-cwiczeniowa.md` | Bez zmian: syntetyczna transkrypcja do zapasowego zadania |
-| `materialy/prompt-notatka-ze-spotkania.md` | Zostaje jako przykład drugiej wersji (w materiale po szkoleniu), nie jako start ćwiczenia |
-| One-pager, „Gdzie AI nie pomaga” | Ta sama lista co „pisz sam” w beacie 7 |
-| `materialy/teksty-do-czatu.md` | Ankiety z beatów 1, 3, 8, 10; zapasowa transkrypcja z pierwszym zdaniem; wiadomość po spotkaniu z materiałem i wędką |
-| `materialy/po-szkoleniu.md` i PDF | Karta braków, trzy pytania z regułą, przykład pierwszej i drugiej wersji notatki (gotowy prompt jako przykład drugiej wersji, nie start) |
-| `animacje/koszt-proby/scenariusz.md` | Puenta według decyzji 1 |
-| `README.md` (konspekt) | Zdanie celu, teza, agenda według scenorysu, kontrargument, pomiar |
+| `one-pagery/szkolenia/00-dlaczego-nie-ai.md` | Cały plik od nowa według szkieletu: tytuł bez obietnicy „wiesz, gdzie szukać dalej”, lead, główny cel, teza, tematyka (bez historii o matematyce jako tematu, bez „kubełków”, „nowej rozmowy” i „karty czterech pytań”), „jak to wygląda”, „gdzie AI nie pomaga” = stała „czego AI nie robi za Ciebie”, „co wynosisz” = karta na jutro; „Dalej na własną rękę” zostaje (T9) |
+| `cwiczenia/cw-01-*.md` | Rozmowa: jedno zdanie, uporządkowana prośba, co najmniej dwie uwagi, porównanie z pisaniem samemu; zapasowe zadanie bez gotowej prośby |
+| `materialy/teksty-do-czatu.md` | Ankiety z beatów 1, 2, 7, 11, 14; zapasowa transkrypcja; wiadomość po spotkaniu z materiałem i wędką |
+| `materialy/po-szkoleniu.md` i PDF | Karta na jutro, cztery części prośby z przykładami, trzy pytania, przykład rozmowy (jedno zdanie, prośba, dwie uwagi) |
+| `materialy/mail-cwiczeniowy.md`, `prompt-notatka-ze-spotkania.md` | Przykład jako rozmowa, nie jako jedna pełna prośba |
+| `animacje/pilot-przestrzen-odpowiedzi/scenariusz.md` | Wraca do talii; puenta bez „trzeciej próby”: propozycja „Każda część prośby odcina odpowiedzi, których nie chcesz.” Nowa wersja scenariusza do akceptacji przed podglądem |
+| `animacje/koszt-proby/scenariusz.md` | Puenta: zamiast „Prompt to nie zaklęcie. To foremka.” propozycja „Pierwszą wersję widzisz od razu. Poprawiasz od razu.” Do akceptacji przed renderem |
+| `README.md` (konspekt) | Cel, teza, agenda według scenorysu, kontrargument, pomiar |
+| `docs/styl-wizualny.md` i szablony | Zrobione: „cztery części prośby” zamiast „kubełków” |
 
 ## Lista cięć
 
 | Co | Dlaczego |
 | --- | --- |
-| Slajd „Co dociera do cukiernika” (Shannon i Weaver) | Klątwa wiedzy i powtórka slajdu 3 (N7, N3) |
-| Zamówienie z myślami klientki i pytanie „Co upiecze cukiernik?” | Metafora skrócona do jednego beatu; hak to tydzień uczestnika, nie klientki (N5) |
-| Klip „Przestrzeń odpowiedzi” | Ta sama myśl co kubełki w kolejnym kostiumie (N3) |
-| Slajd „Notatka ze spotkania. Jeden prompt.” | Prompt zostaje w czacie jako zapasowe zadanie ćwiczenia i w materiale po szkoleniu |
-| Tao, hipoteza Riemanna, „Jedna rama. Trzy skale.”, rama matematyki | Fascynacja autora, nie decyzja uczestnika (N7); do appendixu albo do modułu o agentach |
-| Klip „Zostać czy odpuścić” | Na prośbę trenera zastąpiony rzetelnym slajdem o wyborze zadań (beaty 6 i 7) |
-| Slajd „Dalej na własną rękę” i obietnica „wiesz, gdzie szukać dalej” z one-pagera | Wędka w wiadomości po spotkaniu i w materiale po szkoleniu (T9); jeden slajd zakończenia mniej (N10); obietnica bez beatu łamała N6 |
-| Karta „do wklejenia” i gotowy prompt jako start ćwiczenia | Wklejona pełna prośba omija pierwszy ruch (N4); prompt zostaje jako przykład drugiej wersji |
-| Hak „grafik dyżurów” | Tydzień kierownika, nie wszystkich (N5) |
-| Puenta klipu „Prompt to nie zaklęcie. To foremka.” | Druga metafora konkuruje ze zdaniem głównym; do decyzji trenera |
-| Ćwiczenie „nowa rozmowa z czterema linijkami” i „trzy próby” | Sprzeczne z dopisywaniem w tej samej rozmowie i z dwoma ruchami (N4) |
+| Zdanie „Pierwsza odpowiedź to szkic, nie werdykt” | Trener go nie zrozumiał (N14); zastąpione zdaniem z jego trzech perspektyw |
+| Słowo „kubełki” | Kalka; po polsku „cztery części prośby” (N14) |
+| Shannon i Weaver jako nazwiska i schemat techniczny na slajdzie | Zostaje sam model w czterech polach, nazwiska w notatce i źródłach (N7) |
+| Tao, Alpöge, „Jedna rama. Trzy skale.”, rama matematyki, Lean jako czwarta część ramy | Z matematyki zostaje jedna historia z liczbą w akcie 1 i jej wniosek w beacie 10 („sprawdzała ich maszyna, Ciebie sprawdzasz Ty”); reszta to fascynacja autora (N7); do appendixu |
+| Osobne ankiety „do czego używasz” i „ile razy skreśliłeś” jako dwa otwarcia | Hak to scena z piątku (A3); ankieta o użyciu weszła do beatu 2, beaty „tydzień” i „skala” połączone (N3) |
+| Ankieta „pierwsza czy ostatnia wersja” | Wynik przesądzony; kulminacja pyta o porównanie z pisaniem samemu, które może wypaść przeciw tezie |
+| Klip „Zostać czy odpuścić” | Na prośbę trenera zastąpiony rzetelnym slajdem o wyborze zadań (beat 10) |
+| Zamówienie z myślami klientki | Zastąpione pytaniem do sali „O co zapyta cukiernik?”: sala sama tworzy cztery części (N5) |
+| Slajd „Notatka ze spotkania. Jeden prompt.” i gotowy prompt jako start ćwiczenia | Pełna prośba na start omija rozmowę; prompt zostaje jako przykład w materiale po szkoleniu |
+| „Dwa ruchy”, „trzy próby” | Liczba prób nie jest regułą; regułą jest rozmowa do wyniku, w ćwiczeniu co najmniej dwie uwagi (N4) |
+| Slajd „Dalej na własną rękę” w głównym przebiegu | Wędka w wiadomości po spotkaniu i w materiale po szkoleniu (T9, N10) |
 
 ## Budżet
 
-Mówienie: około 12 minut (beaty 1–7 bez czasu na czat około 9 minut, beaty 9–10 około 2,5 minuty, wyniki około 1 minuty). Najdłużej bez pytania do sali: około 2 minut (beat 6). Slajdy główne: 10 (budżet S3 to około 7; trzy kadry trwają po kilkadziesiąt sekund).
+Mówienie: około 14 minut (akt 1 około 4, akt 2 około 3, akt 3 bez ćwiczenia około 4, wynik i zakończenie około 3). Najdłużej bez pytania do sali: około 2 minut (beat 9 ma pytanie w środku; beaty 4 i 8 po około 1–1,5 minuty). Slajdy główne: 13 (budżet S3 to około 7; beaty 6, 8 i 9 to klipy i pokaz, beat 12 to ankieta w Teams). Zapas: 1 minuta.
 
 ## Do decyzji trenera
 
-1. **Puenta klipu „Koszt próby”**: zmienić „Prompt to nie zaklęcie. To foremka.” na „Pierwsza odpowiedź to szkic.” (krótki podgląd 480p, potem 1080p), czy zostawić klip i powiedzieć zdanie główne po nim? Rekomendacja: zmienić, żeby talia miała jedną metaforę i jedno zdanie.
-2. **Pokaz na żywo** w Twoim Copilot Chat w Teams w beacie 3 i nagranie tego samego pokazu jako plan B (nagrywasz Ty; scenariusz prośby i dopiski przygotuję).
-3. **Badanie o granicy** (Dell'Acqua i in., BCG, w `zrodla.md`): przed slajdem ponowna weryfikacja liczb i zastrzeżeń (`research-zrodel`); na slajd idzie historia, liczby tylko z oznaczeniem.
+1. **Zdanie główne**: „AI pomoże Ci w wielu zadaniach, ale dobry wynik powstaje w rozmowie: mówisz jasno, czego chcesz, i poprawiasz.” Czy tak brzmi to, co chcesz powiedzieć? Dwie odrzucone wersje wyżej.
+2. **Matematyka w akcie 1**: krótka historia z jedną liczbą (17 mln → ok. 76 tys. linii, sprawdzone przez maszynę), która wraca w beacie 10 jako „sprawdzała ich maszyna, Ciebie sprawdzasz Ty”, czy wyciąć całkiem i zostać przy tygodniu pracy?
+3. **Puenty dwóch klipów** (przestrzeń odpowiedzi, koszt próby): propozycje w tabeli zakresu; nowe scenariusze do akceptacji przed renderem.
+4. **Pokaz na żywo** w Twoim Copilot Chat w Teams (beat 9) i nagranie tego samego pokazu jako plan B (nagrywasz Ty; scenariusz prośby i uwag przygotuję).
+5. **Uwagi krytyka, których nie poprawiałem** (raport rundy 2, ważne): pętla „co nas dzieli?” zamyka się ankietą o czymś trochę innym; liczba 17 mln → 76 tys. nie zmienia decyzji uczestnika (pytanie 2); beaty 4 i 6 są blisko siebie; „oczekiwanie” jest nieostrą nazwą, a „jaki napis” to raczej forma; obietnica pada w 4. minucie zamiast w 3.; pokaz (szczyt formy) wypada przed połową; 13 slajdów głównych i pięć ankiet w 30 minutach. Część z nich rozstrzygnie Twoja odpowiedź na pytania 1–2; resztę poprawię przy planie slajdów.
