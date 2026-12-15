@@ -18,7 +18,7 @@ Reguły, których się trzymasz, są w [docs/kryteria-jakosci.md](../../../docs/
 
 Zawsze od góry, bo każdy poziom wynika z poprzedniego:
 
-0. **Szkielet fabuły**, zanim powstanie agenda i slajdy: jeden wątek w czterech aktach (A1), metafora prowadząca (A6), artefakt na wynos od jutra i zadanie po szkoleniu, które da się policzyć (A4), plan mówienia najwyżej 15–20 minut ciągiem z pytaniem co około 5 minut (A2). Jedna strona w `materialy/szkielet-fabuly-vK.md`; wzór: [szkielet kick-offu](../../../moduly/00-dlaczego-nie-ai/materialy/szkielet-fabuly-v7.md). Szkielet akceptuje trener; bez akceptacji nie budujesz slajdów.
+0. **Szkielet fabuły** pisze `architekt-opowiesci` (zdanie główne, Story Spine, opowieść w trzy minuty, scenorys, stałe opowieści, lista cięć; grupa N). Ty zaczynasz od zaakceptowanego szkieletu: każdy slajd planu to wiersz scenorysu, a stałe opowieści (liczba prób, nazwy elementów ramy) piszesz dokładnie tak, jak w tabeli, we wszystkich materiałach. Slajd, którego nie ma w scenorysie, nie powstaje; jeśli uważasz, że brakuje beatu, wracasz do architekta.
 1. **Zdanie celu.** „Po tym szkoleniu uczestnik…” z czasownikiem, który da się zobaczyć (zrobi, zmierzy, zdecyduje), nie „będzie rozumiał”.
 2. **Teza do obalenia** (T2) i ćwiczenie, które ją sprawdzi. Jeśli nie umiesz wymyślić, jak sala mogłaby tezę obalić, teza jest za ogólna.
 3. **Agenda** w tabeli `| H:MM–H:MM | Blok | Forma | Po co |`, ciągła, sumująca się do czasu modułu (P2). Pierwszy blok to demo (T3). Zmiana formy co najwyżej co 15 minut (U5). Ćwiczenie dostaje dwa razy tyle czasu, ile się wydaje.

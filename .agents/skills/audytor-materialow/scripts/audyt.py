@@ -13,6 +13,7 @@ Użycie (z katalogu głównego repo albo dowolnego podkatalogu):
   python audyt.py --zrodla [--dni 30]        kolejka źródeł do weryfikacji
   python audyt.py --modul 01 --pakiet uczestnik   materiały widziane przez uczestnika
   python audyt.py --modul 01 --pakiet trener      materiały trenera (lista plików + treść)
+  python audyt.py --modul 01 --pakiet narracja    szkielet, slajdy z notatkami, animacje (krytyk narracji)
 
 Kod wyjścia: 0 brak błędów, 1 są błędy (ocena "błąd"), 2 zły argument.
 Wymaga tylko Pythona 3.9+ (biblioteka standardowa).
@@ -20,6 +21,7 @@ Wymaga tylko Pythona 3.9+ (biblioteka standardowa).
 from __future__ import annotations
 
 import argparse
+import subprocess
 import datetime as dt
 import html
 import json
@@ -222,25 +224,28 @@ def check_konspekt(m: Modul):
 
 
 def check_agenda(m: Modul, p: Path, md: str, hdr: dict):
-    rows = re.findall(r"^\|\s*(\d+):(\d\d)\s*[–-]\s*(\d+):(\d\d)\s*\|", md, re.M)
+    # H:MM–H:MM, opcjonalnie z sekundami (0:04:30–0:06:00); liczymy w sekundach
+    rows = re.findall(r"^\|\s*(\d+):(\d\d)(?::(\d\d))?\s*[–-]\s*(\d+):(\d\d)(?::(\d\d))?\s*\|", md, re.M)
     if not rows:
         m.dodaj("P2", "uwaga", rel(p), "agenda bez czasów w formacie H:MM–H:MM")
         return
     parts, cur, prev = [], [], None
-    for a, b, c, d in rows:
-        s, e = int(a) * 60 + int(b), int(c) * 60 + int(d)
+    for a, b, s1, c, d, s2 in rows:
+        s = (int(a) * 60 + int(b)) * 60 + int(s1 or 0)
+        e = (int(c) * 60 + int(d)) * 60 + int(s2 or 0)
+        a, b = s // 60 // 60, f"{s // 60 % 60:02d}"
         if s == 0 and cur:
             parts.append(cur)
             cur = []
         if cur and s != cur[-1][1]:
-            m.dodaj("P2", "błąd", rel(p), f"przerwa albo nakładanie w agendzie: {cur[-1][1]//60}:{cur[-1][1]%60:02d} → {a}:{b}")
+            m.dodaj("P2", "błąd", rel(p), f"przerwa albo nakładanie w agendzie: {cur[-1][1]//3600}:{cur[-1][1]//60%60:02d} → {a}:{b}")
         cur.append((s, e))
     parts.append(cur)
     expected = minutes(hdr.get("Czas", ""))
     if len(expected) == len(parts):
         for i, (part, exp) in enumerate(zip(parts, expected), 1):
-            if part[-1][1] != exp:
-                m.dodaj("P2", "błąd", rel(p), f"agenda części {i} kończy się po {part[-1][1]} min, a czas modułu to {exp} min")
+            if part[-1][1] != exp * 60:
+                m.dodaj("P2", "błąd", rel(p), f"agenda części {i} kończy się po {part[-1][1] / 60:g} min, a czas modułu to {exp} min")
 
 
 # S7: forma szkolenia na slajdzie (czas, numery, etykiety bloków, zapowiedzi).
@@ -258,17 +263,35 @@ FORMA_NA_SLAJDZIE = [
 MAX_SLOW_SLAJD_GLOWNY = 30
 
 
+def appendix_start(deck: Path):
+    """Id pierwszego slajdu sekcji appendixu z zrodlo/deck.json (opis zaczyna się od „Appendix”)."""
+    p = deck / "zrodlo" / "deck.json"
+    try:
+        d = json.loads(read(p)) if p.exists() else {}
+    except ValueError:
+        return None
+    for s in d.get("sections", {}).values():
+        if s.get("description", "").lower().startswith("appendix"):
+            return s.get("start")
+    return None
+
+
 def check_forma_na_slajdach(m: Modul):
     """S7 i S8 na slajdach głównych najnowszej talii HTML (tekst bez notatek)."""
     deck = latest_deck(m.katalog)
     h = next(iter(deck.glob("prezentacja-*.html")), None) if deck else None
     if not h:
         return
+    app = appendix_start(deck)
     for i, sec in enumerate(re.findall(r"<section\b.*?</section>", read(h), re.S), 1):
+        if app and re.match(rf'<section id="{re.escape(app)}"', sec):
+            break  # appendix według deck.json: S7 i S8 dotyczą tylko slajdów głównych
         bez = re.sub(r"<aside\b.*?</aside>", "", sec, flags=re.S)
         linie = [x.strip() for x in strip_html(bez).splitlines() if x.strip()]
         if linie and linie[0].lower().startswith("appendix"):
             break
+        if re.search(r'data-rola="(appendix|separator)"', sec[:300]):
+            continue  # slajd appendixu: S7 i S8 dotyczą tylko slajdów głównych
         for linia in linie:
             for wzor, co in FORMA_NA_SLAJDZIE:
                 if re.search(wzor, linia, re.I):
@@ -448,6 +471,98 @@ def check_wedka(m: Modul):
             m.dodaj("T9", "uwaga", f"{rel(op)} § {okey}", "one-pager: brak oznaczenia PL albo EN przy pozycjach")
 
 
+# ---------------------------------------------------------------- proces i narracja (N, R3)
+
+SZKIELET_CZESCI = ("Zdanie główne", "Story Spine", "Opowieść w trzy minuty", "Scenorys", "Stałe opowieści", "Lista cięć")
+
+
+def latest_szkielet(mod_dir: Path):
+    best = None
+    for p in (mod_dir / "materialy").glob("szkielet-fabuly-v*.md"):
+        mm = re.search(r"-v(\d+)\.md$", p.name)
+        if mm and (best is None or int(mm.group(1)) > best[0]):
+            best = (int(mm.group(1)), p)
+    return best[1] if best else None
+
+
+def check_proces(m: Modul):
+    """Ślad potoku dla najnowszej talii złożonej przez skladacz-talii (ma kontrola/)."""
+    deck = latest_deck(m.katalog)
+    if not deck or not (deck / "kontrola").exists():
+        return
+    v = deck.name
+    sz = m.katalog / "materialy" / f"szkielet-fabuly-{v}.md"
+    if not sz.exists():
+        m.dodaj("N11", "błąd", rel(deck), f"talia {v} bez szkieletu fabuły materialy/szkielet-fabuly-{v}.md (architekt-opowiesci)")
+    else:
+        heads = {k.lower() for k in sections(read(sz))}
+        brak = [c for c in SZKIELET_CZESCI if not any(h.startswith(c.lower()) for h in heads)]
+        if brak:
+            m.dodaj("N11", "błąd", rel(sz), "szkielet bez części: " + ", ".join(brak))
+        if "zaakceptowany" not in read(sz)[:600].lower():
+            m.dodaj("N11", "uwaga", rel(sz), "szkielet nie ma statusu „zaakceptowany” (akceptacja trenera przed slajdami)")
+    if not (deck / "kontrola" / "synchronizacja.md").exists():
+        m.dodaj("R3", "uwaga", rel(deck), "brak kontrola/synchronizacja.md: porównaj talię z artefaktem (skladacz-talii/scripts/porownaj_z_artefaktem.py --zapisz)")
+    rev = m.katalog / "przeglady"
+    names = [x.name for x in rev.glob("*.md")] if rev.exists() else []
+    for skill, k, tryb in (("krytyk-narracji", "N1", "talia"), ("krytyk-wizualny", "W1", "")):
+        if not any(skill in n and re.search(rf"-{v}(\b|-|\.)", n) and tryb in n for n in names):
+            m.dodaj(k, "błąd", rel(rev), f"brak raportu bramki {skill} dla {v} (przeglady/RRRR-MM-DD-{skill}{'-' + tryb if tryb else ''}-{v}.md)")
+
+
+def stale_opowiesci(sz: Path):
+    """Tabela „Stałe opowieści” ze szkieletu: [(stała, wartość, [zakazane warianty])]."""
+    _, body = find_section(sections(read(sz)), "Stałe opowieści")
+    out = []
+    for row in re.findall(r"^\|(.+)\|\s*$", body or "", re.M):
+        cells = [c.strip() for c in row.split("|")]
+        if len(cells) < 3 or set(cells[0]) <= set("- ") or cells[0].lower() == "stała":
+            continue
+        zak = [z.strip().strip("„”\"") for z in re.split(r"[;,]", cells[2]) if z.strip()]
+        out.append((cells[0], cells[1], zak))
+    return out
+
+
+def check_spojnosc(m: Modul):
+    """N4: zakazane warianty stałych opowieści w materiałach bieżącej wersji."""
+    sz = latest_szkielet(m.katalog)
+    if not sz:
+        return
+    stale = stale_opowiesci(sz)
+    if not stale:
+        return
+    pliki = [p for p in md_files(m.katalog) if p.parent.name not in ("przeglady", "claude-docs") and not p.name.startswith("szkielet-fabuly")]
+    deck = latest_deck(m.katalog)
+    if deck:
+        pliki += sorted((deck / "zrodlo" / "slides").glob("*.html"))
+    pliki += sorted((ROOT / "one-pagery" / "szkolenia").glob(f"{m.nr}-*.md"))
+    for p in pliki:
+        txt = read(p)
+        for stala, _, zak in stale:
+            for z in zak:
+                if z and re.search(re.escape(z), txt, re.I):
+                    m.dodaj("N4", "błąd", rel(p), f"stała „{stala}”: zakazany wariant „{z}”")
+
+
+def git_time(p: Path):
+    try:
+        r = subprocess.run(["git", "log", "-1", "--format=%ct", "--", str(p)], cwd=ROOT, capture_output=True, text=True)
+        return int(r.stdout.strip()) if r.stdout.strip() else None
+    except (OSError, ValueError):
+        return None
+
+
+def check_eksporty(m: Modul):
+    """R3: PDF materiału uczestnika nie starszy niż jego Markdown (czas ostatniego commitu)."""
+    for md in (m.katalog / "materialy").glob("*.md"):
+        pdf = md.with_suffix(".pdf")
+        if not pdf.exists():
+            continue
+        tm, tp = git_time(md), git_time(pdf)
+        if tm and tp and tm > tp:
+            m.dodaj("R3", "uwaga", rel(pdf), f"PDF starszy niż {md.name}; wygeneruj ponownie (po_szkoleniu_pdf.py wymaga pip install markdown)")
+
+
 def check_placeholders(m: Modul):
     for p in md_files(m.katalog):
         if p.parent.name in ("claude-docs", "przeglady"):
@@ -468,6 +583,9 @@ def audit(mod_dir: Path, days: int):
     check_links(m)
     check_placeholders(m)
     check_wedka(m)
+    check_proces(m)
+    check_spojnosc(m)
+    check_eksporty(m)
     return m, q
 
 
@@ -497,12 +615,39 @@ def deck_text(mod_dir: Path, with_notes: bool) -> str:
     return "\n".join(out) + "\n"
 
 
+def animacje_tekst(mod_dir: Path, narracja: bool):
+    """Tekst z ekranu (i narracja) animacji ze scenariuszy rezysera, bo klip jest częścią opowieści."""
+    out = []
+    for sc in sorted((mod_dir / "animacje").glob("*/scenariusz.md")):
+        md = read(sc)
+        rows = [r for r in re.findall(r"^\|(.+)\|\s*$", md, re.M)]
+        head = next((r for r in rows if "Tekst na ekranie" in r), None)
+        if not head:
+            continue
+        cols = [c.strip() for c in head.split("|")]
+        it = cols.index("Tekst na ekranie")
+        inn = cols.index("Narracja") if "Narracja" in cols else None
+        lines = []
+        for r in rows[rows.index(head) + 1:]:
+            c = [x.strip() for x in r.split("|")]
+            if len(c) != len(cols) or set(c[0]) <= set("-: "):
+                continue
+            t = c[it]
+            if narracja and inn is not None and c[inn] not in ("", "–", "-"):
+                t += f" (narracja: {c[inn]})"
+            if t and t not in ("–", "-"):
+                lines.append(f"- {c[0]}: {t}")
+        if lines:
+            out += [f"\n## Animacja {sc.parent.name} (tekst z ekranu, {rel(sc)})\n", "\n".join(lines)]
+    return out
+
+
 def pakiet(mod_dir: Path, kto: str) -> str:
     nr = mod_dir.name[:2]
     out = [f"# Pakiet „{kto}”: moduł {mod_dir.name}\n",
            "Wygenerowane przez audyt.py --pakiet. Zawiera tylko to, co ta osoba naprawdę widzi.\n"]
     op = next(iter((ROOT / "one-pagery" / "szkolenia").glob(f"{nr}-*.md")), None)
-    if op:
+    if op and kto != "narracja":
         out += [f"\n## One-pager ({rel(op)})\n", read(op)]
     if kto == "uczestnik":
         rows = re.findall(r"^\|\s*(\d+:\d\d\s*[–-]\s*\d+:\d\d)\s*\|\s*([^|]+?)\s*\|", read(mod_dir / "README.md"), re.M)
@@ -518,14 +663,34 @@ def pakiet(mod_dir: Path, kto: str) -> str:
                 if not k.startswith(TRAINER_ONLY):
                     keep.append(f"\n### {k}\n\n{v}\n")
             out += keep
-        for p in sorted((mod_dir / "materialy").glob("sciaga*.md")):
-            out += [f"\n## Handout ({rel(p)})\n", read(p)]
+        for p in sorted((mod_dir / "materialy").glob("sciaga*.md")) + sorted((mod_dir / "materialy").glob("po-szkoleniu*.md")):
+            md = read(p)
+            if "zastąpion" in md[:400].lower():
+                continue  # materiał wycofany: uczestnik go nie dostaje
+            out += [f"\n## Handout ({rel(p)})\n", md]
         for pat in ("teksty-do-czatu*.md", "*cwiczeniow*.md"):
             for p in sorted((mod_dir / "materialy").glob(pat)):
                 out += [f"\n## Uczestnik widzi w czacie lub dostaje ({rel(p)})\n", read(p)]
         sc = mod_dir / "video" / "scenariusz.md"
         if sc.exists():
             out += [f"\n## Film ({rel(sc)})\n", read(sc)]
+        out += animacje_tekst(mod_dir, narracja=False)
+    elif kto == "narracja":
+        out = [f"# Pakiet „narracja”: moduł {mod_dir.name}\n",
+               "Wygenerowane przez audyt.py --pakiet narracja. Nie czytaj przeglady/ ani starszych wersji.\n"]
+        if op:
+            out += [f"\n## Tytuł i obietnica (one-pager {rel(op)})\n", read(op)]
+        sz = latest_szkielet(mod_dir)
+        out += ["\n## Szkielet fabuły\n", read(sz) if sz else "_(brak szkieletu)_\n"]
+        out += ["\n## Talia (slajdy z notatkami prowadzącego, w kolejności)\n", deck_text(mod_dir, True)]
+        out += animacje_tekst(mod_dir, narracja=True)
+        for p in sorted((mod_dir / "cwiczenia").glob("cw-*.md")):
+            md = read(p)
+            keep = [f"\n## Ćwiczenie ({rel(p)})\n"]
+            for k, v in sections(md).items():
+                if not k.startswith(TRAINER_ONLY):
+                    keep.append(f"\n### {k}\n\n{v}\n")
+            out += keep
     else:
         out += [f"\n## Konspekt ({rel(mod_dir / 'README.md')})\n", read(mod_dir / "README.md")]
         out += ["\n## Slajdy z notatkami prowadzącego\n", deck_text(mod_dir, True)]
@@ -576,7 +741,7 @@ def main():
     g.add_argument("--stan", action="store_true", help="tabela stanu wszystkich modułów")
     g.add_argument("--zrodla", action="store_true", help="kolejka źródeł do weryfikacji (wszystkie moduły albo --tylko NN)")
     ap.add_argument("--tylko", help="z --zrodla: tylko ten moduł")
-    ap.add_argument("--pakiet", choices=["uczestnik", "trener"], help="z --modul: pakiet materiałów dla krytyka")
+    ap.add_argument("--pakiet", choices=["uczestnik", "trener", "narracja"], help="z --modul: pakiet materiałów dla krytyka")
     ap.add_argument("--format", choices=["md", "json"], default="md")
     ap.add_argument("--dni", type=int, default=30, help="po ilu dniach źródło wymaga ponownej weryfikacji")
     a = ap.parse_args()

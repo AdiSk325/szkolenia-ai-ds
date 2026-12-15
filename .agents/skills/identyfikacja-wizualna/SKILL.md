@@ -46,6 +46,8 @@ Zmiana koloru, kroju, akcentu albo nowy typ kadru to jedna zmiana w pięciu miej
    python $S/skladaj.py szablony/styl/kadry wzorce /tmp/kadry && python $S/kontaktowka.py /tmp/kadry/prezentacja-wzorce.html /tmp/kadry/kontrola --zrodlo szablony/styl/kadry
    cp /tmp/kadry/kontrola/kontaktowka.jpg szablony/styl/kadry/galeria.jpg
    ```
+Wzorce podlegają tym samym regułom co talia: galeria przechodzi przez `kontaktowka.py` bez blokujących i z akcentem zgodnym z W5 (w v10 sam wzorzec `.kroki .nr` łamał zasadę jednej kursywy na kadr). Kolory, które coś znaczą (cel, wygrywa, ryzyko, kod kubełków ramy), są w jednej tabeli w `docs/styl-wizualny.md`; przy każdej talii i każdej animacji sprawdzasz, że to samo słowo ma ten sam kolor w obu.
+
 Kontrast każdej nowej pary tekst–tło policz (WCAG: tekst 4,5:1, duży 3:1) i wpisz do tabeli palety. Decyzję o zmianie widocznej dla uczestników podejmuje trener: pokaż mu galerię przed i po.
 
 ## Czego nie robisz

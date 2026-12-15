@@ -19,6 +19,24 @@ Kryteria trenera z 2026-12-13 („szkolenie jest atrakcyjne i skuteczne, gdy…�
 | A7 | Dowody służą ciągłości opowieści: badanie opowiedziane jak historia (kto, co sprawdził, co wyszło, czego nie mówi), nie lista liczb; żadnej liczby „dla powagi” | |
 | A8 | Wygląd według [stylu wizualnego cyklu](styl-wizualny.md): paleta projektu, krój Inter, kadr rośnie razem z myślą; nie domyślny motyw narzędzia. Kluczowy model albo kulminacja ma kadr ruchomy (animacja lub odsłony) | |
 
+## N. Narracja i łuk opowieści
+
+Dodane 2026-12-15, gdy talia przeszła wszystkie bramki, a trener ocenił, że całość „się kupy nie trzyma”. Grupa A pyta, czy szkolenie ma elementy dobrej opowieści; grupa N pyta, czy one składają się w jedną. Wiedza i narzędzia: [narracja.md](narracja.md). Ocenia `krytyk-narracji` w czystym kontekście, dwa razy: na szkielecie (przed slajdami) i na gotowej talii z notatkami. Przy kryteriach podana jest **waga najniższa**: krytyk nie może jej obniżyć, może podnieść. W razie wątpliwości krytyk wybiera wyższą wagę; uzasadnienie „ale slajd jest ładny” nie istnieje.
+
+| ID | Kryterium | Skrypt |
+| --- | --- | --- |
+| N1 | Zdanie główne: szkielet zawiera jedno pełne zdanie z punktem widzenia i stawką; krytyk, który nie widział szkieletu, odtwarza je z talii i notatek, a oba zdania znaczą to samo. Brak zdania albo inne zdanie odtworzone z talii: **blokujące** | audyt (obecność) |
+| N2 | Każdy slajd główny podpina się do zdania głównego jednym „bo”; slajd bez podpięcia idzie do appendixu. Jeden taki slajd: ważne; dwa lub więcej: **blokujące** | |
+| N3 | Łuk, nie krąg: między kolejnymi slajdami głównymi da się wstawić „i dlatego”; ta sama myśl na trzech slajdach głównych bez nowego kroku: **blokujące**, na dwóch: ważne | |
+| N4 | Spójność przesłania: żadne dwa miejsca (slajd, notatka, ćwiczenie, czat, materiał po szkoleniu) nie dają sprzecznych poleceń ani różnych wartości tej samej stałej (liczba prób, nazwy i kolejność kubełków). Stałe zapisuje tabela „Stałe opowieści” w szkielecie. Sprzeczność: **blokujące** | audyt |
+| N5 | Bohaterem jest uczestnik: jego „co jest” (konkretna chwila z jego tygodnia) pada w pierwszych 3 minutach, a odcinek bez uczestnika w kadrze trwa najwyżej 5 minut. Uczestnik pojawia się dopiero po pierwszej ćwiartce czasu: **blokujące** | |
+| N6 | Tytuł i opis szkolenia obiecują to, czego talia dowodzi; obietnica z tytułu, na którą talia nie odpowiada w głównym wątku: **blokujące** | |
+| N7 | Konkret zamiast klątwy wiedzy: każdy przykład i dowód pochodzi ze świata uczestnika albo zostaje jednym zdaniem przetłumaczony na jego dzień; dowód, który służy fascynacji autora, a nie decyzji uczestnika, idzie do appendixu. Ważne, a gdy zajmuje więcej niż jedną szóstą czasu mówienia: **blokujące** | |
+| N8 | Chwila do zapamiętania: jedna rzecz pokazana, nie opowiedziana; w szkoleniu o narzędziu to narzędzie przy pracy (ta sama prośba przed i po, na żywo albo nagranie). Brak: ważne | |
+| N9 | Opór słuchacza: najsilniejszy zarzut sceptyka pada głośno i dostaje odpowiedź w głównym wątku, przed ćwiczeniem. Brak: ważne | |
+| N10 | Jedno zakończenie: jedno wezwanie do działania, jedna liczba, jeden artefakt, potem obraz nowej rzeczywistości. Więcej niż dwa slajdy główne po ćwiczeniu, które coś „podsumowują”: ważne | |
+| N11 | Opowieść w trzy minuty: szkielet zawiera prozę do przeczytania na głos bez slajdów, Story Spine i listę cięć. Brak którejkolwiek części: **blokujące** dla bramki szkieletu | audyt (obecność) |
+
 ## W. Wygląd na obrazie
 
 Ocenia krytyk wizualny wyłącznie na wyrenderowanych slajdach i kontaktówce ([skladacz-talii](../.agents/skills/skladacz-talii/SKILL.md)). Talia, której nikt nie obejrzał jako obrazu, nie przechodzi bramki. Wzorce dobre i złe: [docs/wzorce/](wzorce/README.md).
@@ -138,6 +156,6 @@ Wagi:
 - **ważne**: szkolenie się odbędzie, ale straci na tym cel z „Po tym szkoleniu uczestnik…”;
 - **drobne**: poprawka redakcyjna.
 
-Grupa A ocenia całość, więc w kolumnie „Gdzie” wolno podać akt albo zakres slajdów.
+Grupy A i N oceniają całość, więc w kolumnie „Gdzie” wolno podać akt albo zakres slajdów.
 
 Raporty zapisujemy w `moduly/NN-*/przeglady/RRRR-MM-DD-<skill>.md`. Nie poprawiamy materiałów w tym samym kroku, w którym je oceniamy: ocena i poprawka to osobne kroki (najczęściej osobni wykonawcy), żeby oceniający nie bronił własnej pracy.

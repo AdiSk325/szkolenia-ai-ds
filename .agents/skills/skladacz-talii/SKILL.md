@@ -27,7 +27,7 @@ kontrola/               zrzuty slajdów, kontaktowka.jpg, uklady.json, kontrola-
 
 ## Krok 1. Plan i kadry
 
-1. Wejście: plan slajdów (`slajdy/README.md`) z typem kadru przy każdym slajdzie głównym i szkielet fabuły zaakceptowany przez trenera. Bez typu kadru nie zaczynaj: wróć do `redaktor-tresci`.
+1. Wejście: plan slajdów (`slajdy/README.md`) z typem kadru przy każdym slajdzie głównym i szkielet fabuły tej wersji (`architekt-opowiesci`) zaakceptowany przez trenera, po bramce `krytyk-narracji`. Bez typu kadru albo bez zaakceptowanego szkieletu nie zaczynaj. Każda sekcja dostaje `data-akt` (wstęp, budowanie, kulminacja, zakończenie): kontaktówka pokazuje akt pod miniaturą.
 2. Każdy slajd zaczynasz od wzorca jego typu (`szablony/styl/kadry/slides/`). Wzorzec ustala układ, ty wstawiasz treść. Akcent cyklu (narożniki ramy, siatka, kursywa, kartka) stosujesz według [identyfikacji wizualnej](../identyfikacja-wizualna/SKILL.md): najwyżej jedna rama i jedna kursywa na kadr, jedna kartka na akt.
 3. Treść slajdu bierzesz z planu słowo w słowo. Czego nie ma w planie, nie dopisujesz; za długi tekst wraca do redaktora (S8), nie zmniejszasz fontu.
 4. Zdjęcia tylko wybrane przez trenera z kontaktówki `dobor-grafik`, z autorem w rogu (`.autor-foto`) i na slajdzie „Autorzy grafik”. Każda talia ma w appendixie zastrzeżenie o stylu z [README](../../../README.md).
@@ -35,7 +35,12 @@ kontrola/               zrzuty slajdów, kontaktowka.jpg, uklady.json, kontrola-
 ## Krok 2. Artefakt i synchronizacja
 
 - Nowa wersja to nowy artefakt Slides (stara zostaje do porównania). Typ Slides wymaga `deck.json` z `"v":5`, `lists`, `format` i `deck.css`; obrazy wgrywasz jako zasoby i wpisujesz `/_blob/<id>` do slajdu i do `zasoby.json`.
-- Trener poprawia talię w artefakcie komentarzami i ręcznie. **Zanim zmienisz cokolwiek, pobierz aktualne pliki** (`list_files`, `read_file`) i porównaj sumy z repo: różnica to ręczna zmiana trenera, której nie nadpisujesz. Po każdej zmianie w artefakcie kopiujesz pliki do `zrodlo/` w tym samym kroku.
+- Trener poprawia talię w artefakcie komentarzami i ręcznie. **Zanim zmienisz cokolwiek, pobierz aktualne pliki** (`list_files`, `read_file` z `paths`) do katalogu, który odwzorowuje ścieżki artefaktu (`project/deck.json`, `project/slides/<id>.html`), i uruchom:
+  ```bash
+  python .agents/skills/skladacz-talii/scripts/porownaj_z_artefaktem.py /tmp/artefakt moduly/NN-x/slajdy/vK/zrodlo --zapisz
+  ```
+  Różnica to ręczna zmiana trenera: `--zapisz` przenosi ją do `zrodlo/` i dopisuje wpis do `kontrola/synchronizacja.md`. Nowa wersja talii zaczyna się od tej synchronizacji na poprzedniej (w v9 ręczne poprawki trenera w dwóch slajdach nie trafiły do repo). Audyt zgłasza talię bez `synchronizacja.md`.
+- Wideo: MP4 nie ma w repo. Nowy artefakt wymaga ponownego wgrania klipów z plików projektu; w `zasoby.json` wpisz je jako `"<blob>": "pliki-projektu:szkolenia-ai/<moduł>/<plik>.mp4"`, żeby następna wersja wiedziała, skąd je wziąć.
 
 ## Krok 3. Eksport i kontrola obrazu
 
@@ -46,14 +51,15 @@ node   $S/pdf.js moduly/NN-x/slajdy/vK/prezentacja-vK.html moduly/NN-x/slajdy/vK
 python $S/kontaktowka.py moduly/NN-x/slajdy/vK/prezentacja-vK.html moduly/NN-x/slajdy/vK/kontrola --zrodlo moduly/NN-x/slajdy/vK/zrodlo
 ```
 
-`kontaktowka.py` renderuje każdy slajd z odsłonami widocznymi, składa `kontaktowka.jpg` i pisze `kontrola-obrazu.md` z ID kryteriów: S2 (tekst główny < 40 px, coś poza slajdem), S8 (słowa), W2 (nachodzące teksty), A5 (układy zmierzone na obrazie: odcisk siatki 8×6 z tekstem dużym, tekstem i obrazem; dwa kolejne slajdy główne nie mogą mieć tego samego układu, w każdych czterech kolejnych co najmniej trzy różne). `audyt.py` czyta `uklady.json` dla A5.
+`kontaktowka.py` renderuje każdy slajd z odsłonami widocznymi, składa `kontaktowka.jpg` i pisze `kontrola-obrazu.md` z ID kryteriów: S2 (tekst główny < 40 px, coś poza slajdem), S8 (słowa), W2 (nachodzące teksty), A5 (układy zmierzone na obrazie: odcisk siatki 8×6 z tekstem dużym, tekstem i obrazem; dwa kolejne slajdy główne nie mogą mieć tego samego układu, w każdych czterech kolejnych co najmniej trzy różne; prawie identyczny obraz dwóch slajdów głównych także niesąsiednich, np. plakaty animacji). `audyt.py` czyta `uklady.json` dla A5.
 
 **Sam obejrzyj kontaktówkę**, zanim oddasz talię dalej: pusta dolna połowa, tekst na ruchliwej części zdjęcia, ta sama kompozycja trzy razy z rzędu, za mały tekst. Blokujące z `kontrola-obrazu.md` poprawiasz przed bramkami.
 
 ## Krok 4. Bramka i akceptacja
 
-1. Bramka obrazu: `krytyk-wizualny` w czystym kontekście dostaje tylko `kontrola/` i teczkę wzorców. Poprawiasz według raportu, powtarzasz kontrolę.
-2. Trener akceptuje **kontaktówkę całej talii**, nie pojedyncze slajdy. Dopiero potem PR. MP4 i duże pliki zostają poza repo (`.gitignore`).
+1. Bramka obrazu: `krytyk-wizualny` w czystym kontekście dostaje tylko `kontrola/`, plansze kadrów animacji i teczkę wzorców. Poprawiasz według raportu, powtarzasz kontrolę.
+2. Bramka opowieści na gotowej talii: `krytyk-narracji` w trybie „talia” (czysty kontekst). Talia, która ładnie wygląda, ale nie niesie zdania głównego, nie idzie do trenera.
+3. Trener akceptuje **kontaktówkę całej talii**, nie pojedyncze slajdy. Dopiero potem PR. MP4 i duże pliki zostają poza repo (`.gitignore`).
 
 ## Czego nie robisz
 

@@ -20,7 +20,7 @@ Najlepiej działasz w czystym kontekście (osobny subagent albo nowa sesja), bez
 python .agents/skills/audytor-materialow/scripts/audyt.py --modul NN --pakiet uczestnik > /tmp/pakiet-uczestnik-NN.md
 ```
 
-Pakiet zawiera one-pager, agendę (tylko czas i nazwa bloku), tekst slajdów bez notatek, części ćwiczeń przeznaczone dla uczestnika (bez przebiegu dla trenera, klucza i planu B), ściągi i scenariusz filmu. Nie czytaj innych plików modułu.
+Pakiet zawiera one-pager, agendę (tylko czas i nazwa bloku), tekst slajdów bez notatek, części ćwiczeń przeznaczone dla uczestnika (bez przebiegu dla trenera, klucza i planu B), materiał po szkoleniu i ściągi (bez wycofanych), teksty do czatu, tekst z ekranu animacji i scenariusz filmu. Nie czytaj innych plików modułu, a szczególnie `przeglady/`: wcześniejsze raporty ustawiają ocenę, zanim zobaczysz szkolenie.
 
 ## Krok 2. Wybierz persony
 

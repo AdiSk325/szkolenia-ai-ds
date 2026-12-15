@@ -34,3 +34,27 @@ Data: 2026-12-15. Kontekst: pełny potok A orkiestratora na module 00 (bramki na
 16. **Krytyk uczestnika czytał wcześniejsze raporty** z `przeglady/`, choć ma być w czystym kontekście. Propozycja: w SKILL.md wprost zakaz czytania `przeglady/` i lista dozwolonych plików z `--pakiet`.
 17. **`po_szkoleniu_pdf.py` potrzebuje pakietu `markdown`**, którego nie ma w wymaganiach; PDF materiału po szkoleniu łatwo zostaje nieaktualny. Propozycja: wymaganie w AGENTS.md i kontrola daty PDF vs MD w audycie.
 18. **Wideo w artefakcie:** zasoby MP4 nie są w repo, więc nowa wersja artefaktu wymaga ponownego wgrania z plików projektu; `zasoby.json` mapuje tylko obrazy. Propozycja: `zasoby.json` z wpisami wideo wskazującymi ścieżkę w plikach projektu.
+
+## Co naprawiono (2026-12-15, ta sama gałąź)
+
+| Nr | Naprawa |
+| --- | --- |
+| 1 | `skladacz-talii/scripts/porownaj_z_artefaktem.py --zapisz` + `kontrola/synchronizacja.md`; audyt zgłasza talię bez niej (R3); potok F zaczyna od synchronizacji |
+| 2 | Nowy `architekt-opowiesci`; potok F (nowa wersja) wymaga szkieletu wersji; audyt: talia vK bez `szkielet-fabuly-vK.md` z wymaganymi częściami to błąd (N11) |
+| 3 | Audyt: brak raportu `krytyk-wizualny-vK` i `krytyk-narracji-talia-vK` dla bieżącej talii to błąd |
+| 4 | Orkiestrator: „nic nie ginie po bramce” (pytania otwarte albo tabela „Nie poprawione” w PR) |
+| 5 | Tabela „Stałe opowieści” w szkielecie + audyt N4 szuka zakazanych wariantów w talii, materiałach i one-pagerze |
+| 6 | `rezyser-animacji`: ścieżka dla zmiany zamówionej przez trenera |
+| 7 | `identyfikacja-wizualna`: jedna tabela znaczeń kolorów, sprawdzana w talii i animacjach |
+| 8 | `krytyk-wizualny` dostaje plansze kadrów animacji |
+| 10 | `identyfikacja-wizualna`: galeria wzorców przechodzi przez kontaktówkę jak talia |
+| 11 | `kontaktowka.py`: prawie identyczny obraz także niesąsiednich slajdów (miniatura 32×18; próg 5 skalibrowany na v9 i v10) |
+| 12 | Audyt S7/S8 pomija appendix według `deck.json` |
+| 13 | `--pakiet uczestnik`: materiał po szkoleniu, bez wycofanych ściąg, z tekstem z ekranu animacji |
+| 14 | Agenda przyjmuje sekundy (H:MM:SS) |
+| 15 | `data-akt` w sekcjach i etykieta aktu na kontaktówce (uwaga W5, gdy brak) |
+| 16 | Krytycy uczestnika, trenera, wizualny i narracji mają zakaz czytania `przeglady/` |
+| 17 | `markdown` w wymaganiach (AGENTS.md); audyt R3: PDF starszy niż jego Markdown |
+| 18 | `zasoby.json` z wpisami wideo `pliki-projektu:…` |
+| 9 | Zrobione wcześniej w tym PR (wyjątek D7), czeka na decyzję trenera |
+| nowe | Grupa kryteriów N z wagami najniższymi, `docs/narracja.md` (źródła o narracji), `krytyk-narracji` z domyślnym werdyktem „odrzucona” |
