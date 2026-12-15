@@ -6,7 +6,7 @@
 | Slajd | `przestrzen` (blok z mailem, po kadrze „Copilot Chat w Teams”) |
 | Klasa sceny | PrzestrzenOdpowiedzi |
 | Długość docelowa | 45 s |
-| Status | do akceptacji |
+| Status | zaakceptowany |
 | Wersja | 2 |
 | Muzyka | motyw cyklu, forma krótka, −32 LUFS |
 
@@ -44,6 +44,7 @@ Czas w formacie `m:ss–m:ss`. Tekst na ekranie w cudzysłowach „…”, każd
 | --- | --- | --- | --- | --- |
 | 2026-12-14 | 1 | całość | Pilot 90 s; prośba rośnie w jednym panelu z kubełkami i paskiem jakości (komentarze do talii v7) | Wersja 1: około 90 s, w talii v7 i v8 do czasu akceptacji wersji 2 |
 | 2026-12-14 | 2 | całość | Animacje domyślnie 45 s, scenariusz przed renderem (decyzja trenera 20:11) | Skrót do 45 s: cięcia w dwóch beatach, trzecia próba z zdaniem o instrukcji, puenta w dwóch liniach z akcentem cyklu. `scena.py` jest jeszcze wersją 1; dostosuję go i zrobię podgląd 480p po akceptacji |
+| 2026-12-15 | 2 | całość | Trener zatwierdził scenariusz („resztę zatwierdzam”) | Status „zaakceptowany”; `scena.py` przepisany na 45 s z beatami, tłem i siatką cyklu; podgląd 480p i plansza kadrów czekają na akceptację kadrów przed renderem 1080p |
 
 ## Render
 

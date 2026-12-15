@@ -28,7 +28,7 @@ from manim import (
     FadeOut, GrowFromCenter, Indicate, LaggedStart, Line, Rectangle,
     RoundedRectangle, Scene, Star, Transform, VGroup, Write, ReplacementTransform,
     Square, Triangle, CurvedArrow, ValueTracker, always_redraw, rate_functions,
-    SurroundingRectangle, GrowFromEdge,
+    SurroundingRectangle, GrowFromEdge, ImageMobject, config,
 )
 
 from styl_manim import (
@@ -42,7 +42,11 @@ ustaw_styl()
 class ScenaCyklu(Scene):
     """Scena z podpisem „schemat poglądowy” i gotowymi klockami."""
 
-    def start(self, poglad=True):
+    def start(self, poglad=True, tlo=True):
+        """Podpis „schemat poglądowy” i tło jak w talii (gradient radialny granatu)."""
+        if tlo:
+            self.tlo = tlo_cyklu()
+            self.add(self.tlo)
         self.podpis = tekst("schemat poglądowy", 20, STAL).to_corner(DR, buff=0.25)
         if poglad:
             self.add(self.podpis)
@@ -123,8 +127,8 @@ class ScenaCyklu(Scene):
         return z
 
     def wyczysc(self, czas=1.0):
-        zostaw = getattr(self, "podpis", None)
-        ob = [m for m in self.mobjects if m is not zostaw]
+        zostaw = (getattr(self, "podpis", None), getattr(self, "tlo", None))
+        ob = [m for m in self.mobjects if m not in zostaw]
         if ob:
             self.play(*[FadeOut(m) for m in ob], run_time=czas)
 
@@ -144,9 +148,24 @@ class ScenaCyklu(Scene):
         if akcent:
             self.play(Create(Narozniki(b)), run_time=0.8)
         self.wait(czekaj)
-        self.play(*[FadeOut(m) for m in self.mobjects], run_time=1.0)
+        tlo = getattr(self, "tlo", None)
+        self.play(*[FadeOut(m) for m in self.mobjects if m is not tlo], run_time=1.0)
 
 
+
+
+def tlo_cyklu():
+    """Tło jak w talii: gradient radialny #10285A → #0B1F42 → #081833 (środek nieco nad środkiem kadru)."""
+    h, w = 270, 480
+    y, x = np.mgrid[0:h, 0:w]
+    d = np.sqrt(((x - w * 0.5) / w) ** 2 + ((y - h * 0.38) / h) ** 2 * 0.8) / 0.62
+    d = np.clip(d, 0, 1)[..., None]
+    c0, c1, c2 = (np.array(c, float) for c in ((16, 40, 90), (11, 31, 66), (8, 24, 51)))
+    rgb = np.where(d < 0.55, c0 + (c1 - c0) * (d / 0.55), c1 + (c2 - c1) * ((d - 0.55) / 0.45))
+    img = ImageMobject(np.dstack([rgb, np.full((h, w, 1), 255)]).astype(np.uint8))
+    img.set_resampling_algorithm(2)  # bilinear
+    img.stretch_to_fit_width(config.frame_width).stretch_to_fit_height(config.frame_height)
+    return img
 
 
 # --- akcent cyklu: narożniki ramy i siatka -------------------------------

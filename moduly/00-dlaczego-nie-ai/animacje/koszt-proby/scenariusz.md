@@ -7,18 +7,18 @@
 | Klasa sceny | KosztProby |
 | Długość docelowa | 45 s |
 | Status | do akceptacji |
-| Wersja | 2 |
+| Wersja | 3 |
 | Muzyka | motyw cyklu, forma krótka, −32 LUFS |
 
 Status: `szkic` (piszę) → `do akceptacji` (trener czyta i komentuje) → `zaakceptowany` (wolno renderować) → `podgląd` (trener obejrzał kadry 480p i je przyjął) → `gotowy` (render 1080p z muzyką). Każda zmiana treści po akceptacji wraca do `do akceptacji` i podbija wersję.
 
 ## Jedna myśl
 
-Po tej animacji uczestnik widzi, że u cukiernika poprawka kosztuje tydzień, a przy AI kilkanaście sekund, więc prośbę dopisuje się na bieżąco jak instrukcję dla wykonawcy.
+Po tej animacji uczestnik widzi, że z jednym zdaniem dostaje tort poprawny, ale nie swój, a z AI może najpierw „przymierzyć” tort w rozmowie i wyjść z gotową, precyzyjną treścią zamówienia.
 
-Puenta na ekranie: „Prompt to nie zaklęcie.” „To foremka.”
+Puenta na ekranie: obok treści zamówienia i obrazu dokładnie tego tortu: „Prompt to nie zaklęcie.” „To foremka.”
 
-Czego klip nie pokazuje: prawdziwego czatu, nazw narzędzi ani czasu odpowiedzi konkretnego modelu (czasy są poglądowe).
+Czego klip nie pokazuje: prawdziwego okna czatu, nazw narzędzi ani czasu odpowiedzi konkretnego modelu (czasy są poglądowe).
 
 ## Beaty
 
@@ -26,18 +26,29 @@ Czas w formacie `m:ss–m:ss`. Tekst na ekranie w cudzysłowach „…”, każd
 
 | ID | Czas | Obraz i ruch | Tekst na ekranie | Narracja (opcjonalna) | Muzyka |
 | --- | --- | --- | --- | --- | --- |
-| 01-hak | 0:00–0:04 | Pusty granat, pytanie pisane litera po literze na środku | „Ile kosztuje poprawka?” | Ile kosztuje poprawka? | wstęp |
-| 02-tydzien | 0:04–0:16 | Od lewej rysuje się oś tygodnia (pon → sob). Dymek „Poproszę tort.” w poniedziałek. Kropka „cukiernik” jedzie wzdłuż osi; nad nią po kolei trzy chmurki myśli, każda gaśnie przed następną | „Poproszę tort.” „Biszkopt chyba?” „Na ośmioro?” „Orzechy pasują do wszystkiego.” | Cukiernik nie pyta. Zgaduje. Cały tydzień. | motyw |
-| 03-sobota | 0:16–0:21 | Kropka dojeżdża do soboty, oś ciemnieje; pod nią koralowy napis | „Sobota: na poprawkę za późno.” | W sobotę na poprawkę jest za późno. | motyw |
-| 04-kontekst-forma | 0:21–0:29 | Oś tygodnia odjeżdża w górę i maleje. Po lewej panel prośby: pod „Poproszę tort.” dochodzą dwie linie z etykietami kubełków. Po prawej pasek jakości przechodzi z czerwieni w żółć, licznik 15 s, 30 s | „AI: ta sama prośba, dopisywana w minutę” „6-latka, dinozaury” „dwa piętra, 12 osób” | Przy AI dopisuję prośbę na bieżąco: kontekst, forma. | motyw |
-| 05-zasady-oczekiwanie | 0:29–0:36 | Dwie kolejne linie z etykietami kubełków; pasek dochodzi do zieleni, licznik 45 s, 60 s | „bez orzechów” „sobota 10:00, „Zosia 6”” | Zasady, oczekiwanie. Każda linia to część instrukcji. | motyw |
-| 06-porownanie | 0:36–0:40 | Pod osią i panelem jedno zdanie porównania, oba elementy przygasają | „Tydzień na próbę albo kilkanaście sekund.” | Tam tydzień na próbę. Tu kilkanaście sekund. | koda |
-| 07-puenta | 0:40–0:45 | Pusty kadr. Pierwsza linia w Inter; druga kursywą (Source Serif 4, kreda), wokół niej rysują się bursztynowe narożniki ramy | „Prompt to nie zaklęcie.” „To foremka.” | Prompt to nie zaklęcie. To foremka. | koda, wygaszenie |
+| 01-hak | 0:00–0:04 | Lada cukierni (prosta linia, dwie sylwetki z kształtów: klientka po lewej, cukiernik po prawej). Nad klientką niebieski dymek | „Poproszę tort.” | Poproszę tort. | wstęp |
+| 02-tydzien | 0:04–0:11 | Pod ladą rysuje się oś tygodnia (pon → sob), kropka jedzie do soboty. Nad cukiernikiem dwie chmurki myśli, jedna po drugiej | „Biszkopt chyba?” „Na ośmioro?” | Cukiernik nie pyta. Zgaduje. Cały tydzień. | motyw |
+| 03-sobota | 0:11–0:19 | Sobota. Cukiernik z uśmiechem przesuwa po ladzie zwykły, jednopiętrowy tort z napisem „Sto lat”, nad nim dymek. Nad klientką chmurka, kolor koralu; jej sylwetka lekko opada | „Gotowe! Piękny, prawda?” „Ale… to nie ten.” | Cukiernik jest zadowolony. Zrobił dokładnie to, o co poproszono. Klientka nie. | motyw |
+| 04-inaczej | 0:19–0:23 | Cukiernia odjeżdża w lewo i maleje. Na środku pisze się jedno zdanie | „A można inaczej.” | A można inaczej. | motyw |
+| 05-przymiarka | 0:23–0:33 | Po lewej panel rozmowy: „Poproszę tort.” rośnie o cztery linie z etykietami kubełków (kontekst, forma, zasady, oczekiwanie), co około 2,5 s. Po prawej szkic tortu z kształtów zmienia się po każdej linii: pojawia się dinozaur, drugie piętro, przekreślony orzech, napis „Zosia 6”. Pasek jakości od czerwieni do zieleni | „6-latka, kocha dinozaury” „2 piętra, 12 osób” „bez orzechów” „sobota 10:00, „Zosia 6”” | Z AI przymierzasz tort, zanim ktokolwiek go upiecze. Dopisujesz, poprawiasz, patrzysz. | motyw |
+| 06-zamowienie | 0:33–0:39 | Panel rozmowy zamienia się w jasną kartkę zamówienia (kartka cyklu) po lewej. Po prawej obraz gotowego tortu dokładnie według kartki (patrz „Obraz tortu”) | Kartka: „Tort urodzinowy dla Zosi (6 lat)” „2 piętra, 12 porcji” „zielony krem, dinozaur na górze” „napis „Zosia 6”” „bez orzechów (alergia gościa)” „odbiór: sobota 10:00” | Na koniec AI pisze gotowe zamówienie. Cukiernik nie musi zgadywać. | koda |
+| 07-puenta | 0:39–0:45 | Kartka i obraz zostają, lekko przygasają i przesuwają się w górę. Pod nimi dwie linie: pierwsza w Inter, druga kursywą kredą z bursztynowymi narożnikami ramy | „Prompt to nie zaklęcie.” „To foremka.” | Prompt to nie zaklęcie. To foremka. | koda, wygaszenie |
 
-## Pytania do trenera
+## Obraz tortu
 
-1. Zdanie „Wyznacza brzegi: AI zrobi to, co w środku, i nic poza nimi.” było w klipie 90 s trzecią linią puenty. W 45 s proponuję je powiedzieć na żywo, a na ekranie zostawić dwie linie. Zgoda?
-2. Trzy chmurki cukiernika zamiast pięciu (wypadły „Napis?” i „Dinozaury?”). Która ma wrócić, jeśli któraś?
+W tym repo nie generujemy zdjęć. Dwie drogi, do wyboru trenera:
+
+1. **Obraz z generatora obrazów (zalecana, pasuje do opowieści):** trener wkleja treść zamówienia z beatu 06 do generatora obrazów (np. ChatGPT) i zapisuje wynik jako `tort-zosi.png` obok sceny. Scena wstawia go w beacie 06. W klipie to uczciwe: pokazujemy, że AI pomaga przymierzyć tort. Podpis w rogu: „obraz z generatora AI”. Prompt do skopiowania:
+
+   ```
+   Zdjęcie produktowe tortu urodzinowego na białym stojaku, jasne tło, światło dzienne, realistycznie.
+   Tort dwupiętrowy, dla 12 osób, pokryty zielonym kremem.
+   Na górze figurka uśmiechniętego zielonego dinozaura (triceratops), na bokach odciski łap z ciemniejszego kremu.
+   Na dolnym piętrze napis białym lukrem: „Zosia 6”.
+   Bez orzechów i bez posypki orzechowej. Bez ludzi, bez tekstu poza napisem, bez logo.
+   ```
+
+2. **Ilustracja w Manim (zapas):** ten sam tort narysowany prostymi kształtami w palecie cyklu, jak szkic z beatu 05, tylko pełny. Spójny ze stylem, ale mniej „apetyczny”.
 
 ## Uwagi i decyzje
 
@@ -45,6 +56,7 @@ Czas w formacie `m:ss–m:ss`. Tekst na ekranie w cudzysłowach „…”, każd
 | --- | --- | --- | --- | --- |
 | 2026-12-14 | 1 | całość | Klip 90 s z myślami cukiernika i prośbą rosnącą o kubełki (komentarze do talii v7) | Wersja 1: około 93 s, w talii v7 i v8 do czasu akceptacji wersji 2 |
 | 2026-12-14 | 2 | całość | Animacje domyślnie 45 s, scenariusz przed renderem (decyzja trenera 20:11) | Skrót do 45 s: trzy chmurki zamiast pięciu, sobota w jednym beacie, porównanie w jednym zdaniu, puenta w dwóch liniach z akcentem cyklu (kursywa i narożniki ramy). `scena.py` jest jeszcze wersją 1; dostosuję go i zrobię podgląd 480p po akceptacji |
+| 2026-12-15 | 3 | 03, 05–07 | Cukiernik zadowolony oddaje tort, klientka rozczarowana; „a można inaczej”: z AI prototypujesz tort i przygotowujesz precyzyjną treść zamówienia; puenta obok treści zamówienia i grafiki dokładnie takiego tortu | Sobota z zadowolonym cukiernikiem i chmurką „Ale… to nie ten.”; nowe beaty 04-inaczej, 05-przymiarka (szkic tortu zmienia się z każdą linią), 06-zamowienie (kartka i obraz tortu); puenta pod kartką i obrazem. Sekcja „Obraz tortu” z promptem do generatora |
 
 ## Render
 

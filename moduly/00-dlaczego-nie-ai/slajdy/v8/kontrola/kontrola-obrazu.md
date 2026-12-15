@@ -6,6 +6,8 @@ Automat mierzy tylko to, co da się policzyć. Kompozycję, hierarchię i spójn
 
 | ID | Ocena | Slajd | Co |
 | --- | --- | --- | --- |
+| S8 | uwaga | 3. `zamowienie` | 61 słów (do 30) |
+| S8 | uwaga | 4. `kubelki` | 38 słów (do 30) |
 | S8 | uwaga | 8. `prompt-spotkanie` | 42 słów (do 30) |
 | S8 | uwaga | 9. `riemann` | 40 słów (do 30) |
 | S8 | uwaga | 11. `jedna-rama` | 45 słów (do 30) |
@@ -19,8 +21,8 @@ Automat mierzy tylko to, co da się policzyć. Kompozycję, hierarchię i spójn
 | --- | --- | --- | --- | --- |
 | 1 | `tort` | scena | A | 5 |
 | 2 | `czat-tort` | pytanie | B | 19 |
-| 3 | `zamowienie` | schemat odsłaniany | C | 25 |
-| 4 | `kubelki` | przed i po | D | 29 |
+| 3 | `zamowienie` | schemat odsłaniany | C | 61 |
+| 4 | `kubelki` | przed i po | D | 38 |
 | 5 | `koszt` | animacja | E | 0 |
 | 6 | `mail-teams` | scena | F | 15 |
 | 7 | `przestrzen` | animacja | E | 0 |

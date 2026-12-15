@@ -6,7 +6,7 @@
 | Slajd | `zostac` (po ćwiczeniu, przed kadrem „Gdzie zostaję, gdzie odpuszczam”) |
 | Klasa sceny | ZostacCzyOdpuscic |
 | Długość docelowa | 45 s |
-| Status | do akceptacji |
+| Status | zaakceptowany |
 | Wersja | 2 |
 | Muzyka | motyw cyklu, forma krótka, −32 LUFS |
 
@@ -43,6 +43,7 @@ Czas w formacie `m:ss–m:ss`. Tekst na ekranie w cudzysłowach „…”, każd
 | --- | --- | --- | --- | --- |
 | 2026-12-13 | 1 | całość | Klip około 90 s do kadru „Gdzie zostaję, gdzie odpuszczam” | Wersja 1, w talii v7 i v8 do czasu akceptacji wersji 2 |
 | 2026-12-14 | 2 | całość | Animacje domyślnie 45 s, scenariusz przed renderem (decyzja trenera 20:11) | Skrót do 45 s: cztery zadania, gwiazda i strzałka w jednym beacie, puenta z akcentem cyklu. Podpisy osi i zadań rozsunięte, bo w wersji 1 „pomysły na nazwę” nachodziły na „mail do zespołu”. `scena.py` jest jeszcze wersją 1; dostosuję go i zrobię podgląd 480p po akceptacji |
+| 2026-12-15 | 2 | całość | Trener zatwierdził scenariusz („resztę zatwierdzam”) | Status „zaakceptowany”; `scena.py` przepisany na 45 s z beatami, tłem i siatką cyklu; podgląd 480p i plansza kadrów czekają na akceptację kadrów przed renderem 1080p |
 
 ## Render
 
