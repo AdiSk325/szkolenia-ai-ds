@@ -538,6 +538,8 @@ def check_spojnosc(m: Modul):
     pliki += sorted((ROOT / "one-pagery" / "szkolenia").glob(f"{m.nr}-*.md"))
     for p in pliki:
         txt = read(p)
+        # historia zmian i plany poprzednich wersji opisują przeszłość, nie to, co dostaje uczestnik
+        txt = re.sub(r"^(#{2,3}) (Historia edycji|Poprzednio)[^\n]*\n.*?(?=^\1 |\Z)", "", txt, flags=re.S | re.M)
         for stala, _, zak in stale:
             for z in zak:
                 if z and re.search(re.escape(z), txt, re.I):
