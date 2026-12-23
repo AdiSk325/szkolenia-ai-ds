@@ -1,0 +1,39 @@
+# Karta materiału 005: notebook czy skill?
+
+Status: **forma do wyboru** (2026-12-23). Część [serii o skillach](../cykl-skille.md).
+
+| | |
+| --- | --- |
+| Pytanie | Mam dobry notebook i moduł z funkcjami. Mogę wrzucić je do czatu i napisać „dostosuj”. Co mi da skill? |
+| Odbiorca | Data science i analitycy, którzy już pracują z agentem i są sceptyczni |
+| Po materiale czytelnik | umie zdecydować dla jednej własnej analizy: notebook, dobra prośba czy skill, i wie, co stamtąd wypisać |
+| Wiedza | [Pomiar](proby/README.md), [Skille](../../wiedza/tematy/skille.md) |
+| Poza zakresem | Czym jest skill (003), budowanie krok po kroku (006), testy i opieka (007) |
+
+## Zdanie główne
+
+**Notebook pamięta, co policzono. Dobra prośba pilnuje pracy raz. Skill pilnuje jej za każdym razem.**
+
+## Co mówi pomiar
+
+Ta sama prośba, trzy sposoby, dwa kolejne pliki z danymi, 15 prób.
+
+- **Rada była wszędzie ta sama.** Skill nie znalazł lepszych klientów.
+- **Za pierwszym razem dobra prośba wystarczyła.** Agent zapytał tak samo jak ze skillem.
+- **Za drugim razem, z krótką prośbą, zapytał tylko agent ze skillem.** Bez niego agent sam zmienił sposób mierzenia i powiedział o tym na końcu.
+- **Skill kosztuje:** najpierw pytania, potem wynik.
+
+To mała próba z jednym agentem i musi to być widać na stronie.
+
+## Propozycja: trzy rozmowy obok siebie
+
+Strona na około 10 minut. Czytelnik śledzi prawdziwe fragmenty trzech rozmów o tych samych danych. Przed każdą odsłoną sam decyduje, co by zrobił. Potem widzi, co zostało po zamknięciu rozmowy, i dostaje krótki test dla własnego notebooka: kiedy zostać przy nim, kiedy zapisać prośbę, kiedy zrobić skill.
+
+**Dlaczego tak:** sceptyk zobaczy dowód, a nie zachwalanie. Pokazujemy też, kiedy skill się nie opłaca. Rozmowy przeniosą się do Confluence jako zwykły tekst w sekcjach rozwijanych.
+
+**Ryzyko:** fragmenty rozmów są długie, więc trzeba je mocno skrócić i oznaczyć skróty.
+
+## Alternatywy
+
+- **Sprawdź to na swoim notebooku:** 30 minut, czytelnik sam powtarza próbę z dwoma plikami i wypełnia tabelę. Najmocniejsze doświadczenie, ale wymaga agenta i dwóch zestawów danych.
+- **Jedna krótka strona decyzji:** 3 minuty, tabela „notebook, prośba, skill” z jednym przykładem. Szybko do przeczytania, ale sceptyka raczej nie przekona.

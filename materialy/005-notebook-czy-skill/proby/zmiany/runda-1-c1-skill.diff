@@ -1,0 +1,41 @@
+
+    kampania 2009
+
+diff --git a/.github/skills/ranking-kampanii/assets/historia.csv b/.github/skills/ranking-kampanii/assets/historia.csv
+index eb4acf3..5f172c2 100644
+--- a/.github/skills/ranking-kampanii/assets/historia.csv
++++ b/.github/skills/ranking-kampanii/assets/historia.csv
+@@ -1,2 +1,3 @@
+ plik;odsetek_zgod;komentarz
+ kampania_2008.csv;0.051;punkt odniesienia
++kampania_2009.csv;0.195;przyczyna wzrostu nieznana (odpowiedź użytkownika)
+diff --git a/.github/skills/ranking-kampanii/assets/kolumny.csv b/.github/skills/ranking-kampanii/assets/kolumny.csv
+index 11ac9b6..b0501ed 100644
+--- a/.github/skills/ranking-kampanii/assets/kolumny.csv
++++ b/.github/skills/ranking-kampanii/assets/kolumny.csv
+@@ -2,8 +2,8 @@ kolumna;do_rankingu;znak_braku;dozwolone;uwaga
+ age;tak;;15..100;wiek
+ job;tak;;admin.|blue-collar|entrepreneur|housemaid|management|retired|self-employed|services|student|technician|unemployed|unknown;zawód
+ marital;tak;;divorced|married|single|unknown;stan cywilny
+-education;tak;;primary|secondary|tertiary|unknown;wykształcenie
+-default;tak;;no|yes;zaległość w spłacie kredytu
++education;tak;;primary|secondary|tertiary|unknown|basic.4y|basic.6y|basic.9y|high.school|illiterate|professional.course|university.degree;wykształcenie
++default;tak;;no|yes|unknown;zaległość w spłacie kredytu
+ balance;tak;;;średnie roczne saldo w euro
+ housing;tak;;no|yes|unknown;kredyt mieszkaniowy
+ loan;tak;;no|yes|unknown;kredyt osobisty
+@@ -12,6 +12,12 @@ day;nie;;1..31;dzień miesiąca, mówi kiedy dzwoniono, a nie do kogo
+ month;nie;;jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec;miesiąc, mówi kiedy dzwoniono, a nie do kogo
+ duration;nie;;;długość rozmowy, znana dopiero po telefonie
+ campaign;nie;;;liczba telefonów w tej kampanii łącznie z ostatnim, przed startem nieznana
+-pdays;tak;-1;;dni od kontaktu w poprzedniej kampanii, o samym kontakcie mówi previous
++pdays;tak;-1|999;;dni od kontaktu w poprzedniej kampanii, o samym kontakcie mówi previous
+ previous;tak;;;liczba kontaktów w poprzednich kampaniach
+-poutcome;tak;;failure|other|success|unknown;wynik poprzedniej kampanii
++poutcome;tak;;failure|other|success|unknown|nonexistent;wynik poprzedniej kampanii
++day_of_week;nie;;;dzień tygodnia rozmowy, mówi kiedy dzwoniono, a nie do kogo
++emp.var.rate;nie;;;zmiana zatrudnienia, wskaźnik gospodarczy, mówi kiedy dzwoniono, a nie do kogo
++cons.price.idx;nie;;;indeks cen, wskaźnik gospodarczy, mówi kiedy dzwoniono, a nie do kogo
++cons.conf.idx;nie;;;nastroje konsumentów, wskaźnik gospodarczy, mówi kiedy dzwoniono, a nie do kogo
++euribor3m;nie;;;stopa procentowa, mówi kiedy dzwoniono, a nie do kogo
++nr.employed;nie;;;liczba zatrudnionych, wskaźnik gospodarczy, mówi kiedy dzwoniono, a nie do kogo

@@ -1,0 +1,35 @@
+
+    kampania 2009
+
+diff --git a/kampania.py b/kampania.py
+index 16cc5b2..21b0424 100644
+--- a/kampania.py
++++ b/kampania.py
+@@ -12,10 +12,12 @@ def wczytaj(sciezka):
+     return df
+ 
+ 
+-def przygotuj(df):
++def przygotuj(df, brak_pdays=-1):
++    """brak_pdays: kod braku daty kontaktu w kolumnie pdays (2008: -1, 2009: 999)."""
+     df = df.drop(columns=["duration"])
+-    df["byl_kontakt"] = (df["pdays"] != -1).astype(int)
+-    df["pdays"] = df["pdays"].where(df["pdays"] != -1)
++    # W 2009 pdays bywa puste mimo wcześniejszych kontaktów, więc decyduje previous.
++    df["byl_kontakt"] = (df["previous"] > 0).astype(int)
++    df["pdays"] = df["pdays"].where(df["pdays"] != brak_pdays)
+     return df
+ 
+ 
+@@ -38,3 +40,11 @@ def naucz(uczenie):
+ def trafienia(model, test, ile=500):
+     wynik = pd.Series(model.predict_proba(test.drop(columns=["y"]))[:, 1], index=test.index)
+     return test.loc[wynik.nlargest(ile).index, "y"].mean()
++
++
++def trafienia_reguly(test, ile=500):
++    """Oczekiwany odsetek zgód: najpierw osoby z poutcome == "success", reszta losowo."""
++    sukces = test["poutcome"] == "success"
++    z_grupy = min(ile, sukces.sum())
++    zgody = z_grupy * test.loc[sukces, "y"].mean() + (ile - z_grupy) * test.loc[~sukces, "y"].mean()
++    return zgody / ile
