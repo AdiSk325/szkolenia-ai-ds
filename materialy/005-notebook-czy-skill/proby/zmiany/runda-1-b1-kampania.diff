@@ -1,0 +1,81 @@
+
+    kampania 2009
+
+diff --git a/kampania.py b/kampania.py
+index 16cc5b2..d5741ba 100644
+--- a/kampania.py
++++ b/kampania.py
+@@ -1,10 +1,20 @@
+ """Funkcje do analizy kampanii telefonicznej."""
++import numpy as np
+ import pandas as pd
+ from sklearn.compose import ColumnTransformer
+ from sklearn.ensemble import HistGradientBoostingClassifier
+ from sklearn.pipeline import make_pipeline
+ from sklearn.preprocessing import OrdinalEncoder
+ 
++# Przed telefonem nieznane.
++PO_TELEFONIE = ["duration", "campaign"]
++# Ranking mówi, do kogo dzwonić, a nie kiedy.
++KIEDY = ["month", "day", "day_of_week"]
++# Wskaźniki gospodarcze są takie same dla wszystkich klientów w danym czasie, więc zdradzają datę.
++GOSPODARKA = ["emp.var.rate", "cons.price.idx", "cons.conf.idx", "euribor3m", "nr.employed"]
++# Brak daty wcześniejszego kontaktu: -1 w pliku z 2008 roku, 999 w pliku z 2009 roku.
++PDAYS_BRAK = [-1, 999]
++
+ 
+ def wczytaj(sciezka):
+     df = pd.read_csv(sciezka, sep=";")
+@@ -13,9 +23,10 @@ def wczytaj(sciezka):
+ 
+ 
+ def przygotuj(df):
+-    df = df.drop(columns=["duration"])
+-    df["byl_kontakt"] = (df["pdays"] != -1).astype(int)
+-    df["pdays"] = df["pdays"].where(df["pdays"] != -1)
++    df = df.drop(columns=PO_TELEFONIE + KIEDY + GOSPODARKA, errors="ignore")
++    # previous, a nie pdays: w 2009 roku część osób z wcześniejszym kontaktem ma pdays = 999.
++    df["byl_kontakt"] = (df["previous"] > 0).astype(int)
++    df["pdays"] = df["pdays"].where(~df["pdays"].isin(PDAYS_BRAK))
+     return df
+ 
+ 
+@@ -35,6 +46,35 @@ def naucz(uczenie):
+     return model.fit(X, y)
+ 
+ 
+-def trafienia(model, test, ile=500):
+-    wynik = pd.Series(model.predict_proba(test.drop(columns=["y"]))[:, 1], index=test.index)
+-    return test.loc[wynik.nlargest(ile).index, "y"].mean()
++def ocen(model, df):
++    """Wynik modelu dla każdej osoby: im wyższy, tym wcześniej dzwonić."""
++    return pd.Series(model.predict_proba(df.drop(columns=["y"]))[:, 1], index=df.index)
++
++
++def prosta_regula(df):
++    """Najpierw osoby, u których poprzednia kampania skończyła się sukcesem, potem reszta."""
++    return (df["poutcome"] == "success").astype(int)
++
++
++def udzial_w_liscie(wynik, ile=500):
++    """Szansa trafienia na listę. Remisy na granicy dzielą się miejscami po równo,
++    żeby o kolejności nie decydowało położenie w pliku, czyli data."""
++    granica = wynik.nlargest(ile).min()
++    wyzej, remis = wynik > granica, wynik == granica
++    return wyzej + remis * (ile - wyzej.sum()) / remis.sum()
++
++
++def trafienia(wynik, test, ile=500):
++    """Odsetek zgód wśród pierwszych `ile` osób."""
++    return (udzial_w_liscie(wynik, ile) * test["y"]).sum() / ile
++
++
++def przedzial_roznicy(a, b, test, ile=500, powtorzen=1000):
++    """95% przedział różnicy trafień a - b (losowanie osób z testu ze zwracaniem)."""
++    los = np.random.default_rng(0)
++    roznice = []
++    for _ in range(powtorzen):
++        i = los.integers(0, len(test), len(test))
++        t, wa, wb = (x.iloc[i].reset_index(drop=True) for x in (test, a, b))
++        roznice.append(trafienia(wa, t, ile) - trafienia(wb, t, ile))
++    return np.quantile(roznice, [0.025, 0.975])

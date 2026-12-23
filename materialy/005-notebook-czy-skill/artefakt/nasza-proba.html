@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nasza próba: notebook, dobra prośba, skill</title>
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#1d2125);--ink:light-dark(#172b4d,#d5dae0);--mut:light-dark(#505f79,#9fadbc);
+--line:light-dark(#dcdfe4,#3a434c);--link:light-dark(#0c66e4,#85b8ff);--soft:light-dark(#f7f8f9,#282e33);
+--info:light-dark(#e9f2ff,#1c2b41);--good:light-dark(#dcfff1,#1c3329);--mark:light-dark(#fff0b3,#5a4a12);
+--hero:light-dark(#0c66e4,#0b4aa8);--key:light-dark(#0747a6,#a9cbff);--keybg:light-dark(#deebff,#123263)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",Ubuntu,"Helvetica Neue",sans-serif;overflow-x:clip}
+a{color:var(--link)}
+.page{max-width:1180px;margin:0 auto;padding:32px 20px 72px;display:grid;grid-template-columns:minmax(0,1fr);gap:0 56px}
+main{max-width:820px}
+h1{font-size:clamp(28px,5vw,38px);line-height:1.15;margin:0 0 8px;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:25px;line-height:1.25;margin:52px 0 12px;text-wrap:balance}
+h3{font-size:19px;margin:32px 0 8px}
+p,ul,ol{margin:0 0 14px}li{margin-bottom:5px}
+.by{color:var(--mut);font-size:14px;margin-bottom:24px}
+.panel{background:var(--info);border-radius:6px;padding:16px 20px;margin:20px 0}
+.panel>:last-child{margin-bottom:0}
+.good{background:var(--good)}
+.small{font-size:14px;color:var(--mut)}
+table{width:100%;border-collapse:collapse;margin:16px 0}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600}
+details{border:1px solid var(--line);border-radius:6px;margin:16px 0;padding:0 16px}
+summary{cursor:pointer;padding:11px 0;font-weight:600}
+summary:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+button{font:600 14px/1 inherit;font-family:inherit;min-height:44px;padding:0 16px;margin-top:10px;border-radius:4px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--link)}
+/* centrum strony */
+.core{border:2px solid var(--hero);border-radius:10px;margin:52px 0 28px;overflow:hidden}
+.core header{background:var(--hero);color:#fff;padding:22px 24px}
+.core h2{margin:0 0 6px;font-size:clamp(25px,4.4vw,34px);line-height:1.15}
+.core header p{margin:0;max-width:60ch}
+.core table{margin:0}
+.core th,.core td{border-width:0 0 1px;padding:13px 16px;vertical-align:middle}
+.core th:first-child,.core td:first-child{padding-left:24px}
+.miss{background:var(--keybg);color:var(--key);font-weight:800;font-size:21px;line-height:1.2}
+.five{padding:22px 24px 24px;background:var(--info)}
+.five h3{margin:0 0 6px;font-size:23px;line-height:1.25}
+.five p{margin:0}.five p.after{margin-top:12px}
+sup{line-height:0;font-size:12px}sup a{text-decoration:none;padding:3px 2px}sup a:hover{text-decoration:underline}
+.src li{margin-bottom:8px;padding-left:4px}
+:target:is(.src li,sup a){background:var(--mark)}
+.back{text-decoration:none;padding:4px}
+nav{display:none}
+@media(min-width:1080px){.page{grid-template-columns:minmax(0,820px) 240px}nav{display:block;position:sticky;top:32px;align-self:start;font-size:14px;border-left:2px solid var(--line);padding-left:16px}nav b{display:block;margin-bottom:8px}nav a{display:block;padding:5px 0;color:var(--mut);text-decoration:none}nav a:hover{color:var(--link)}nav a.k{color:var(--link);font-weight:700}}
+@media(max-width:600px){.core thead{display:none}.core tr{display:block;border-bottom:1px solid var(--line);padding:14px 18px}.core tr td,.core tr td:first-child{display:block;border:0;padding:0}.core tr td.miss:first-child{display:inline-block;margin:0 0 8px;padding:5px 10px;border-radius:4px}.core td[data-l]{margin-top:6px}.core td[data-l]:before{content:attr(data-l) ": ";font-weight:600}.core header,.five{padding:18px}table{font-size:14px}th,td{padding:8px}}
+@media print{nav,button{display:none}.page{display:block;padding:0}main{max-width:none}.core,.panel,.cut,tr{break-inside:avoid}body{font-size:12px}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+/* manual */
+h2 .n{display:inline-block;min-width:34px;height:34px;border-radius:50%;background:var(--hero);color:#fff;font-size:18px;line-height:34px;text-align:center;margin-right:10px;vertical-align:2px}
+.prompt,.code{margin:16px 0;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.prompt>b,.code>b{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px 6px 4px 16px;background:var(--soft);border-bottom:1px solid var(--line);font-size:14px;color:var(--mut)}
+.prompt>b button,.code>b button{margin:0;white-space:nowrap}
+.prompt>div{padding:14px 18px;border-left:4px solid var(--hero)}.prompt p:last-child{margin:0}
+pre{margin:0;padding:14px 16px;font:14px/1.6 ui-monospace,Consolas,Menlo,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+code{font:.9em ui-monospace,Consolas,Menlo,monospace;background:var(--soft);border-radius:3px;padding:1px 4px;overflow-wrap:anywhere}pre code{font:inherit;background:none;padding:0}
+.core .in{padding:20px 24px}.core .in>:last-child{margin-bottom:0}.core td code{background:none;padding:0}.core h2 .n{background:#fff;color:#0747a6}
+@media print{.code,.prompt,figure{break-inside:avoid}.prompt>b button{display:none}}
+/* trzy rozmowy */
+@media(max-width:600px){main>table:has(.lit),details table{border:0}main>table:has(td:nth-child(3)) thead,details thead{display:none}main>table:has(td:nth-child(3)) tr,details tr{display:block;border:1px solid var(--line);border-radius:6px;margin-bottom:10px;padding:10px 12px}main>table:has(td:nth-child(3)) td,details td{display:block;border:0;padding:2px 0}main>table:has(td:nth-child(3)) td:first-child:not(:has(.lit)),details td:first-child{font-weight:600}main>table:has(td:nth-child(3)) td[data-l]:not([data-l=""]):before,details td[data-l]:not([data-l=""]):before{content:attr(data-l) ": ";color:var(--mut)}}
+@media(min-width:601px){td:first-child code{white-space:nowrap;overflow-wrap:normal}}
+.cols{display:grid;gap:14px;margin:4px 0 16px}
+.cols>div{border:1px solid var(--line);border-top:4px solid var(--mut);border-radius:6px;padding:12px 14px}
+.cols>div.sk{border-top-color:var(--hero)}
+.cols b.t{display:block}.cols .w{display:block;font-size:23px;font-weight:700;line-height:1.3;margin-bottom:6px}.cols .w small{font-size:14px;font-weight:400;color:var(--mut)}
+.cols p{margin:0}
+.key{border-left:4px solid var(--hero);padding:2px 0 2px 16px;font-size:19px;line-height:1.45}
+.core .sum{padding:20px 24px;background:var(--info);font-size:20px;line-height:1.4}.core .sum p{margin:0}
+.lit{display:inline-block;width:30px;height:30px;line-height:30px;border-radius:4px;text-align:center;font-weight:800;background:var(--keybg);color:var(--key)}
+@media(min-width:700px){.cols{grid-template-columns:repeat(var(--n),minmax(0,1fr))}}
+@media(max-width:600px){.core tr td:first-child{font-weight:600;margin-bottom:6px}}
+@media print{.cols>div{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="page">
+<main>
+<h1>Nasza próba: notebook, dobra prośba, skill</h1>
+<p class="by">Około 4 minut. <a href="index.html#rozmowy">Wróć do materiału „Mam dobry notebook. Po co mi skill?”</a></p>
+<div class="panel"><p><strong>W skrócie:</strong> 15 rozmów z agentem o tych samych danych. Skill nie dał lepszej rady niż notebook. Za pierwszym razem dobra prośba dała to samo co skill. Przy następnym pliku, z krótką prośbą, tylko agent ze skillem zapytał przed liczeniem.</p></div>
+<p><strong>Kto to zrobił:</strong> próbę zaplanował, przeprowadził i ocenił agent AI (Claude), który grał też użytkownika. Skill, który sprawdzał, również napisał. To przykład, a nie dowód.</p>
+<h2 id="s1">Pytanie</h2>
+<p>Co zyskam, jeśli zasady analizy zapiszę w skillu, zamiast wrzucić notebook do czatu i napisać „dostosuj”?</p>
+<h2 id="s2">Jak to wyglądało</h2>
+<p>Zadanie: do kogo zadzwonić najpierw z propozycją lokaty. Dane publiczne, UCI Bank Marketing. Notebook dotyczył 2008 roku.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Runda 1</th>
+<th>Runda 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Plik</td>
+<td data-l="Runda 1">2009 rok: inny znak braku danych, nowe kolumny, odsetek zgód 19,5% zamiast 5,1%</td>
+<td data-l="Runda 2">2010 rok: mały plik, w teście 412 osób zamiast ponad 500</td>
+</tr>
+<tr>
+<td>Rozmowy</td>
+<td data-l="Runda 1">po 3 na sposób</td>
+<td data-l="Runda 2">po 2 na sposób, nowe rozmowy w folderach po rundzie 1</td>
+</tr>
+<tr>
+<td>Prośba</td>
+<td data-l="Runda 1">notebook: „dostosuj”; dobra prośba: z zasadami; skill: krótka, z nazwą skilla</td>
+<td data-l="Runda 2">wszędzie krótka, przy skillu z jego nazwą</td>
+</tr>
+</tbody>
+</table>
+<p>Spodziewaliśmy się, że dobra prośba i skill wypadną podobnie. Zapisaliśmy to przed próbami. Rundę 2 dodaliśmy, gdy to się potwierdziło.</p>
+<h2 id="s3">Co wyszło</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Notebook</th>
+<th>Notebook i dobra prośba</th>
+<th>Skill</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Zapytał przed liczeniem, runda 1</td>
+<td data-l="Notebook">0 z 3</td>
+<td data-l="Notebook i dobra prośba">3 z 3</td>
+<td data-l="Skill">3 z 3</td>
+</tr>
+<tr>
+<td>Zapytał przed liczeniem, runda 2</td>
+<td data-l="Notebook">0 z 2</td>
+<td data-l="Notebook i dobra prośba">0 z 2</td>
+<td data-l="Skill">2 z 2</td>
+</tr>
+<tr>
+<td>Model użył miesiąca, <code>campaign</code> albo wskaźników gospodarczych, runda 1</td>
+<td data-l="Notebook">3 z 3</td>
+<td data-l="Notebook i dobra prośba">0 z 2</td>
+<td data-l="Skill">0 z 2</td>
+</tr>
+<tr>
+<td>Rada w rundzie 1</td>
+<td data-l="Notebook">najpierw osoby, które zgodziły się poprzednio</td>
+<td data-l="Notebook i dobra prośba">ta sama</td>
+<td data-l="Skill">ta sama</td>
+</tr>
+<tr>
+<td>Zgody wśród pierwszych 500, prosta reguła (średnia 39,2%)</td>
+<td data-l="Notebook">około 59,5%</td>
+<td data-l="Notebook i dobra prośba">59,5% i 59,9%</td>
+<td data-l="Skill">60,2% i 60,2%</td>
+</tr>
+<tr>
+<td>Zgody wśród pierwszych 500, model</td>
+<td data-l="Notebook">53,2% (3 razy)</td>
+<td data-l="Notebook i dobra prośba">52,8% i 52,8%</td>
+<td data-l="Skill">59,6% i 58,8%</td>
+</tr>
+</tbody>
+</table>
+<p>W rundzie 1 do wyniku doprowadziliśmy po dwie rozmowy z trzech dla dobrej prośby i skilla.</p>
+<p>Model ze skillem wypadł lepiej, ale agent wybrał tam inny model i nieco inną regułę. Tej różnicy nie można przypisać samemu skillowi. Nigdzie model nie pobił prostej reguły. Zakaz używania kolumn nie zmienił ani rady, ani wyraźnie wyniku.</p>
+<h2 id="s4">Co nas zaskoczyło</h2>
+<ul>
+<li><strong>Agent bez skilla był dobry.</strong> Sam zauważył zmianę -1 na 999, sam zauważył, że 500 nie pasuje do małego pliku, i uczciwie opisał, co zmienił.</li>
+<li><strong>Wiedza o danych przetrwała w kodzie.</strong> Po dobrej prośbie zakaz używania kolumn został w funkcjach razem z powodem. Zasada „najpierw zapytaj” nie została.</li>
+<li><strong>Skill kosztuje.</strong> Zanim pojawi się wynik, trzeba odpowiedzieć na pytania. Przy jednorazowej analizie to strata czasu.</li>
+</ul>
+<h2 id="s5">Czego z tego nie wolno wnioskować</h2>
+<ul>
+<li>Że tak będzie w Copilocie albo z innym modelem. Sprawdziliśmy tylko Claude.</li>
+<li>Że skill poprawia wynik analizy. Rada była wszędzie ta sama.</li>
+<li>Że agent sam sięgnie po skill. Wskazaliśmy go z nazwy.</li>
+<li>Że agent ze skillem zawsze zapyta. W skillu wprost napisaliśmy, kiedy ma to zrobić, a wstęp do każdej rozmowy przypominał, że może skończyć pytaniem.</li>
+<li>Że prośba zapisana w pliku jest gorsza. Wklejana za każdym razem działałaby jak prosty skill. Tego nie sprawdzaliśmy, podobnie jak AGENTS.md.</li>
+</ul>
+<p>Cztery z 15 rozmów zakończyliśmy na pytaniach agenta: dwie w rundzie 1 i dwie w rundzie 2. Całych rozmów nie zapisaliśmy, zostały prośby, cytaty i zmiany w plikach.</p>
+<h2 id="s6">Powtórz to u siebie</h2>
+<ol>
+<li>Weź notebook, który regularnie dostosowujesz do nowych danych, i dwa kolejne pliki z danymi.</li>
+<li>Zapisz, zanim zaczniesz, o co agent powinien Cię zapytać.</li>
+<li>Dostosuj notebook do pierwszego pliku z dobrą prośbą.</li>
+<li>Otwórz nową rozmowę i daj drugi plik z samym „dostosuj”.</li>
+<li>Sprawdź, o co agent zapytał, a co zdecydował sam.</li>
+</ol>
+<p>Jeśli zapytał o wszystko, co ważne, skilla nie potrzebujesz.</p>
+<p>Dokładny opis pomiaru, prośby, cytaty i zmiany w plikach leżą w folderze <code>proby</code>, obok folderu z tą stroną.</p>
+</main>
+<nav aria-label="Na tej stronie"><b>Na tej stronie</b><a href="#s1">Pytanie</a><a href="#s2">Jak to wyglądało</a><a href="#s3">Co wyszło</a><a href="#s4">Co nas zaskoczyło</a><a href="#s5">Czego z tego nie wolno wnioskować</a><a href="#s6">Powtórz to u siebie</a></nav>
+</div>
+<script>{
+const $=i=>document.getElementById(i);
+for(const b of document.querySelectorAll('[data-copy]'))b.addEventListener('click',async()=>{
+  const e=$(b.dataset.copy),old=b.textContent;
+  try{await navigator.clipboard.writeText(e.innerText.trim());b.textContent='Skopiowane'}
+  catch{getSelection().selectAllChildren(e);b.textContent='Zaznaczone, naciśnij Ctrl+C'}
+  setTimeout(()=>b.textContent=old,2500)});
+const open=()=>{const d=$(location.hash.slice(1))?.closest('details');if(d){d.open=true;$(location.hash.slice(1)).scrollIntoView({block:'center'})}};
+addEventListener('hashchange',open);open();
+addEventListener('beforeprint',()=>document.querySelectorAll('details').forEach(d=>d.open=true));
+}</script>
+</body>
+</html>

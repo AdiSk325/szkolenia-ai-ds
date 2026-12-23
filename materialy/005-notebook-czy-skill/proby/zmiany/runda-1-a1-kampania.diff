@@ -1,0 +1,19 @@
+
+    kampania 2009
+
+diff --git a/kampania.py b/kampania.py
+index 16cc5b2..2e51694 100644
+--- a/kampania.py
++++ b/kampania.py
+@@ -14,8 +14,9 @@ def wczytaj(sciezka):
+ 
+ def przygotuj(df):
+     df = df.drop(columns=["duration"])
+-    df["byl_kontakt"] = (df["pdays"] != -1).astype(int)
+-    df["pdays"] = df["pdays"].where(df["pdays"] != -1)
++    df["byl_kontakt"] = (df["previous"] > 0).astype(int)
++    # brak danych o poprzednim kontakcie: -1 w pliku z 2008, 999 w pliku z 2009
++    df["pdays"] = df["pdays"].where(~df["pdays"].isin([-1, 999]))
+     return df
+ 
+ 

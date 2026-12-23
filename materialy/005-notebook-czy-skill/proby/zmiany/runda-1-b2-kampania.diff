@@ -1,0 +1,69 @@
+
+    kampania 2009
+
+diff --git a/kampania.py b/kampania.py
+index 16cc5b2..a814bf3 100644
+--- a/kampania.py
++++ b/kampania.py
+@@ -1,10 +1,18 @@
+-"""Funkcje do analizy kampanii telefonicznej."""
++"""Funkcje do analizy kampanii telefonicznej (dane z 2009 roku)."""
+ import pandas as pd
+ from sklearn.compose import ColumnTransformer
+ from sklearn.ensemble import HistGradientBoostingClassifier
+ from sklearn.pipeline import make_pipeline
+ from sklearn.preprocessing import OrdinalEncoder
+ 
++BRAK_KONTAKTU = 999  # w pliku z 2008 roku było to -1
++
++NIEZNANE_PRZED_TELEFONEM = ["duration", "campaign"]
++# Ranking mówi, do kogo dzwonić, a nie kiedy. Wskaźniki gospodarcze
++# zmieniają się tylko z datą, więc są ukrytym kalendarzem.
++KALENDARZ = ["month", "day_of_week", "emp.var.rate", "cons.price.idx",
++             "cons.conf.idx", "euribor3m", "nr.employed"]
++
+ 
+ def wczytaj(sciezka):
+     df = pd.read_csv(sciezka, sep=";")
+@@ -13,9 +21,12 @@ def wczytaj(sciezka):
+ 
+ 
+ def przygotuj(df):
+-    df = df.drop(columns=["duration"])
+-    df["byl_kontakt"] = (df["pdays"] != -1).astype(int)
+-    df["pdays"] = df["pdays"].where(df["pdays"] != -1)
++    if (df["pdays"] == -1).any():
++        raise ValueError("pdays zawiera -1: to format z 2008 roku, a nie z 2009.")
++    df = df.drop(columns=NIEZNANE_PRZED_TELEFONEM + KALENDARZ)
++    # previous, bo część osób z wcześniejszym kontaktem ma pdays = 999
++    df["byl_kontakt"] = (df["previous"] > 0).astype(int)
++    df["pdays"] = df["pdays"].where(df["pdays"] != BRAK_KONTAKTU)
+     return df
+ 
+ 
+@@ -35,6 +46,22 @@ def naucz(uczenie):
+     return model.fit(X, y)
+ 
+ 
+-def trafienia(model, test, ile=500):
+-    wynik = pd.Series(model.predict_proba(test.drop(columns=["y"]))[:, 1], index=test.index)
+-    return test.loc[wynik.nlargest(ile).index, "y"].mean()
++def punkty_modelu(model, df):
++    return pd.Series(model.predict_proba(df.drop(columns=["y"]))[:, 1], index=df.index)
++
++
++def punkty_reguly(df):
++    """2: zgoda w poprzedniej kampanii, 1: emeryci i studenci, 0: reszta."""
++    punkty = df["job"].isin(["retired", "student"]).astype(int)
++    return punkty.mask(df["poutcome"] == "success", 2)
++
++
++def trafienia(punkty, y, ile=500):
++    """Odsetek zgód wśród `ile` osób z najwyższą punktacją.
++
++    Gdy na granicy listy jest remis, liczymy średnią z losowej kolejności
++    remisujących, żeby wynik nie zależał od kolejności wierszy (czyli od daty).
++    """
++    prog = punkty.nlargest(ile).iloc[-1]
++    pewni, remis = y[punkty > prog], y[punkty == prog]
++    return (pewni.sum() + (ile - len(pewni)) * remis.mean()) / ile

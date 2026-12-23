@@ -1,6 +1,6 @@
 # Temat: czym są skille i kiedy się przydają
 
-Stan na 23 grudnia 2026. Podstawa: 28 kart źródeł i osiem kolejnych o Databricks. Strona zasila serię materiałów o skillach ([propozycja podziału](../../materialy/cykl-skille.md)). Filmy i kanały: [skille-filmy.md](skille-filmy.md).
+Stan na 23 grudnia 2026. Podstawa: 31 kart źródeł i osiem kolejnych o Databricks. Strona zasila serię materiałów o skillach ([propozycja podziału](../../materialy/cykl-skille.md)). Filmy i kanały: [skille-filmy.md](skille-filmy.md).
 
 ## W trzech zdaniach
 
@@ -77,11 +77,15 @@ Tabela to nasza synteza. Najbliższy jej dowód: w [Anthropic](../zrodla/anthrop
 
 ## Czego nie wiemy
 
-- Nie znaleźliśmy badania, które porównuje wprost „notebook wrzucony do czatu” ze „skillem, który z niego korzysta”. Możemy to zmierzyć sami w materiale dla data science.
+- Nie znaleźliśmy badania, które porównuje wprost „notebook wrzucony do czatu” ze „skillem, który z niego korzysta”. Mamy [własny pomiar](../../materialy/005-notebook-czy-skill/proby/pomiar.md): 15 prób, jeden agent. Za pierwszym razem dobra prośba dała to samo co skill. Przy kolejnym pliku tylko skill zapytał przed liczeniem.
 - Najbliższe nam liczby pochodzą od Anthropic, który mierzył własny produkt i jednocześnie porządkował dane.
 - Nie znamy ustawień firmowego Copilota i Databricks: czy skille są włączone i kto może je publikować.
 - Trzy prace znamy tylko ze streszczeń, a filmów nikt z nas nie obejrzał. Jest to zapisane na kartach.
 
 ## Pozostałe karty
+
+Kto podejmuje decyzje w analizie i czy agent trzyma się zapisanych zasad: [osobna strona](decyzje-w-analizie.md).
+
+Notebooki przed agentami: [pimentel-2021-odtwarzanie-notebookow](../zrodla/pimentel-2021-odtwarzanie-notebookow.md), [koenzen-2020-kopiowanie-w-notebookach](../zrodla/koenzen-2020-kopiowanie-w-notebookach.md). Co ludzie zmieniają w cudzych skillach: [wu-2026-zmiany-w-cudzych-skillach](../zrodla/wu-2026-zmiany-w-cudzych-skillach.md).
 
 Jak pisać i sprawdzać: [agentskills-ocena-skilli](../zrodla/agentskills-ocena-skilli.md), [agentskills-skrypty](../zrodla/agentskills-skrypty.md), [pocock-2026-dobre-skille](../zrodla/pocock-2026-dobre-skille.md). Databricks: [osobna strona](skille-databricks.md). Data science: [dong-2026-skille-w-data-science](../zrodla/dong-2026-skille-w-data-science.md), [ma-skille-w-notatkach-ds](../zrodla/ma-skille-w-notatkach-ds.md), [aden-buie-2026-skille-dla-ds](../zrodla/aden-buie-2026-skille-dla-ds.md). Tło: [willison-2025-skille](../zrodla/willison-2025-skille.md).
