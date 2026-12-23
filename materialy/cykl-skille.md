@@ -6,7 +6,7 @@ Temat dzielimy według pytania, z którym ktoś przychodzi, a nie według budowy
 
 | Kolejność | Pytanie | Dla kogo | Czytelnik wychodzi z | Proponowana forma |
 | --- | --- | --- | --- | --- |
-| 1 (nr 003) | Czym jest skill, skoro mam już prompty, pliki i narzędzia? | Wszyscy, także nietechniczni | Decyzją dla jednego własnego zadania: prompt, stała instrukcja, skrypt czy skill | Strona, na której jeden prawdziwy skill rozkładamy na części, i mapa warstw na jedną stronę |
+| 1 (nr 003) | Czym jest skill, skoro mam już prompty, pliki i narzędzia? | Wszyscy, także nietechniczni | Decyzją dla jednego własnego zadania: prompt, stała instrukcja, skrypt czy skill | Strona, na której jeden prawdziwy skill rozkładamy na części, oraz krótko o zmianie roli: AI przechodzi przez kroki, człowiek wnosi wiedzę, decyduje i sprawdza |
 | 2 (nr 005) | Mam dobry notebook i moduł z funkcjami. Co mi da skill? | Data science, analitycy | Podziałem własnego notebooka: co do skryptu, co do instrukcji, co usunąć | Porównanie: to samo zadanie z notebookiem w czacie i ze skillem, z naszym pomiarem |
 | 3 (nr 006) | Jak krok po kroku zbudować skill do analizy, którą powtarzam? | Data science z VS Code lub Databricks | Działającym skillem we własnym repo | Samouczek z gotowym folderem do pobrania: dane, notebook na start, skrypty, SKILL.md |
 | 4 (nr 007) | Skąd wiem, że skill działa, i kto o niego dba? | Autorzy skilli i zespoły | Trzema przypadkami testowymi i zasadami opieki nad skillem | Lista kontrolna z przykładem testu ze skillem i bez niego |
@@ -29,6 +29,14 @@ Na tym widać podział, o który chodzi:
 | Lista cech niedostępnych w chwili decyzji | Jak opowiedzieć wynik biznesowi |
 
 **Ryzyko:** zbiór jest znany, więc model może rozpoznać pułapkę bez pomocy. Przed scenariuszem 2 trzeba to sprawdzić; w razie czego zmienimy nazwy kolumn albo dodamy własną, wymyśloną regułę.
+
+## Zmiana roli: wątek całej serii
+
+Notebooki, skrypty i procedury zostają. Człowiek oddaje powtarzalne przechodzenie przez kroki, a sam wnosi wiedzę, odpowiada na pytania agenta i sprawdza wynik (Adrian, 23.12.2026).
+
+- **003:** sama zasada na prostym przykładzie.
+- **005:** ta sama analiza rozpisana na trzy role: co robi skrypt, co agent, a przy których decyzjach zatrzymuje się i pyta analityka.
+- **006:** te miejsca zatrzymania wpisujemy do budowanego skilla.
 
 ## Dlaczego taka kolejność
 

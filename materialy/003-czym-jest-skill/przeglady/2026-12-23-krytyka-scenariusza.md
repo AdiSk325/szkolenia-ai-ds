@@ -21,3 +21,5 @@ Dwóch krytyków w czystym kontekście, jedna runda. Nie oceniali wersji po popr
 | ważne | Obcy skill: nietechniczny czytelnik nie oceni kodu | „Tylko z zaufanego źródła” |
 | drobne | Nagłówek SKILL.md w prośbie, zmyślone dane, płatny artykuł, język | Poprawione |
 | drobne | Filmy na końcu nieobejrzane | **Otwarte:** do obejrzenia przed publikacją |
+
+Po krytyce doszła część 3 o zmianie roli i zniknęła ściąga A4 (uwagi Adriana). Krytycy tej wersji nie widzieli.

@@ -14,7 +14,7 @@ Status: **scenariusz do akceptacji** (2026-12-23): [scenariusz.md](scenariusz.md
 
 Bierzemy prawdziwy skill, którym sprawdzamy źródła do tych materiałów, i rozkładamy go na części. Czytelnik najpierw widzi błąd, którego nie naprawi lepszy prompt, potem sam decyduje, gdzie zapisać sześć konkretnych reguł.
 
-**Dlaczego tak:** definicja „folder z instrukcją” niczego nie wyjaśnia. Zamieszanie dotyczy granic między skillem, skryptem i szablonem, a granice najlepiej widać na jednym prawdziwym przykładzie. Rozwijane odpowiedzi mają odpowiednik w Confluence.
+**Dlaczego tak:** definicja „folder z instrukcją” niczego nie wyjaśnia. Zamieszanie dotyczy granic między skillem, skryptem i szablonem, a granice najlepiej widać na jednym prawdziwym przykładzie. Rozwijane odpowiedzi mają odpowiednik w Confluence. Bez ściągi A4: nie każdy materiał musi wyglądać tak samo, a cztery pytania są na stronie.
 
 **Ryzyko:** przykład pochodzi z naszej pracy i może wydać się hermetyczny. Dlatego zadanie jest zrozumiałe dla każdego: sprawdzić liczbę, zanim trafi na slajd.
 

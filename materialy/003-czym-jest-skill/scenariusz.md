@@ -1,10 +1,10 @@
 # Scenariusz 003: Czym jest skill?
 
-Status: **po krytyce i poprawkach, do akceptacji** (2026-12-23). Raport: [przeglądy](przeglady/2026-12-23-krytyka-scenariusza.md)
+Status: **po uwagach Adriana, do akceptacji** (2026-12-23): bez ściągi, z nową częścią o zmianie roli. Raport: [przeglądy](przeglady/2026-12-23-krytyka-scenariusza.md)
 
 | | |
 | --- | --- |
-| Forma | strona HTML w układzie Confluence i osobna ściąga A4 do druku |
+| Forma | strona HTML w układzie Confluence, bez osobnej ściągi |
 | Czas czytelnika | około 10 minut, potem 10 minut na własne zadanie (szacunek, do sprawdzenia na 2–3 osobach) |
 | Po materiale czytelnik | dla jednego własnego zadania wybiera: prompt, stała instrukcja, skrypt albo skill, i ma szkic skilla, jeśli jest potrzebny |
 | Wiedza | [wiedza.md](wiedza.md). Numery [1]–[7] w tekście to przypisy do listy na końcu strony |
@@ -76,7 +76,22 @@ description: Szuka źródeł i sprawdza fakty przed publikacją.
 
 **„…zapisać sobie dobry prompt”.** Też możesz. Najprostszy skill to właśnie zapisana instrukcja. Zyskujesz trzy rzeczy: AI może samo po niego sięgnąć, skrypty i szablony leżą obok, a poprawka jednej osoby trafia do wszystkich, którzy korzystają z tego samego pliku. Uwaga: AI może też skill przeoczyć, więc ważny wywołuj z nazwy.
 
-## 3. Gdzie to zapiszesz?
+## 3. Narzędzia zostają, zmienia się Twoja rola
+
+Arkusze, skrypty, notebooki i procedury nie tracą znaczenia. Skill bez nich miałby niewiele do zrobienia. Zmienia się to, **kto przechodzi przez kolejne kroki**. Tak wygląda to przy sprawdzaniu źródeł:
+
+| | Gdy robisz to sam | Gdy masz dobry skill |
+| --- | --- | --- |
+| **Przed** | Przypominasz sobie, jak to szło ostatnio | Wiedza jest już zapisana: kroki, zasady, pułapki |
+| **W trakcie** | Otwierasz trzydzieści linków i porównujesz liczby | AI uruchamia skrypt, otwiera źródła i porównuje. Ty odpowiadasz na pytania: „Są dwie wersje pracy z różnymi liczbami. Którą cytujemy?” |
+| **Na końcu** | Jesteś zmęczony i ostatnie pięć sprawdzasz pobieżnie | Otwierasz źródła liczb, które trafią na slajd, i decydujesz, czy publikujemy |
+
+[panel wyróżniony]
+**Oddajesz powtarzalne przechodzenie przez kroki. Zostają Ci trzy rzeczy: przekazać wiedzę, podejmować decyzje i sprawdzić wynik.**
+
+Dlatego w skillu warto zapisać także to, **kiedy AI ma się zatrzymać i zapytać**. Inaczej zdecyduje samo i możesz się o tym nie dowiedzieć. Odpowiedzialność za wynik też zostaje przy Tobie. Jak go sprawdzać, pokazuje strona [AI brzmi pewnie. Czy ma rację?](../002-czy-ai-ma-racje/artefakt/index.html).
+
+## 4. Gdzie to zapiszesz?
 
 Masz cztery miejsca:
 
@@ -107,7 +122,7 @@ Dopasuj do nich sześć rzeczy z naszej pracy, potem rozwiń odpowiedzi. **Dwie 
 **F. „AI ma zajrzeć do płatnej bazy artykułów.”**
 **Połączenie z bazą.** Tu brakuje dostępu, a skill go nie da. Może potem mówić, jak z tej bazy korzystać.
 
-## 4. Cztery pytania o Twoje zadanie
+## 5. Cztery pytania o Twoje zadanie
 
 [centralna część strony: pełna szerokość, wyróżnione tło]
 
@@ -124,16 +139,16 @@ Cztery razy „nie”? Zostań przy prompcie. Wynik ma mieć stały układ? Doł
 
 Jedno zadanie często dzieli się na części. W naszym skillu termin sprawdzenia liczy skrypt, a o tym, czy liczba ze źródła znaczy to samo co nasze zdanie, decyduje AI, a potem człowiek. Dobra zasada: **krok, w którym nie może być dowolności, oddaj skryptowi. Tam, gdzie trzeba ocenić sytuację, opisz cel, granice i pułapki.** [4]
 
-## 5. Skill nie pomoże, jeśli…
+## 6. Skill nie pomoże, jeśli…
 
 - **Nie wnosi nic nowego.** W teście 98 gotowych skilli do programowania przy 92 nie wykryto istotnej różnicy. Pomagały te, które podawały procedurę, jaką AI samo by pominęło. [6]
 - **Napisało go samo AI, bez Twojej wiedzy.** W innym teście skille przygotowane przez ludzi podniosły odsetek wykonanych zadań średnio z 34% do 51%, choć kilkunastu zadaniom zaszkodziły. Skille, które AI napisało sobie samo, pogorszyły wynik, częściowo dlatego, że w ogóle z nich nie korzystało. [5]
 - **Nikt o niego nie dba.** Procedura się zmieni, a skill dalej będzie podawał starą.
 - **Jest obcy.** Skill może kazać AI uruchomić kod albo wysłać dane. Instaluj tylko z zaufanego źródła, a jeśli nie umiesz ocenić, co jest w środku, poproś kogoś, kto umie. [7]
 
-## 6. Teraz Ty
+## 7. Teraz Ty
 
-Wybierz zadanie, które robisz co najmniej raz w miesiącu i przy którym nowa osoba w zespole popełniłaby błąd. Zadaj mu cztery pytania z części 4.
+Wybierz zadanie, które robisz co najmniej raz w miesiącu i przy którym nowa osoba w zespole popełniłaby błąd. Zadaj mu cztery pytania z części 5.
 
 **Wyszedł skill?** Niech AI Cię o niego wypyta. Ono pyta i spisuje, wiedza jest Twoja. Nie podawaj danych osobowych ani poufnych:
 
@@ -141,9 +156,9 @@ Wybierz zadanie, które robisz co najmniej raz w miesiącu i przy którym nowa o
 
 > Chcę opisać powtarzalne zadanie tak, żeby AI umiało je wykonać bez moich dopowiedzeń. Zadanie: [jedno zdanie].
 >
-> Zadawaj mi pytania pojedynczo, najwyżej osiem. Pytaj o to, czego sam nie zgadniesz: kiedy zaczynam, co zawsze robię tak samo, o czym decyduję w trakcie, co już kiedyś poszło źle i po czym poznaję dobry wynik.
+> Zadawaj mi pytania pojedynczo, najwyżej osiem. Pytaj o to, czego sam nie zgadniesz: kiedy zaczynam, co zawsze robię tak samo, o czym decyduję w trakcie i kiedy masz przerwać i mnie zapytać, co już kiedyś poszło źle i po czym poznaję dobry wynik.
 >
-> Na końcu napisz krótki plik SKILL.md. Na górze, między liniami z trzema myślnikami, daj pola name (małe litery bez polskich znaków, słowa połączone myślnikiem) i description (co robi i kiedy go użyć). Niżej: kroki, decyzje, pułapki, sprawdzenie wyniku. Niczego nie dopisuj od siebie. Gdzie brakuje informacji, wpisz „DO UZUPEŁNIENIA”.
+> Na końcu napisz krótki plik SKILL.md. Na górze, między liniami z trzema myślnikami, daj pola name (małe litery bez polskich znaków, słowa połączone myślnikiem) i description (co robi i kiedy go użyć). Niżej: kroki, decyzje, które zostają po mojej stronie, pułapki, sprawdzenie wyniku. Niczego nie dopisuj od siebie. Gdzie brakuje informacji, wpisz „DO UZUPEŁNIENIA”.
 
 **Sprawdź szkic:** otwórz nową rozmowę, wklej plik i poproś o wykonanie zadania na zmyślonym przykładzie. Każde miejsce, w którym musisz coś dopowiedzieć, to brakujące zdanie w skillu.
 
@@ -181,33 +196,3 @@ Przykład komentarza:
 5. Li i in., 2026, [SkillsBench](https://arxiv.org/abs/2602.12670). Test porównawczy: 87 zadań, głównie technicznych. Odrzucano zadania, w których nie było widać różnicy, więc zysk może być zawyżony. W 13 zadaniach skill zaszkodził. Skille napisane przez AI sprawdzono na trzech zestawach modelu i narzędzia.
 6. Han i in., 2026, [SWE-Skills-Bench](https://arxiv.org/abs/2603.15401). Test porównawczy: tylko programowanie. „Nie wykryto różnicy” to nie to samo co „na pewno jej nie ma”.
 7. Anthropic, 2025, [Equipping agents for the real world with Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills). Artykuł dostawcy.
-
----
-
-# Ściąga (jedna strona A4)
-
-**Prompt, instrukcja, skrypt czy skill?**
-
-AI ma dostęp do danych? Jeśli nie, najpierw połączenie. Potem pytaj po kolei i zatrzymaj się przy pierwszym „tak”:
-
-1. Robię to raz? **Prompt.**
-2. Obowiązuje w każdym zadaniu? **Stała instrukcja.**
-3. Ma wychodzić identycznie, bez oceniania? **Skrypt albo formuła.**
-4. Wraca i zależy od wiedzy, którą AI pomija albo której nie ma? **Skill.**
-
-Wynik ma mieć stały układ? Dołóż **szablon**.
-
-**Co jest czym**
-
-| | Odpowiada na pytanie |
-| --- | --- |
-| Prompt | Czego chcę teraz? |
-| Stała instrukcja | Co obowiązuje zawsze? |
-| Skill | Jak robimy to zadanie i po czym poznajemy, że jest dobrze? |
-| Skrypt | Co ma działać za każdym razem tak samo? |
-| Szablon | Jak wygląda dobry wynik? |
-| Połączenie z systemem | Skąd wziąć dane? |
-
-**Dobry skill ma:** opis „co robi i kiedy użyć”, kroki, miejsca na decyzję, pułapki, sprawdzenie wyniku.
-
-**Wyrzuć z niego** wszystko, co AI zrobiłoby dobrze i bez tego.

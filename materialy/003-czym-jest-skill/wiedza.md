@@ -12,6 +12,6 @@ Pełny obraz ze sporami i lukami: [strona tematu](../../wiedza/tematy/skille.md)
 | 6 | 92 z 98 publicznych skilli bez istotnej różnicy | [han-2026](../../wiedza/zrodla/han-2026-swe-skills-bench.md) | Tylko programowanie i gotowe skille; „nie wykryto” zamiast „nie działa” |
 | 7 | Obcy skill trzeba przeczytać | [anthropic-2025](../../wiedza/zrodla/anthropic-2025-agent-skills.md) | Zalecenie dostawcy |
 
-**Nasze własne, bez źródła:** cztery pytania, sześć reguł do posortowania, tabela „co jest czym” na ściądze i prośba o wywiad. Kierunek czterech pytań zgadza się z [Posit](../../wiedza/zrodla/altman-2026-prompt-czy-skill.md).
+**Nasze własne, bez źródła:** cztery pytania, sześć reguł do posortowania, tabela o zmianie roli (kierunek wskazał Adrian) i prośba o wywiad. Kierunek czterech pytań zgadza się z [Posit](../../wiedza/zrodla/altman-2026-prompt-czy-skill.md).
 
 **Przykład jest prawdziwy:** to fragment, jeden z trzech trybów, uproszczony językowo. Oryginał: skill [research-zrodel](../../.agents/skills/research-zrodel/SKILL.md) z tego repozytorium. Scena otwierająca jest skrótem: pokazuje typ pomyłki, a nie zapis konkretnej rozmowy.
