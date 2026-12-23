@@ -1,32 +1,46 @@
-# Szkolenia AI: cykl dla zespołu i współpracowników
+# Szkolenia AI: od pytania do materiału
 
-Repozytorium trenera. Zawiera plan cyklu 13 komplementarnych szkoleń o AI, od 30-minutowego kick-offu dla wszystkich i pierwszego kontaktu z chatbotem do budowy agentów i pracy z AI w Databricks, oraz konspekty, ćwiczenia i miejsca na slajdy dla każdego modułu.
+Repozytorium trenera. Punktem wyjścia jest pytanie albo problem, na przykład „AI brzmi pewnie. Skąd mam wiedzieć, czy ma rację?”. Do pytania zbieramy sprawdzoną wiedzę, dobieramy formę i budujemy materiał, z którego odbiorca wychodzi z czymś do użycia od jutra. Odbiorcy: autor, znajomi i ludzie w firmie.
 
-**Stan:** szkielet (grudzień 2026). Każdy moduł ma konspekt w wersji roboczej do dopracowania. Gotowe w pełni jest szkolenie 00 „Dlaczego (nie) AI?”: 30-minutowy kick-off dla wszystkich (prezentacja v5, notatki i materiały w `moduly/00-dlaczego-nie-ai/`). Każde szkolenie kończy się sekcją „Dalej na własną rękę” z [biblioteki materiałów otwartych](docs/materialy-otwarte.md).
-
-> **Zastrzeżenie.** To prywatne repozytorium autora. Styl wizualny (kolory, krój Inter, układy) jawnie opiera się na publicznej identyfikacji wizualnej Erste Group ([komunikat prasowy, 27.12.2022](https://www.erstegroup.com/en/news-media/press-releases/2022/12/27/new-brand-identity-erste-group)). Treści, układy i pomysły na szkolenia są prywatną pracą autora. To nie są oficjalne materiały Erste Group ani żadnej spółki z grupy i nie wyrażają ich stanowiska. Nie używamy logo ani innych znaków firmowych.
-
-## Nowy kierunek (grudzień 2026)
-
-Nowe materiały powstają od pytania: wiedza, forma, scenariusz, a na końcu materiał. Zacznij od [bazy wiedzy](wiedza/README.md) i [listy materiałów](materialy/README.md). Moduły poniżej zostają jako mapa tematów.
+> **Zastrzeżenie.** To prywatny projekt autora w publicznym repozytorium. Styl wizualny części materiałów (kolory, krój Inter, układy) jawnie opiera się na publicznej identyfikacji wizualnej Erste Group ([komunikat prasowy, 27.12.2022](https://www.erstegroup.com/en/news-media/press-releases/2022/12/27/new-brand-identity-erste-group)). Treści, układy i pomysły na szkolenia są prywatną pracą autora. To nie są oficjalne materiały Erste Group ani żadnej spółki z grupy i nie wyrażają ich stanowiska. Nie używamy logo ani innych znaków firmowych.
 
 ## Od czego zacząć
 
+| Szukasz | Zajrzyj do |
+| --- | --- |
+| Gotowych materiałów i tego, co jest w toku | [materialy/](materialy/README.md) |
+| Źródeł i tego, co z nich wynika | [wiedza/](wiedza/README.md) |
+| Bezpłatnych kursów, podcastów i rozmów po polsku i angielsku | [docs/materialy-otwarte.md](docs/materialy-otwarte.md) |
+| Znaczenia pojęcia | [docs/slownik.md](docs/slownik.md) |
+| Starszych szkoleń i ćwiczeń | [Moduły](#moduły-mapa-tematów-i-zapas-treści) |
+
+## Jak powstaje materiał
+
+1. **Wiedza.** Źródło dostaje kartę, a temat stronę syntezy w [wiedza/](wiedza/README.md). Repozytorium jest publiczne, więc trafiają tu tylko własne streszczenia i krótkie cytaty.
+2. **Forma.** Karta materiału proponuje formę dopasowaną do pytania i odbiorcy. Wybiera trener.
+3. **Scenariusz.** Pełna treść przechodzi krytykę i poprawki. Akceptuje trener.
+4. **Materiał.** Powstaje z zaakceptowanego scenariusza, domyślnie jako prosta strona HTML, którą da się przenieść do Confluence.
+
+Każdy materiał ma własny folder. Gdy coś zależy od firmy, jest w nim plik `pytania-do-agenta-firmowego.md`: o co zapytać firmowego agenta AI, aby dostosować szkolenie w środowisku służbowym. Wersje firmowe powstają poza tym repozytorium.
+
+Z agentem AI (Claude Code, Codex, Gemini CLI, Antigravity) wystarczy zadać pytanie. Zasady pracy czyta on z [AGENTS.md](AGENTS.md).
+
+## Zasady i narzędzia
+
 | Plik | Po co |
 | --- | --- |
-| [one-pagery/](one-pagery/) | Jednostronicowe opisy ścieżek i szkoleń dla uczestników i liderów, z wersją PDF do druku |
-| [docs/mapa-programu.md](docs/mapa-programu.md) | Poziomy, ścieżki, wymagania wstępne, jak moduły się uzupełniają, proponowana kolejność |
-| [docs/zasady-projektowania.md](docs/zasady-projektowania.md) | Reguły, według których budujemy każde szkolenie (wnioski z przeglądu krytycznego szkolenia 00) |
-| [docs/pomiar-skutecznosci.md](docs/pomiar-skutecznosci.md) | Jak mierzymy, czy szkolenie zmieniło sposób pracy |
 | [docs/zrodla-i-oznaczenia.md](docs/zrodla-i-oznaczenia.md) | Jak oznaczamy źródła: badanie, raport, doniesienie, dokumentacja, własny pomiar |
-| [docs/materialy-otwarte.md](docs/materialy-otwarte.md) | Biblioteka „wędki”: bezpłatne kursy, materiały dostawców, podcasty, wywiady i debaty po polsku i po angielsku, sprawdzone z datą |
-| [docs/slownik.md](docs/slownik.md) | Żywy słownik pojęć: modele, dostawcy, sposoby dostępu, agenci, infrastruktura, bezpieczeństwo; z oznaczeniami źródeł |
-| [docs/pytania-otwarte.md](docs/pytania-otwarte.md) | Decyzje do podjęcia przed startem cyklu (licencje, narzędzia, dane, grupy) |
-| [szablony/](szablony/) | Szablony konspektu, ćwiczenia, planu slajdów, ankiety i karty źródeł |
-| [docs/kryteria-jakosci.md](docs/kryteria-jakosci.md) | Kryteria jakości z identyfikatorami; według nich piszą i oceniają ludzie i skille |
-| [.agents/skills/](.agents/skills/) | Skille agentów AI (orkiestrator, research, redaktor, ćwiczenia, pptx, audyt, krytycy UX, słownik, wideo); instrukcje dla agentów w [AGENTS.md](AGENTS.md) |
+| [docs/kryteria-jakosci.md](docs/kryteria-jakosci.md) | Kryteria jakości z identyfikatorami |
+| [docs/zasady-projektowania.md](docs/zasady-projektowania.md) | Reguły budowania szkoleń |
+| [docs/pomiar-skutecznosci.md](docs/pomiar-skutecznosci.md) | Jak sprawdzamy, czy szkolenie zmieniło sposób pracy |
+| [docs/pytania-otwarte.md](docs/pytania-otwarte.md) | Decyzje, których nie podejmie agent |
+| [szablony/](szablony/) | Szablony, w tym [karta wiedzy](szablony/karta-wiedzy.md) |
+| [one-pagery/](one-pagery/) | Opisy ścieżek i szkoleń z planu modułów |
+| [.agents/skills/](.agents/skills/README.md) | Skille agentów AI. Większość opisuje jeszcze pracę z modułami i prezentacjami |
 
-## Moduły
+## Moduły: mapa tematów i zapas treści
+
+Plan cyklu 13 szkoleń sprzed zmiany kierunku. Nie jest już główną linią pracy, ale zostaje: czerpiemy z niego tematy, ćwiczenia i źródła. Kick-off 00 jest zamrożony na wersji v11. Prezentacje mają moduły 00, 01, 04, 05 i 12, pozostałe są szkicami. Zależności między modułami: [docs/mapa-programu.md](docs/mapa-programu.md).
 
 | # | Szkolenie | Poziom | Dla kogo | Czas |
 | --- | --- | --- | --- | --- |
@@ -44,7 +58,7 @@ Nowe materiały powstają od pytania: wiedza, forma, scenariusz, a na końcu mat
 | 11 | [Modele otwarte, lokalnie i on-prem](moduly/11-modele-otwarte-i-infrastruktura/) | 3 Budowanie (do wyboru) | C, D, IT, decydujący o narzędziach | 180 min |
 | 12 | [Product Owner z AI: backlog, odkrywanie potrzeb, decyzje](moduly/12-product-owner-z-ai/) | 2 Praca z AI | Product Ownerzy | 120 min |
 
-## Struktura modułu
+### Struktura modułu
 
 ```
 moduly/NN-nazwa/
@@ -54,11 +68,11 @@ moduly/NN-nazwa/
 └── materialy/         źródła z oznaczeniami, handouty, dane ćwiczeniowe, nagrania demo
 ```
 
-## Jak pracujemy nad modułem
+### Jak pracujemy nad modułem
 
 1. Skopiuj brakujące pliki z [szablony/](szablony/).
 2. Zacznij od zdania „Po tym szkoleniu uczestnik…” i tezy, którą da się obalić. Dopiero potem slajdy.
 3. Przed pierwszą edycją przejdź checklistę z [docs/zasady-projektowania.md](docs/zasady-projektowania.md).
 4. Po każdej edycji zapisz wyniki ankiety i wnioski w sekcji „Historia edycji” konspektu.
 
-Z agentem AI (Claude Code, Codex, Gemini CLI, Antigravity): poproś np. „przygotuj moduł 02” albo „co jest do zrobienia w cyklu?”. Skill `orkiestrator-szkolen` przeprowadzi pracę przez pozostałe skille i bramki jakości; architektura w [.agents/skills/README.md](.agents/skills/README.md).
+Z agentem AI: poproś np. „przygotuj moduł 02” albo „co jest do zrobienia w cyklu?”. Skill `orkiestrator-szkolen` przeprowadzi pracę przez pozostałe skille i bramki jakości.

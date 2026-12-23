@@ -6,7 +6,7 @@ Wartości kolorów są w czterech plikach, które trzymamy w zgodzie: ten dokume
 
 ## Skąd ten styl (zastrzeżenie)
 
-Paleta i krój jawnie opierają się na publicznej identyfikacji wizualnej Erste Group: krój Inter i kolorowa paleta na granatowym tle ([komunikat prasowy, 27.12.2022](https://www.erstegroup.com/en/news-media/press-releases/2022/12/27/new-brand-identity-erste-group), sprawdzone 14.12.2026; komunikat nie podaje wartości kolorów, więc wartości poniżej pochodzą z publicznych zestawień marki, a bursztyn, mięta i koral są nasze). Repozytorium jest prywatne, a treści i układy są pomysłem autora: to nie są oficjalne materiały Erste Group. Nie używamy logo, sygnetu „S” ani innych znaków firmowych. Każda talia ma to zastrzeżenie na slajdzie w appendixie (wzór: slajd „Autorzy grafik” w talii v7 szkolenia 00), a one-pager w stopce przy następnym wydaniu.
+Paleta i krój jawnie opierają się na publicznej identyfikacji wizualnej Erste Group: krój Inter i kolorowa paleta na granatowym tle ([komunikat prasowy, 27.12.2022](https://www.erstegroup.com/en/news-media/press-releases/2022/12/27/new-brand-identity-erste-group), sprawdzone 14.12.2026; komunikat nie podaje wartości kolorów, więc wartości poniżej pochodzą z publicznych zestawień marki, a bursztyn, mięta i koral są nasze). To prywatny projekt w publicznym repozytorium, a treści i układy są pomysłem autora: to nie są oficjalne materiały Erste Group. Nie używamy logo, sygnetu „S” ani innych znaków firmowych. Każda talia ma to zastrzeżenie na slajdzie w appendixie (wzór: slajd „Autorzy grafik” w talii v7 szkolenia 00), a one-pager w stopce przy następnym wydaniu.
 
 ## Akcent cyklu: kreda na granacie
 
