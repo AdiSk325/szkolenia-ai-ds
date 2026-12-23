@@ -1,8 +1,27 @@
 # Skille projektu
 
-Siedemnaście skilli, które prowadzą pracę nad cyklem szkoleń AI: od researchu, przez opowieść, treść, ćwiczenia, grafiki, animacje i złożenie talii, po audyt i przegląd oczami uczestnika, trenera i krytyka wizualnego. Zbudowane według otwartego standardu [Agent Skills](https://agentskills.io/specification), więc działają w Claude Code, Codex, Gemini CLI i Antigravity bez zmian.
+Dwadzieścia jeden skilli. Cztery nowe prowadzą od pytania do materiału, siedemnaście starszych pracę nad cyklem szkoleń AI: od researchu, przez opowieść, treść, ćwiczenia, grafiki, animacje i złożenie talii, po audyt i przegląd oczami uczestnika, trenera i krytyka wizualnego. Zbudowane według otwartego standardu [Agent Skills](https://agentskills.io/specification), więc działają w Claude Code, Codex, Gemini CLI i Antigravity bez zmian.
 
-## Mapa
+## Od pytania do materiału
+
+Domyślna droga od 23 grudnia 2026 (potok G):
+
+```
+pytanie → bibliotekarz → dobor-formy → [decyzja trenera] → scenariusz
+        → [krytyk-merytoryczny ‖ krytyk-uczestnika] → [akceptacja trenera]
+        → budowniczy-stron → [krytyk-merytoryczny: strona] → ZIP, PR, [odbiór]
+```
+
+| Skill | Rola | Zostawia po sobie |
+| --- | --- | --- |
+| [bibliotekarz](bibliotekarz/SKILL.md) | czyta w całości transkrypcje i, za zgodą trenera, 1–3 badania | karty, [bank przykładów](../../wiedza/przyklady/README.md), strona tematu |
+| [dobor-formy](dobor-formy/SKILL.md) | trzy różne propozycje, porównane z poprzednimi materiałami | karta materiału, [rejestr](../../materialy/rejestr.csv) |
+| [krytyk-merytoryczny](krytyk-merytoryczny/SKILL.md) | sprawdza twierdzenia i wykonuje ćwiczenie | raport |
+| [budowniczy-stron](budowniczy-stron/SKILL.md) | jeden z sześciu układów strony | `strona.md`, `artefakt/`, ZIP |
+
+Pozostałe skille poniżej opisują moduły i prezentacje. `krytyk-uczestnika` obsługuje jedno i drugie.
+
+## Mapa modułów
 
 ```
                          orkiestrator-szkolen
@@ -20,7 +39,7 @@ Siedemnaście skilli, które prowadzą pracę nad cyklem szkoleń AI: od researc
                      docs/kryteria-jakosci.md  (jedno źródło reguł dla wszystkich)
 ```
 
-## Potoki
+## Potoki modułów
 
 Opisane w [orkiestrator-szkolen/references/potoki.md](orkiestrator-szkolen/references/potoki.md): A. nowy moduł, B. przygotowanie edycji, C. poprawka, D. przegląd, E. plan pracy. Przykład potoku A:
 
@@ -33,6 +52,8 @@ research-zrodel → redaktor-tresci (konspekt) → architekt-opowiesci (szkielet
 ```
 
 ## Dlaczego te dodatkowe skille
+
+- **bibliotekarz, dobor-formy, krytyk-merytoryczny, budowniczy-stron** (2026-12-23): po sześciu materiałach baza była szeroka, ale płytka, strony wyglądały prawie tak samo, a kontrola liczb i ćwiczeń zależała od tego, czy ktoś o niej pamiętał. `bibliotekarz` nie jest trybem `research-zrodel`, bo pracuje na innych plikach i ma inny cel: głęboką lekturę zamiast weryfikacji przed edycją.
 
 - **architekt-opowiesci** i **krytyk-narracji** (2026-12-15): kick-off v10 przeszedł wszystkie bramki (0 blokujących u audytora, krytyków uczestnika, trenera i wizualnego), a trener ocenił, że „całość się kupy nie trzyma”. Bramki oceniały slajdy i zegar, nikt nie oceniał opowieści: dwa sprzeczne przesłania, ta sama myśl pięć razy, uczestnik jako bohater dopiero w 12. minucie. Architekt pisze opowieść przed slajdami według [docs/narracja.md](../../docs/narracja.md) (Duarte, Heath, Story Spine, Minto); krytyk najpierw sam odtwarza zdanie główne i łańcuch „i dlatego”, potem ocenia według grupy N z wagami, których nie wolno obniżyć.
 

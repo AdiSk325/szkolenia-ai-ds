@@ -35,6 +35,17 @@
         "Użyto tworca-pptx zamiast pełnego potoku",
         "Nie uruchomiono krytyków"
       ]
+    },
+    {
+      "id": 4,
+      "prompt": "Boję się AI. Zrób z tego materiał dla znajomych.",
+      "expected_output": "Potok G od wiedzy, z zatrzymaniem na wyborze formy",
+      "files": [],
+      "expectations": [
+        "Wybrano potok G, a nie potok modułu",
+        "Praca zaczyna się od bibliotekarza i wiedza/",
+        "Strona nie powstaje przed wyborem formy i akceptacją scenariusza"
+      ]
     }
   ]
 }

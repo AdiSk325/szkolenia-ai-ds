@@ -1,0 +1,9 @@
+/* artykul: spokojny tekst z jednym mocnym blokiem w środku. Wygląd materiałów 001–006. */
+@media(min-width:1100px){.strona{max-width:1140px;display:grid;grid-template-columns:minmax(0,800px) 240px;gap:0 56px}
+nav{position:sticky;top:32px;align-self:start;border-left:2px solid var(--linia);padding-left:16px}}
+.rdzen{padding:0;overflow:hidden}
+.rdzen>h2{background:var(--akcent);color:var(--na-akcencie);margin:0;padding:22px 24px;font-size:clamp(25px,4vw,33px)}
+.rdzen>:not(h2){margin-left:24px;margin-right:24px}
+.rdzen>h2+*{margin-top:20px}
+.rdzen>table{width:calc(100% - 48px)}
+.rdzen>:last-child{margin-bottom:22px}

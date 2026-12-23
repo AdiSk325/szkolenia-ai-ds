@@ -145,6 +145,21 @@ Ocenia krytyk wizualny wyłącznie na wyrenderowanych slajdach i kontaktówce ([
 | R2 | Linki względne działają | audyt |
 | R3 | Eksporty (HTML, PDF, notatki, pptx) są z tej samej wersji co źródło; „Historia edycji” w konspekcie opisuje zmianę | audyt (częściowo) |
 
+## M. Materiał na pytanie
+
+Dodane 2026-12-23 dla materiałów z [materialy/](../materialy/README.md), gdy sześć pierwszych stron wyglądało prawie tak samo, a większość kart źródeł powstała ze streszczeń. Obowiązują obok grup D, U (bez U5) i J3. Grupy A, N, S i P dotyczą prowadzonych szkoleń.
+
+| ID | Kryterium | Skrypt |
+| --- | --- | --- |
+| M1 | Forma wynika z pytania i przeszkody czytelnika; karta mówi, dlaczego ta, i podaje odrzucone alternatywy | |
+| M2 | Materiał różni się od ostatnich według [osi z rejestru](../.agents/skills/dobor-formy/references/osie.md); celowe powtórzenie ma powód w karcie | `porownaj.py` |
+| M3 | Głębokość: przynajmniej jedno źródło kluczowe dla tezy przeczytano w całości, a pole `dostep` w każdej karcie mówi prawdę | |
+| M4 | Główny przykład albo otwarcie pochodzi z karty, banku przykładów albo własnej próby; anegdota nie udaje dowodu | |
+| M5 | Twierdzenia nie są mocniejsze niż źródło: liczba, grupa, narzędzie i rok się zgadzają. Fałszywa liczba: **blokujące** | |
+| M6 | Ćwiczenie wykonano dosłownie według tekstu i działa. Nie działa: **blokujące** | |
+| M7 | Najmocniejszy zarzut i sytuacja, w której rada nie działa, są w tekście | |
+| M8 | Strona powstała z zaakceptowanego scenariusza, nie ma uwag dla trenera i działa na telefonie, w ciemnym wyglądzie i po rozpakowaniu ZIP | `sprawdz.js` (częściowo) |
+
 ## Jak raportować
 
 Każdy raport skilla oceniającego (audytor, krytycy, weryfikator ćwiczeń) ma tę samą tabelę, żeby orkiestrator mógł je łączyć:
@@ -156,9 +171,10 @@ Każdy raport skilla oceniającego (audytor, krytycy, weryfikator ćwiczeń) ma 
 Wagi:
 
 - **blokujące**: nie prowadzimy szkolenia, dopóki to nie jest poprawione (fałszywy fakt, brak planu B do dema na żywo, dane klientów w ćwiczeniu, agenda nie mieści się w czasie);
+  Dla materiału z `materialy/`: nie oddajemy strony, dopóki tego nie poprawiono;
 - **ważne**: szkolenie się odbędzie, ale straci na tym cel z „Po tym szkoleniu uczestnik…”;
 - **drobne**: poprawka redakcyjna.
 
 Grupy A i N oceniają całość, więc w kolumnie „Gdzie” wolno podać akt albo zakres slajdów.
 
-Raporty zapisujemy w `moduly/NN-*/przeglady/RRRR-MM-DD-<skill>.md`. Nie poprawiamy materiałów w tym samym kroku, w którym je oceniamy: ocena i poprawka to osobne kroki (najczęściej osobni wykonawcy), żeby oceniający nie bronił własnej pracy.
+Raporty zapisujemy w `moduly/NN-*/przeglady/RRRR-MM-DD-<skill>.md`, a dla materiałów w `materialy/NNN-*/przeglady/`. Nie poprawiamy materiałów w tym samym kroku, w którym je oceniamy: ocena i poprawka to osobne kroki (najczęściej osobni wykonawcy), żeby oceniający nie bronił własnej pracy.

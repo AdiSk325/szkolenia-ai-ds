@@ -10,6 +10,7 @@ Każdy potok to lista kroków. W nawiasie skill, który wykonuje krok. Bramka to
 - [D. Przegląd](#d-przegląd)
 - [E. Plan pracy](#e-plan-pracy)
 - [F. Nowa wersja](#f-nowa-wersja)
+- [G. Materiał na pytanie](#g-materiał-na-pytanie)
 
 ## A. Nowy moduł
 
@@ -79,3 +80,17 @@ Wejście: moduł z talią vK i powód nowej wersji (uwagi trenera, raport przegl
 5. Kroki 3–12 potoku A dla tego, co się zmieniło: treść ze scenorysu (`redaktor-tresci`), ćwiczenia, grafiki, animacje (scenariusz przed renderem), talia, bramka obrazu, bramka opowieści na talii, bramka 2.
 6. **Spójność materiałów**: `audyt.py --modul NN` bez N4 (stałe opowieści) i bez R3 (eksporty starsze niż źródło); one-pager, materiał po szkoleniu, teksty do czatu i ćwiczenie mówią to samo co talia.
 7. Nowy artefakt Slides (poprzedni zostaje), `synchronizacja.md`, historia edycji, PR z tabelą „Nie poprawione”.
+
+## G. Materiał na pytanie
+
+Wejście: pytanie albo problem. Wyjście: folder `materialy/NNN-nazwa/` z gotową stroną, ZIP i PR. Trener decyduje trzy razy: o formie, o scenariuszu i przy odbiorze. Zgoda na lekturę badań to osobne, krótkie pytanie.
+
+1. **Wiedza** (`bibliotekarz`): co już wiemy, szeroki przegląd, transkrypcje i badania przeczytane w całości, karty, bank przykładów, strona tematu.
+2. **Forma** (`dobor-formy`): trzy różne propozycje z próbką otwarcia. **Decyzja trenera.** Karta i wiersz w rejestrze.
+3. **Scenariusz**: pełny tekst według warsztatu wybranej formy, z przypisami i sekcją „Dalej na własną rękę”. Gdy coś zależy od firmy, także `pytania-do-agenta-firmowego.md`. Pojęcia sprawdza `straznik-slownika`.
+4. **Bramka scenariusza** w czystym kontekście, równolegle: `krytyk-merytoryczny` i `krytyk-uczestnika`. Poprawki, najwyżej dwie rundy. **Akceptacja trenera.**
+5. **Strona** (`budowniczy-stron`): układ z rejestru, budowa, kontrola, obejrzane zrzuty.
+6. **Bramka strony**: `krytyk-merytoryczny` jeszcze raz, na tym, co zobaczy czytelnik.
+7. **Oddanie**: ZIP, tabela w `materialy/README.md`, „Użyte w” w banku przykładów, PR. **Odbiór trenera.**
+
+Gdy w kroku 2 albo 3 brakuje przykładu lub dowodu, wróć do kroku 1. Nie zasłaniaj luki lepszym zdaniem.

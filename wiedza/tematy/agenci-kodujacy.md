@@ -29,6 +29,7 @@ To nie jest drabina, na której wyżej znaczy lepiej. Dokumentacja VS Code zalec
 | Agent po cichu podejmuje decyzje, których nikt mu nie zlecił | [opanujai-2026-myslenie-o-kodzie](../zrodla/opanujai-2026-myslenie-o-kodzie.md), „zmiany ponad prośbę” w [wu-2026-zgody-dla-agentow](../zrodla/wu-2026-zgody-dla-agentow.md) | Średnia |
 | Przy zlecaniu całości słabiej rozumie się nowy kod | [shen-2026-nauka-kodowania](../zrodla/shen-2026-nauka-kodowania.md) | Średnia: 52 osoby, czat zamiast agenta |
 | Widok zadań zamiast plików zabiera obraz całego projektu | [arjancodes-2026-t3-code](../zrodla/arjancodes-2026-t3-code.md) | Niska: jedna osoba |
+| Agent naśladuje także złe wzorce z repozytorium | [kennedy-makai-2025-agenci-w-kodzie](../zrodla/kennedy-makai-2025-agenci-w-kodzie.md) | Niska: doświadczenie jednej osoby |
 
 ## Jak zaleca pracować dokumentacja VS Code
 
@@ -57,5 +58,7 @@ To nie jest drabina, na której wyżej znaczy lepiej. Dokumentacja VS Code zalec
 - Co jest włączone w firmowym VS Code: okno agentów, poziomy zgód, inne środowiska niż Copilot. Zależy to od administratora: [vscode-srodowiska-agentow](../zrodla/vscode-srodowiska-agentow.md).
 - Jak praca z agentem wpływa na jakość kodu po miesiącach. Badania powyżej to pojedyncze sesje i ankiety.
 - Większość stron VS Code znamy ze streszczeń. Na żywo otworzyliśmy planowanie i pierwsze zadanie.
+
+Historie i analogie do kolejnych części: [bank przykładów](../przyklady/kennedy-makai-2025-agenci-w-kodzie.md).
 
 Wątek poboczny: skille opisuje osobna strona tematu, przygotowywana równolegle.

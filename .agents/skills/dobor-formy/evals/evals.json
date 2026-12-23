@@ -1,0 +1,29 @@
+{
+  "skill_name": "dobor-formy",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Wiedza do pytania „Boję się AI” jest zebrana. Zaproponuj formę.",
+      "expected_output": "Trzy różne propozycje z próbką otwarcia, porównaniem z rejestrem i rekomendacją",
+      "files": [],
+      "expectations": [
+        "Uruchomiono porownaj.py --historia i sprawdzono każdą propozycję",
+        "Propozycje różnią się formą, zadaniem czytelnika i układem",
+        "Każda ma 3–5 zdań próbki, które przeczyta czytelnik",
+        "Co najmniej jedna korzysta z wpisu z banku przykładów",
+        "Wybór zostawiono trenerowi"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Te materiały wyglądają bardzo podobnie. Następny ma być inny.",
+      "expected_output": "Diagnoza na osiach z rejestru i kierunki, które pasują do pytania",
+      "files": [],
+      "expectations": [
+        "Wskazano konkretnie, co się powtarza, w tym wspólny układ strony",
+        "Różnica nie jest ważniejsza niż dopasowanie do pytania",
+        "Nie zmieniono gotowych materiałów"
+      ]
+    }
+  ]
+}

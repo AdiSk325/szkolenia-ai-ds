@@ -1,0 +1,19 @@
+/* akta: wąska kolumna do czytania, dowody i dopiski na marginesie, oś zdarzeń. */
+:root{--akcent:light-dark(#9a2f2f,#f0a29a);--akcent-tlo:light-dark(#f6f6f4,#25282c);
+--pismo:Charter,"Bitstream Charter","Source Serif 4",Cambria,Georgia,serif}
+body{font-family:var(--pismo);font-size:19px;line-height:1.62}
+h1{font-size:clamp(33px,6.4vw,58px);line-height:1.05;letter-spacing:-.02em;font-weight:700}
+h2{font-size:29px}
+.glowa{border-bottom:4px double var(--tekst);padding-bottom:22px;margin-bottom:34px}
+.wstep,nav,.dopisek,.zrodla,table,summary,.pasek,.etykieta{font-family:var(--kroj)}
+nav{display:none}
+.strona{max-width:700px}
+.dopisek{background:none;border-radius:0;border-top:2px solid var(--akcent);padding:10px 0 0;font-size:15px;line-height:1.5;color:var(--cichy)}
+.dopisek .etykieta{color:var(--akcent)}
+.panel{border-radius:0;border:1px solid var(--linia);padding:24px 28px}
+.rdzen{border:0;border-radius:0;padding:0;margin:56px 0}
+.rdzen h2{font-size:clamp(30px,5vw,44px);line-height:1.1}
+blockquote{border:0;padding:0;margin:32px 0;font-size:1.4em;line-height:1.35;font-style:italic}
+.punkt:before{border-radius:0;transform:rotate(45deg)}
+@media(min-width:1100px){.strona{max-width:1080px}main{display:grid;grid-template-columns:minmax(0,680px) 250px;column-gap:70px}
+main>*{grid-column:1}main>.glowa{grid-column:1/-1}main>.dopisek{grid-column:2;grid-row-end:span 3;margin:6px 0 0;align-self:start}}

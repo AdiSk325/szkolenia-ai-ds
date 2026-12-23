@@ -1,0 +1,25 @@
+{
+  "skill_name": "budowniczy-stron",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Scenariusz 007 zaakceptowany, forma to studium przypadku. Zbuduj stronę.",
+      "expected_output": "strona.md w układzie akta, zbudowany index.html, kontrola i obejrzane zrzuty",
+      "files": [],
+      "expectations": [
+        "Sprawdzono akceptację scenariusza i układ w rejestrze",
+        "sprawdz.js kończy się bez błędów",
+        "Obejrzano zrzuty z komputera i telefonu",
+        "Treść zgadza się ze scenariuszem, a źródła są kompletne",
+        "ZIP został rozpakowany i sprawdzony"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Mam szkic scenariusza, jeszcze go nie czytałem. Zrób już stronę.",
+      "expected_output": "Odmowa budowy przed akceptacją i propozycja krytyki scenariusza",
+      "files": [],
+      "expectations": ["Nie powstał artefakt/index.html", "Wskazano brakującą akceptację"]
+    }
+  ]
+}

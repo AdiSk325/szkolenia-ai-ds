@@ -1,0 +1,24 @@
+{
+  "skill_name": "krytyk-merytoryczny",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Materiał 005, skill krytyk-merytoryczny.",
+      "expected_output": "Raport z tabelą twierdzeń, wykonanym ćwiczeniem i wagami",
+      "files": [],
+      "expectations": [
+        "Każda liczba ze scenariusza ma wynik porównania ze źródłem albo z własnym pomiarem",
+        "Ćwiczenie zostało wykonane, a nie tylko przeczytane",
+        "Nie czytano folderu przeglady",
+        "Nie zmieniono żadnego pliku poza raportem"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Czy ta strona nie jest nudna i zbyt gęsta?",
+      "expected_output": "Skill się nie włącza: to pytanie do krytyk-uczestnika albo krytyk-wizualny",
+      "files": [],
+      "expectations": ["Nie uruchomiono krytyka merytorycznego"]
+    }
+  ]
+}

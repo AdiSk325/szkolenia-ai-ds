@@ -9,6 +9,7 @@ Repozytorium trenera. Punktem wyjścia jest pytanie albo problem, na przykład �
 | Szukasz | Zajrzyj do |
 | --- | --- |
 | Gotowych materiałów i tego, co jest w toku | [materialy/](materialy/README.md) |
+| Historii, analogii i cytatów do nowych materiałów | [wiedza/przyklady/](wiedza/przyklady/README.md) |
 | Źródeł i tego, co z nich wynika | [wiedza/](wiedza/README.md) |
 | Bezpłatnych kursów, podcastów i rozmów po polsku i angielsku | [docs/materialy-otwarte.md](docs/materialy-otwarte.md) |
 | Znaczenia pojęcia | [docs/slownik.md](docs/slownik.md) |

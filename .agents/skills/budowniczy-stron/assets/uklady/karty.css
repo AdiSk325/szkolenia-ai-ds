@@ -1,0 +1,16 @@
+/* karty: siatka krótkich sytuacji albo pojęć. Każda karta działa sama, kolejność jest dowolna. */
+:root{--akcent:light-dark(#a01d63,#ff9fca);--akcent-tlo:light-dark(#fdeef5,#3a1f2d);--szer:1140px}
+nav{display:none}
+.glowa{max-width:860px;margin-bottom:40px}
+h1{font-size:clamp(32px,6vw,54px)}
+main>:is(p,h2,h3,ul,ol,details,table,.panel,.rdzen,.prosba){max-width:760px}
+.karty{gap:20px;margin:28px 0 40px;counter-reset:karta}
+.karta{border:0;background:var(--pole);border-radius:14px;padding:22px;display:flex;flex-direction:column;counter-increment:karta}
+.karta:before{content:counter(karta);font-weight:800;font-size:34px;line-height:1;color:var(--akcent);margin-bottom:14px}
+.karta h3{font-size:20px}
+.karta details{margin:auto 0 0;border:0;border-top:1px solid var(--linia);border-radius:0}
+.karta summary{padding:14px 0 2px;color:var(--akcent)}
+.karta details>div{padding:8px 0 0}
+.rdzen{background:var(--akcent-tlo);border:0;border-radius:14px}
+@media(min-width:700px){.karty{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1000px){.karty{grid-template-columns:repeat(3,minmax(0,1fr))}}

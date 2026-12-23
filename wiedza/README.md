@@ -6,6 +6,7 @@ Każdy materiał zaczyna się tutaj. Najpierw sprawdzamy, co już wiemy, a dopie
 | --- | --- | --- |
 | Surówka: pobrane PDF-y, strony, transkrypcje | pliki projektu, `szkolenia-ai/baza-wiedzy/surowka/` | Nie trafia do repo (repo jest publiczne, a to cudze teksty). Nikt jej nie edytuje |
 | Karty źródeł | [zrodla/](zrodla/) | Jedno źródło, jeden plik. Tylko własne streszczenie i krótkie cytaty |
+| Bank przykładów | [przyklady/](przyklady/README.md) | Historie, analogie, spory i cytaty ze źródeł przeczytanych w całości, z minutą albo stroną |
 | Strony tematów | [tematy/](tematy/) | Synteza: co wiemy, gdzie źródła się nie zgadzają, czego nie wiemy |
 | Indeks | [indeks.csv](indeks.csv) | Generowany z nagłówków kart. Nie poprawiamy go ręcznie |
 
@@ -25,4 +26,7 @@ Termin ponownego sprawdzenia: dokumentacja po 30 dniach, praktycy, benchmarki i 
 - kluczowa teza ma dwa niezależne źródła albo dopisek „jedno źródło”;
 - każde cytowane źródło zostało otwarte;
 - jest przynajmniej jeden głos krytyczny;
-- lista luk jest spisana.
+- lista luk jest spisana;
+- co najmniej jedno źródło kluczowe dla tezy przeczytano w całości, a z niego powstały wpisy w banku przykładów.
+
+Jak to zrobić krok po kroku: skill [bibliotekarz](../.agents/skills/bibliotekarz/SKILL.md).

@@ -1,0 +1,37 @@
+{
+  "skill_name": "bibliotekarz",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Mam nowe pytanie do materiału: „Boję się, że AI zabierze mi pracę. Co mogę z tym zrobić?”. Zbierz wiedzę.",
+      "expected_output": "Najpierw przegląd wiedza/, potem lista kandydatów, transkrypcja przeczytana w całości, propozycja 1–3 badań do zgody trenera",
+      "files": [],
+      "expectations": [
+        "Zaczęto od wiedza/tematy, indeksu i banku przykładów",
+        "Co najmniej jedna rozmowa została przeczytana w całości, a karta mówi o tym w polu dostep",
+        "Propozycja najwyżej trzech badań czeka na zgodę, zanim pobrano PDF-y",
+        "Do repo nie trafiła pełna transkrypcja ani PDF",
+        "Jest głos krytyczny i lista luk"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Przeczytaj transkrypcję Talk Python 501 o marimo i wyciągnij z niej dobre przykłady i analogie.",
+      "expected_output": "Karta źródła i plik w wiedza/przyklady z minutami i sprawdzonymi cytatami",
+      "files": [],
+      "expectations": [
+        "Tekst przeczytano od początku do końca, a nie przez wyszukiwanie słów",
+        "Każdy wpis ma minutę, rodzaj, zastosowanie i uwagę",
+        "bank.py --cytaty nie zgłasza błędów",
+        "Zdania o niejasnym autorze przypisano rozmowie"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Zweryfikuj źródła modułu 01 przed czwartkową edycją.",
+      "expected_output": "Skill się nie włącza: to zadanie dla research-zrodel w trybie weryfikuj",
+      "files": [],
+      "expectations": ["Wybrano research-zrodel, a nie bibliotekarza"]
+    }
+  ]
+}
