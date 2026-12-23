@@ -121,6 +121,8 @@ Popularyzatorzy, po których materiały sięgamy najczęściej. Lista jest przec
 - Wojciech Zaremba: brak sprawdzonej rozmowy z 2025–2026 (stan 2026-12-14); MO-W13 jest z 2021 r. Łukasz Kaiser i Szymon Sidor: brak sprawdzonej rozmowy po polsku. Nagrania prof. Mądrego na YouTube nie dało się otworzyć przy sprawdzeniu 14.12.2026, więc nie trafiły do biblioteki.
 - Oficjalne materiały Microsoft po polsku: na Microsoft Learn interfejs jest po polsku, treść modułów po angielsku (stan 2026-12-13).
 
+- Skille: 20 filmów i kanałów, w tym 5 po polsku, czeka na obejrzenie w [wiedza/tematy/skille-filmy.md](../wiedza/tematy/skille-filmy.md). Do biblioteki trafią te, które wybierzemy do materiałów.
+
 ## Jak dodać pozycję
 
 Skill `research-zrodel` w trybie „wędka” szuka i sprawdza nowe pozycje, a potem dopisuje wiersz do tabeli właściwej kategorii. Redaktor (`redaktor-tresci`) wybiera z biblioteki pozycje do sekcji „Dalej na własną rękę” w module. Audytor sprawdza skryptem, czy sekcja jest, czy ma pięć kategorii i oba języki, a pozycje biblioteki mają datę sprawdzenia.
