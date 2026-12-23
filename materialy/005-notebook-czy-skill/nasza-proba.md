@@ -31,7 +31,7 @@ Spodziewaliśmy się, że dobra prośba i skill wypadną podobnie. Zapisaliśmy 
 | Model użył miesiąca, `campaign` albo wskaźników gospodarczych, runda 1 | 3 z 3 | 0 z 2 | 0 z 2 |
 | Rada w rundzie 1 | najpierw osoby, które zgodziły się poprzednio | ta sama | ta sama |
 | Zgody wśród pierwszych 500, prosta reguła (średnia 39,2%) | około 59,5% | 59,5% i 59,9% | 60,2% i 60,2% |
-| To samo, model | 53,2% (3 razy) | 52,8% i 52,8% | 59,6% i 58,8% |
+| Zgody wśród pierwszych 500, model | 53,2% (3 razy) | 52,8% i 52,8% | 59,6% i 58,8% |
 
 W rundzie 1 do wyniku doprowadziliśmy po dwie rozmowy z trzech dla dobrej prośby i skilla.
 
@@ -49,13 +49,13 @@ Model ze skillem wypadł lepiej, ale agent wybrał tam inny model i nieco inną 
 - Że skill poprawia wynik analizy. Rada była wszędzie ta sama.
 - Że agent sam sięgnie po skill. Wskazaliśmy go z nazwy.
 - Że agent ze skillem zawsze zapyta. W skillu wprost napisaliśmy, kiedy ma to zrobić, a wstęp do każdej rozmowy przypominał, że może skończyć pytaniem.
-- Że prośba zapisana w pliku jest gorsza. Wklejana za każdym razem byłaby po prostu najprostszym skillem. Tego nie sprawdzaliśmy, podobnie jak AGENTS.md.
+- Że prośba zapisana w pliku jest gorsza. Wklejana za każdym razem działałaby jak prosty skill. Tego nie sprawdzaliśmy, podobnie jak AGENTS.md.
 
 Cztery z 15 rozmów zakończyliśmy na pytaniach agenta: dwie w rundzie 1 i dwie w rundzie 2. Całych rozmów nie zapisaliśmy, zostały prośby, cytaty i zmiany w plikach.
 
 ## Powtórz to u siebie
 
-1. Weź notebook, który już raz dostosowujesz do nowego pliku, i dwa kolejne pliki z danymi.
+1. Weź notebook, który regularnie dostosowujesz do nowych danych, i dwa kolejne pliki z danymi.
 2. Zapisz, zanim zaczniesz, o co agent powinien Cię zapytać.
 3. Dostosuj notebook do pierwszego pliku z dobrą prośbą.
 4. Otwórz nową rozmowę i daj drugi plik z samym „dostosuj”.

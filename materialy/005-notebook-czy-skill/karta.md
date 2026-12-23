@@ -1,6 +1,6 @@
 # Karta materiału 005: notebook czy skill?
 
-Status: **forma wybrana: trzy rozmowy obok siebie** (Adrian, 2026-12-23). Na prośbę Adriana pogłębiliśmy badania i przebudowaliśmy [scenariusz](scenariusz.md) wokół decyzji. Trzy rozmowy są teraz jego środkiem, a [próba](nasza-proba.md) ma osobny opis. Do akceptacji. Część [serii o skillach](../cykl-skille.md).
+Status: **forma wybrana: trzy rozmowy obok siebie** (Adrian, 2026-12-23). Na prośbę Adriana pogłębiliśmy badania i przebudowaliśmy [scenariusz](scenariusz.md) wokół decyzji. Trzy rozmowy są teraz jego środkiem, a [próba](nasza-proba.md) ma osobny opis. Scenariusz zaakceptowany, [strona](artefakt/index.html) gotowa do przejrzenia. Część [serii o skillach](../cykl-skille.md).
 
 | | |
 | --- | --- |

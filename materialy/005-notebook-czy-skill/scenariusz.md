@@ -1,6 +1,6 @@
 # Scenariusz 005: notebook czy skill?
 
-Status: **druga wersja, przebudowana po pogłębieniu badań** (2026-12-23), do akceptacji. Raporty: [przeglądy](przeglady/)
+Status: **zaakceptowany przez Adriana** (2026-12-23), druga wersja po pogłębieniu badań. [Strona](artefakt/index.html). Raporty: [przeglądy](przeglady/)
 
 | | |
 | --- | --- |
@@ -26,7 +26,7 @@ Do samego wyniku często po nic. Różnica jest gdzie indziej: **kto podejmuje d
 
 ## 1. Ile decyzji widzisz w tym kodzie?
 
-Bank dzwoni z propozycją lokaty i zdąży zadzwonić do 500 osób. Notebook układa kolejność na podstawie telefonów z 2008 roku. [1] To fragmenty jego funkcji:
+Bank dzwoni z propozycją lokaty i zdąży zadzwonić do 500 osób. Notebook układa kolejność na podstawie telefonów z 2008 roku. [1] To fragmenty jego funkcji. Jednej ważnej decyzji w nich nie widać:
 
 ```python
 df = df.drop(columns=["duration"])
@@ -58,14 +58,15 @@ To nie jest wada tego jednego notebooka. Badacze przejrzeli ponad milion publicz
 
 ## 2. Czy te decyzje coś zmieniają?
 
-Uruchomiliśmy ten notebook jeszcze dwa razy. [1]
+Uruchomiliśmy ten notebook jeszcze trzy razy. [1]
 
 - **Przywracamy `duration`.** Zgody wśród pierwszych 500 osób skaczą z 9,8% do 39,8%. Wygląda na wielki sukces, a jest bezużyteczne: długość rozmowy poznamy dopiero po rozmowie.
+- **Usuwamy miesiąc rozmowy.** Wynik spada z 9,8% do 6,0%, czyli do średniej. Cała przewaga modelu opierała się na miesiącu, a on mówi, kiedy dzwoniono, a nie do kogo zadzwonić.
 - **Podajemy plik z 2009 roku bez żadnej zmiany w kodzie.** Działa, bez błędu i ostrzeżenia. Brak kontaktu zapisano tam jako 999 zamiast -1, więc kod uznał, że kontakt był już ze wszystkimi. Tym razem wynik się nie zmienił (53,2% przed naprawą i po niej), ale nikt by się o tym błędzie nie dowiedział.
 
 **Doświadczenie tego nie załatwia.** 29 zespołów badaczy dostało te same dane i to samo pytanie: czy sędziowie piłkarscy częściej pokazują czerwone kartki zawodnikom o ciemniejszej skórze? Dwadzieścia zespołów znalazło istotny efekt, dziewięć nie. Użyli 21 różnych zestawów zmiennych kontrolnych. [3] Agenci AI w podobnym badaniu też się różnili, czasem nawet co do kierunku efektu, choć części z nich celowo narzucono skrajne role. [4]
 
-**Agent nie zawsze powie, że wybrał za Ciebie.** „Jaki był zysk?” Brutto czy netto? Pięć modeli dostało 1600 takich pytań. Bez podpowiedzi pokazywały więcej niż jedno odczytanie w 18–63% przypadków, zależnie od modelu. [5]
+**Agent nie zawsze powie, że wybrał za Ciebie.** „Jaki był zysk?” Brutto czy netto? W teście z 1600 takimi pytaniami modele, zależnie od wersji, tylko w 18–63% przypadków pokazały, że można je rozumieć różnie. [5]
 
 **A jeśli powie, łatwo się z nim zgodzić.** Anthropic dał zawodowym analitykom agenta, który w czterech sprawach miał z góry wylosowaną opinię. Analitycy o tym nie wiedzieli. Ich decyzje zgadzały się z nią w 86% przypadków, a bez wpływu byłoby to około 50%. Agentowi kazano mocno bronić swojego zdania, więc na co dzień wpływ może być mniejszy. [6]
 
@@ -122,7 +123,7 @@ Nowa rozmowa, ten sam folder, krótkie „dostosuj”. Śpieszysz się albo robi
 
 [koniec centralnej części]
 
-To mała próba: jeden agent (Claude), jeden zbiór danych, po dwie lub trzy rozmowy na sposób. Drugi plik dodaliśmy dopiero, gdy przy pierwszym wyszedł remis.
+To mała próba: jeden agent (Claude), jeden zbiór danych, po dwie lub trzy rozmowy na sposób. Zaplanował ją, przeprowadził i ocenił agent AI, który grał też użytkownika. Drugi plik dodaliśmy dopiero, gdy przy pierwszym wyszedł remis.
 
 **„Przecież w skillu była zasada »zapytaj«, a w krótkiej prośbie nie”.** Zgadza się. Dobra prośba wklejona drugi raz albo ta sama zasada wpisana do notebooka mogłyby dać to samo. Tego nie sprawdziliśmy. Skill nie robi tu nic magicznego: to miejsce, w którym zasada czeka na następny plik, także wtedy, gdy o niej nie pamiętasz.
 
@@ -130,15 +131,15 @@ To mała próba: jeden agent (Claude), jeden zbiór danych, po dwie lub trzy roz
 
 Nie zawsze. To najważniejsze zastrzeżenie na tej stronie.
 
-W jednym z badań agent dostał zakazy, na przykład „nie kasuj plików”, a potem zadania, które kusiły, by je złamać. Zasady z pliku AGENTS.md złamał w 38% prób. Te same zasady przypomniane tuż przed zadaniem w niecałych 2%. Zadania były celowo podchwytliwe, a wynik mocno zależał od zadania. Nie sprawdzano Claude, Copilota ani skilli. [8]
+W jednym z badań agent dostał zakazy, na przykład „nie kasuj plików”, a potem zadania, które kusiły, by je złamać. Zasady z pliku AGENTS.md, czyli stałych zaleceń dla agenta, złamał w 38% prób. Te same zasady przypomniane tuż przed zadaniem w niecałych 2%. Zadania były celowo podchwytliwe, a wynik mocno zależał od zadania. Nie sprawdzano Claude, Copilota ani skilli. [8]
 
-Zasada może też po prostu zniknąć: gdy rozmowa jest długa, agent ją streszcza, a zakaz ze streszczenia wypada. [9] Sam plik z zasadami też nie gwarantuje poprawy. Pliki AGENTS.md pisane przez ludzi podniosły skuteczność agentów tak niewiele, że mógł to być przypadek, a koszt pracy nawet o 19%. Autorzy radzą wpisywać tylko to, czego agent nie znajdzie w README. [10]
+Zasada może też po prostu zniknąć: gdy rozmowa jest długa, agent ją streszcza, a zakaz ze streszczenia wypada. [9] Sam plik z zasadami też nie gwarantuje poprawy. Z plikami AGENTS.md pisanymi przez ludzi skuteczność agentów wzrosła tak niewiele, że mógł to być przypadek, za to koszt pracy nawet o 19%. Autorzy radzą wpisywać tylko to, czego agent nie znajdzie w README. [10]
 
 Nie każda decyzja potrzebuje więc tego samego miejsca. Dzielimy je na trzy rodzaje:
 
 | | Jaka to decyzja | Kto ją podejmuje | W naszym przykładzie |
 | --- | --- | --- | --- |
-| **S** | Ustalona i ma się nie zmieniać | **Skrypt.** Zatrzyma pracę, gdy dane przestaną pasować | `duration` nie wchodzi do modelu |
+| **S** | Znamy powód i będzie taki sam przy każdym pliku | **Skrypt.** Zatrzyma pracę, gdy dane przestaną pasować | `duration` nie wchodzi do modelu |
 | **P** | Zmienia, co mierzymy, kogo dotyczy wynik albo czy wolno użyć danych | **Ty.** Agent pyta przed liczeniem | Ile osób obdzwonimy? Czy wolno użyć wieku? |
 | **A** | Cała reszta | **Agent.** Wybiera i pisze, co wybrał | Ustawienia modelu, wykresy |
 
@@ -162,7 +163,7 @@ Ostatnie zdanie jest celowe. Najpierw Twoje zdanie, potem zdanie agenta.
 
 **Krok 3. Wpisz literę.** Pytaj po kolei, pierwsze „tak” wygrywa:
 
-1. Czy to już ustalone i ma się nie zmieniać? **S**
+1. Czy znasz powód i będzie on taki sam przy każdym następnym pliku? **S**
 2. Czy zmienia, co mierzymy, kogo dotyczy wynik albo czy wolno użyć danych? **P**
 3. Jeśli dwa razy „nie”: **A**
 
@@ -171,26 +172,28 @@ Dla notebooka z bankiem wyszłoby tak:
 | Decyzja | Powód | Litera |
 | --- | --- | --- |
 | Bez `duration` | Przed telefonem jej nie znamy | **S** |
-| Bez miesiąca rozmowy | Mówi, kiedy dzwonić, a nie do kogo | **S** |
+| Test na najnowszych telefonach | Sprawdzamy, czy metoda działa na przyszłość | **S** |
+| -1 to brak kontaktu | Brak. W nowym pliku może być inaczej | **P** |
+| Miesiąc rozmowy zostaje | Brak. Bez niego wynik spada do średniej | **P** |
 | 500 osób | Tyle zdąży zespół, w każdej kampanii może być inaczej | **P** |
-| Wiek i zawód w modelu | Nikt nie zapytał, czy wolno | **P** |
+| Wiek i zawód w modelu | Brak. Trzeba zapytać, czy wolno | **P** |
 | Ustawienia modelu | Łatwo je sprawdzić i cofnąć | **A** |
 
-Gdy odpowiesz na P raz na zawsze, zmień literę na S. Inaczej agent zapyta o to samo co miesiąc.
+Gdy odpowiesz na P raz na zawsze, zmień literę na S. Na przykład: „miesiąca nie używamy, bo mówi, kiedy dzwonić, a nie do kogo”. Inaczej agent zapyta o to samo co miesiąc.
 
 **Krok 4. Zdecyduj, czy potrzebujesz skilla.** To nasza rada, nie wynik badania. Zatrzymaj się przy pierwszym „tak”:
 
 | Pytanie | Jeśli tak |
 | --- | --- |
 | Robię to raz? | **Notebook i dobra prośba** z listą decyzji P |
-| Nie ma żadnego P ani A? | **Skrypt** |
+| Są prawie same S, a resztę mogę ustawić raz na stałe? | **Skrypt** |
 | Robię to tylko ja i będę pamiętać o wklejeniu prośby? | **Zapisana prośba** w pliku obok notebooka |
 | Wszędzie „nie”? | **Skill** |
 
-Zapisana prośba to już najprostszy skill. Folder ze SKILL.md dodaje to, że agent może sięgnąć po niego sam, skrypty leżą obok, a poprawka jednej osoby trafia do całego zespołu. Jak go zbudować, pokazuje manual [Zbuduj skill do analizy, którą powtarzasz](../006-zbuduj-skill-do-analizy/artefakt/index.html).
+Zapisana prośba to pierwszy krok do skilla. Folder ze SKILL.md dodaje to, że agent może sięgnąć po niego sam, skrypty leżą obok, a poprawka jednej osoby trafia do całego zespołu. Jak go zbudować, pokazuje manual [Zbuduj skill do analizy, którą powtarzasz](../006-zbuduj-skill-do-analizy/artefakt/index.html).
 
 [panel; w Confluence czytelnik odpowiada w komentarzu]
-### Podziel się jednym zdaniem
+### Podziel się jednym zdaniem w komentarzu
 **Jaka decyzja w Twoim notebooku nie ma zapisanego powodu?** Bez nazw klientów i danych poufnych.
 
 Przykład komentarza:
@@ -212,7 +215,7 @@ Przykład komentarza:
 
 ## Źródła
 
-1. Moro, Rita, Cortez, [Bank Marketing](https://archive.ics.uci.edu/dataset/222/bank+marketing), UCI Machine Learning Repository, licencja CC BY 4.0. Limit 500 telefonów wymyśliliśmy, a rok odtworzyliśmy z kolejności miesięcy. Wyniki z części 2 to własny pomiar z 23.12.2026: jedno uruchomienie na wariant, średnia zgód w teście z 2008 roku to 6,0%.
+1. Moro, Rita, Cortez, [Bank Marketing](https://archive.ics.uci.edu/dataset/222/bank+marketing), UCI Machine Learning Repository, licencja CC BY 4.0. Limit 500 telefonów wymyśliliśmy, a rok odtworzyliśmy z kolejności miesięcy. Wyniki z części 2 to własny pomiar z 23.12.2026: jedno uruchomienie na wariant, reszta bez zmian, średnia zgód w teście z 2008 roku to 6,0%.
 2. Rule, Tabard, Hollan, 2018, [Exploration and Explanation in Computational Notebooks](https://par.nsf.gov/servlets/purl/10064423). Badanie: 1,23 miliona notebooków z GitHuba, dane sprzed 2018 roku.
 3. Silberzahn i in., 2018, [Many Analysts, One Data Set](https://doi.org/10.1177/2515245917747646). Badanie: 29 zespołów, 61 osób.
 4. Bertran, Fogliato, Wu, 2026, [Many AI Analysts, One Dataset](https://arxiv.org/abs/2602.18710). Badanie: 4946 analiz, część z rolami celowo skrajnymi, żeby wywołać różnice.

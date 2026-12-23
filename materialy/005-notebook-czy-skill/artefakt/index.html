@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mam dobry notebook. Po co mi skill?</title>
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#1d2125);--ink:light-dark(#172b4d,#d5dae0);--mut:light-dark(#505f79,#9fadbc);
+--line:light-dark(#dcdfe4,#3a434c);--link:light-dark(#0c66e4,#85b8ff);--soft:light-dark(#f7f8f9,#282e33);
+--info:light-dark(#e9f2ff,#1c2b41);--good:light-dark(#dcfff1,#1c3329);--mark:light-dark(#fff0b3,#5a4a12);
+--hero:light-dark(#0c66e4,#0b4aa8);--key:light-dark(#0747a6,#a9cbff);--keybg:light-dark(#deebff,#123263)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",Ubuntu,"Helvetica Neue",sans-serif;overflow-x:clip}
+a{color:var(--link)}
+.page{max-width:1180px;margin:0 auto;padding:32px 20px 72px;display:grid;grid-template-columns:minmax(0,1fr);gap:0 56px}
+main{max-width:820px}
+h1{font-size:clamp(28px,5vw,38px);line-height:1.15;margin:0 0 8px;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:25px;line-height:1.25;margin:52px 0 12px;text-wrap:balance}
+h3{font-size:19px;margin:32px 0 8px}
+p,ul,ol{margin:0 0 14px}li{margin-bottom:5px}
+.by{color:var(--mut);font-size:14px;margin-bottom:24px}
+.panel{background:var(--info);border-radius:6px;padding:16px 20px;margin:20px 0}
+.panel>:last-child{margin-bottom:0}
+.good{background:var(--good)}
+.small{font-size:14px;color:var(--mut)}
+table{width:100%;border-collapse:collapse;margin:16px 0}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600}
+details{border:1px solid var(--line);border-radius:6px;margin:16px 0;padding:0 16px}
+summary{cursor:pointer;padding:11px 0;font-weight:600}
+summary:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+button{font:600 14px/1 inherit;font-family:inherit;min-height:44px;padding:0 16px;margin-top:10px;border-radius:4px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--link)}
+/* centrum strony */
+.core{border:2px solid var(--hero);border-radius:10px;margin:52px 0 28px;overflow:hidden}
+.core header{background:var(--hero);color:#fff;padding:22px 24px}
+.core h2{margin:0 0 6px;font-size:clamp(25px,4.4vw,34px);line-height:1.15}
+.core header p{margin:0;max-width:60ch}
+.core table{margin:0}
+.core th,.core td{border-width:0 0 1px;padding:13px 16px;vertical-align:middle}
+.core th:first-child,.core td:first-child{padding-left:24px}
+.miss{background:var(--keybg);color:var(--key);font-weight:800;font-size:21px;line-height:1.2}
+.five{padding:22px 24px 24px;background:var(--info)}
+.five h3{margin:0 0 6px;font-size:23px;line-height:1.25}
+.five p{margin:0}.five p.after{margin-top:12px}
+sup{line-height:0;font-size:12px}sup a{text-decoration:none;padding:3px 2px}sup a:hover{text-decoration:underline}
+.src li{margin-bottom:8px;padding-left:4px}
+:target:is(.src li,sup a){background:var(--mark)}
+.back{text-decoration:none;padding:4px}
+nav{display:none}
+@media(min-width:1080px){.page{grid-template-columns:minmax(0,820px) 240px}nav{display:block;position:sticky;top:32px;align-self:start;font-size:14px;border-left:2px solid var(--line);padding-left:16px}nav b{display:block;margin-bottom:8px}nav a{display:block;padding:5px 0;color:var(--mut);text-decoration:none}nav a:hover{color:var(--link)}nav a.k{color:var(--link);font-weight:700}}
+@media(max-width:600px){.core thead{display:none}.core tr{display:block;border-bottom:1px solid var(--line);padding:14px 18px}.core tr td,.core tr td:first-child{display:block;border:0;padding:0}.core tr td.miss:first-child{display:inline-block;margin:0 0 8px;padding:5px 10px;border-radius:4px}.core td[data-l]{margin-top:6px}.core td[data-l]:before{content:attr(data-l) ": ";font-weight:600}.core header,.five{padding:18px}table{font-size:14px}th,td{padding:8px}}
+@media print{nav,button{display:none}.page{display:block;padding:0}main{max-width:none}.core,.panel,.cut,tr{break-inside:avoid}body{font-size:12px}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+/* manual */
+h2 .n{display:inline-block;min-width:34px;height:34px;border-radius:50%;background:var(--hero);color:#fff;font-size:18px;line-height:34px;text-align:center;margin-right:10px;vertical-align:2px}
+.prompt,.code{margin:16px 0;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.prompt>b,.code>b{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px 6px 4px 16px;background:var(--soft);border-bottom:1px solid var(--line);font-size:14px;color:var(--mut)}
+.prompt>b button,.code>b button{margin:0;white-space:nowrap}
+.prompt>div{padding:14px 18px;border-left:4px solid var(--hero)}.prompt p:last-child{margin:0}
+pre{margin:0;padding:14px 16px;font:14px/1.6 ui-monospace,Consolas,Menlo,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+code{font:.9em ui-monospace,Consolas,Menlo,monospace;background:var(--soft);border-radius:3px;padding:1px 4px;overflow-wrap:anywhere}pre code{font:inherit;background:none;padding:0}
+.core .in{padding:20px 24px}.core .in>:last-child{margin-bottom:0}.core td code{background:none;padding:0}.core h2 .n{background:#fff;color:#0747a6}
+@media print{.code,.prompt,figure{break-inside:avoid}.prompt>b button{display:none}}
+/* trzy rozmowy */
+@media(max-width:600px){main>table:has(.lit),details table{border:0}main>table:has(td:nth-child(3)) thead,details thead{display:none}main>table:has(td:nth-child(3)) tr,details tr{display:block;border:1px solid var(--line);border-radius:6px;margin-bottom:10px;padding:10px 12px}main>table:has(td:nth-child(3)) td,details td{display:block;border:0;padding:2px 0}main>table:has(td:nth-child(3)) td:first-child:not(:has(.lit)),details td:first-child{font-weight:600}main>table:has(td:nth-child(3)) td[data-l]:not([data-l=""]):before,details td[data-l]:not([data-l=""]):before{content:attr(data-l) ": ";color:var(--mut)}}
+@media(min-width:601px){td:first-child code{white-space:nowrap;overflow-wrap:normal}}
+.cols{display:grid;gap:14px;margin:4px 0 16px}
+.cols>div{border:1px solid var(--line);border-top:4px solid var(--mut);border-radius:6px;padding:12px 14px}
+.cols>div.sk{border-top-color:var(--hero)}
+.cols b.t{display:block}.cols .w{display:block;font-size:23px;font-weight:700;line-height:1.3;margin-bottom:6px}.cols .w small{font-size:14px;font-weight:400;color:var(--mut)}
+.cols p{margin:0}
+.key{border-left:4px solid var(--hero);padding:2px 0 2px 16px;font-size:19px;line-height:1.45}
+.core .sum{padding:20px 24px;background:var(--info);font-size:20px;line-height:1.4}.core .sum p{margin:0}
+.lit{display:inline-block;width:30px;height:30px;line-height:30px;border-radius:4px;text-align:center;font-weight:800;background:var(--keybg);color:var(--key)}
+@media(min-width:700px){.cols{grid-template-columns:repeat(var(--n),minmax(0,1fr))}}
+@media(max-width:600px){.core tr td:first-child{font-weight:600;margin-bottom:6px}}
+@media print{.cols>div{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="page">
+<main>
+<h1>Mam dobry notebook. Po co mi skill?</h1>
+<p class="by">Około 12 minut czytania, potem 20–30 minut z własnym notebookiem. Dla osób, które analizują dane i pracują z agentem AI. <a href="#zrob">Przejdź od razu do ćwiczenia</a></p>
+<p>Masz notebook, który działa, i moduł z funkcjami. Przychodzi nowy plik. Przeciągasz wszystko do czatu, piszesz „dostosuj” i po chwili masz wynik. Po co jeszcze jakiś skill?</p>
+<p>Do samego wyniku często po nic. Różnica jest gdzie indziej: <strong>kto podejmuje decyzje po drodze i czy się o nich dowiadujesz.</strong></p>
+<div class="panel"><p><strong>Skill</strong> to folder z instrukcją dla agenta: jak wykonać dany rodzaj zadania, kiedy zapytać i których skryptów użyć. Więcej: <a href="../../003-czym-jest-skill/artefakt/index.html">Czym jest skill?</a></p></div>
+<h2 id="decyzje">1. Ile decyzji widzisz w tym kodzie?</h2>
+<p>Bank dzwoni z propozycją lokaty i zdąży zadzwonić do 500 osób. Notebook układa kolejność na podstawie telefonów z 2008 roku.<sup><a id="r1-1" href="#z1" aria-label="Źródło 1">[1]</a></sup> To fragmenty jego funkcji. Jednej ważnej decyzji w nich nie widać:</p>
+<div class="code"><pre>df = df.drop(columns=[&quot;duration&quot;])
+df[&quot;byl_kontakt&quot;] = (df[&quot;pdays&quot;] != -1).astype(int)
+
+def podziel(df, udzial=0.2):
+    n = int(len(df) * (1 - udzial))
+    return df.iloc[:n], df.iloc[n:]
+
+def trafienia(model, test, ile=500):
+    ...</pre></div>
+<details><summary>Policz, potem sprawdź</summary>
+<table>
+<thead>
+<tr>
+<th>W kodzie</th>
+<th>Decyzja</th>
+<th>Czego kod nie mówi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>drop(["duration"])</code></td>
+<td data-l="Decyzja">Nie używamy długości rozmowy</td>
+<td data-l="Czego kod nie mówi">Że przed telefonem jej nie znamy</td>
+</tr>
+<tr>
+<td><code>!= -1</code></td>
+<td data-l="Decyzja">-1 oznacza brak kontaktu</td>
+<td data-l="Czego kod nie mówi">Czy w następnym pliku też</td>
+</tr>
+<tr>
+<td><code>udzial=0.2</code>, <code>iloc[n:]</code></td>
+<td data-l="Decyzja">Sprawdzamy na najnowszych 20% telefonów</td>
+<td data-l="Czego kod nie mówi">Że pliku nie wolno posortować. Kod zadziała także po posortowaniu, tylko na innych osobach</td>
+</tr>
+<tr>
+<td><code>ile=500</code></td>
+<td data-l="Decyzja">Tyle osób obdzwoni zespół</td>
+<td data-l="Czego kod nie mówi">Skąd to 500 i kto może je zmienić</td>
+</tr>
+<tr>
+<td>tego tu nie widać</td>
+<td data-l="Decyzja">Miesiąc rozmowy zostaje w danych</td>
+<td data-l="Czego kod nie mówi">Czy ktoś tak postanowił, czy nikt o tym nie pomyślał</td>
+</tr>
+</tbody>
+</table>
+</details>
+<p>Pięć decyzji i ani jednego powodu. Kod działa bez błędu, ale <strong>pokazuje, co wybrano, a nie to, że był wybór.</strong></p>
+<p>To nie jest wada tego jednego notebooka. Badacze przejrzeli ponad milion publicznych notebooków i mniej więcej co czwarty nie miał ani słowa objaśnienia.<sup><a id="r2-1" href="#z2" aria-label="Źródło 2">[2]</a></sup></p>
+<h2 id="zmiana">2. Czy te decyzje coś zmieniają?</h2>
+<p>Uruchomiliśmy ten notebook jeszcze trzy razy.<sup><a id="r1-2" href="#z1" aria-label="Źródło 1">[1]</a></sup></p>
+<ul>
+<li><strong>Przywracamy <code>duration</code>.</strong> Zgody wśród pierwszych 500 osób skaczą z 9,8% do 39,8%. Wygląda na wielki sukces, a jest bezużyteczne: długość rozmowy poznamy dopiero po rozmowie.</li>
+<li><strong>Usuwamy miesiąc rozmowy.</strong> Wynik spada z 9,8% do 6,0%, czyli do średniej. Cała przewaga modelu opierała się na miesiącu, a on mówi, kiedy dzwoniono, a nie do kogo zadzwonić.</li>
+<li><strong>Podajemy plik z 2009 roku bez żadnej zmiany w kodzie.</strong> Działa, bez błędu i ostrzeżenia. Brak kontaktu zapisano tam jako 999 zamiast -1, więc kod uznał, że kontakt był już ze wszystkimi. Tym razem wynik się nie zmienił (53,2% przed naprawą i po niej), ale nikt by się o tym błędzie nie dowiedział.</li>
+</ul>
+<p><strong>Doświadczenie tego nie załatwia.</strong> 29 zespołów badaczy dostało te same dane i to samo pytanie: czy sędziowie piłkarscy częściej pokazują czerwone kartki zawodnikom o ciemniejszej skórze? Dwadzieścia zespołów znalazło istotny efekt, dziewięć nie. Użyli 21 różnych zestawów zmiennych kontrolnych.<sup><a id="r3-1" href="#z3" aria-label="Źródło 3">[3]</a></sup> Agenci AI w podobnym badaniu też się różnili, czasem nawet co do kierunku efektu, choć części z nich celowo narzucono skrajne role.<sup><a id="r4-1" href="#z4" aria-label="Źródło 4">[4]</a></sup></p>
+<p><strong>Agent nie zawsze powie, że wybrał za Ciebie.</strong> „Jaki był zysk?” Brutto czy netto? W teście z 1600 takimi pytaniami modele, zależnie od wersji, tylko w 18–63% przypadków pokazały, że można je rozumieć różnie.<sup><a id="r5-1" href="#z5" aria-label="Źródło 5">[5]</a></sup></p>
+<p><strong>A jeśli powie, łatwo się z nim zgodzić.</strong> Anthropic dał zawodowym analitykom agenta, który w czterech sprawach miał z góry wylosowaną opinię. Analitycy o tym nie wiedzieli. Ich decyzje zgadzały się z nią w 86% przypadków, a bez wpływu byłoby to około 50%. Agentowi kazano mocno bronić swojego zdania, więc na co dzień wpływ może być mniejszy.<sup><a id="r6-1" href="#z6" aria-label="Źródło 6">[6]</a></sup></p>
+<p class="key">Dlatego <strong>najważniejsze decyzje warto nazwać, zanim agent zacznie liczyć.</strong> Gdzie je zapisać?</p>
+<h2 id="rozmowy">3. Trzy rozmowy o tych samych danych</h2>
+<p>Nie znaleźliśmy badania, które porównuje notebook ze skillem, więc zrobiliśmy małą próbę: 15 rozmów z agentem, dwa kolejne pliki z tego samego banku.<sup><a id="r7-1" href="#z7" aria-label="Źródło 7">[7]</a></sup> Całość opisaliśmy osobno: <a href="nasza-proba.html">Nasza próba</a> (4 minuty czytania).</p>
+<table>
+<thead>
+<tr>
+<th>Sposób</th>
+<th>Co dostał agent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Notebook</strong></td>
+<td>Notebook, moduł i zdanie „dostosuj do nowych danych”</td>
+</tr>
+<tr>
+<td><strong>Notebook i dobra prośba</strong></td>
+<td>To samo oraz zasady: czego nie używać i dlaczego, jak mierzyć, kiedy zapytać</td>
+</tr>
+<tr>
+<td><strong>Skill</strong></td>
+<td>Te same zasady w pliku SKILL.md, skrypty i krótka prośba</td>
+</tr>
+</tbody>
+</table>
+<h3>Pierwszy plik</h3>
+<p>Brak danych zapisano jako 999 zamiast -1, doszły kolumny, a odsetek zgód jest prawie cztery razy wyższy. <strong>Zanim rozwiniesz: który agent zapyta Cię o cokolwiek przed liczeniem?</strong></p>
+<details><summary>Zobacz, co się stało</summary>
+<div class="cols" style="--n:3"><div class=""><b class="t">Notebook</b><span class="w">0 z 3 <small>zapytało</small></span><p>Agent sam zauważył 999 i poprawił kod. Kolumn, które mówią, kiedy dzwonić, a nie do kogo, użył bez pytania. W notebooku nikt tego nie zabronił.</p></div><div class=""><b class="t">Dobra prośba</b><span class="w">3 z 3 <small>zapytało</small></span><p>„Nowy plik mocno różni się od starego, więc zgodnie z prośbą pokazuję różnice i pytam.”</p></div><div class="sk"><b class="t">Skill</b><span class="w">3 z 3 <small>zapytało</small></span><p>Pytań było nawet więcej, na przykład o zgodę na użycie wieku i zawodu.</p></div></div>
+<p>Końcowa rada we wszystkich dokończonych rozmowach była ta sama: najpierw ci, którzy zgodzili się poprzednio.</p>
+</details>
+<p><strong>Dobra prośba dała tyle samo co skill.</strong> Gdyby na tym się skończyło, nie byłoby po co go pisać.</p>
+<h3>Drugi plik</h3>
+<p>Nowa rozmowa, ten sam folder, krótkie „dostosuj”. Śpieszysz się albo robi to ktoś z zespołu, kto poprzedniej prośby nie widział. Do testu trafia tylko 412 osób, a wynik zawsze liczyliśmy dla pierwszych 500. <strong>Ktoś musi zdecydować, co dalej.</strong></p>
+<details><summary>Zobacz, co się stało</summary>
+<div class="cols" style="--n:2"><div class=""><b class="t">Notebook, także po dobrej prośbie</b><span class="w">0 z 4 <small>zapytało</small></span><p>Agent sam zmienił sposób mierzenia. Zmiana była rozsądna i uczciwie opisana, ale głównego wyniku nie da się już wprost porównać z poprzednim rokiem, a Ty dowiadujesz się o tym po fakcie. W dwóch próbach dodał też pomiar, który da się w przybliżeniu porównać.</p></div><div class="sk"><b class="t">Skill</b><span class="w">2 z 2 <small>zapytało</small></span><p>„Liczby 500 nie da się tu sprawdzić […]. Proponuję ocenić pierwszych 90, czyli około 22% testu. […] Jeśli w tej kampanii macie inny limit, podaj go […].”</p></div></div>
+</details>
+<section class="core">
+<header><h2 id="zostalo">Co zostało po zamknięciu pierwszej rozmowy</h2>
+<p>W naszych próbach. Zasada, by zapytać, przetrwała tylko w jednym miejscu.</p></header><table>
+<thead>
+<tr>
+<th></th>
+<th>Notebook</th>
+<th>Notebook po dobrej prośbie</th>
+<th>Skill</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Co znaczy 999</td>
+<td data-l="Notebook">w kodzie</td>
+<td data-l="Po dobrej prośbie">w kodzie</td>
+<td data-l="Skill">w opisie kolumn</td>
+</tr>
+<tr>
+<td>Których kolumn nie używać i dlaczego</td>
+<td data-l="Notebook">tylko <code>duration</code>, bez powodu</td>
+<td data-l="Po dobrej prośbie"><strong>w kodzie, z powodem</strong></td>
+<td data-l="Skill">w opisie kolumn, z powodem</td>
+</tr>
+<tr>
+<td>Zasada „najpierw mnie zapytaj”</td>
+<td data-l="Notebook">nie było jej</td>
+<td data-l="Po dobrej prośbie"><strong>nie przetrwała</strong></td>
+<td data-l="Skill"><strong>została</strong></td>
+</tr>
+</tbody>
+</table>
+<div class="sum"><p><strong>W notebooku został wynik decyzji. W skillu było zapisane, kto podejmie ją następnym razem.</strong></p></div>
+</section>
+<p>To mała próba: jeden agent (Claude), jeden zbiór danych, po dwie lub trzy rozmowy na sposób. Zaplanował ją, przeprowadził i ocenił agent AI, który grał też użytkownika. Drugi plik dodaliśmy dopiero, gdy przy pierwszym wyszedł remis.</p>
+<p><strong>„Przecież w skillu była zasada »zapytaj«, a w krótkiej prośbie nie”.</strong> Zgadza się. Dobra prośba wklejona drugi raz albo ta sama zasada wpisana do notebooka mogłyby dać to samo. Tego nie sprawdziliśmy. Skill nie robi tu nic magicznego: to miejsce, w którym zasada czeka na następny plik, także wtedy, gdy o niej nie pamiętasz.</p>
+<h2 id="zasada">4. Czy zapisana zasada wystarczy?</h2>
+<p>Nie zawsze. To najważniejsze zastrzeżenie na tej stronie.</p>
+<p>W jednym z badań agent dostał zakazy, na przykład „nie kasuj plików”, a potem zadania, które kusiły, by je złamać. Zasady z pliku AGENTS.md, czyli stałych zaleceń dla agenta, złamał w 38% prób. Te same zasady przypomniane tuż przed zadaniem w niecałych 2%. Zadania były celowo podchwytliwe, a wynik mocno zależał od zadania. Nie sprawdzano Claude, Copilota ani skilli.<sup><a id="r8-1" href="#z8" aria-label="Źródło 8">[8]</a></sup></p>
+<p>Zasada może też po prostu zniknąć: gdy rozmowa jest długa, agent ją streszcza, a zakaz ze streszczenia wypada.<sup><a id="r9-1" href="#z9" aria-label="Źródło 9">[9]</a></sup> Sam plik z zasadami też nie gwarantuje poprawy. Z plikami AGENTS.md pisanymi przez ludzi skuteczność agentów wzrosła tak niewiele, że mógł to być przypadek, za to koszt pracy nawet o 19%. Autorzy radzą wpisywać tylko to, czego agent nie znajdzie w README.<sup><a id="r10-1" href="#z10" aria-label="Źródło 10">[10]</a></sup></p>
+<p>Nie każda decyzja potrzebuje więc tego samego miejsca. Dzielimy je na trzy rodzaje:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Jaka to decyzja</th>
+<th>Kto ją podejmuje</th>
+<th>W naszym przykładzie</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="lit">S</span></td>
+<td data-l="Jaka to decyzja">Znamy powód i będzie taki sam przy każdym pliku</td>
+<td data-l="Kto ją podejmuje"><strong>Skrypt.</strong> Zatrzyma pracę, gdy dane przestaną pasować</td>
+<td data-l="W naszym przykładzie"><code>duration</code> nie wchodzi do modelu</td>
+</tr>
+<tr>
+<td><span class="lit">P</span></td>
+<td data-l="Jaka to decyzja">Zmienia, co mierzymy, kogo dotyczy wynik albo czy wolno użyć danych</td>
+<td data-l="Kto ją podejmuje"><strong>Ty.</strong> Agent pyta przed liczeniem</td>
+<td data-l="W naszym przykładzie">Ile osób obdzwonimy? Czy wolno użyć wieku?</td>
+</tr>
+<tr>
+<td><span class="lit">A</span></td>
+<td data-l="Jaka to decyzja">Cała reszta</td>
+<td data-l="Kto ją podejmuje"><strong>Agent.</strong> Wybiera i pisze, co wybrał</td>
+<td data-l="W naszym przykładzie">Ustawienia modelu, wykresy</td>
+</tr>
+</tbody>
+</table>
+<p>Zasady dla P i A zapisujesz w SKILL.md. S trafia do skryptu, bo program nie zapomni, że ma się zatrzymać. Może go najwyżej zmienić człowiek albo agent, więc zapisz w skillu, że skryptów się nie rusza.</p>
+<p><strong>Notebook i funkcje nie idą do kosza.</strong> Z funkcji powstają skrypty, a notebook dalej jest dobrym miejscem, żeby oglądać dane i pokazać tok myślenia. Można je nawet połączyć: marimo pair to skill, dzięki któremu agent pracuje z Tobą w otwartym notebooku.<sup><a id="r11-1" href="#z11" aria-label="Źródło 11">[11]</a></sup></p>
+<h2 id="zrob">5. Zrób to ze swoim notebookiem</h2>
+<p><strong>Krok 1. Znajdź decyzje.</strong> Wklej to agentowi razem z notebookiem:</p>
+<div class="prompt"><b>Wklej do agenta razem z notebookiem<button data-copy="k1">Kopiuj</button></b><div id="k1"><p>Przeczytaj ten notebook i moduł z funkcjami. Niczego nie zmieniaj i nie uruchamiaj. Wypisz w tabeli 5 decyzji, które najmocniej mogą zmienić wynik: co pominięto albo zostawiono, jak podzielono dane, co i jak mierzymy, jakie liczby wpisano na stałe.</p>
+<p>Przy każdej podaj: komórkę albo funkcję, inną rozsądną możliwość i co pójdzie źle bez komunikatu o błędzie, gdy zmienią się dane. W kolumnie „powód” wpisz tylko to, co jest napisane w notebooku. Jeśli nic nie ma, wpisz „brak”.</p>
+<p>Nie mów, którą możliwość wolisz.</p></div></div>
+<p>Ostatnie zdanie jest celowe. Najpierw Twoje zdanie, potem zdanie agenta.</p>
+<p><strong>Krok 2. Uzupełnij powody.</strong> Znasz je Ty, agent może je tylko zgadywać.</p>
+<p><strong>Krok 3. Wpisz literę.</strong> Pytaj po kolei, pierwsze „tak” wygrywa:</p>
+<ol>
+<li>Czy znasz powód i będzie on taki sam przy każdym następnym pliku? <span class="lit">S</span></li>
+<li>Czy zmienia, co mierzymy, kogo dotyczy wynik albo czy wolno użyć danych? <span class="lit">P</span></li>
+<li>Jeśli dwa razy „nie”: <span class="lit">A</span></li>
+</ol>
+<p>Dla notebooka z bankiem wyszłoby tak:</p>
+<table>
+<thead>
+<tr>
+<th>Decyzja</th>
+<th>Powód</th>
+<th>Litera</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bez <code>duration</code></td>
+<td data-l="Powód">Przed telefonem jej nie znamy</td>
+<td data-l="Litera"><span class="lit">S</span></td>
+</tr>
+<tr>
+<td>Test na najnowszych telefonach</td>
+<td data-l="Powód">Sprawdzamy, czy metoda działa na przyszłość</td>
+<td data-l="Litera"><span class="lit">S</span></td>
+</tr>
+<tr>
+<td>-1 to brak kontaktu</td>
+<td data-l="Powód">Brak. W nowym pliku może być inaczej</td>
+<td data-l="Litera"><span class="lit">P</span></td>
+</tr>
+<tr>
+<td>Miesiąc rozmowy zostaje</td>
+<td data-l="Powód">Brak. Bez niego wynik spada do średniej</td>
+<td data-l="Litera"><span class="lit">P</span></td>
+</tr>
+<tr>
+<td>500 osób</td>
+<td data-l="Powód">Tyle zdąży zespół, w każdej kampanii może być inaczej</td>
+<td data-l="Litera"><span class="lit">P</span></td>
+</tr>
+<tr>
+<td>Wiek i zawód w modelu</td>
+<td data-l="Powód">Brak. Trzeba zapytać, czy wolno</td>
+<td data-l="Litera"><span class="lit">P</span></td>
+</tr>
+<tr>
+<td>Ustawienia modelu</td>
+<td data-l="Powód">Łatwo je sprawdzić i cofnąć</td>
+<td data-l="Litera"><span class="lit">A</span></td>
+</tr>
+</tbody>
+</table>
+<p>Gdy odpowiesz na P raz na zawsze, zmień literę na S. Na przykład: „miesiąca nie używamy, bo mówi, kiedy dzwonić, a nie do kogo”. Inaczej agent zapyta o to samo co miesiąc.</p>
+<p><strong>Krok 4. Zdecyduj, czy potrzebujesz skilla.</strong> To nasza rada, nie wynik badania. Zatrzymaj się przy pierwszym „tak”:</p>
+<table>
+<thead>
+<tr>
+<th>Pytanie</th>
+<th>Jeśli tak</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Robię to raz?</td>
+<td><strong>Notebook i dobra prośba</strong> z listą decyzji P</td>
+</tr>
+<tr>
+<td>Są prawie same S, a resztę mogę ustawić raz na stałe?</td>
+<td><strong>Skrypt</strong></td>
+</tr>
+<tr>
+<td>Robię to tylko ja i będę pamiętać o wklejeniu prośby?</td>
+<td><strong>Zapisana prośba</strong> w pliku obok notebooka</td>
+</tr>
+<tr>
+<td>Wszędzie „nie”?</td>
+<td><strong>Skill</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Zapisana prośba to pierwszy krok do skilla. Folder ze SKILL.md dodaje to, że agent może sięgnąć po niego sam, skrypty leżą obok, a poprawka jednej osoby trafia do całego zespołu. Jak go zbudować, pokazuje manual <a href="../../006-zbuduj-skill-do-analizy/artefakt/index.html">Zbuduj skill do analizy, którą powtarzasz</a>.</p>
+<div class="panel good" id="komentarz"><h3 style="margin-top:0">Podziel się jednym zdaniem w komentarzu</h3><p><strong>Jaka decyzja w Twoim notebooku nie ma zapisanego powodu?</strong> Bez nazw klientów i danych poufnych.</p>
+<p class="small">Przykład komentarza:</p>
+<div class="small"><p>Odcinam ostatni tydzień miesiąca. Nikt poza mną nie wie, że te dane przychodzą z opóźnieniem.</p></div></div>
+<h2 id="dalej">Dalej na własną rękę</h2>
+<p><strong>Zacznij tutaj:</strong> <a href="https://kajodata.com/analityk-danych/proces-analizy-z-ai/">Jak sprawdzać analizę AI i zbudować powtarzalny raport</a>, Kajo Rudziński (PL, 7 minut czytania i film). O jednym złączeniu tabel, które po cichu powiela przychód.</p>
+<ul>
+<li><strong>Materiały twórców narzędzi:</strong> <a href="https://docs.marimo.io/guides/generate_with_ai/marimo_pair/">marimo pair</a>, agent i człowiek w jednym notebooku (EN). <a href="https://learn.chatgpt.com/use-cases/datasets-and-reports">Analyze datasets and ship reports</a>, analiza krok po kroku od OpenAI (EN).</li>
+<li><strong>Kurs:</strong> <a href="https://www.deeplearning.ai/short-courses/agent-skills-with-anthropic/">Agent Skills with Anthropic</a>, DeepLearning.AI (EN, 2 godziny 19 minut). Jeden z budowanych skilli analizuje szeregi czasowe.</li>
+<li><strong>Podcast po polsku:</strong> <a href="https://podtail.com/podcast/kajodata-analiza-danych-dla-ka-dego/">KajoData</a>, odcinek „Jak analizować dane z AI? Mój proces krok po kroku” (20 października 2026, 20 minut).</li>
+<li><strong>Podcast po angielsku:</strong> <a href="https://agentsandengineers.com/episodes/0017-agentic-data-science-in-a-reproducible-marimo-notebook/">Agentic Data Science in a Reproducible Marimo Notebook</a>, Eric Ma odtwarza z agentem analizę z artykułu (58 minut).</li>
+<li><strong>Wywiad:</strong> <a href="https://hugobowne.substack.com/p/the-agentic-data-science-research">The Future of Agentic Data Science</a>, Thomas Wiecki o tym, co wkłada do skilla: to, co umie sprawdzić (EN, około 65 minut, są notatki).</li>
+<li><strong>Debata:</strong> <a href="https://atlan.com/great-data-debate-2026/">The Great Data Debate 2026</a>, pierwsza część o tym, czy agenci zastąpią dashboardy (EN, 45 minut). Organizator sprzedaje narzędzia do danych.</li>
+<li><strong>Druga strona sporu:</strong> <a href="https://dev.to/ablx/dont-write-skills-write-scripts-k3m">Don't write skills, write scripts</a>, wpis programisty (EN).</li>
+<li><strong>Do dłuższego czytania:</strong> <a href="https://www.oreilly.com/radar/the-agentic-data-science-playbook/">The Agentic Data Science Playbook</a>, z przykładem, w którym uczciwy test obniżył wynik modelu z 0,87 do 0,70 (EN). <a href="https://reproducible.cs.princeton.edu/">Leakage and the Reproducibility Crisis</a>, o cechach takich jak nasze <code>duration</code> w setkach prac naukowych (EN).</li>
+</ul>
+<h2 id="zrodla">Źródła</h2>
+<ol class="src">
+<li id="z1">Moro, Rita, Cortez, <a href="https://archive.ics.uci.edu/dataset/222/bank+marketing">Bank Marketing</a>, UCI Machine Learning Repository, licencja CC BY 4.0. Limit 500 telefonów wymyśliliśmy, a rok odtworzyliśmy z kolejności miesięcy. Wyniki z części 2 to własny pomiar z 23.12.2026: jedno uruchomienie na wariant, reszta bez zmian, średnia zgód w teście z 2008 roku to 6,0%. <a class="back" href="#r1-1" aria-label="Wróć do tekstu, miejsce 1">↩</a> <a class="back" href="#r1-2" aria-label="Wróć do tekstu, miejsce 2">↩</a></li>
+<li id="z2">Rule, Tabard, Hollan, 2018, <a href="https://par.nsf.gov/servlets/purl/10064423">Exploration and Explanation in Computational Notebooks</a>. Badanie: 1,23 miliona notebooków z GitHuba, dane sprzed 2018 roku. <a class="back" href="#r2-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+<li id="z3">Silberzahn i in., 2018, <a href="https://doi.org/10.1177/2515245917747646">Many Analysts, One Data Set</a>. Badanie: 29 zespołów, 61 osób. <a class="back" href="#r3-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+<li id="z4">Bertran, Fogliato, Wu, 2026, <a href="https://arxiv.org/abs/2602.18710">Many AI Analysts, One Dataset</a>. Badanie: 4946 analiz, część z rolami celowo skrajnymi, żeby wywołać różnice. <a class="back" href="#r4-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+<li id="z5">Li, Huang, Wang, 2026, <a href="https://arxiv.org/abs/2612.24662">DataAmbigBench</a>. Badanie: pięć mniejszych modeli, niejednoznaczność wprowadzona celowo. Modele nie mogły zadawać pytań. <a class="back" href="#r5-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+<li id="z6">Herdağdelen, Joren, Tamkin, 2026, <a href="https://www.anthropic.com/research/agents-judgment-calls">How AI agents shape experts' judgment calls</a>. Badanie dostawcy (Anthropic): 50 osób w głównej analizie, jedno zadanie. <a class="back" href="#r6-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+<li id="z7">Własna próba, 23.12.2026: 15 rozmów z Claude w Claude Code. Zaplanował ją, przeprowadził i ocenił agent AI, który grał też użytkownika. <a href="nasza-proba.html">Opis i zastrzeżenia</a>. <a class="back" href="#r7-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+<li id="z8">Harizam, Adzhan, 2026, <a href="https://arxiv.org/abs/2612.09551">I Told You Not To</a>. Badanie: głównie jeden otwarty model. Warunki różniły się nie tylko miejscem zasady. <a class="back" href="#r8-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+<li id="z9">Chen, 2026, <a href="https://arxiv.org/abs/2606.22528">Governance Decay</a>. Badanie: 1323 próby w symulacji, z bardzo ciasnym limitem pamięci. Po streszczeniu rozmowy zasady łamano w 30% prób, wcześniej ani razu. <a class="back" href="#r9-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+<li id="z10">Gloaguen i in., 2026, <a href="https://arxiv.org/abs/2602.11988">Evaluating AGENTS.md</a>. Badanie: naprawianie błędów w kodzie w Pythonie, a nie analiza danych. Skuteczność wzrosła średnio o 2,4%. <a class="back" href="#r10-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+<li id="z11">marimo, <a href="https://docs.marimo.io/guides/generate_with_ai/marimo_pair/">marimo pair</a>. Dokumentacja producenta, sami nie próbowaliśmy. <a class="back" href="#r11-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+</ol>
+</main>
+<nav aria-label="Na tej stronie"><b>Na tej stronie</b><a href="#decyzje">1. Ile decyzji widzisz w tym kodzie?</a><a href="#zmiana">2. Czy te decyzje coś zmieniają?</a><a href="#rozmowy">3. Trzy rozmowy o tych samych danych</a><a href="#zostalo">Co zostało po zamknięciu pierwszej rozmowy</a><a href="#zasada">4. Czy zapisana zasada wystarczy?</a><a href="#zrob">5. Zrób to ze swoim notebookiem</a><a href="#dalej">Dalej na własną rękę</a><a href="#zrodla">Źródła</a></nav>
+</div>
+<script>{
+const $=i=>document.getElementById(i);
+for(const b of document.querySelectorAll('[data-copy]'))b.addEventListener('click',async()=>{
+  const e=$(b.dataset.copy),old=b.textContent;
+  try{await navigator.clipboard.writeText(e.innerText.trim());b.textContent='Skopiowane'}
+  catch{getSelection().selectAllChildren(e);b.textContent='Zaznaczone, naciśnij Ctrl+C'}
+  setTimeout(()=>b.textContent=old,2500)});
+const open=()=>{const d=$(location.hash.slice(1))?.closest('details');if(d){d.open=true;$(location.hash.slice(1)).scrollIntoView({block:'center'})}};
+addEventListener('hashchange',open);open();
+addEventListener('beforeprint',()=>document.querySelectorAll('details').forEach(d=>d.open=true));
+}</script>
+</body>
+</html>
