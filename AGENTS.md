@@ -15,6 +15,8 @@ Od 23 grudnia 2026 nowa praca zaczyna się od pytania, a nie od modułu ani prez
 3. **Scenariusz:** pełna treść, krytyka w czystym kontekście, poprawki. Akceptuje trener.
 4. **Materiał:** dopiero z zaakceptowanego scenariusza. Domyślnie prosta strona HTML z elementów, które mają odpowiednik w Confluence.
 
+**Przykłady:** lekki przykład z codzienności (jak cukiernia w 001 i 002) pasuje do materiałów na start, ale nie wracamy do niego bez końca. Każdy materiał dostaje nowy kontekst, najlepiej wzięty z kart i stron tematów w `wiedza/`: prawdziwy przypadek, wynik badania, dane. W materiałach dla zaawansowanych i ekspertów bez lekkich metafor: konkret z ich dziedziny, który pokazuje fachowość. Tych samych pozycji w „Dalej na własną rękę” nie powtarzamy w kolejnych materiałach, jeśli da się tego uniknąć.
+
 Moduły w `moduly/` są mapą tematów i zapasem treści. Kick-off 00 jest zamrożony na v11. Skille poniżej opisują jeszcze pracę z modułami; dostosujemy je po pilotażu 001.
 
 ## Skille
