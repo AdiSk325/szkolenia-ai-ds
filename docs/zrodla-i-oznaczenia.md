@@ -8,6 +8,9 @@ Każde twierdzenie z liczbą albo nazwiskiem ma na slajdzie oznaczenie rodzaju �
 | **raport** | Opracowanie firmy, konsultingu lub dostawcy, często ankietowe | Raporty Microsoft Work Trend Index, raporty firm doradczych | „Raport dostawcy podaje…”, z zaznaczeniem, kto go zlecił |
 | **doniesienie** | News, wpis na blogu, wypowiedź, notatka wewnętrzna firmy | Notatka prezesa Shopify (2025), zmiany w Duolingo | „Według doniesień…”, bez uogólniania |
 | **dokumentacja** | Oficjalna dokumentacja lub informacja produktowa | Dokumentacja VS Code, Databricks, Microsoft Learn | Fakty o funkcjach narzędzia; sprawdzamy przed każdą edycją |
+| **praktyk** | Doświadczenie osoby, która robi to na co dzień: wpis, film, wystąpienie | Film ArjanCodes o przejściu na T3 Code | „Z doświadczenia…”, z nazwiskiem i kontekstem, nigdy jako dowód ogólny |
+| **benchmark** | Test modeli na ustalonym zestawie zadań | OneRuler, 26 języków | Co dokładnie mierzy i czego nie mierzy |
+| **konkurs** | Wynik zawodów z regułami i oceną | Konkurs programistyczny albo matematyczny | Na jakich zasadach i z jaką pomocą |
 | **własny pomiar** | To, co zmierzyliśmy sami, na naszych zadaniach | Test #hashtagów na 10 próbach, czas zadania kotwicy | „Sprawdziłem na 10 próbach…”, z liczbą prób |
 
 ## Zasady

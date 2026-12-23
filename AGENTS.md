@@ -6,6 +6,17 @@ Instrukcje dla agentów AI pracujących w tym repo (Claude Code, Codex, Gemini C
 
 Repozytorium trenera: cykl 13 szkoleń o AI dla pracowników korporacji, po polsku: 30-minutowy kick-off dla wszystkich, wspólny rdzeń i ścieżki (Chapter Leader, Product Owner, twórcy, dane). Mapa: [README.md](README.md) i [docs/mapa-programu.md](docs/mapa-programu.md). Źródłem prawdy są pliki Markdown w repo; eksporty (PDF, HTML, pptx) robimy z nich.
 
+## Od pytania do materiału
+
+Od 23 grudnia 2026 nowa praca zaczyna się od pytania, a nie od modułu ani prezentacji:
+
+1. **Wiedza:** najpierw [wiedza/](wiedza/README.md), potem sieć. Każde źródło dostaje kartę, a temat stronę syntezy. Cudzych tekstów nie wkładamy do repo, bo jest publiczne.
+2. **Forma:** karta w [materialy/](materialy/README.md) z propozycją formy i alternatywą. Decyduje trener.
+3. **Scenariusz:** pełna treść, krytyka w czystym kontekście, poprawki. Akceptuje trener.
+4. **Materiał:** dopiero z zaakceptowanego scenariusza. Domyślnie prosta strona HTML z elementów, które mają odpowiednik w Confluence.
+
+Moduły w `moduly/` są mapą tematów i zapasem treści. Kick-off 00 jest zamrożony na v11. Skille poniżej opisują jeszcze pracę z modułami; dostosujemy je po pilotażu 001.
+
 ## Skille
 
 Praca nad materiałami idzie przez skille w [.agents/skills/](.agents/skills/) (standard Agent Skills; `.claude/skills` to dowiązanie do tego samego katalogu). Architektura i to, jak skille się łączą: [.agents/skills/README.md](.agents/skills/README.md).
@@ -34,6 +45,8 @@ moduly/NN-nazwa/
 ├── cwiczenia/cw-NN-*.md jedno ćwiczenie na plik (szablon: szablony/cwiczenie.md)
 ├── materialy/zrodla.md  karta źródeł; handouty, benchmark.md
 └── przeglady/           raporty audytora i krytyków (RRRR-MM-DD-<skill>.md)
+wiedza/                  baza wiedzy: karty źródeł, strony tematów, indeks.csv
+materialy/NNN-nazwa/     jedno pytanie: karta, scenariusz, przeglądy, artefakt
 one-pagery/              opisy szkoleń i ścieżek dla uczestników
 docs/                    zasady, kryteria, słownik, pytania otwarte
 .agents/skills/          skille projektu
@@ -45,6 +58,7 @@ docs/                    zasady, kryteria, słownik, pytania otwarte
 python .agents/skills/audytor-materialow/scripts/audyt.py --stan          # stan wszystkich modułów
 python .agents/skills/audytor-materialow/scripts/audyt.py --modul 01      # audyt modułu
 python .agents/skills/audytor-materialow/scripts/audyt.py --zrodla        # źródła do weryfikacji
+python wiedza/skrypty/indeks.py                                            # indeks bazy wiedzy (--sprawdz, --do-sprawdzenia)
 python .github/scripts/sprawdz_skille.py                                   # kontrola skilli (też w CI)
 ```
 

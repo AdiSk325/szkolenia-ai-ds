@@ -23,6 +23,8 @@ jobs:
         run: |
           python .agents/skills/tworca-pptx/scripts/buduj_pptx.py .agents/skills/tworca-pptx/assets/przyklad-talii.yaml -o /tmp/przyklad.pptx
           python .agents/skills/tworca-pptx/scripts/sprawdz_pptx.py /tmp/przyklad.pptx
+      - name: Baza wiedzy (karty, linki tematów, aktualny indeks)
+        run: python wiedza/skrypty/indeks.py --sprawdz
       - name: Stan cyklu (informacyjnie)
         run: |
           python .agents/skills/audytor-materialow/scripts/audyt.py --stan >> "$GITHUB_STEP_SUMMARY"

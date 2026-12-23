@@ -1,0 +1,18 @@
+# Materiały
+
+Jedno pytanie, jeden folder, jedna bieżąca wersja. Starsze wersje są w historii gita.
+
+| Plik | Co zawiera |
+| --- | --- |
+| `karta.md` | Pytanie, odbiorca, efekt, forma i powód jej wyboru |
+| `wiedza.md` | Tezy wybrane z [bazy wiedzy](../wiedza/README.md) i luki |
+| `scenariusz.md` | Pełna treść ze statusem: szkic, po krytyce, zaakceptowany |
+| `przeglady/` | Raporty krytyków |
+| `artefakt/` | Gotowy materiał. Powstaje dopiero z zaakceptowanego scenariusza |
+| `pytania-do-agenta-firmowego.md` | O co zapytać firmowego agenta AI, aby dostosować materiał w środowisku służbowym. Dodajemy, gdy coś zależy od firmy |
+
+Trener decyduje trzy razy: o formie, o scenariuszu i przy odbiorze materiału.
+
+| Nr | Pytanie | Etap |
+| --- | --- | --- |
+| 001 | [Jak w praktyce napisać dobrego prompta i co to znaczy go poprawiać?](001-dobry-prompt/karta.md) | Forma do decyzji |
