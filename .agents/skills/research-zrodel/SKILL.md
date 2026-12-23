@@ -1,11 +1,11 @@
 ---
 name: research-zrodel
-description: "Szuka w internecie źródeł do szkoleń AI (badania, raporty, dokumentacja narzędzi) i przeglądów istniejących szkoleń na dany temat, prowadzi bibliotekę bezpłatnych materiałów „Dalej na własną rękę” (materiały dostawców, kursy, podcasty, wywiady, debaty, PL i EN), a przed każdą edycją weryfikuje fakty i źródła już użyte w module. Każde źródło dostaje oznaczenie (badanie, badanie dostawcy, raport, doniesienie, dokumentacja, własny pomiar), zastrzeżenie i datę sprawdzenia. Użyj, gdy trzeba znaleźć dowód do tezy, sprawdzić liczbę, cytat albo funkcję narzędzia, porównać się z innymi szkoleniami albo odświeżyć materialy/zrodla.md. Nie używaj do pisania treści slajdów."
+description: "Szuka w internecie źródeł do modułów szkoleń AI z moduly/ (badania, raporty, dokumentacja narzędzi) i przeglądów istniejących szkoleń na dany temat, prowadzi bibliotekę bezpłatnych materiałów „Dalej na własną rękę” (materiały dostawców, kursy, podcasty, wywiady, debaty, PL i EN), a przed każdą edycją weryfikuje fakty i źródła już użyte w module. Każde źródło dostaje oznaczenie (badanie, badanie dostawcy, raport, doniesienie, dokumentacja, własny pomiar), zastrzeżenie i datę sprawdzenia. Użyj, gdy trzeba znaleźć dowód do tezy, sprawdzić liczbę, cytat albo funkcję narzędzia, porównać się z innymi szkoleniami albo odświeżyć materialy/zrodla.md. Nie używaj do pisania treści slajdów ani do budowania wiedzy pod materiał z materialy/, transkrypcji i banku przykładów (bibliotekarz)."
 license: Proprietary
 metadata:
   projekt: szkolenia-ai-ds
   rola: wykonawca
-  wersja: "1.1"
+  wersja: "1.2"
 ---
 
 # Research i weryfikacja źródeł

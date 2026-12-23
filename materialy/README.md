@@ -8,8 +8,11 @@ Jedno pytanie, jeden folder, jedna bieżąca wersja. Starsze wersje są w histor
 | `wiedza.md` | Tezy wybrane z [bazy wiedzy](../wiedza/README.md) i luki |
 | `scenariusz.md` | Pełna treść ze statusem: szkic, po krytyce, zaakceptowany |
 | `przeglady/` | Raporty krytyków |
+| `strona.md` | Treść scenariusza w składni, z której [budowniczy stron](../.agents/skills/budowniczy-stron/SKILL.md) składa stronę |
 | `artefakt/` | Gotowy materiał. Powstaje dopiero z zaakceptowanego scenariusza |
 | `pytania-do-agenta-firmowego.md` | O co zapytać firmowego agenta AI, aby dostosować materiał w środowisku służbowym. Dodajemy, gdy coś zależy od firmy |
+
+[rejestr.csv](rejestr.csv) zapisuje, czym różnią się materiały: formą, otwarciem, światem przykładu, zadaniem czytelnika i układem. Nowy pomysł porównujemy z nim, zanim trafi do trenera.
 
 Trener decyduje trzy razy: o formie, o scenariuszu i przy odbiorze materiału.
 

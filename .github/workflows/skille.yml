@@ -14,7 +14,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Zależności
-        run: pip install skills-ref python-pptx pyyaml
+        run: pip install skills-ref python-pptx pyyaml markdown
       - name: Specyfikacja Agent Skills (agentskills validate)
         run: for d in .agents/skills/*/; do agentskills validate "$d"; done
       - name: Struktura, linki i evals skilli
@@ -24,7 +24,13 @@ jobs:
           python .agents/skills/tworca-pptx/scripts/buduj_pptx.py .agents/skills/tworca-pptx/assets/przyklad-talii.yaml -o /tmp/przyklad.pptx
           python .agents/skills/tworca-pptx/scripts/sprawdz_pptx.py /tmp/przyklad.pptx
       - name: Baza wiedzy (karty, linki tematów, aktualny indeks)
-        run: python wiedza/skrypty/indeks.py --sprawdz
+        run: |
+          python wiedza/skrypty/indeks.py --sprawdz
+          python wiedza/skrypty/bank.py --sprawdz
+      - name: Rejestr materiałów i budowa stron w każdym układzie
+        run: |
+          python .agents/skills/dobor-formy/scripts/porownaj.py --sprawdz
+          for f in .agents/skills/budowniczy-stron/assets/przyklady/*.md; do python .agents/skills/budowniczy-stron/scripts/buduj.py "$f" -o "/tmp/galeria/$(basename "$f" .md).html"; done
       - name: Stan cyklu (informacyjnie)
         run: |
           python .agents/skills/audytor-materialow/scripts/audyt.py --stan >> "$GITHUB_STEP_SUMMARY"

@@ -12,10 +12,12 @@ Repo jest publiczne. Nie trafiają do niego cudze teksty, dane firmowe ani wersj
 
 Od 23 grudnia 2026 nowa praca zaczyna się od pytania, a nie od modułu ani prezentacji:
 
-1. **Wiedza:** najpierw [wiedza/](wiedza/README.md), potem sieć. Każde źródło dostaje kartę, a temat stronę syntezy. Cudzych tekstów nie wkładamy do repo, bo jest publiczne.
-2. **Forma:** karta w [materialy/](materialy/README.md) z propozycją formy i alternatywą. Decyduje trener.
-3. **Scenariusz:** pełna treść, krytyka w czystym kontekście, poprawki. Akceptuje trener.
-4. **Materiał:** dopiero z zaakceptowanego scenariusza. Domyślnie prosta strona HTML z elementów, które mają odpowiednik w Confluence. Prezentacja PPTX tylko wtedy, gdy pasuje do zadania; lekki test albo ankieta HTML, gdy się przyda.
+Całość prowadzi `orkiestrator-szkolen` (potok G), a kroki mają własne skille.
+
+1. **Wiedza** (`bibliotekarz`): najpierw [wiedza/](wiedza/README.md), potem sieć. Każde źródło dostaje kartę, a temat stronę syntezy. Najciekawsze rozmowy czytamy w transkrypcji, w całości. Badania w PDF, 1–3 na temat, dopiero za zgodą trenera. Historie i analogie trafiają do [banku przykładów](wiedza/przyklady/README.md). Cudzych tekstów nie wkładamy do repo, bo jest publiczne.
+2. **Forma** (`dobor-formy`): trzy różne propozycje, sprawdzone z [rejestrem](materialy/rejestr.csv), żeby nowy materiał nie był kopią poprzednich. Decyduje trener. Wybór i odrzucone pomysły zapisuje karta w [materialy/](materialy/README.md).
+3. **Scenariusz:** pełna treść, krytyka w czystym kontekście (`krytyk-merytoryczny`, `krytyk-uczestnika`), poprawki. Akceptuje trener.
+4. **Materiał** (`budowniczy-stron`): dopiero z zaakceptowanego scenariusza. Domyślnie prosta strona HTML z elementów, które mają odpowiednik w Confluence. Prezentacja PPTX tylko wtedy, gdy pasuje do zadania; lekki test albo ankieta HTML, gdy się przyda.
 
 Nie przechodź do następnego kroku, dopóki poprzedni nie jest gotowy.
 
@@ -31,13 +33,13 @@ Moduły w `moduly/` (plan cyklu 13 szkoleń, [mapa](docs/mapa-programu.md)) są 
 
 ## Skille
 
-Większość skilli opisuje jeszcze pracę z modułami i prezentacjami. Przy materiale z `materialy/` prowadzą cztery kroki powyżej, a ze skilli bierz to, co pasuje (np. `research-zrodel`, `straznik-slownika`, `dobor-grafik`).
+Do materiałów z `materialy/` służą `bibliotekarz`, `dobor-formy`, `krytyk-merytoryczny`, `budowniczy-stron` i `krytyk-uczestnika`, a pomocniczo `straznik-slownika` i `dobor-grafik`. Pozostałe skille opisują pracę z modułami i prezentacjami.
 
 Praca nad modułami idzie przez skille w [.agents/skills/](.agents/skills/) (standard Agent Skills; `.claude/skills` to dowiązanie do tego samego katalogu). Architektura i to, jak skille się łączą: [.agents/skills/README.md](.agents/skills/README.md).
 
-- Prośba o cały moduł, jego edycję albo przegląd: zacznij od skilla `orkiestrator-szkolen`.
+- Nowe pytanie do materiału, prośba o cały moduł, jego edycję albo przegląd: zacznij od skilla `orkiestrator-szkolen`.
 - Wąska czynność (jedno źródło, jedno ćwiczenie, jeden pptx): użyj skilla wykonawczego wprost.
-- Oceniające skille (`audytor-materialow`, `krytyk-narracji`, `krytyk-uczestnika`, `krytyk-trenera`, `krytyk-wizualny`) uruchamiaj w czystym kontekście (subagent albo nowa sesja) i nie poprawiaj materiałów w tym samym kroku.
+- Oceniające skille (`krytyk-merytoryczny`, `audytor-materialow`, `krytyk-narracji`, `krytyk-uczestnika`, `krytyk-trenera`, `krytyk-wizualny`) uruchamiaj w czystym kontekście (subagent albo nowa sesja) i nie poprawiaj materiałów w tym samym kroku.
 
 ## Zasady, których nie łamiemy
 
@@ -59,7 +61,7 @@ moduly/NN-nazwa/
 ├── cwiczenia/cw-NN-*.md jedno ćwiczenie na plik (szablon: szablony/cwiczenie.md)
 ├── materialy/zrodla.md  karta źródeł; handouty, benchmark.md
 └── przeglady/           raporty audytora i krytyków (RRRR-MM-DD-<skill>.md)
-wiedza/                  baza wiedzy: karty źródeł, strony tematów, indeks.csv
+wiedza/                  baza wiedzy: karty źródeł, strony tematów, bank przykładów, indeks.csv
 materialy/NNN-nazwa/     jedno pytanie: karta, scenariusz, przeglądy, artefakt
 one-pagery/              opisy szkoleń i ścieżek dla uczestników
 docs/                    zasady, kryteria, słownik, pytania otwarte
@@ -73,10 +75,12 @@ python .agents/skills/audytor-materialow/scripts/audyt.py --stan          # stan
 python .agents/skills/audytor-materialow/scripts/audyt.py --modul 01      # audyt modułu
 python .agents/skills/audytor-materialow/scripts/audyt.py --zrodla        # źródła do weryfikacji
 python wiedza/skrypty/indeks.py                                            # indeks bazy wiedzy (--sprawdz, --do-sprawdzenia)
+python wiedza/skrypty/bank.py --wolne                                      # przykłady i analogie jeszcze nieużyte
+python .agents/skills/dobor-formy/scripts/porownaj.py --historia           # czym różniły się dotychczasowe materiały
 python .github/scripts/sprawdz_skille.py                                   # kontrola skilli (też w CI)
 ```
 
-Python 3.9+. Skrypt pptx potrzebuje `pip install python-pptx pyyaml`; PDF materiału po szkoleniu (`szablony/styl/po_szkoleniu_pdf.py`) potrzebuje `pip install markdown`; kontaktówka talii potrzebuje Pillow i Node z Playwright.
+Python 3.9+. Skrypt pptx potrzebuje `pip install python-pptx pyyaml`; PDF materiału po szkoleniu (`szablony/styl/po_szkoleniu_pdf.py`) i strony z `budowniczy-stron` potrzebują `pip install markdown`; kontaktówka talii potrzebuje Pillow i Node z Playwright.
 
 ## Git
 

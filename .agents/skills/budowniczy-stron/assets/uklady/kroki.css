@@ -1,0 +1,13 @@
+/* kroki: wielkie numery i pionowa linia pracy. Spis kroków po lewej, bo czytelnik wraca do strony. */
+:root{--akcent:light-dark(#0b6b4f,#6fd3ad);--akcent-tlo:light-dark(#e6f4ee,#17332a)}
+@media(min-width:1100px){.strona{max-width:1120px;display:grid;grid-template-columns:250px minmax(0,780px);gap:0 64px}
+main{grid-column:2;grid-row:1}
+nav{grid-column:1;grid-row:1;position:sticky;top:32px;align-self:start}
+nav a{border-top:1px solid var(--linia);padding:10px 0}}
+.krok{position:relative;border-top:1px solid var(--linia);padding:34px 0 40px}
+.krok h2{margin:0 0 16px;font-size:28px;display:flex;gap:18px;align-items:baseline}
+.krok .nr{font-size:58px;font-weight:800;line-height:.8;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.krok .panel{background:none;border:0;border-left:5px solid var(--akcent);border-radius:0;padding:4px 0 4px 18px}
+.rdzen{border:0;background:var(--akcent-tlo);border-radius:0}
+@media(min-width:700px){.krok>:not(h2){margin-left:56px}}
+@media(max-width:699px){.krok h2{font-size:24px;gap:14px}.krok .nr{font-size:44px}}
