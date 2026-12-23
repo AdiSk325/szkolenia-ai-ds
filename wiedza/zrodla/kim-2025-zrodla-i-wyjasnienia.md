@@ -20,7 +20,7 @@ surowka: "szkolenia-ai/baza-wiedzy/surowka/2502.08554.pdf"
 
 - Eksperyment z 308 osobami i odpowiedziami ChatGPT-4o na trudne pytania faktograficzne. Gdy odpowiedź była błędna i bez wyjaśnienia, zgadzało się z nią 78,2% osób; gdy miała podane źródła, 68,2%.
 - Samo wyjaśnienie zwiększa zgodę z odpowiedzią, także błędną: przy błędnej odpowiedzi z wyjaśnieniem trafność spadła z 21,8% do 17,2%.
-- Gdy wyjaśnienie błędnej odpowiedzi było wewnętrznie sprzeczne, zgadzało się z nią 69,7% osób, a gdy było spójne, 83,3%.
+- Gdy wyjaśnienie błędnej odpowiedzi było wewnętrznie sprzeczne, zgadzało się z nią 69,7% osób, a gdy było spójne, 83,3%. To porównanie obejmuje też odpowiedzi ze źródłami.
 - W części z głośnym myśleniem uczestnicy zajrzeli do źródeł 30 razy i w 4 przypadkach mimo to zostali przy błędnej odpowiedzi AI.
 
 ## Czego nie mówi

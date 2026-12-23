@@ -54,6 +54,7 @@ Oznaczenia w kolumnie „Język”: **PL**, **EN**, **PL/EN** (interfejs po pols
 | MO-P5 | [Latent Space: The AI Engineer Podcast](https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast-codegen-agents/id1674008350) | Latent Space | EN | cotygodniowy, techniczny | 06, 07, 11 | Dla inżynierów; dużo żargonu i startupów | 2026-12-13 |
 | MO-P6 | [AI and the Future of Product Ownership](https://www.scrum.org/resources/ai-and-future-product-ownership) | Scrum.org Community Podcast | EN | odcinek, 40 min, 10.09.2025 | 12 | Organizacja sprzedaje też płatne kursy dla PO; ten odcinek jest otwarty | 2026-12-13 |
 | MO-P7 | [Google DeepMind: The Podcast](https://podcasts.apple.com/podcast/id1476316441) | Hannah Fry, Google DeepMind | EN | rozmowy z badaczami; ostatni odcinek 3.12.2026 | 01, 11 | Podcast dostawcy o własnych badaniach; prowadząca to matematyczka i popularyzatorka nauki, pyta konkretnie | 2026-12-14 |
+| MO-P8 | [Deep Background: Using AI as a Co-Reasoning Partner](https://teachinginhighered.com/podcast/deep-background-using-ai-as-a-co-reasoning-partner-with-mike-caulfield/) | Teaching in Higher Ed, Mike Caulfield | EN | odcinek, ok. 47 min, 2.10.2025 | 01, 02 | O sprawdzaniu faktów z pomocą AI; przykłady ze szkół wyższych. Sprawdziliśmy opis, nie nagranie | 2026-12-23 |
 
 ## 4. Wywiady i rozmowy
 
@@ -84,6 +85,7 @@ Oznaczenia w kolumnie „Język”: **PL**, **EN**, **PL/EN** (interfejs po pols
 | MO-B1 | [The Hopkins Forum: Will AI Make Work Obsolete?](https://opentodebate.substack.com/p/the-hopkins-forum-will-ai-make-work) | Open to Debate (dawniej Intelligence Squared U.S.) | EN | debata oksfordzka, 25.02.2026 (Yang i Johnson przeciw Hughesowi i Chowdhury) | 00, 05, 12 | Perspektywa rynku pracy w USA; wynik głosowania sali to nie dowód | 2026-12-13 |
 | MO-B2 | [Czy sztuczna inteligencja pomoże Polsce? (A. Dragan, A. Przegalińska, A. Suchwałko)](https://www.youtube.com/watch?v=xioRP0tHigU) | Kanał Otwarty, konferencja Upgrade'23 | PL | panel, ok. 55 min, 19.12.2023 | 00, 04, 05, 12 | Z 2023 r.; to panel z różnymi zdaniami, nie debata z głosowaniem | 2026-12-13 |
 | MO-B3 | [Open to Debate](https://podcasts.apple.com/lr/podcast/open-to-debate/id216713308) (np. „Should We Stop Trusting AI Agents with Our Information?”) | John Donvan | EN | cotygodniowe debaty, ok. 50 min | 04, 07 | Nie każdy odcinek dotyczy AI; wybierz tytuł z AI w nazwie | 2026-12-13 |
+| MO-B4 | [Should We Stop Trusting AI Agents with Our Information?](https://opentodebate.substack.com/p/transcript-should-we-stop-trusting) | Open to Debate (Whittaker i Chilson) | EN | debata z transkrypcją, listopad 2026 | 04, 07 | O agentach i prywatności, nie o trafności odpowiedzi | 2026-12-23 |
 
 ## 6. Artykuły i przewodniki (dodatkowo)
 
@@ -93,6 +95,7 @@ Oznaczenia w kolumnie „Język”: **PL**, **EN**, **PL/EN** (interfejs po pols
 | MO-A2 | [Terence Tao on AI in mathematics (and beyond)](https://teorth.github.io/tao-web/ai-views.html) | Terence Tao, strona własna | EN | żywe zestawienie poglądów z linkami do źródeł, aktualizacja 10.12.2026 | 00, 01, 03 | Strona sama mówi, że zestawienie przygotował asystent AI (Claude) z wypowiedzi Tao, a Tao je przejrzał i poprawił. Ma sekcję o powiązaniach autora z firmami AI | 2026-12-14 |
 | MO-A3 | [What's new](https://terrytao.wordpress.com/) | blog Terence'a Tao | EN | blog, wpisy co kilka dni (ostatni 13.12.2026) | 00, 03 | Większość wpisów to matematyka dla matematyków; wpisy o AI zbierają linki do wywiadów i wystąpień. Krótsze notatki Tao publikuje na [Mathstodon](https://mathstodon.xyz/@tao) | 2026-12-14 |
 | MO-A4 | [Andrzej Dragan o sekretach inteligencji modeli językowych. Czy AI myśli, czy tylko recytuje?](https://xyz.pl/andrzej-dragan-o-sekretach-inteligencji-modeli-jezykowych-czy-ai-mysli-czy-tylko-recytuje/) | XYZ, prof. Andrzej Dragan | PL | artykuł, ok. 10 min, 25.11.2025 | 01 | Wnioski z własnych prób autora (zagadki z wymyślonymi słowami), nie z badania; serwis zachęca do subskrypcji, tekst otwarty w dniu sprawdzenia | 2026-12-14 |
+| MO-A5 | [Czterej jeźdźcy AI-pokalipsy](https://pbiecek.github.io/files/Epic_Fails_delta_2026.pdf) | prof. Przemysław Biecek, „Delta” | PL | artykuł PDF | 00, 01 | Felieton o wybranych wpadkach z 2025 r., nie pomiar | 2026-12-23 |
 
 ## Ludzie, których warto śledzić
 

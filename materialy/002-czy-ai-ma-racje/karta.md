@@ -1,6 +1,6 @@
 # Karta materiału 002: czy AI ma rację?
 
-Status: **forma do wyboru przez Adriana**. Scenariusza jeszcze nie ma.
+Status: **forma wybrana: śledztwo ze ściągą** (Adrian, 2026-12-23). Scenariusz: [scenariusz.md](scenariusz.md)
 
 | | |
 | --- | --- |
@@ -10,7 +10,7 @@ Status: **forma do wyboru przez Adriana**. Scenariusza jeszcze nie ma.
 | Wiedza | [Strona tematu: sprawdzanie odpowiedzi](../../wiedza/tematy/sprawdzanie-odpowiedzi.md) |
 | Poza zakresem | Prywatność, bezpieczeństwo danych i przeciążenie. To osobne materiały |
 
-## Propozycja: śledztwo ze ściągą
+## Forma: śledztwo ze ściągą
 
 Czytelnik dostaje krótki dokument i jego streszczenie z AI, gotowe do wysłania. W streszczeniu są ukryte błędy. Najpierw szuka ich sam, potem odsłania rozwiązanie.
 
@@ -26,11 +26,12 @@ Czytelnik dostaje krótki dokument i jego streszczenie z AI, gotowe do wysłania
 
 **Ryzyko:** cała strona zależy od jakości jednego przykładu. Błędy nie mogą być ani oczywiste, ani niesprawiedliwe. Jeśli wstawimy je sami, strona powie to wprost.
 
-## Alternatywa: test „Ufasz czy sprawdzasz?”
+## Odrzucona alternatywa: test „Ufasz czy sprawdzasz?”
 
 Sześć krótkich odpowiedzi AI. Przy każdej czytelnik wybiera „wysyłam” albo „sprawdzam”, dostaje wyjaśnienie, a na końcu swój wynik i tę samą ściągę. Jest szybszy (kilka minut) i lżejszy, ale uczy głównie rozpoznawania sytuacji, a nie samego sprawdzania. Wymaga skryptu, więc w Confluence może nie działać.
 
 ## Czego jeszcze potrzebujemy
 
-- Dokumentu źródłowego i streszczenia do przykładu. Dokument będzie zmyślony; najpierw zobaczymy, jakie błędy AI robi w nim samo.
-- Świeżej rozmowy lub debaty po angielsku. Po polsku mamy [Radio Naukowe z września 2026](../../wiedza/zrodla/radio-naukowe-2026-biecek.md).
+- Próby w zwykłym czacie: wkleić notatkę Bartosza, poprosić o maila i zobaczyć, jakie błędy AI robi samo. W środowisku projektu nie dało się tego uczciwie sprawdzić, więc błędy w przykładzie wstawiliśmy sami.
+- Próby na 2–3 osobach: ile błędów znajdują i ile czasu im to zajmuje.
+- Przesłuchania rozmowy z [Radia Naukowego](../../wiedza/zrodla/radio-naukowe-2026-biecek.md), którą polecamy na początek. Znamy tylko jej opis.
