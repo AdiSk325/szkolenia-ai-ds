@@ -28,7 +28,7 @@ Na tym widać podział, o który chodzi:
 | Sposób liczenia miary | Jakie cechy zbudować |
 | Lista cech niedostępnych w chwili decyzji | Jak opowiedzieć wynik biznesowi |
 
-**Ryzyko:** zbiór jest znany, więc model może rozpoznać pułapkę bez pomocy. Przed scenariuszem 006 trzeba to sprawdzić; w razie czego zmienimy nazwy kolumn albo dodamy własną, wymyśloną regułę.
+**Sprawdzone 23.12:** mocny agent sam rozpoznaje pułapki w tym zbiorze ([próby](006-zbuduj-skill-do-analizy/proby/README.md)). Przykład pokazuje więc, kto i kiedy decyduje, a nie że agent bez skilla się pomyli. Materiał 005 powinien z tego wyjść.
 
 ## Zmiana roli: wątek całej serii
 

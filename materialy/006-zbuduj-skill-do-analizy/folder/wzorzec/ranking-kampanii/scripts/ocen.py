@@ -9,8 +9,11 @@ import sys
 from pathlib import Path
 
 import pandas as pd
+from sklearn.metrics import roc_auc_score
 
-PODEJRZANIE_DOBRZE = 3.0
+# Progi łapią tylko grube błędy. Główną ochroną jest opis kolumn w kolumny.csv.
+PODEJRZANY_ZYSK = 3.0
+PODEJRZANE_AUC = 0.75
 
 
 def main():
@@ -26,9 +29,12 @@ def main():
         sys.exit(f"STOP: --ile musi być między 1 a {len(klucz)}")
     lista = wyniki.merge(klucz, on="id").sort_values(["wynik", "id"], ascending=[False, True]).head(a.ile)
     srednia, trafienia = klucz["y"].mean(), lista["y"].mean()
+    pelne = wyniki.merge(klucz, on="id")
+    auc = roc_auc_score(pelne["y"], pelne["wynik"])
     print(f"Zgody w całym teście: {srednia:.1%}")
     print(f"Zgody wśród pierwszych {a.ile}: {trafienia:.1%}")
-    if srednia and trafienia / srednia > PODEJRZANIE_DOBRZE:
+    print(f"AUC: {auc:.2f} (0,5 = kolejność przypadkowa)")
+    if auc > PODEJRZANE_AUC or trafienia > PODEJRZANY_ZYSK * srednia:
         print("UWAGA: wynik podejrzanie dobry. Sprawdź, czy model nie zna czegoś, czego nie wiemy przed telefonem.")
 
 

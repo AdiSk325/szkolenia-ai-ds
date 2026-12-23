@@ -5,6 +5,7 @@
 | | Odsetek zgód |
 | --- | --- |
 | Wszyscy w teście | |
+| Pierwszych [ile] według prostej reguły | |
 | Pierwszych [ile] z listy | |
 
 ## Kogo jest na liście najwięcej
@@ -16,5 +17,7 @@
 [pytanie, odpowiedź, kto odpowiedział]
 
 ## Czego ten wynik nie mówi
+
+To sprawdzian na telefonach już wykonanych, a nie lista osób do obdzwonienia.
 
 [ograniczenia, w tym zmiany względem poprzednich danych]

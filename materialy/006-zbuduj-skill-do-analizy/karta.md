@@ -1,6 +1,6 @@
 # Karta materiału 006: zbuduj własny skill do analizy
 
-Status: **forma wybrana: manual, w którym wywiad prowadzi agent** (Adrian, 2026-12-23). Scenariusz w toku. Część [serii o skillach](../cykl-skille.md). Osobny manual, nie dodatek do 003.
+Status: **forma wybrana: manual, w którym wywiad prowadzi agent** (Adrian, 2026-12-23). Scenariusz po krytyce, do akceptacji: [scenariusz.md](scenariusz.md). [Folder z przykładem](folder/) i [próby](proby/README.md) są gotowe. Część [serii o skillach](../cykl-skille.md). Osobny manual, nie dodatek do 003.
 
 | | |
 | --- | --- |
@@ -37,8 +37,12 @@ Statyczna strona HTML z ośmioma krokami, folder do pobrania i jeden plik SKILL.
 
 Formularz z pytaniami, który składa z odpowiedzi SKILL.md i pozwala go pobrać. Bardziej interaktywny i zawsze taki sam, ale wymaga skryptu na stronie, który Confluence może zablokować. Uczy też wypełniania formularza, a nie rozmowy z agentem. Może powstać później jako dodatek.
 
-## Zanim powstanie scenariusz
+## Co już wiemy z prób
 
-1. Pobrać dane Bank Marketing i sprawdzić, czy agent sam zauważy pułapkę z kolumną `duration`. Jeśli tak, dodajemy regułę, której nie da się zgadnąć.
-2. Zbudować folder i przejść całą drogę samemu.
-3. Adrian przechodzi drogę w VS Code i wkleja zrzuty. Przejścia do Databricks nie sprawdzimy tutaj, bo nie mamy do niego dostępu.
+- Mocny agent sam zauważa typowe pułapki w danych. Skill daje co innego: pytania przed pracą, ten sam pomiar i zapisane decyzje.
+- Prosta reguła dorównuje modelowi, więc manual nie obiecuje lepszego wyniku.
+
+## Zanim powstanie strona
+
+1. Adrian akceptuje scenariusz.
+2. Adrian przechodzi drogę w VS Code i wkleja sześć zrzutów. Kroku z Databricks nie sprawdzimy tutaj, bo nie mamy do niego dostępu.
