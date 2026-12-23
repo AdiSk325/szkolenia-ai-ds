@@ -1,6 +1,6 @@
 # 00. Dlaczego (nie) AI?
 
-Konspekt trenera. Prezentacja v4: [PDF](slajdy/v4/prezentacja-v4.pdf), [HTML](slajdy/v4/prezentacja-v4.html), [notatki prowadzącego](slajdy/v4/notatki-prowadzacego-v4.md), wersja żywa https://claude.ai/artifact/BihSJ4pvzk3Ye53gnkyQrM.
+Konspekt trenera. Prezentacja v4: [PDF](https://github.com/AdiSk325/szkolenia-ai-ds/blob/fc5e684/moduly/00-dlaczego-nie-ai/slajdy/v4/prezentacja-v4.pdf), [HTML](https://github.com/AdiSk325/szkolenia-ai-ds/blob/fc5e684/moduly/00-dlaczego-nie-ai/slajdy/v4/prezentacja-v4.html), [notatki prowadzącego](https://github.com/AdiSk325/szkolenia-ai-ds/blob/fc5e684/moduly/00-dlaczego-nie-ai/slajdy/v4/notatki-prowadzacego-v4.md), wersja żywa https://claude.ai/artifact/BihSJ4pvzk3Ye53gnkyQrM.
 
 | | |
 | --- | --- |
@@ -110,13 +110,13 @@ Pojęcia, które padają w tym module. Wyjaśnienia i źródła w [słowniku](..
 ## Materiały
 
 - Plan slajdów: [slajdy/README.md](slajdy/README.md)
-- Prezentacja v4: [PDF](slajdy/v4/prezentacja-v4.pdf) · [HTML](slajdy/v4/prezentacja-v4.html) · [notatki](slajdy/v4/notatki-prowadzacego-v4.md) · [pliki źródłowe](slajdy/v4/zrodlo/)
+- Prezentacja v4: [PDF](https://github.com/AdiSk325/szkolenia-ai-ds/blob/fc5e684/moduly/00-dlaczego-nie-ai/slajdy/v4/prezentacja-v4.pdf) · [HTML](https://github.com/AdiSk325/szkolenia-ai-ds/blob/fc5e684/moduly/00-dlaczego-nie-ai/slajdy/v4/prezentacja-v4.html) · [notatki](https://github.com/AdiSk325/szkolenia-ai-ds/blob/fc5e684/moduly/00-dlaczego-nie-ai/slajdy/v4/notatki-prowadzacego-v4.md) · [pliki źródłowe](https://github.com/AdiSk325/szkolenia-ai-ds/tree/fc5e684/moduly/00-dlaczego-nie-ai/slajdy/v4/zrodlo)
 - Ćwiczenia: [cwiczenia/](cwiczenia/)
 - Źródła z oznaczeniami: [materialy/zrodla.md](materialy/zrodla.md)
 - Ściąga dla uczestnika: [materialy/sciaga-00.md](materialy/sciaga-00.md)
 - Notatka ćwiczeniowa (dane syntetyczne): [materialy/notatka-cwiczeniowa.md](materialy/notatka-cwiczeniowa.md)
 - Przeglądy: [przeglady/](przeglady/)
-- Archiwum: v3 w [slajdy/v3/](slajdy/v3/), v1 w [slajdy/archiwum-v1/](slajdy/archiwum-v1/); dokumenty robocze z Claude w [materialy/claude-docs/](materialy/claude-docs/) (stan na 12.12.2026)
+- Archiwum: v3 w [slajdy/v3/](https://github.com/AdiSk325/szkolenia-ai-ds/tree/fc5e684/moduly/00-dlaczego-nie-ai/slajdy/v3), v1 w [slajdy/archiwum-v1/](https://github.com/AdiSk325/szkolenia-ai-ds/tree/fc5e684/moduly/00-dlaczego-nie-ai/slajdy/archiwum-v1); dokumenty robocze z Claude w [materialy/claude-docs/](materialy/claude-docs/) (stan na 12.12.2026)
 
 ## Miejsce w cyklu
 

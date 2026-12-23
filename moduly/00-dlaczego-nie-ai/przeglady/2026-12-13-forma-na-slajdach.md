@@ -1,6 +1,6 @@
 # Forma na slajdach: 00. Dlaczego (nie) AI? (2026-12-13)
 
-Przegląd na prośbę właściciela: „Jeśli materiał ma być na 30 minut, to jest założenie formy dla trenera, niekoniecznie musi się pojawiać jawnie na slajdach. Slajdy mają wspierać w narracji, nie tłumaczyć wszystkiego od razu i mieszać treści szkolenia z jego formą.” Wynik: nowe kryteria S7 i S8, zmienione S1 i S6, zasada 12 w [zasadach projektowania](../../../docs/zasady-projektowania.md), wersja talii [v6](../slajdy/v6/).
+Przegląd na prośbę właściciela: „Jeśli materiał ma być na 30 minut, to jest założenie formy dla trenera, niekoniecznie musi się pojawiać jawnie na slajdach. Slajdy mają wspierać w narracji, nie tłumaczyć wszystkiego od razu i mieszać treści szkolenia z jego formą.” Wynik: nowe kryteria S7 i S8, zmienione S1 i S6, zasada 12 w [zasadach projektowania](../../../docs/zasady-projektowania.md), wersja talii [v6](https://github.com/AdiSk325/szkolenia-ai-ds/tree/fc5e684/moduly/00-dlaczego-nie-ai/slajdy/v6).
 
 Automat (`audyt.py`, nowy test S7) na v5: 5 z 8 slajdów głównych z formą na slajdzie. Na v6: 0.
 
