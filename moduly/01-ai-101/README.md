@@ -1,6 +1,6 @@
 # 01. AI 101: jak to działa i gdzie się myli
 
-Konspekt trenera. Prezentacja v4 (opowieść o teleturnieju, trzy animacje): [PDF](slajdy/v4/prezentacja-v4.pdf), [notatki prowadzącego](slajdy/v4/notatki-prowadzacego-v4.md), wersja żywa https://claude.ai/artifact/1Y2Txrak5hR6cncGhevgGa. Materiał dla uczestnika po szkoleniu: [po-szkoleniu.md](materialy/po-szkoleniu.md) ([PDF](materialy/po-szkoleniu.pdf)). Poprzednia wersja: [v3](slajdy/v3/).
+Konspekt trenera. Prezentacja v4 (opowieść o teleturnieju, trzy animacje): [PDF](slajdy/v4/prezentacja-v4.pdf), [notatki prowadzącego](slajdy/v4/notatki-prowadzacego-v4.md), wersja żywa https://claude.ai/artifact/1Y2Txrak5hR6cncGhevgGa. Materiał dla uczestnika po szkoleniu: [po-szkoleniu.md](materialy/po-szkoleniu.md) ([PDF](materialy/po-szkoleniu.pdf)). Poprzednia wersja: [v3](https://github.com/AdiSk325/szkolenia-ai-ds/tree/fc5e684/moduly/01-ai-101/slajdy/v3).
 
 | | |
 | --- | --- |
@@ -155,3 +155,4 @@ Wędka dla zainteresowanych (kryterium T9). Nie powtarzamy na szkoleniu tego, co
 | 2026-12-13 | (zmiana cyklu) |  |  |  | Dodana sekcja „Dalej na własną rękę” (kryterium T9): bezpłatne materiały PL i EN z biblioteki cyklu |
 | 2026-12-13 | uwaga właściciela |  |  | Slajdy v2 mówiły o formie (90 minut, agenda, „Jak to działa · 1 z 4”, „ćwiczenie 1 · 15 min”, „Za 20 minut sprawdzisz”) i tłumaczyły za prowadzącego | v3: ta sama treść; okładka bez agendy, bez etykiet bloków i czasów, wyjaśnienia w notatkach, wnioski na klik (zasada 12, S7, S8) |
 | 2026-12-13 | wersja alternatywna v4 |  |  | Uwaga właściciela: talie schematyczne, bez opowieści | v4: jedna opowieść z metaforą teleturnieju, trzy animacje Manim (następne słowo, kawałki, poszarpana granica), styl projektu, karta „ufam czy sprawdzam”, materiał po szkoleniu z bibliografią; treść ćwiczeń bez zmian |
+| 2026-12-23 | porządek w repo (decyzja właściciela) | | | Starsze wersje prezentacji zajmowały większość miejsca | Zostaje tylko v4; poprzednie są w [historii gita](https://github.com/AdiSk325/szkolenia-ai-ds/tree/fc5e684/moduly/01-ai-101/slajdy) |

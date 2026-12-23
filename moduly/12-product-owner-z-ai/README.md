@@ -1,6 +1,6 @@
 # 12. Product Owner z AI: backlog, głos klienta, decyzje
 
-Konspekt trenera. Prezentacja v2 (opowieść o liście zakupów dla współlokatora, trzy animacje): [PDF](slajdy/v2/prezentacja-v2.pdf), [notatki prowadzącego](slajdy/v2/notatki-prowadzacego-v2.md), wersja żywa https://claude.ai/artifact/8cBVm5rhd1g9MjSrDTctFh. Materiał dla uczestnika po szkoleniu: [po-szkoleniu.md](materialy/po-szkoleniu.md) ([PDF](materialy/po-szkoleniu.pdf)). Poprzednia wersja: [v1](slajdy/v1/). Ścieżka E powstała 13.12.2026, po zmianie odbiorcy kick-offu; Chapter Leaderzy mają osobny moduł [05](../05-lider-zespolu-z-ai/README.md).
+Konspekt trenera. Prezentacja v2 (opowieść o liście zakupów dla współlokatora, trzy animacje): [PDF](slajdy/v2/prezentacja-v2.pdf), [notatki prowadzącego](slajdy/v2/notatki-prowadzacego-v2.md), wersja żywa https://claude.ai/artifact/8cBVm5rhd1g9MjSrDTctFh. Materiał dla uczestnika po szkoleniu: [po-szkoleniu.md](materialy/po-szkoleniu.md) ([PDF](materialy/po-szkoleniu.pdf)). Poprzednia wersja: [v1](https://github.com/AdiSk325/szkolenia-ai-ds/tree/fc5e684/moduly/12-product-owner-z-ai/slajdy/v1). Ścieżka E powstała 13.12.2026, po zmianie odbiorcy kick-offu; Chapter Leaderzy mają osobny moduł [05](../05-lider-zespolu-z-ai/README.md).
 
 | | |
 | --- | --- |
@@ -127,7 +127,7 @@ Wędka dla zainteresowanych (kryterium T9). Nie powtarzamy na szkoleniu tego, co
 ## Materiały
 
 - Plan slajdów: [slajdy/README.md](slajdy/README.md)
-- Prezentacja v2: [slajdy/v2/](slajdy/v2/) (HTML, PDF, notatki prowadzącego, kadry animacji, źródło w `zrodlo/`); v1 zapasowa: [slajdy/v1/](slajdy/v1/)
+- Prezentacja v2: [slajdy/v2/](slajdy/v2/) (HTML, PDF, notatki prowadzącego, kadry animacji, źródło w `zrodlo/`); v1 zapasowa: [slajdy/v1/](https://github.com/AdiSk325/szkolenia-ai-ds/tree/fc5e684/moduly/12-product-owner-z-ai/slajdy/v1)
 - Animacje: [animacje/](animacje/) (scena Manim i scenariusz narracji dla każdej)
 - Materiał po szkoleniu: [materialy/po-szkoleniu.md](materialy/po-szkoleniu.md) ([PDF](materialy/po-szkoleniu.pdf))
 - Ćwiczenia: [cwiczenia/](cwiczenia/)
@@ -181,3 +181,4 @@ Wędka dla zainteresowanych (kryterium T9). Nie powtarzamy na szkoleniu tego, co
 | 2026-12-13 | (v1, przed pilotażem) | | | Pełny potok skilli: research i benchmark, konspekt, ćwiczenia (nowe ćwiczenie 3 na własnej historyjce), prezentacja v1, audyt, krytyk uczestnika, krytyk trenera; raporty w [przeglady/](przeglady/) | Pomiar tezy na ślepo (wersje X i Y), szablon prośby w czterech częściach, historyjka zapasowa z syntezy notatek, dwa badania z zastrzeżeniami, polska pozycja dostawcy w wędce |
 | 2026-12-13 | (v1 po bramkach) | | | Bramki przeszły: audytor 0 blokujących, krytyk uczestnika 0, krytyk trenera 1 blokująca w rundzie 1 i 0 w rundzie 2; decyzje w [przeglady/2026-12-13-odpowiedz-redakcji.md](przeglady/2026-12-13-odpowiedz-redakcji.md) | Ślepa próba z odsłoną, pokoje w Teams, klucze tylko dla trenera, osobna historyjka pokazu, notatki klientów w czacie; przed pilotażem nagranie i test w Copilot Chat |
 | 2026-12-13 | (v2, alternatywa) | | | Wersja alternatywna według kryteriów A: jedna opowieść z metaforą listy zakupów dla współlokatora, trzy animacje Manim (pytania na refinemencie, dwanaście notatek, dwa tory), prezentacja v2 w stylu cyklu, materiał po szkoleniu z bibliografią | Akceptacja trenera; wybór v1 albo v2 przed pilotażem; nagranie pokazu i test w Copilot Chat bez zmian |
+| 2026-12-23 | porządek w repo (decyzja właściciela) | | | Starsze wersje prezentacji zajmowały większość miejsca | Zostaje tylko v2; poprzednie są w [historii gita](https://github.com/AdiSk325/szkolenia-ai-ds/tree/fc5e684/moduly/12-product-owner-z-ai/slajdy) |

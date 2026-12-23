@@ -1,5 +1,7 @@
 # Plan slajdów: 01. AI 101 (v4)
 
+> W repo jest tylko najnowsza wersja, v4. Starsze pliki, o których mowa niżej, są w [historii gita](https://github.com/AdiSk325/szkolenia-ai-ds/tree/fc5e684/moduly/01-ai-101/slajdy).
+
 Wersja alternatywna: jedna opowieść z metaforą gracza w teleturnieju, który zawsze naciska przycisk. Styl: [docs/styl-wizualny.md](../../../docs/styl-wizualny.md). Kolumny „Akt” i „Typ kadru” są dla prowadzącego (kryteria A1, A5). Prezentacja: [v4/](v4/) ([PDF](v4/prezentacja-v4.pdf), [notatki](v4/notatki-prowadzacego-v4.md)) i wersja żywa: https://claude.ai/artifact/1Y2Txrak5hR6cncGhevgGa. Appendix: granica w badaniu (+32%, −19 pp), dobre zadania kotwice, AI Act.
 
 | # | Akt | Myśl slajdu | Typ kadru | Źródło | Status |
@@ -32,7 +34,7 @@ Wersja alternatywna: jedna opowieść z metaforą gracza w teleturnieju, który 
 
 # Plan slajdów: 01. AI 101: jak to działa i gdzie się myli
 
-Prezentacja v3 jest w repo: [PDF](v3/prezentacja-v3.pdf), [HTML](v3/prezentacja-v3.html) i [notatki prowadzącego](v3/notatki-prowadzacego-v3.md). v3 ma tę samą treść i kolejność co [v2](v2/), ale slajd wspiera narrację (zasada 12, kryteria S7 i S8): bez czasu, numerów ćwiczeń, agendy i etykiet bloków; kolumna „Blok” jest dla prowadzącego, wyjaśnienia są w notatkach, wnioski na klik. Wersja żywa: https://claude.ai/artifact/1GWrYYje7uigtgeYGiyK9r. Poniżej jej układ. Zasady: jedna myśl na slajd, tekst na slajdach głównych co najmniej 40 px, źródła w notatkach prowadzącego, oznaczenie rodzaju źródła na slajdzie (badanie, badanie dostawcy, dokumentacja, własny pomiar). Zmiany z v1 do v2 opisuje [przegląd krytyczny](../materialy/claude-docs/przeglad-krytyczny.md).
+Prezentacja v3 jest w repo: [PDF](https://github.com/AdiSk325/szkolenia-ai-ds/blob/fc5e684/moduly/01-ai-101/slajdy/v3/prezentacja-v3.pdf), [HTML](https://github.com/AdiSk325/szkolenia-ai-ds/blob/fc5e684/moduly/01-ai-101/slajdy/v3/prezentacja-v3.html) i [notatki prowadzącego](https://github.com/AdiSk325/szkolenia-ai-ds/blob/fc5e684/moduly/01-ai-101/slajdy/v3/notatki-prowadzacego-v3.md). v3 ma tę samą treść i kolejność co [v2](https://github.com/AdiSk325/szkolenia-ai-ds/tree/fc5e684/moduly/01-ai-101/slajdy/v2), ale slajd wspiera narrację (zasada 12, kryteria S7 i S8): bez czasu, numerów ćwiczeń, agendy i etykiet bloków; kolumna „Blok” jest dla prowadzącego, wyjaśnienia są w notatkach, wnioski na klik. Wersja żywa: https://claude.ai/artifact/1GWrYYje7uigtgeYGiyK9r. Poniżej jej układ. Zasady: jedna myśl na slajd, tekst na slajdach głównych co najmniej 40 px, źródła w notatkach prowadzącego, oznaczenie rodzaju źródła na slajdzie (badanie, badanie dostawcy, dokumentacja, własny pomiar). Zmiany z v1 do v2 opisuje [przegląd krytyczny](../materialy/claude-docs/przeglad-krytyczny.md).
 
 | # | Blok | Myśl slajdu | Kadr | Źródło i oznaczenie | Status |
 | --- | --- | --- | --- | --- | --- |

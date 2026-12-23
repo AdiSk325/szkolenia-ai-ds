@@ -1,6 +1,6 @@
 # 04. Skille i agenci bez kodu
 
-Konspekt trenera. Prezentacja v2 (opowieść o przepisie babci, trzy animacje): [PDF](slajdy/v2/prezentacja-v2.pdf), [notatki prowadzącego](slajdy/v2/notatki-prowadzacego-v2.md), wersja żywa https://claude.ai/artifact/38BRk85xLhBkXMNvewt17y. Materiał dla uczestnika po szkoleniu: [po-szkoleniu.md](materialy/po-szkoleniu.md) ([PDF](materialy/po-szkoleniu.pdf)). Poprzednia wersja: [v1](slajdy/v1/). To szkolenie jest podstawą budowania skilli w cyklu: moduł 07 (twórcy, w kodzie) zakłada, że uczestnik zna kartę skilla, plik SKILL.md i test na pięciu przypadkach z tego modułu. Żywym przykładem są skille, którymi powstał ten cykl ([.agents/skills/](../../.agents/skills/)).
+Konspekt trenera. Prezentacja v2 (opowieść o przepisie babci, trzy animacje): [PDF](slajdy/v2/prezentacja-v2.pdf), [notatki prowadzącego](slajdy/v2/notatki-prowadzacego-v2.md), wersja żywa https://claude.ai/artifact/38BRk85xLhBkXMNvewt17y. Materiał dla uczestnika po szkoleniu: [po-szkoleniu.md](materialy/po-szkoleniu.md) ([PDF](materialy/po-szkoleniu.pdf)). Poprzednia wersja: [v1](https://github.com/AdiSk325/szkolenia-ai-ds/tree/fc5e684/moduly/04-skille-i-agenci-bez-kodu/slajdy/v1). To szkolenie jest podstawą budowania skilli w cyklu: moduł 07 (twórcy, w kodzie) zakłada, że uczestnik zna kartę skilla, plik SKILL.md i test na pięciu przypadkach z tego modułu. Żywym przykładem są skille, którymi powstał ten cykl ([.agents/skills/](../../.agents/skills/)).
 
 | | |
 | --- | --- |
@@ -138,7 +138,7 @@ Wędka dla zainteresowanych (kryterium T9). Nie powtarzamy na szkoleniu klikania
 ## Materiały
 
 - Plan slajdów: [slajdy/README.md](slajdy/README.md)
-- Prezentacja: [slajdy/v1/](slajdy/v1/) (HTML, PDF, notatki prowadzącego, źródło w `zrodlo/`)
+- Prezentacja: [slajdy/v2/](slajdy/v2/) (HTML, PDF, notatki prowadzącego, źródło w `zrodlo/`)
 - Ćwiczenia: [cwiczenia/](cwiczenia/)
 - Pięć notatek ze spotkań (dane wymyślone) i kryteria: [materialy/notatki-ze-spotkan.md](materialy/notatki-ze-spotkan.md)
 - Szablon SKILL.md (pusty, dla uczestnika): [materialy/szablon-skill.md](materialy/szablon-skill.md)
@@ -180,3 +180,4 @@ Wędka dla zainteresowanych (kryterium T9). Nie powtarzamy na szkoleniu klikania
 | 2026-12-13 | (v1, przed pilotażem) | | | Pełny potok skilli: research i benchmark, konspekt, ćwiczenia (nowe ćwiczenie 3 „bez autora”), prezentacja v1, audyt, krytyk uczestnika, krytyk trenera; raporty w [przeglady/](przeglady/). Moduł 04 wybrany jako podstawa szkolenia z budowania skilli (07 buduje na nim) | Teza mierzona na pięciu wspólnych przypadkach (prompt czy skill), format SKILL.md jako otwarty standard, żywy przykład ze skilli cyklu, wariant A i B narzędzia |
 | 2026-12-13 | (v1 po bramkach) | | | Bramki przeszły bez pozycji blokujących (audytor, krytyk uczestnika, krytyk trenera); decyzje w [przeglady/2026-12-13-odpowiedz-redakcji.md](przeglady/2026-12-13-odpowiedz-redakcji.md) | Uczciwsze porównanie (prompt też prosi o tabelę), jednoznaczne notatki, nowy zegar ćwiczeń, anonimowe wyniki; przed pilotażem test w Copilot Chat i zrzuty |
 | 2026-12-13 | wersja alternatywna v2 |  |  | Uwaga właściciela: talie schematyczne, bez opowieści | v2: jedna opowieść z metaforą przepisu babci, trzy animacje Manim (drabina, półka z przepisami, pięć przypadków), styl projektu, materiał po szkoleniu z bibliografią; ćwiczenia i agenda bez zmian |
+| 2026-12-23 | porządek w repo (decyzja właściciela) | | | Starsze wersje prezentacji zajmowały większość miejsca | Zostaje tylko v2; poprzednie są w [historii gita](https://github.com/AdiSk325/szkolenia-ai-ds/tree/fc5e684/moduly/04-skille-i-agenci-bez-kodu/slajdy) |

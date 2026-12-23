@@ -1,5 +1,7 @@
 # Plan slajdów: 05. Chapter Leader z AI (v2)
 
+> W repo jest tylko najnowsza wersja, v2. Starsze pliki, o których mowa niżej, są w [historii gita](https://github.com/AdiSk325/szkolenia-ai-ds/tree/fc5e684/moduly/05-lider-zespolu-z-ai/slajdy).
+
 Wersja alternatywna: jedna opowieść z metaforą kartki na lodówce we wspólnej kuchni. Styl: [docs/styl-wizualny.md](../../../docs/styl-wizualny.md). Kolumny „Akt” i „Typ kadru” są dla prowadzącego (kryteria A1, A5). Prezentacja: [v2/](v2/) ([PDF](v2/prezentacja-v2.pdf), [notatki](v2/notatki-prowadzacego-v2.md)) i wersja żywa: https://claude.ai/artifact/EwHHLmDV4BMFZa3VPivm8Q. Appendix: kanarki (−19%), BCG 2026, polityka a kontrakt, przykład kontraktu, źródła.
 
 | # | Akt | Myśl slajdu | Typ kadru | Źródło | Status |
@@ -31,7 +33,7 @@ Wersja alternatywna: jedna opowieść z metaforą kartki na lodówce we wspólne
 
 # Plan slajdów: 05. Chapter Leader z AI
 
-Prezentacja v1 jest w repo: [PDF](v1/prezentacja-v1.pdf), [HTML](v1/prezentacja-v1.html) i [notatki prowadzącego](v1/notatki-prowadzacego-v1.md). Wersja żywa: https://claude.ai/artifact/QnfE5hDSJVezPGTm9qtRT9. Slajd wspiera narrację (zasada 12, kryteria S7 i S8): bez czasu, numerów ćwiczeń, agendy i etykiet bloków; kolumna „Blok” jest dla prowadzącego, wyjaśnienia i zastrzeżenia są w notatkach, puenty na klik. Oznaczenie rodzaju źródła jest na slajdzie, pełne źródła w [materialy/zrodla.md](../materialy/zrodla.md).
+Prezentacja v1 jest w repo: [PDF](https://github.com/AdiSk325/szkolenia-ai-ds/blob/fc5e684/moduly/05-lider-zespolu-z-ai/slajdy/v1/prezentacja-v1.pdf), [HTML](https://github.com/AdiSk325/szkolenia-ai-ds/blob/fc5e684/moduly/05-lider-zespolu-z-ai/slajdy/v1/prezentacja-v1.html) i [notatki prowadzącego](https://github.com/AdiSk325/szkolenia-ai-ds/blob/fc5e684/moduly/05-lider-zespolu-z-ai/slajdy/v1/notatki-prowadzacego-v1.md). Wersja żywa: https://claude.ai/artifact/QnfE5hDSJVezPGTm9qtRT9. Slajd wspiera narrację (zasada 12, kryteria S7 i S8): bez czasu, numerów ćwiczeń, agendy i etykiet bloków; kolumna „Blok” jest dla prowadzącego, wyjaśnienia i zastrzeżenia są w notatkach, puenty na klik. Oznaczenie rodzaju źródła jest na slajdzie, pełne źródła w [materialy/zrodla.md](../materialy/zrodla.md).
 
 | # | Blok | Myśl slajdu | Kadr | Źródło i oznaczenie | Status |
 | --- | --- | --- | --- | --- | --- |

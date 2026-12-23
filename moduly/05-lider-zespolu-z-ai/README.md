@@ -1,6 +1,6 @@
 # 05. Chapter Leader z AI: zespół, który pracuje z AI
 
-Konspekt trenera. Prezentacja v2 (opowieść o kartce na lodówce, trzy animacje): [PDF](slajdy/v2/prezentacja-v2.pdf), [notatki prowadzącego](slajdy/v2/notatki-prowadzacego-v2.md), wersja żywa https://claude.ai/artifact/EwHHLmDV4BMFZa3VPivm8Q. Materiał dla uczestnika po szkoleniu: [po-szkoleniu.md](materialy/po-szkoleniu.md) ([PDF](materialy/po-szkoleniu.pdf)). Poprzednia wersja: [v1](slajdy/v1/). Szkolenie ścieżki B dla Chapter Leaderów; Product Ownerzy mają osobny moduł [12](../12-product-owner-z-ai/README.md).
+Konspekt trenera. Prezentacja v2 (opowieść o kartce na lodówce, trzy animacje): [PDF](slajdy/v2/prezentacja-v2.pdf), [notatki prowadzącego](slajdy/v2/notatki-prowadzacego-v2.md), wersja żywa https://claude.ai/artifact/EwHHLmDV4BMFZa3VPivm8Q. Materiał dla uczestnika po szkoleniu: [po-szkoleniu.md](materialy/po-szkoleniu.md) ([PDF](materialy/po-szkoleniu.pdf)). Poprzednia wersja: [v1](https://github.com/AdiSk325/szkolenia-ai-ds/tree/fc5e684/moduly/05-lider-zespolu-z-ai/slajdy/v1). Szkolenie ścieżki B dla Chapter Leaderów; Product Ownerzy mają osobny moduł [12](../12-product-owner-z-ai/README.md).
 
 | | |
 | --- | --- |
@@ -144,7 +144,7 @@ Brak polskiej pozycji wśród oficjalnych materiałów dostawców (stan 13.12.20
 ## Materiały
 
 - Plan slajdów: [slajdy/README.md](slajdy/README.md)
-- Prezentacja: [slajdy/v1/](slajdy/v1/) (HTML, PDF, notatki prowadzącego, źródło w `zrodlo/`)
+- Prezentacja: [slajdy/v2/](slajdy/v2/) (HTML, PDF, notatki prowadzącego, źródło w `zrodlo/`)
 - Ćwiczenia: [cwiczenia/](cwiczenia/)
 - Raport do scenki: [materialy/raport-oli.md](materialy/raport-oli.md); przykład lidera do slajdu „moje użycie”: [materialy/przyklad-lidera.md](materialy/przyklad-lidera.md)
 - Szablon kontraktu z przykładem (dla uczestników po szkoleniu): [materialy/szablon-kontraktu.md](materialy/szablon-kontraktu.md); pusty dla grup na sali: [materialy/szablon-kontraktu-pusty.md](materialy/szablon-kontraktu-pusty.md)
@@ -184,3 +184,4 @@ Brak polskiej pozycji wśród oficjalnych materiałów dostawców (stan 13.12.20
 | 2026-12-13 | (szkic) | | | Kick-off 00 jest teraz dla wszystkich; szkolenia liderskie osobno dla Chapter Leaderów (05) i Product Ownerów (12) | Przejęte z 00 v4: trzy rozmowy na start, wybór ścieżek dla zespołu; dodana sekcja „Dalej na własną rękę” |
 | 2026-12-13 | (v1, przed pilotażem) | | | Pełny potok skilli: research i benchmark, konspekt, ćwiczenia, materiały, prezentacja v1; bramki: audytor, krytyk uczestnika i krytyk trenera bez pozycji blokujących; raporty i odpowiedź redakcji w [przeglady/](przeglady/) | Nowa teza sprawdzana na sali (test sześciu pytań), scenka z raportem Oli, dowód o juniorach (badanie dostawcy), dwie miary bez rankingu. Po bramkach: dokładniejsze podpisy liczb BCG i puenta Shopify i Duolingo bez oceny, której źródła nie mówią; ćwiczenie 1 ma 27 min, pusty szablon dla grup i minutę na zmianę dla własnego zespołu; minuta na zapis dwóch miar; ankieta „przed” dzień wcześniej, „po” ma 3 minuty; z czego prezentować i plan B bez odsłon; próg skróconego testu |
 | 2026-12-13 | wersja alternatywna v2 |  |  | Uwaga właściciela: talie schematyczne, bez opowieści | v2: jedna opowieść z metaforą kartki na lodówce we wspólnej kuchni, trzy animacje Manim (po cichu, sześć pytań, schody i winda), styl projektu, materiał po szkoleniu z bibliografią; ćwiczenia i agenda bez zmian |
+| 2026-12-23 | porządek w repo (decyzja właściciela) | | | Starsze wersje prezentacji zajmowały większość miejsca | Zostaje tylko v2; poprzednie są w [historii gita](https://github.com/AdiSk325/szkolenia-ai-ds/tree/fc5e684/moduly/05-lider-zespolu-z-ai/slajdy) |

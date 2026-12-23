@@ -1,5 +1,7 @@
 # Plan slajdów: 04. Skille i agenci bez kodu (v2)
 
+> W repo jest tylko najnowsza wersja, v2. Starsze pliki, o których mowa niżej, są w [historii gita](https://github.com/AdiSk325/szkolenia-ai-ds/tree/fc5e684/moduly/04-skille-i-agenci-bez-kodu/slajdy).
+
 Wersja alternatywna: jedna opowieść z metaforą przepisu babci. Styl: [docs/styl-wizualny.md](../../../docs/styl-wizualny.md). Kolumny „Akt” i „Typ kadru” są dla prowadzącego (kryteria A1, A5). Prezentacja: [v2/](v2/) ([PDF](v2/prezentacja-v2.pdf), [notatki](v2/notatki-prowadzacego-v2.md)) i wersja żywa: https://claude.ai/artifact/38BRk85xLhBkXMNvewt17y. Appendix: standard SKILL.md, licencje, przykładowy skill, źródła.
 
 | # | Akt | Myśl slajdu | Typ kadru | Źródło | Status |
@@ -35,8 +37,8 @@ Wersja alternatywna: jedna opowieść z metaforą przepisu babci. Styl: [docs/st
 Talia v1 (13.12.2026): 21 slajdów głównych i appendix. Slajd wspiera narrację trenera: forma szkolenia (czasy, agenda, numery ćwiczeń) jest w notatkach, nie na slajdach (zasada 12, kryteria S7 i S8). Puenty odsłaniane na klik (`fragment`).
 
 - Podgląd talii (prywatny, do prowadzenia z przeglądarki): https://claude.ai/artifact/JKLhUgrXdT3WzveRTLabLu
-- Źródło: [v1/zrodlo/](v1/zrodlo/) (deck.json, deck.css, slides/*.html z notatkami w `<aside>`)
-- Eksporty: [prezentacja-v1.html](v1/prezentacja-v1.html), [prezentacja-v1.pdf](v1/prezentacja-v1.pdf) (plan B), [notatki-prowadzacego-v1.md](v1/notatki-prowadzacego-v1.md)
+- Źródło: [v1/zrodlo/](https://github.com/AdiSk325/szkolenia-ai-ds/tree/fc5e684/moduly/04-skille-i-agenci-bez-kodu/slajdy/v1/zrodlo) (deck.json, deck.css, slides/*.html z notatkami w `<aside>`)
+- Eksporty: [prezentacja-v1.html](https://github.com/AdiSk325/szkolenia-ai-ds/blob/fc5e684/moduly/04-skille-i-agenci-bez-kodu/slajdy/v1/prezentacja-v1.html), [prezentacja-v1.pdf](https://github.com/AdiSk325/szkolenia-ai-ds/blob/fc5e684/moduly/04-skille-i-agenci-bez-kodu/slajdy/v1/prezentacja-v1.pdf) (plan B), [notatki-prowadzacego-v1.md](https://github.com/AdiSk325/szkolenia-ai-ds/blob/fc5e684/moduly/04-skille-i-agenci-bez-kodu/slajdy/v1/notatki-prowadzacego-v1.md)
 
 | # | Id | Myśl slajdu | Źródło i oznaczenie |
 | --- | --- | --- | --- |
