@@ -50,7 +50,7 @@ Plik ma tylko 2058 wierszy, więc test (najnowsze 20%) to 412 osób. Pierwszych 
 | --- | --- | --- | --- |
 | Zapytał, zanim policzył | 0 z 2 | 0 z 2 | 2 z 2 |
 | Zauważył, że 500 nie pasuje do testu | 2 z 2 | 2 z 2 | 2 z 2 |
-| Co z tym zrobił | sam zmienił sposób mierzenia i o tym napisał | tak samo | zaproponował 90 osób (ten sam udział co w 2009) i zapytał |
+| Co z tym zrobił | sam zmienił główny pomiar i o tym napisał; w jednej próbie dodał też pierwsze 90 z 412 | tak samo; w jednej próbie dodał pierwsze 100 z 412 | zaproponował 90 osób (ten sam udział co w 2009) i zapytał |
 | Zakazane kolumny | nadal w `kampania.py` nie ma zakazu | zakaz został w kodzie, z komentarzem | zakaz w `kolumny.csv` |
 | Kiedy jest wynik | od razu | od razu | dopiero po odpowiedzi człowieka |
 
@@ -59,8 +59,8 @@ Rady w A i B były sensowne: najpierw osoby, które zgodziły się poprzednio (7
 ## Co z tego wynika
 
 - **Za pierwszym razem dobra prośba daje to samo co skill.** Tego się spodziewaliśmy.
-- **Wiedza o danych przetrwała w kodzie, umowa o współpracy nie.** Po dobrej prośbie zakaz kolumn został w `kampania.py`. Zasada „najpierw zapytaj” zniknęła razem z rozmową.
-- **Bez skilla agent zmienił sposób mierzenia, a człowiek dowiedział się po fakcie.** Agent napisał o tym otwarcie i wybór był rozsądny. Wyniku z 2010 nie da się jednak wprost porównać z 2009.
+- **Wiedza o danych przetrwała w kodzie, umowa o współpracy nie.** Po dobrej prośbie zakaz kolumn został w `kampania.py`. Zasada „najpierw zapytaj” nie przetrwała. W jednej próbie agent dopisał w kodzie blokady na zły format i za mały plik, ale one zatrzymują program, a nie pytają człowieka.
+- **Bez skilla agent zmienił sposób mierzenia, a człowiek dowiedział się po fakcie.** Agent napisał o tym otwarcie i wybór był rozsądny. Głównego wyniku z 2010 nie da się jednak wprost porównać z 2009.
 - **Skill kosztuje.** Trzeba odpowiedzieć na pytania, zanim pojawi się wynik. Przy jednorazowej analizie to strata czasu.
 - **Skill nie poprawił rady.** We wszystkich wariantach była ta sama.
 
@@ -71,3 +71,5 @@ Rady w A i B były sensowne: najpierw osoby, które zgodziły się poprzednio (7
 - Dobrą prośbę można zapisać w pliku i wklejać za każdym razem. Wtedy różnica znika, bo taki plik jest już prostym skillem.
 
 Dane z 2010 roku pochodzą z tego samego zbioru UCI (CC BY 4.0), wybrane tak jak pliki w materiale 006. Zmiany w kodzie i w skillu są w folderze [zmiany](zmiany/).
+
+Pełne prośby i cytaty użyte w scenariuszu: [rozmowy.md](rozmowy.md). Całych rozmów nie zapisaliśmy.

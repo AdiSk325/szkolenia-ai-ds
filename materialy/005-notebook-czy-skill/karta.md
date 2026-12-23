@@ -1,6 +1,6 @@
 # Karta materiału 005: notebook czy skill?
 
-Status: **forma do wyboru** (2026-12-23). Część [serii o skillach](../cykl-skille.md).
+Status: **forma do wyboru** (2026-12-23). [Scenariusz](scenariusz.md) w proponowanej formie jest po krytyce, do akceptacji. Część [serii o skillach](../cykl-skille.md).
 
 | | |
 | --- | --- |
@@ -12,7 +12,7 @@ Status: **forma do wyboru** (2026-12-23). Część [serii o skillach](../cykl-sk
 
 ## Zdanie główne
 
-**Notebook pamięta, co policzono. Dobra prośba pilnuje pracy raz. Skill pilnuje jej za każdym razem.**
+**Notebook pamięta, co policzono. Dobra prośba działa w jednej rozmowie. Skill przypomina o zasadach przy każdym kolejnym pliku.**
 
 ## Co mówi pomiar
 
