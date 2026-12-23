@@ -42,7 +42,7 @@ Najczęstsze poprawki w `scena.py`:
 
 ```bash
 S=.agents/skills/rezyser-animacji/scripts
-A=moduly/00-dlaczego-nie-ai/animacje/koszt-proby
+A=moduly/00-dlaczego-nie-ai/animacje/archiwum/koszt-proby
 
 uv run python $S/sprawdz_scenariusz.py $A          # czy scenariusz trzyma się zasad (ułamek sekundy)
 uv run python $S/podglad.py $A --bez-bramki        # 480p + kadry.png, kilkanaście sekund

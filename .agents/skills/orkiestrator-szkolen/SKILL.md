@@ -5,7 +5,7 @@ license: Proprietary
 metadata:
   projekt: szkolenia-ai-ds
   rola: orkiestrator
-  wersja: "1.2"
+  wersja: "1.3"
 ---
 
 # Orkiestrator szkoleń
@@ -29,6 +29,7 @@ Rozpoznaj prośbę i wybierz jeden potok z [references/potoki.md](references/pot
 | nowy moduł albo moduł w stanie „szkic” | A. Nowy moduł |
 | szkolenie odbędzie się wkrótce | B. Przygotowanie edycji |
 | konkretna zmiana w gotowym module | C. Poprawka |
+| nowa wersja talii albo „przerób szkolenie”, „całość się nie klei” | F. Nowa wersja |
 | „przejrzyj”, „oceń”, „co poprawić” | D. Przegląd |
 | „co dalej w cyklu?” | E. Plan pracy |
 
@@ -41,7 +42,8 @@ Każdy krok potoku wykonuje jeden skill. Wywołuj skill po nazwie i przekaż mu 
 | Skill | Kiedy |
 | --- | --- |
 | `research-zrodel` | nowe źródła, przegląd istniejących szkoleń, weryfikacja faktów przed edycją, tryb „wędka”: biblioteka materiałów otwartych |
-| `redaktor-tresci` | konspekt, agenda, notatki prowadzącego, one-pager, ściągi, poprawki treści |
+| `architekt-opowiesci` | opowieść całości przed slajdami: zdanie główne, Story Spine, scenorys, stałe opowieści, lista cięć (szkielet fabuły wersji) |
+| `redaktor-tresci` | konspekt, agenda, plan slajdów ze scenorysu, notatki prowadzącego, one-pager, materiał po szkoleniu, poprawki treści |
 | `tworca-cwiczen` | nowe ćwiczenie, klucz, test ćwiczenia, poprawka ćwiczenia |
 | `identyfikacja-wizualna` | zmiana stylu cyklu, wybór kadru i akcentu, galeria wzorców |
 | `dobor-grafik` | prawdziwe grafiki z otwartą licencją do kadrów ze zdjęciem albo memem |
@@ -53,7 +55,8 @@ Każdy krok potoku wykonuje jeden skill. Wywołuj skill po nazwie i przekaż mu 
 | `audytor-materialow` | bramka: kompletność, spójność, źródła |
 | `krytyk-uczestnika` | bramka: przejście szkolenia oczami uczestnika |
 | `krytyk-trenera` | bramka: czy inny trener poprowadzi to jutro |
-| `krytyk-wizualny` | bramka obrazu: talia oceniana tylko na renderach i kontaktówce |
+| `krytyk-wizualny` | bramka obrazu: talia oceniana tylko na renderach, kontaktówce i planszach kadrów animacji |
+| `krytyk-narracji` | bramka opowieści (grupa N), surowa: na szkielecie przed slajdami i na gotowej talii z notatkami |
 
 **Oceniający pracuje w czystym kontekście.** Audytora i krytyków uruchamiaj jako osobnego subagenta albo w nowej sesji, jeśli narzędzie to umożliwia (Claude Code: narzędzie Agent; Codex i Gemini CLI: subagent albo nowa sesja). Przekaż tylko numer modułu i nazwę skilla, bez swojego uzasadnienia zmian. Krytyk, który widział, dlaczego coś zrobiono, ocenia łagodniej.
 
@@ -61,11 +64,14 @@ Kroki niezależne (np. research i ćwiczenia do różnych celów) możesz zleci�
 
 ## Krok 4. Bramki
 
-Bramka przechodzi, gdy w raporcie nie ma pozycji **blokujących** (wagi w [docs/kryteria-jakosci.md](../../../docs/kryteria-jakosci.md#jak-raportować)). Pozycje ważne zleć do poprawy właściwemu skillowi i powtórz tylko tę bramkę, która je zgłosiła. Najwyżej dwie rundy poprawek na bramkę; potem zapisz, co zostało, w „Pytania otwarte” konspektu i idź dalej.
+Bramka przechodzi, gdy w raporcie nie ma pozycji **blokujących** (wagi w [docs/kryteria-jakosci.md](../../../docs/kryteria-jakosci.md#jak-raportować)); bramka `krytyk-narracji` dodatkowo wymaga werdyktu „przyjęta” (ocena co najmniej 8). Zero blokujących u wszystkich krytyków nie znaczy, że szkolenie jest dobre: v10 przeszła wszystkie bramki obrazu i UX, a opowieść się nie kleiła. Pozycje ważne zleć do poprawy właściwemu skillowi i powtórz tylko tę bramkę, która je zgłosiła. Najwyżej dwie rundy poprawek na bramkę.
+
+**Nic nie ginie po bramce.** Każda pozycja ważna, której nie poprawiono, trafia w tym samym kroku do jednego z trzech miejsc: „Pytania otwarte” konspektu (decyzja trenera), [docs/pytania-otwarte.md](../../../docs/pytania-otwarte.md) (decyzja poza modułem) albo tabela „Nie poprawione” w opisie PR z jednym zdaniem dlaczego. Następna wersja zaczyna od tej listy.
 
 ## Krok 5. Zapisz i oddaj
 
-1. Raporty bramek zostają w `moduly/NN-*/przeglady/RRRR-MM-DD-<skill>.md`.
+1. Raporty bramek zostają w `moduly/NN-*/przeglady/RRRR-MM-DD-<skill>[-tryb]-vK.md` (wersja w nazwie; audyt sprawdza bramki bieżącej wersji).
+1a. `audyt.py --modul NN` bez błędów: obejmuje ślad potoku (szkielet wersji z wymaganymi częściami, raporty krytyka narracji i wizualnego dla tej wersji, synchronizację z artefaktem) i spójność stałych opowieści we wszystkich materiałach (N4).
 2. Dopisz wpis w „Historia edycji” konspektu: data, co zmieniono, które bramki przeszły.
 3. Decyzje, których nie możesz podjąć sam (licencje, zasady bezpieczeństwa, wybór narzędzia), dopisz do [docs/pytania-otwarte.md](../../../docs/pytania-otwarte.md) zamiast zgadywać.
 4. Pracuj na gałęzi, zrób commit z opisem po polsku i otwórz pull request. Nie scalaj bez zgody właściciela repo.

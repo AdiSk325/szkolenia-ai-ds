@@ -1,6 +1,6 @@
 # Skille projektu
 
-Piętnaście skilli, które prowadzą pracę nad cyklem szkoleń AI: od researchu, przez treść, ćwiczenia, grafiki, animacje i złożenie talii, po audyt i przegląd oczami uczestnika, trenera i krytyka wizualnego. Zbudowane według otwartego standardu [Agent Skills](https://agentskills.io/specification), więc działają w Claude Code, Codex, Gemini CLI i Antigravity bez zmian.
+Siedemnaście skilli, które prowadzą pracę nad cyklem szkoleń AI: od researchu, przez opowieść, treść, ćwiczenia, grafiki, animacje i złożenie talii, po audyt i przegląd oczami uczestnika, trenera i krytyka wizualnego. Zbudowane według otwartego standardu [Agent Skills](https://agentskills.io/specification), więc działają w Claude Code, Codex, Gemini CLI i Antigravity bez zmian.
 
 ## Mapa
 
@@ -9,6 +9,7 @@ Piętnaście skilli, które prowadzą pracę nad cyklem szkoleń AI: od research
             (stan → potok → delegowanie → bramki → PR)
                                  │
    ┌──────────── wykonawcy ──────┼────────────────────┐          ┌──── bramki (czysty kontekst) ────┐
+   │ architekt-opowiesci         │                    │          │ krytyk-narracji (opowieść, surowo)│
    │ research-zrodel             │ tworca-cwiczen     │          │ audytor-materialow                │
    │ redaktor-tresci             │ tworca-pptx        │  ─────▶  │ krytyk-uczestnika                 │
    │ straznik-slownika           │ scenarzysta-wideo  │  ◀─────  │ krytyk-trenera                    │
@@ -24,13 +25,16 @@ Piętnaście skilli, które prowadzą pracę nad cyklem szkoleń AI: od research
 Opisane w [orkiestrator-szkolen/references/potoki.md](orkiestrator-szkolen/references/potoki.md): A. nowy moduł, B. przygotowanie edycji, C. poprawka, D. przegląd, E. plan pracy. Przykład potoku A:
 
 ```
-research-zrodel → redaktor-tresci (konspekt) → straznik-slownika → tworca-cwiczen
-  → redaktor-tresci (plan slajdów, notatki) → [audytor] → dobor-grafik
-  → skladacz-talii (talia, kontaktówka) → [krytyk-wizualny] → tworca-pptx
+research-zrodel → redaktor-tresci (konspekt) → architekt-opowiesci (szkielet)
+  → [krytyk-narracji: szkielet] → akceptacja trenera → straznik-slownika → tworca-cwiczen
+  → redaktor-tresci (plan slajdów ze scenorysu, notatki) → [audytor] → dobor-grafik
+  → skladacz-talii (talia, kontaktówka) → [krytyk-wizualny] → [krytyk-narracji: talia] → tworca-pptx
   → [krytyk-uczestnika ‖ krytyk-trenera] → poprawki → one-pager → PR
 ```
 
 ## Dlaczego te dodatkowe skille
+
+- **architekt-opowiesci** i **krytyk-narracji** (2026-12-15): kick-off v10 przeszedł wszystkie bramki (0 blokujących u audytora, krytyków uczestnika, trenera i wizualnego), a trener ocenił, że „całość się kupy nie trzyma”. Bramki oceniały slajdy i zegar, nikt nie oceniał opowieści: dwa sprzeczne przesłania, ta sama myśl pięć razy, uczestnik jako bohater dopiero w 12. minucie. Architekt pisze opowieść przed slajdami według [docs/narracja.md](../../docs/narracja.md) (Duarte, Heath, Story Spine, Minto); krytyk najpierw sam odtwarza zdanie główne i łańcuch „i dlatego”, potem ocenia według grupy N z wagami, których nie wolno obniżyć.
 
 - **skladacz-talii** i **krytyk-wizualny**: talia kick-offu v7 wyglądała jak wygenerowana, bo nikt nie oglądał jej jako obrazu. Kryteria sprawdzały tekst, a różnorodność kadrów (A5) tylko w tabeli planu. Składacz renderuje każdy slajd i mierzy układy na obrazie; krytyk wizualny dostaje wyłącznie obrazy, więc nie ocenia treści i nie broni slajdu, który „dobrze brzmi”.
 - **identyfikacja-wizualna**: styl żył w czterech miejscach (dokument, CSS, moduł Manim, talie) i rozjeżdżał się przy każdej talii. Skill ma jedną procedurę zmiany stylu w pięciu miejscach naraz i trzyma wzorce kadrów oraz akcent cyklu.

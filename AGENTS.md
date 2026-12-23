@@ -12,7 +12,7 @@ Praca nad materiałami idzie przez skille w [.agents/skills/](.agents/skills/) (
 
 - Prośba o cały moduł, edycję, przegląd albo „co dalej”: zacznij od skilla `orkiestrator-szkolen`.
 - Wąska czynność (jedno źródło, jedno ćwiczenie, jeden pptx): użyj skilla wykonawczego wprost.
-- Oceniające skille (`audytor-materialow`, `krytyk-uczestnika`, `krytyk-trenera`) uruchamiaj w czystym kontekście (subagent albo nowa sesja) i nie poprawiaj materiałów w tym samym kroku.
+- Oceniające skille (`audytor-materialow`, `krytyk-narracji`, `krytyk-uczestnika`, `krytyk-trenera`, `krytyk-wizualny`) uruchamiaj w czystym kontekście (subagent albo nowa sesja) i nie poprawiaj materiałów w tym samym kroku.
 
 ## Zasady, których nie łamiemy
 
@@ -20,7 +20,7 @@ Praca nad materiałami idzie przez skille w [.agents/skills/](.agents/skills/) (
 - Każde źródło ma oznaczenie (badanie, badanie dostawcy, raport, doniesienie, dokumentacja, własny pomiar), zastrzeżenie i datę sprawdzenia: [docs/zrodla-i-oznaczenia.md](docs/zrodla-i-oznaczenia.md). Nie wpisujemy liczb, cytatów ani DOI z pamięci modelu.
 - Każde szkolenie i każdy one-pager kończy sekcja „Dalej na własną rękę”: pięć kategorii (oficjalne materiały dostawców, kursy i szkolenia, podcasty, wywiady i rozmowy, debaty), po polsku i po angielsku, z [biblioteki](docs/materialy-otwarte.md) (kryterium T9). Nie powielamy tego, co jest w internecie; dajemy wędkę.
 - Jedna myśl na slajd, tekst co najmniej 40 px w talii HTML (20 pt w pptx).
-- Szkolenie to jedna opowieść w czterech aktach z artefaktem na jutro, a nie spis treści; mówienia najwyżej 15–20 minut ciągiem (kryteria A w [docs/kryteria-jakosci.md](docs/kryteria-jakosci.md)). Wygląd: [docs/styl-wizualny.md](docs/styl-wizualny.md), animacje w Manim Community. Styl jawnie opiera się na publicznej identyfikacji wizualnej Erste Group, ale materiały nie są oficjalne: zastrzeżenie z [README.md](README.md) trafia do appendixu każdej talii i stopki one-pagera; bez logo i znaków firmowych.
+- Najpierw zdanie główne i opowieść (`architekt-opowiesci`, bramka `krytyk-narracji`, grupa N), dopiero potem slajdy. Szkolenie to jedna opowieść w czterech aktach z artefaktem na jutro, a nie spis treści; mówienia najwyżej 15–20 minut ciągiem (kryteria A w [docs/kryteria-jakosci.md](docs/kryteria-jakosci.md)). Wygląd: [docs/styl-wizualny.md](docs/styl-wizualny.md), animacje w Manim Community. Styl jawnie opiera się na publicznej identyfikacji wizualnej Erste Group, ale materiały nie są oficjalne: zastrzeżenie z [README.md](README.md) trafia do appendixu każdej talii i stopki one-pagera; bez logo i znaków firmowych.
 - Język polski. Angielskie słowo tylko, gdy jest w [docs/slownik.md](docs/slownik.md). W słowniku bez numerów wersji modeli.
 - Dane w ćwiczeniach są syntetyczne albo publiczne. Żadnych danych klientów ani danych osobowych uczestników w repo.
 - Decyzje, których agent nie może podjąć (licencje, zasady bezpieczeństwa firmy, wybór narzędzi), trafiają do [docs/pytania-otwarte.md](docs/pytania-otwarte.md).
@@ -48,7 +48,7 @@ python .agents/skills/audytor-materialow/scripts/audyt.py --zrodla        # źr�
 python .github/scripts/sprawdz_skille.py                                   # kontrola skilli (też w CI)
 ```
 
-Python 3.9+. Skrypt pptx potrzebuje `pip install python-pptx pyyaml`.
+Python 3.9+. Skrypt pptx potrzebuje `pip install python-pptx pyyaml`; PDF materiału po szkoleniu (`szablony/styl/po_szkoleniu_pdf.py`) potrzebuje `pip install markdown`; kontaktówka talii potrzebuje Pillow i Node z Playwright.
 
 ## Git
 

@@ -10,8 +10,17 @@ Mail jest wymyślony do ćwiczenia. Osoby i dział nie istnieją.
 
 Twoja sytuacja (kontekst do prośby): zespół ma w tym tygodniu zamknięcie miesiąca; pełnego raportu do piątku nie zrobicie; możecie dać do piątku wstępne liczby bez komentarza; nie możesz sam obiecać innego terminu bez rozmowy z przełożonym.
 
-## Przykładowe prośby
+## Przykład rozmowy
 
-- **Próba 1:** „Odpowiedz na tego maila.”
-- **Próba 2 (ta sama rozmowa):** „Za długo. I nie obiecuj terminu, którego nie ustaliłem.”
-- **Próba 3 (nowa rozmowa):** „Oczekiwanie: odpowiedź na maila, po której nadawca wie, co dostanie do piątku. Kontekst: [wklej mail]; mamy zamknięcie miesiąca, pełnego raportu do piątku nie zrobimy, wstępne liczby bez komentarza tak. Forma: do 6 zdań, uprzejmie i konkretnie, po polsku. Zasady: nie obiecuj innego terminu pełnego raportu; zaproponuj 15 minut rozmowy; jeśli czegoś nie wiesz, napisz »do ustalenia«, nie zgaduj.”
+Ta sama kolejność co w ćwiczeniu (od talii v11): jedna rozmowa, bez zaczynania od nowa.
+
+1. **Jedno zdanie:** „Odpowiedz na tego maila.” (i wklejony mail)
+2. **Jasna prośba, w tej samej rozmowie:**
+   ```
+   Kontekst: mamy zamknięcie miesiąca; pełnego raportu do piątku nie zrobimy, wstępne liczby bez komentarza tak.
+   Forma: do 6 zdań, uprzejmie i konkretnie.
+   Zasady: nie obiecuj innego terminu pełnego raportu; zaproponuj 15 minut rozmowy; czego nie wiesz, napisz „do ustalenia”.
+   Cel: nadawca wie, co dostanie do piątku, i nie musi dopytywać.
+   ```
+3. **Uwagi:** „Krócej. I bez przeprosin na początku.” Potem: „Zacznij od tego, co dostanie do piątku.”
+4. **Sprawdzenie:** przeczytaj oczami kierownika: czy wie, co dostanie i kiedy? Czy nie ma terminu, którego nie możesz obiecać?

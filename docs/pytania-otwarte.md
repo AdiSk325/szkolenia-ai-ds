@@ -73,3 +73,11 @@ Szczegółowe pytania pogrupowane tematycznie są poniżej.
 
 - [ ] Czy dział prawny lub marketing firmy ma zasady używania zdjęć z otwartych licencji (Pexels, Unsplash, CC BY, CC BY-SA) w materiałach wewnętrznych i w nagraniach? Skill `dobor-grafik` zakłada, że wolno, z podpisem autora; memy robimy tylko na otwartych zdjęciach i dziełach z domeny publicznej.
 - [ ] Gdzie pobierać pliki grafik: na komputerze trenera (`grafiki.py pobierz`) czy dodać hosty banków zdjęć do sieci środowiska chmurowego (lista w `.agents/skills/dobor-grafik/references/zrodla-grafik.md`)? Właściciel: Adrian.
+
+## Dodane 15.12.2026 (kick-off v10)
+
+- [ ] Akceptacja kontaktówki v10 i szkieletu `moduly/00-dlaczego-nie-ai/materialy/szkielet-fabuly-v10.md`. Właściciel: Adrian.
+- [ ] Akceptacja kadrów „Koszt próby” v4 (kolejność dopisywania: forma, kontekst, zasady, oczekiwanie) przed renderem 1080p i muzyką. Właściciel: Adrian.
+- [ ] Wyjątek D7 dla obrazu z generatora pokazanego jako wynik pracy AI (licencja `generator-trenera`). Właściciel: Adrian.
+- [ ] Kolor narożników ramy na jasnej kartce: niebieski #1F5FD6 czy bursztyn #9A5B00 (styl-wizualny.md nie rozstrzyga). Właściciel: Adrian.
+- [ ] Słabości skilli z przebiegu v10: `moduly/00-dlaczego-nie-ai/przeglady/2026-12-15-slabosci-architektury.md`. Które naprawiamy i w jakiej kolejności? Właściciel: Adrian.

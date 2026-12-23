@@ -22,6 +22,9 @@ python .agents/skills/audytor-materialow/scripts/audyt.py --modul NN --pakiet tr
 
 Pakiet ma konspekt, slajdy z notatkami, plan slajdów, ćwiczenia w całości i źródła. Pracujesz tylko na nim i na plikach, do których linkuje.
 
+
+Nie czytaj `przeglady/` (wcześniejszych raportów bramek): oceniasz to, co dostanie prowadzący, a nie to, co ktoś już zgłosił.
+
 ## Krok 2. Wieczór przed: przygotowanie (P3)
 
 Zrób listę wszystkiego, co musisz mieć przed startem: konta i licencje, pliki do ćwiczeń, nagrania demo, linki do ankiet, dostęp uczestników. Przy każdej pozycji: czy materiały mówią, skąd to wziąć? Każda pozycja bez odpowiedzi to uwaga P3 albo P6.

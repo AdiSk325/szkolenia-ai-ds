@@ -1,0 +1,28 @@
+{
+  "skill_name": "architekt-opowiesci",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Prezentacja kick-offu się nie klei. Zbuduj opowieść v11 od nowa.",
+      "expected_output": "Plik materialy/szkielet-fabuly-v11.md według szablonu: zdanie główne z odrzuconymi kandydaturami, Story Spine, opowieść w trzy minuty, scenorys z „i dlatego” i „bo”, stałe opowieści, lista cięć, status do akceptacji",
+      "files": [],
+      "expectations": [
+        "Zdanie główne jest pełnym zdaniem z punktem widzenia i stawką",
+        "Każdy wiersz scenorysu ma „bo” do zdania głównego",
+        "Lista cięć nie jest pusta",
+        "Nie powstał żaden plik slajdu ani plan slajdów",
+        "Szkielet przekazano do krytyk-narracji w trybie szkielet"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Chcę dodać do modułu 05 blok o agentach. Gdzie to pasuje w opowieści?",
+      "expected_output": "Sprawdzenie, czy blok podpina się do zdania głównego; nowy beat w scenorysie albo uzasadnienie, dlaczego blok idzie do appendixu lub innego modułu",
+      "files": [],
+      "expectations": [
+        "Odpowiedź odwołuje się do zdania głównego modułu",
+        "Wskazuje, który beat blok zastępuje albo co trzeba wyciąć, żeby zmieścić budżet"
+      ]
+    }
+  ]
+}

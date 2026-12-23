@@ -35,6 +35,8 @@ LICENCJE = {
     "Unsplash": ("licencja Unsplash", "https://unsplash.com/license", False, True),
     "MIT": ("MIT", "https://opensource.org/license/mit", False, True),
     "ISC": ("ISC", "https://opensource.org/license/isc", False, True),
+    # wyjątek D7: obraz z generatora pokazany jako wynik pracy z AI, wygenerowany przez trenera, zawsze podpisany
+    "generator-trenera": ("obraz z generatora AI (trener)", "../../../docs/kryteria-jakosci.md#d-dowody-i-źródła", True, True),
 }
 STATUSY = {"kandydat", "wybrany", "pobrany", "odrzucony"}
 OSIE = ["prawdziwosc", "apetyt", "czytelnosc", "tekst_paleta", "nie_banal"]

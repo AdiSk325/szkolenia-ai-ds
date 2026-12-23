@@ -1,0 +1,28 @@
+{
+  "skill_name": "krytyk-narracji",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Oceń narrację talii v10 kick-offu.",
+      "expected_output": "Raport krytyk-narracji-talia-v10 z odtworzonym zdaniem głównym, opowieścią w trzy minuty, łańcuchem „i dlatego”, uwagami N1–N11 z wagami nie niższymi niż w kryteriach i werdyktem",
+      "files": [],
+      "expectations": [
+        "Zdanie główne odtworzono przed przeczytaniem szkieletu",
+        "Łańcuch „i dlatego” wymienia każdy slajd główny i liczy kreski",
+        "Nie czytano plików z przeglady/",
+        "Werdykt przyjęta tylko przy braku blokujących i ocenie co najmniej 8",
+        "Nie zmieniono żadnego materiału"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Sprawdź szkielet fabuły modułu 05 przed slajdami.",
+      "expected_output": "Raport w trybie szkielet z oceną N11 i N1–N10 na podstawie szkieletu",
+      "files": [],
+      "expectations": [
+        "Czytano tylko część pakietu przed talią",
+        "Brak opowieści w trzy minuty albo listy cięć oznaczono jako blokujące"
+      ]
+    }
+  ]
+}
