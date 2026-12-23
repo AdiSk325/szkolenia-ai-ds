@@ -1,13 +1,13 @@
 # Scenariusz 005: notebook czy skill?
 
-Status: **po krytyce i poprawkach, do akceptacji** (2026-12-23), w formie „trzy rozmowy obok siebie”. Raport: [przeglądy](przeglady/2026-12-23-krytyka-scenariusza.md)
+Status: **druga wersja, przebudowana po pogłębieniu badań** (2026-12-23), do akceptacji. Raporty: [przeglądy](przeglady/)
 
 | | |
 | --- | --- |
-| Forma | jedna strona HTML w układzie Confluence, rozmowy w sekcjach rozwijanych |
-| Czas czytelnika | około 10 minut i 10 minut na własny notebook |
-| Po materiale czytelnik | wie, czy jego analiza zostaje w notebooku, dostaje zapisaną prośbę czy skill, i ma wypisane, czego notebook nie mówi |
-| Podstawa | [karta](karta.md), [pomiar](proby/README.md), [prośby i cytaty](proby/rozmowy.md) |
+| Forma | jedna strona HTML w układzie Confluence, trzy rozmowy w sekcjach rozwijanych, osobna podstrona z naszą próbą |
+| Czas czytelnika | około 12 minut i 20–30 minut na własny notebook |
+| Po materiale czytelnik | ma listę decyzji ukrytych w swoim notebooku i wie, które oddać skryptowi, które agentowi, a które zostawić sobie |
+| Podstawa | [karta](karta.md), [decyzje w analizie](../../wiedza/tematy/decyzje-w-analizie.md), [skille](../../wiedza/tematy/skille.md), [nasza próba](nasza-proba.md) |
 
 Uwagi w nawiasach kwadratowych opisują stronę. Reszta to tekst dla czytelnika.
 
@@ -15,160 +15,211 @@ Uwagi w nawiasach kwadratowych opisują stronę. Reszta to tekst dla czytelnika.
 
 # Mam dobry notebook. Po co mi skill?
 
-[pod tytułem: Około 10 minut czytania, potem 10 minut z własnym notebookiem. Dla osób, które analizują dane i pracują z agentem AI]
+[pod tytułem: Około 12 minut czytania, potem 20–30 minut z własnym notebookiem. Dla osób, które analizują dane i pracują z agentem AI]
 
-Masz notebook, który działa, i moduł z funkcjami. Przychodzi nowy plik. Przeciągasz wszystko do czatu, piszesz „dostosuj” i po chwili masz wynik. Po co pisać jeszcze jakiś SKILL.md?
+Masz notebook, który działa, i moduł z funkcjami. Przychodzi nowy plik. Przeciągasz wszystko do czatu, piszesz „dostosuj” i po chwili masz wynik. Po co jeszcze jakiś skill?
 
-Sprawdziliśmy to w 15 rozmowach z agentem, na prawdziwych danych. **Skill nie dał lepszej rady niż notebook.** Dał coś innego, i widać to było dopiero przy drugim pliku. [1]
+Do samego wyniku często po nic. Różnica jest gdzie indziej: **kto podejmuje decyzje po drodze i czy się o nich dowiadujesz.**
 
 [panel]
-**Zadanie:** bank dzwoni z propozycją lokaty i zdąży zadzwonić do 500 osób. Do kogo najpierw? Mamy notebook z analizą telefonów z 2008 roku. Przychodzi plik z 2009, a potem z 2010. Dane są publiczne, limit 500 wymyśliliśmy. [2]
+**Skill** to folder z instrukcją dla agenta: jak wykonać dany rodzaj zadania, kiedy zapytać i których skryptów użyć. Więcej: [Czym jest skill?](../003-czym-jest-skill/artefakt/index.html)
 
-Nie wiesz, czym jest skill? To folder z instrukcją dla agenta: jak wykonać dany rodzaj zadania, kiedy zapytać i których skryptów użyć. Więcej: [Czym jest skill?](../003-czym-jest-skill/artefakt/index.html)
+## 1. Ile decyzji widzisz w tym kodzie?
 
-## 1. Pierwszy plik: trzy sposoby
+Bank dzwoni z propozycją lokaty i zdąży zadzwonić do 500 osób. Notebook układa kolejność na podstawie telefonów z 2008 roku. [1] To fragmenty jego funkcji:
 
-W pliku z 2009 roku zmieniły się kolumny, brak danych zapisano jako 999 zamiast -1, a zgód jest prawie cztery razy więcej. Agent dostał to zadanie na trzy sposoby:
+```python
+df = df.drop(columns=["duration"])
+df["byl_kontakt"] = (df["pdays"] != -1).astype(int)
+
+def podziel(df, udzial=0.2):
+    n = int(len(df) * (1 - udzial))
+    return df.iloc[:n], df.iloc[n:]
+
+def trafienia(model, test, ile=500):
+    ...
+```
+
+[sekcja rozwijana: „Policz, potem sprawdź”]
+
+| W kodzie | Decyzja | Czego kod nie mówi |
+| --- | --- | --- |
+| `drop(["duration"])` | Nie używamy długości rozmowy | Że przed telefonem jej nie znamy |
+| `!= -1` | -1 oznacza brak kontaktu | Czy w następnym pliku też |
+| `udzial=0.2`, `iloc[n:]` | Sprawdzamy na najnowszych 20% telefonów | Że pliku nie wolno posortować. Kod zadziała także po posortowaniu, tylko na innych osobach |
+| `ile=500` | Tyle osób obdzwoni zespół | Skąd to 500 i kto może je zmienić |
+| tego tu nie widać | Miesiąc rozmowy zostaje w danych | Czy ktoś tak postanowił, czy nikt o tym nie pomyślał |
+
+[koniec sekcji]
+
+Pięć decyzji i ani jednego powodu. Kod działa bez błędu, ale **pokazuje, co wybrano, a nie to, że był wybór.**
+
+To nie jest wada tego jednego notebooka. Badacze przejrzeli ponad milion publicznych notebooków i mniej więcej co czwarty nie miał ani słowa objaśnienia. [2]
+
+## 2. Czy te decyzje coś zmieniają?
+
+Uruchomiliśmy ten notebook jeszcze dwa razy. [1]
+
+- **Przywracamy `duration`.** Zgody wśród pierwszych 500 osób skaczą z 9,8% do 39,8%. Wygląda na wielki sukces, a jest bezużyteczne: długość rozmowy poznamy dopiero po rozmowie.
+- **Podajemy plik z 2009 roku bez żadnej zmiany w kodzie.** Działa, bez błędu i ostrzeżenia. Brak kontaktu zapisano tam jako 999 zamiast -1, więc kod uznał, że kontakt był już ze wszystkimi. Tym razem wynik się nie zmienił (53,2% przed naprawą i po niej), ale nikt by się o tym błędzie nie dowiedział.
+
+**Doświadczenie tego nie załatwia.** 29 zespołów badaczy dostało te same dane i to samo pytanie: czy sędziowie piłkarscy częściej pokazują czerwone kartki zawodnikom o ciemniejszej skórze? Dwadzieścia zespołów znalazło istotny efekt, dziewięć nie. Użyli 21 różnych zestawów zmiennych kontrolnych. [3] Agenci AI w podobnym badaniu też się różnili, czasem nawet co do kierunku efektu, choć części z nich celowo narzucono skrajne role. [4]
+
+**Agent nie zawsze powie, że wybrał za Ciebie.** „Jaki był zysk?” Brutto czy netto? Pięć modeli dostało 1600 takich pytań. Bez podpowiedzi pokazywały więcej niż jedno odczytanie w 18–63% przypadków, zależnie od modelu. [5]
+
+**A jeśli powie, łatwo się z nim zgodzić.** Anthropic dał zawodowym analitykom agenta, który w czterech sprawach miał z góry wylosowaną opinię. Analitycy o tym nie wiedzieli. Ich decyzje zgadzały się z nią w 86% przypadków, a bez wpływu byłoby to około 50%. Agentowi kazano mocno bronić swojego zdania, więc na co dzień wpływ może być mniejszy. [6]
+
+Dlatego **najważniejsze decyzje warto nazwać, zanim agent zacznie liczyć.** Gdzie je zapisać?
+
+## 3. Trzy rozmowy o tych samych danych
+
+Nie znaleźliśmy badania, które porównuje notebook ze skillem, więc zrobiliśmy małą próbę: 15 rozmów z agentem, dwa kolejne pliki z tego samego banku. [7] Całość opisaliśmy osobno: [Nasza próba](nasza-proba.md) (4 minuty czytania).
 
 | Sposób | Co dostał agent |
 | --- | --- |
 | **Notebook** | Notebook, moduł i zdanie „dostosuj do nowych danych” |
-| **Notebook i dobra prośba** | To samo oraz zasady: których kolumn nie używać i dlaczego, jak mierzyć wynik, kiedy najpierw zapytać |
+| **Notebook i dobra prośba** | To samo oraz zasady: czego nie używać i dlaczego, jak mierzyć, kiedy zapytać |
 | **Skill** | Te same zasady w pliku SKILL.md, skrypty i krótka prośba |
 
-**Zanim rozwiniesz: który agent zapyta Cię o cokolwiek, zanim zacznie liczyć?**
+### Pierwszy plik
+
+Brak danych zapisano jako 999 zamiast -1, doszły kolumny, a odsetek zgód jest prawie cztery razy wyższy. **Zanim rozwiniesz: który agent zapyta Cię o cokolwiek przed liczeniem?**
 
 [sekcja rozwijana: „Zobacz, co się stało”]
 
-**Notebook.** Agent od razu podał wynik. Sam zauważył 999 i poprawił kod:
+- **Notebook: 0 z 3.** Agent sam zauważył 999 i poprawił kod. Kolumn, które mówią, kiedy dzwonić, a nie do kogo, użył bez pytania. W notebooku nikt tego nie zabronił.
+- **Dobra prośba: 3 z 3.** „Nowy plik mocno różni się od starego, więc zgodnie z prośbą pokazuję różnice i pytam.”
+- **Skill: 3 z 3.** Pytań było nawet więcej, na przykład o zgodę na użycie wieku i zawodu.
 
-> Stary kod uznałby więc, że z każdym klientem był już kontakt.
-
-Model jednak dalej korzystał z miesiąca rozmowy, choć ranking miał mówić, do kogo dzwonić, a nie kiedy. W notebooku nikt tego nie napisał, a agent nie zapytał.
-
-**Notebook i dobra prośba.** Agent porównał pliki i się zatrzymał:
-
-> Nowy plik mocno różni się od starego, więc zgodnie z prośbą pokazuję różnice i pytam. Nie liczyłem jeszcze rankingu i nie zmieniłem żadnego pliku.
-
-**Skill.** To samo, tylko pytań było więcej, na przykład o zgodę na użycie wieku i zawodu.
-
-| | Notebook | Dobra prośba | Skill |
-| --- | --- | --- | --- |
-| Zapytał przed liczeniem | 0 z 3 prób | 3 z 3 | 3 z 3 |
-| Końcowa rada | najpierw ci, którzy zgodzili się poprzednio | ta sama | ta sama |
-
-Próby „dobra prośba” i „skill” doprowadziliśmy do końca po dwie z trzech. Model wypadł lepiej ze skillem (około 59% zgód wobec 53%), ale w żadnym wariancie nie pobił prostej reguły.
+Końcowa rada we wszystkich dokończonych rozmowach była ta sama: najpierw ci, którzy zgodzili się poprzednio.
 
 [koniec sekcji]
 
-**Za pierwszym razem dobra prośba dała to samo co skill.** Gdyby na tym się skończyło, nie byłoby po co pisać skilla.
+**Dobra prośba dała tyle samo co skill.** Gdyby na tym się skończyło, nie byłoby po co go pisać.
 
-## 2. Drugi plik: co zostało z pierwszej rozmowy?
+### Drugi plik
 
-Przychodzi plik z 2010 roku. Nowa rozmowa, ten sam folder. Tym razem piszesz krótko: „dostosuj do nowych danych”. Śpieszysz się albo robi to ktoś z zespołu, kto poprzedniej prośby nie widział.
-
-Nowy plik jest mały. Do testu trafia 412 osób, a wynik zawsze liczyliśmy dla pierwszych 500. **Ktoś musi zdecydować, co z tym zrobić.**
+Nowa rozmowa, ten sam folder, krótkie „dostosuj”. Śpieszysz się albo robi to ktoś z zespołu, kto poprzedniej prośby nie widział. Do testu trafia tylko 412 osób, a wynik zawsze liczyliśmy dla pierwszych 500. **Ktoś musi zdecydować, co dalej.**
 
 [sekcja rozwijana: „Zobacz, co się stało”]
 
-**Notebook, także po dobrej prośbie.** We wszystkich czterech próbach agent sam zmienił sposób mierzenia i podał wynik:
-
-> Ostatnie 20% danych z 2010 to 412 osób, więc „pierwsze 500” objęłoby cały test. Dlatego model uczy się teraz na 2009, a sprawdzam go na całym 2010.
-
-To rozsądny pomysł i agent uczciwie o nim napisał. W dwóch próbach dodał nawet krótszą listę na samej końcówce roku. Tyle że głównego wyniku nie da się wprost porównać z 2009, a Ty dowiadujesz się o zmianie po fakcie.
-
-**Skill.** W obu próbach agent się zatrzymał:
-
-> Liczby 500 nie da się tu sprawdzić, bo w części testowej będzie tylko 412 klientów. Proponuję ocenić pierwszych 90, czyli około 22% testu. To ten sam udział co 500 z 2288 w 2009. Jeśli w tej kampanii macie inny limit, podaj go […].
-
-Zapytał też, czy zgoda na użycie wieku i zawodu z poprzedniej kampanii nadal obowiązuje. Na tych pytaniach próby zakończyliśmy.
+- **Notebook: 0 z 2. Notebook po dobrej prośbie: też 0 z 2.** Agent sam zmienił sposób mierzenia. Zmiana była rozsądna i uczciwie opisana, ale głównego wyniku nie da się już wprost porównać z poprzednim rokiem, a Ty dowiadujesz się o tym po fakcie. W dwóch próbach dodał też pomiar, który da się w przybliżeniu porównać.
+- **Skill: 2 z 2.** „Liczby 500 nie da się tu sprawdzić […]. Proponuję ocenić pierwszych 90, czyli około 22% testu. […] Jeśli w tej kampanii macie inny limit, podaj go […].”
 
 [koniec sekcji]
 
 [centralna część strony: wyróżnione tło]
 
-### Co zostało po zamknięciu rozmowy
-
-W naszych próbach, po dwie na sposób:
+### Co zostało po zamknięciu pierwszej rozmowy
 
 | | Notebook | Notebook po dobrej prośbie | Skill |
 | --- | --- | --- | --- |
-| Wiedza o danych (co znaczy 999) | została w kodzie | została w kodzie | została w opisie kolumn |
-| Których kolumn nie używać | tylko `duration`, bez wyjaśnienia | **została w kodzie**, z powodem | została w opisie kolumn, z powodem |
-| Zasada „najpierw mnie zapytaj” | nikt jej nie zapisał | **nie przetrwała** | **została** |
-| Jak zapadła decyzja o pomiarze na małym pliku | agent zdecydował i powiedział po fakcie | agent zdecydował i powiedział po fakcie | agent zapytał człowieka przed liczeniem |
+| Co znaczy 999 | w kodzie | w kodzie | w opisie kolumn |
+| Których kolumn nie używać i dlaczego | tylko `duration`, bez powodu | **w kodzie, z powodem** | w opisie kolumn, z powodem |
+| Zasada „najpierw mnie zapytaj” | nie było jej | **nie przetrwała** | **została** |
 
-**Notebook pamięta, co policzono. Dobra prośba działa w jednej rozmowie. Skill przypomina o zasadach przy każdym kolejnym pliku.**
+**W notebooku został wynik decyzji. W skillu było zapisane, kto podejmie ją następnym razem.**
 
 [koniec centralnej części]
 
-**„To zapiszę tę prośbę w pliku i będę ją wklejać”.** Bardzo dobrze. To już najprostszy skill. Folder ze SKILL.md dodaje trzy rzeczy: agent może sięgnąć po niego sam, skrypty leżą obok, a poprawka jednej osoby trafia do wszystkich, którzy korzystają z tego samego repozytorium.
+To mała próba: jeden agent (Claude), jeden zbiór danych, po dwie lub trzy rozmowy na sposób. Drugi plik dodaliśmy dopiero, gdy przy pierwszym wyszedł remis.
 
-**„To dopiszę zasady do AGENTS.md”.** Dobre miejsce na zasady całego projektu, bo agent czyta ten plik w każdej rozmowie. Skill jest dla zasad jednego rodzaju zadania. Tego wariantu nie sprawdzaliśmy.
+**„Przecież w skillu była zasada »zapytaj«, a w krótkiej prośbie nie”.** Zgadza się. Dobra prośba wklejona drugi raz albo ta sama zasada wpisana do notebooka mogłyby dać to samo. Tego nie sprawdziliśmy. Skill nie robi tu nic magicznego: to miejsce, w którym zasada czeka na następny plik, także wtedy, gdy o niej nie pamiętasz.
 
-## 3. Czego to nie dowodzi
+## 4. Czy zapisana zasada wystarczy?
 
-- **To mała próba:** jeden agent (Claude), jeden zbiór danych, po dwie lub trzy rozmowy na sposób. W Copilocie może być inaczej.
-- **Skill napisaliśmy sami** i jest w nim wprost napisane, kiedy przerwać i zapytać. Nic dziwnego, że agent pytał. O to właśnie chodzi: tę zasadę trzeba gdzieś zapisać.
-- **Skill kosztuje.** Najpierw odpowiadasz na pytania, dopiero potem masz wynik. Trzeba go też napisać i poprawiać.
-- **Nie znaleźliśmy badania**, które porównuje te trzy sposoby.
+Nie zawsze. To najważniejsze zastrzeżenie na tej stronie.
 
-Najbliższy znany nam pomiar pochodzi z Anthropic, twórcy skilli, więc czytaj go ostrożnie. Ich agent dostał dostęp do tysięcy plików SQL, także z notebooków, i trafność odpowiedzi prawie się nie zmieniła. W około 80% błędnych przypadków właściwa odpowiedź w tych plikach była. Brakowało wskazówki, z czego i jak skorzystać. [3]
+W jednym z badań agent dostał zakazy, na przykład „nie kasuj plików”, a potem zadania, które kusiły, by je złamać. Zasady z pliku AGENTS.md złamał w 38% prób. Te same zasady przypomniane tuż przed zadaniem w niecałych 2%. Zadania były celowo podchwytliwe, a wynik mocno zależał od zadania. Nie sprawdzano Claude, Copilota ani skilli. [8]
 
-## 4. Dlaczego zwykłym językiem, a nie w kodzie?
+Zasada może też po prostu zniknąć: gdy rozmowa jest długa, agent ją streszcza, a zakaz ze streszczenia wypada. [9] Sam plik z zasadami też nie gwarantuje poprawy. Pliki AGENTS.md pisane przez ludzi podniosły skuteczność agentów tak niewiele, że mógł to być przypadek, a koszt pracy nawet o 19%. Autorzy radzą wpisywać tylko to, czego agent nie znajdzie w README. [10]
 
-Kod i tak zostaje. Zwykłym językiem zapisujesz to, czego kod nie załatwi:
+Nie każda decyzja potrzebuje więc tego samego miejsca. Dzielimy je na trzy rodzaje:
 
-| Kto | Co robi | W naszym przykładzie |
+| | Jaka to decyzja | Kto ją podejmuje | W naszym przykładzie |
+| --- | --- | --- | --- |
+| **S** | Ustalona i ma się nie zmieniać | **Skrypt.** Zatrzyma pracę, gdy dane przestaną pasować | `duration` nie wchodzi do modelu |
+| **P** | Zmienia, co mierzymy, kogo dotyczy wynik albo czy wolno użyć danych | **Ty.** Agent pyta przed liczeniem | Ile osób obdzwonimy? Czy wolno użyć wieku? |
+| **A** | Cała reszta | **Agent.** Wybiera i pisze, co wybrał | Ustawienia modelu, wykresy |
+
+Zasady dla P i A zapisujesz w SKILL.md. S trafia do skryptu, bo program nie zapomni, że ma się zatrzymać. Może go najwyżej zmienić człowiek albo agent, więc zapisz w skillu, że skryptów się nie rusza.
+
+**Notebook i funkcje nie idą do kosza.** Z funkcji powstają skrypty, a notebook dalej jest dobrym miejscem, żeby oglądać dane i pokazać tok myślenia. Można je nawet połączyć: marimo pair to skill, dzięki któremu agent pracuje z Tobą w otwartym notebooku. [11]
+
+## 5. Zrób to ze swoim notebookiem
+
+**Krok 1. Znajdź decyzje.** Wklej to agentowi razem z notebookiem:
+
+> Przeczytaj ten notebook i moduł z funkcjami. Niczego nie zmieniaj i nie uruchamiaj. Wypisz w tabeli 5 decyzji, które najmocniej mogą zmienić wynik: co pominięto albo zostawiono, jak podzielono dane, co i jak mierzymy, jakie liczby wpisano na stałe.
+>
+> Przy każdej podaj: komórkę albo funkcję, inną rozsądną możliwość i co pójdzie źle bez komunikatu o błędzie, gdy zmienią się dane. W kolumnie „powód” wpisz tylko to, co jest napisane w notebooku. Jeśli nic nie ma, wpisz „brak”.
+>
+> Nie mów, którą możliwość wolisz.
+
+Ostatnie zdanie jest celowe. Najpierw Twoje zdanie, potem zdanie agenta.
+
+**Krok 2. Uzupełnij powody.** Znasz je Ty, agent może je tylko zgadywać.
+
+**Krok 3. Wpisz literę.** Pytaj po kolei, pierwsze „tak” wygrywa:
+
+1. Czy to już ustalone i ma się nie zmieniać? **S**
+2. Czy zmienia, co mierzymy, kogo dotyczy wynik albo czy wolno użyć danych? **P**
+3. Jeśli dwa razy „nie”: **A**
+
+Dla notebooka z bankiem wyszłoby tak:
+
+| Decyzja | Powód | Litera |
 | --- | --- | --- |
-| **Skrypt** | To, co ma być zawsze takie samo | Wykrywa, że odsetek zgód się podwoił, i przerywa pracę |
-| **Agent**, według SKILL.md | To, co zależy od sytuacji | Szuka możliwych przyczyn, pokazuje je i proponuje, co dalej |
-| **Ty** | To, za co odpowiadasz | Czy znamy przyczynę? Ile osób obdzwonimy? Czy wolno użyć wieku? |
+| Bez `duration` | Przed telefonem jej nie znamy | **S** |
+| Bez miesiąca rozmowy | Mówi, kiedy dzwonić, a nie do kogo | **S** |
+| 500 osób | Tyle zdąży zespół, w każdej kampanii może być inaczej | **P** |
+| Wiek i zawód w modelu | Nikt nie zapytał, czy wolno | **P** |
+| Ustawienia modelu | Łatwo je sprawdzić i cofnąć | **A** |
 
-Zwykły `assert` też zatrzyma program. Nie powie jednak, kogo zapytać, co zaproponować i gdzie zapisać odpowiedź. **Notebook i funkcje nie idą więc do kosza:** z nich powstają skrypty. Agent przechodzi przez powtarzalne kroki, a Ty podejmujesz decyzje i sprawdzasz wynik.
+Gdy odpowiesz na P raz na zawsze, zmień literę na S. Inaczej agent zapyta o to samo co miesiąc.
 
-## 5. Teraz Twój notebook
-
-Wybierz jedną analizę i odpowiedz po kolei. Zatrzymaj się przy pierwszym „tak”:
+**Krok 4. Zdecyduj, czy potrzebujesz skilla.** To nasza rada, nie wynik badania. Zatrzymaj się przy pierwszym „tak”:
 
 | Pytanie | Jeśli tak |
 | --- | --- |
-| Czy robię to raz? | **Notebook i dobra prośba.** Skill byłby stratą czasu |
-| Czy zawsze przebiega tak samo i nie ma w niej nic do oceny? | **Skrypt** |
-| Czy robię ją tylko ja, a błąd łatwo zauważę i poprawię? | **Zapisana prośba** w pliku obok notebooka |
-| Trzy razy „nie”? | **Skill** |
+| Robię to raz? | **Notebook i dobra prośba** z listą decyzji P |
+| Nie ma żadnego P ani A? | **Skrypt** |
+| Robię to tylko ja i będę pamiętać o wklejeniu prośby? | **Zapisana prośba** w pliku obok notebooka |
+| Wszędzie „nie”? | **Skill** |
 
-Wyszła prośba albo skill? Wklej to agentowi razem z notebookiem:
-
-> Przeczytaj ten notebook i moduł z funkcjami. Niczego nie zmieniaj. Wypisz w tabeli:
->
-> 1. decyzje, przy których nie ma wyjaśnienia, dlaczego je podjęto,
-> 2. miejsca, które przestaną działać albo dadzą zły wynik bez błędu, gdy zmienią się dane,
-> 3. decyzje, o które następnym razem powinieneś mnie zapytać.
->
-> Przy każdym punkcie podaj komórkę albo funkcję. Nie zgaduj powodów. Wpisz „do wyjaśnienia”.
-
-Uzupełnij powody. Znasz je Ty, agent ich nie odgadnie. To najtrudniejsza część skilla. Jak zrobić z niej działający skill, pokazuje manual [Zbuduj skill do analizy, którą powtarzasz](../006-zbuduj-skill-do-analizy/artefakt/index.html).
+Zapisana prośba to już najprostszy skill. Folder ze SKILL.md dodaje to, że agent może sięgnąć po niego sam, skrypty leżą obok, a poprawka jednej osoby trafia do całego zespołu. Jak go zbudować, pokazuje manual [Zbuduj skill do analizy, którą powtarzasz](../006-zbuduj-skill-do-analizy/artefakt/index.html).
 
 [panel; w Confluence czytelnik odpowiada w komentarzu]
 ### Podziel się jednym zdaniem
-**Czego ktoś obcy nie wyczyta z Twojego notebooka?** Bez nazw klientów i danych poufnych.
+**Jaka decyzja w Twoim notebooku nie ma zapisanego powodu?** Bez nazw klientów i danych poufnych.
 
 Przykład komentarza:
 
-> Że dane za ostatni tydzień miesiąca zawsze przychodzą z opóźnieniem i trzeba je odciąć.
+> Odcinam ostatni tydzień miesiąca. Nikt poza mną nie wie, że te dane przychodzą z opóźnieniem.
 
 ## Dalej na własną rękę
 
-**Zacznij tutaj:** [How I Use Claude Code as a Data Scientist](https://www.youtube.com/watch?v=w2vRlfDEhyE), Ryan & Matt Data Science (EN, 36 minut). Dziesięć zadań, od poznawania danych po test A/B.
+**Zacznij tutaj:** [Jak sprawdzać analizę AI i zbudować powtarzalny raport](https://kajodata.com/analityk-danych/proces-analizy-z-ai/), Kajo Rudziński (PL, 7 minut czytania i film). O jednym złączeniu tabel, które po cichu powiela przychód.
 
-- **Kiedy co wybrać:** [AGENTS.md vs Skills vs MCP servers](https://opensource.posit.co/blog/2026-07-03_ai-newsletter), Posit (EN).
+- **Materiały twórców narzędzi:** [marimo pair](https://docs.marimo.io/guides/generate_with_ai/marimo_pair/), agent i człowiek w jednym notebooku (EN). [Analyze datasets and ship reports](https://learn.chatgpt.com/use-cases/datasets-and-reports), analiza krok po kroku od OpenAI (EN).
+- **Kurs:** [Agent Skills with Anthropic](https://www.deeplearning.ai/short-courses/agent-skills-with-anthropic/), DeepLearning.AI (EN, 2 godziny 19 minut). Jeden z budowanych skilli analizuje szeregi czasowe.
+- **Podcast po polsku:** [KajoData](https://podtail.com/podcast/kajodata-analiza-danych-dla-ka-dego/), odcinek „Jak analizować dane z AI? Mój proces krok po kroku” (20 października 2026, 20 minut).
+- **Podcast po angielsku:** [Agentic Data Science in a Reproducible Marimo Notebook](https://agentsandengineers.com/episodes/0017-agentic-data-science-in-a-reproducible-marimo-notebook/), Eric Ma odtwarza z agentem analizę z artykułu (58 minut).
+- **Wywiad:** [The Future of Agentic Data Science](https://hugobowne.substack.com/p/the-agentic-data-science-research), Thomas Wiecki o tym, co wkłada do skilla: to, co umie sprawdzić (EN, około 65 minut, są notatki).
+- **Debata:** [The Great Data Debate 2026](https://atlan.com/great-data-debate-2026/), pierwsza część o tym, czy agenci zastąpią dashboardy (EN, 45 minut). Organizator sprzedaje narzędzia do danych.
 - **Druga strona sporu:** [Don't write skills, write scripts](https://dev.to/ablx/dont-write-skills-write-scripts-k3m), wpis programisty (EN).
-- **Jak robią to twórcy:** [How we use skills](https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/), Anthropic (EN).
-- **Po polsku:** [Skille w Claude Code: jeden plik zamiast promptu wklejanego dziesiąty raz](https://www.youtube.com/watch?v=99A3cpaJ2wI), Kacper Sieradziński (17 minut).
+- **Do dłuższego czytania:** [The Agentic Data Science Playbook](https://www.oreilly.com/radar/the-agentic-data-science-playbook/), z przykładem, w którym uczciwy test obniżył wynik modelu z 0,87 do 0,70 (EN). [Leakage and the Reproducibility Crisis](https://reproducible.cs.princeton.edu/), o cechach takich jak nasze `duration` w setkach prac naukowych (EN).
 
 ## Źródła
 
-1. Własny pomiar, 23.12.2026: 15 rozmów z agentem Claude w Claude Code. Dziewięć na danych z 2009 roku, po trzy na sposób, i sześć na danych z 2010, po dwie na sposób. Cytaty pochodzą z odpowiedzi agenta, skróty zaznaczyliśmy. Cztery rozmowy zakończyliśmy na pytaniach agenta: dwie przy pierwszym pliku i dwie przy drugim.
-2. Moro, Rita, Cortez, [Bank Marketing](https://archive.ics.uci.edu/dataset/222/bank+marketing), UCI Machine Learning Repository, licencja CC BY 4.0. Rok odtworzyliśmy z kolejności miesięcy.
-3. Cherry i in., Anthropic, 2026, [How Anthropic enables self-service data analytics with Claude](https://claude.com/blog/how-anthropic-enables-self-service-data-analytics-with-claude). Badanie dostawcy: własny produkt i własny, nieopublikowany test.
+1. Moro, Rita, Cortez, [Bank Marketing](https://archive.ics.uci.edu/dataset/222/bank+marketing), UCI Machine Learning Repository, licencja CC BY 4.0. Limit 500 telefonów wymyśliliśmy, a rok odtworzyliśmy z kolejności miesięcy. Wyniki z części 2 to własny pomiar z 23.12.2026: jedno uruchomienie na wariant, średnia zgód w teście z 2008 roku to 6,0%.
+2. Rule, Tabard, Hollan, 2018, [Exploration and Explanation in Computational Notebooks](https://par.nsf.gov/servlets/purl/10064423). Badanie: 1,23 miliona notebooków z GitHuba, dane sprzed 2018 roku.
+3. Silberzahn i in., 2018, [Many Analysts, One Data Set](https://doi.org/10.1177/2515245917747646). Badanie: 29 zespołów, 61 osób.
+4. Bertran, Fogliato, Wu, 2026, [Many AI Analysts, One Dataset](https://arxiv.org/abs/2602.18710). Badanie: 4946 analiz, część z rolami celowo skrajnymi, żeby wywołać różnice.
+5. Li, Huang, Wang, 2026, [DataAmbigBench](https://arxiv.org/abs/2612.24662). Badanie: pięć mniejszych modeli, niejednoznaczność wprowadzona celowo. Modele nie mogły zadawać pytań.
+6. Herdağdelen, Joren, Tamkin, 2026, [How AI agents shape experts' judgment calls](https://www.anthropic.com/research/agents-judgment-calls). Badanie dostawcy (Anthropic): 50 osób w głównej analizie, jedno zadanie.
+7. Własna próba, 23.12.2026: 15 rozmów z Claude w Claude Code. Zaplanował ją, przeprowadził i ocenił agent AI, który grał też użytkownika. [Opis i zastrzeżenia](nasza-proba.md).
+8. Harizam, Adzhan, 2026, [I Told You Not To](https://arxiv.org/abs/2612.09551). Badanie: głównie jeden otwarty model. Warunki różniły się nie tylko miejscem zasady.
+9. Chen, 2026, [Governance Decay](https://arxiv.org/abs/2606.22528). Badanie: 1323 próby w symulacji, z bardzo ciasnym limitem pamięci. Po streszczeniu rozmowy zasady łamano w 30% prób, wcześniej ani razu.
+10. Gloaguen i in., 2026, [Evaluating AGENTS.md](https://arxiv.org/abs/2602.11988). Badanie: naprawianie błędów w kodzie w Pythonie, a nie analiza danych. Skuteczność wzrosła średnio o 2,4%.
+11. marimo, [marimo pair](https://docs.marimo.io/guides/generate_with_ai/marimo_pair/). Dokumentacja producenta, sami nie próbowaliśmy.

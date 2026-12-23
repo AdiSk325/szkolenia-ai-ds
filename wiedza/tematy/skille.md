@@ -77,12 +77,14 @@ Tabela to nasza synteza. Najbliższy jej dowód: w [Anthropic](../zrodla/anthrop
 
 ## Czego nie wiemy
 
-- Nie znaleźliśmy badania, które porównuje wprost „notebook wrzucony do czatu” ze „skillem, który z niego korzysta”. Mamy [własny pomiar](../../materialy/005-notebook-czy-skill/proby/README.md): 15 prób, jeden agent. Za pierwszym razem dobra prośba dała to samo co skill. Przy kolejnym pliku tylko skill zapytał przed liczeniem.
+- Nie znaleźliśmy badania, które porównuje wprost „notebook wrzucony do czatu” ze „skillem, który z niego korzysta”. Mamy [własny pomiar](../../materialy/005-notebook-czy-skill/proby/pomiar.md): 15 prób, jeden agent. Za pierwszym razem dobra prośba dała to samo co skill. Przy kolejnym pliku tylko skill zapytał przed liczeniem.
 - Najbliższe nam liczby pochodzą od Anthropic, który mierzył własny produkt i jednocześnie porządkował dane.
 - Nie znamy ustawień firmowego Copilota i Databricks: czy skille są włączone i kto może je publikować.
 - Trzy prace znamy tylko ze streszczeń, a filmów nikt z nas nie obejrzał. Jest to zapisane na kartach.
 
 ## Pozostałe karty
+
+Kto podejmuje decyzje w analizie i czy agent trzyma się zapisanych zasad: [osobna strona](decyzje-w-analizie.md).
 
 Notebooki przed agentami: [pimentel-2021-odtwarzanie-notebookow](../zrodla/pimentel-2021-odtwarzanie-notebookow.md), [koenzen-2020-kopiowanie-w-notebookach](../zrodla/koenzen-2020-kopiowanie-w-notebookach.md). Co ludzie zmieniają w cudzych skillach: [wu-2026-zmiany-w-cudzych-skillach](../zrodla/wu-2026-zmiany-w-cudzych-skillach.md).
 

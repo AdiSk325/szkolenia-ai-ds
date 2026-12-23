@@ -1,18 +1,18 @@
 # Karta materiału 005: notebook czy skill?
 
-Status: **forma wybrana: trzy rozmowy obok siebie** (Adrian, 2026-12-23). [Scenariusz](scenariusz.md) jest po krytyce, do akceptacji. Część [serii o skillach](../cykl-skille.md).
+Status: **forma wybrana: trzy rozmowy obok siebie** (Adrian, 2026-12-23). Na prośbę Adriana pogłębiliśmy badania i przebudowaliśmy [scenariusz](scenariusz.md) wokół decyzji. Trzy rozmowy są teraz jego środkiem, a [próba](nasza-proba.md) ma osobny opis. Do akceptacji. Część [serii o skillach](../cykl-skille.md).
 
 | | |
 | --- | --- |
 | Pytanie | Mam dobry notebook i moduł z funkcjami. Mogę wrzucić je do czatu i napisać „dostosuj”. Co mi da skill? |
 | Odbiorca | Data science i analitycy, którzy już pracują z agentem i są sceptyczni |
-| Po materiale czytelnik | umie zdecydować dla jednej własnej analizy: notebook, dobra prośba czy skill, i wie, co stamtąd wypisać |
-| Wiedza | [Pomiar](proby/README.md), [Skille](../../wiedza/tematy/skille.md) |
+| Po materiale czytelnik | ma listę decyzji ze swojego notebooka i wie, które oddać skryptowi, które agentowi, a które zostawić sobie |
+| Wiedza | [Pomiar](proby/pomiar.md), [Decyzje w analizie](../../wiedza/tematy/decyzje-w-analizie.md), [Skille](../../wiedza/tematy/skille.md) |
 | Poza zakresem | Czym jest skill (003), budowanie krok po kroku (006), testy i opieka (007) |
 
 ## Zdanie główne
 
-**Notebook pamięta, co policzono. Dobra prośba działa w jednej rozmowie. Skill przypomina o zasadach przy każdym kolejnym pliku.**
+**W notebooku zostaje wynik decyzji. W skillu zapisujesz, kto podejmie ją następnym razem.**
 
 ## Co mówi pomiar
 
@@ -27,7 +27,7 @@ To mała próba z jednym agentem i musi to być widać na stronie.
 
 ## Forma: trzy rozmowy obok siebie
 
-Strona na około 10 minut. Czytelnik śledzi prawdziwe fragmenty trzech rozmów o tych samych danych. Przed każdą odsłoną sam decyduje, co by zrobił. Potem widzi, co zostało po zamknięciu rozmowy, i dostaje krótki test dla własnego notebooka: kiedy zostać przy nim, kiedy zapisać prośbę, kiedy zrobić skill.
+Strona na około 12 minut. Czytelnik śledzi prawdziwe fragmenty trzech rozmów o tych samych danych. Przed każdą odsłoną sam decyduje, co by zrobił. Potem widzi, co zostało po zamknięciu rozmowy, i dostaje krótki test dla własnego notebooka: kiedy zostać przy nim, kiedy zapisać prośbę, kiedy zrobić skill.
 
 **Dlaczego tak:** sceptyk zobaczy dowód, a nie zachwalanie. Pokazujemy też, kiedy skill się nie opłaca. Rozmowy przeniosą się do Confluence jako zwykły tekst w sekcjach rozwijanych.
 
