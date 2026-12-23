@@ -17,6 +17,7 @@ PODEJRZANE_AUC = 0.75
 
 
 def main():
+    sys.stdout.reconfigure(errors="replace")  # Windows bez polskiej strony kodowej
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("folder")
     p.add_argument("--ile", type=int, default=500)

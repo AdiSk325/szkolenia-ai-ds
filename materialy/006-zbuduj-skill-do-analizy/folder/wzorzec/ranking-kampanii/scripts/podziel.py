@@ -15,6 +15,7 @@ UDZIAL_TESTU = 0.2
 
 
 def main():
+    sys.stdout.reconfigure(errors="replace")  # Windows bez polskiej strony kodowej
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("dane")
     p.add_argument("folder")

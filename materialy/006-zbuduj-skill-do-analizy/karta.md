@@ -1,6 +1,6 @@
 # Karta materiału 006: zbuduj własny skill do analizy
 
-Status: **forma wybrana: manual, w którym wywiad prowadzi agent** (Adrian, 2026-12-23). Scenariusz po krytyce, do akceptacji: [scenariusz.md](scenariusz.md). [Folder z przykładem](folder/) i [próby](proby/README.md) są gotowe. Część [serii o skillach](../cykl-skille.md). Osobny manual, nie dodatek do 003.
+Status: **forma wybrana: manual, w którym wywiad prowadzi agent** (Adrian, 2026-12-23). [Scenariusz](scenariusz.md) zaakceptowany, [strona](artefakt/index.html) gotowa do testu w VS Code. [Folder z przykładem](folder/) i [próby](proby/README.md) są gotowe. Część [serii o skillach](../cykl-skille.md). Osobny manual, nie dodatek do 003.
 
 | | |
 | --- | --- |
@@ -42,7 +42,7 @@ Formularz z pytaniami, który składa z odpowiedzi SKILL.md i pozwala go pobrać
 - Mocny agent sam zauważa typowe pułapki w danych. Skill daje co innego: pytania przed pracą, ten sam pomiar i zapisane decyzje.
 - Prosta reguła dorównuje modelowi, więc manual nie obiecuje lepszego wyniku.
 
-## Zanim powstanie strona
+## Co zostało
 
-1. Adrian akceptuje scenariusz.
-2. Adrian przechodzi drogę w VS Code i wkleja sześć zrzutów. Kroku z Databricks nie sprawdzimy tutaj, bo nie mamy do niego dostępu.
+1. Adrian przechodzi drogę w swoim środowisku i zapisuje sześć zrzutów w [artefakt/zrzuty](artefakt/zrzuty/README.md).
+2. Poprawki po teście. Kroku z Databricks nie sprawdzimy tutaj, bo nie mamy do niego dostępu.
