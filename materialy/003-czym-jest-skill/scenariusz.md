@@ -1,6 +1,6 @@
 # Scenariusz 003: Czym jest skill?
 
-Status: **po uwagach Adriana, do akceptacji** (2026-12-23): bez ściągi, z nową częścią o zmianie roli. Raport: [przeglądy](przeglady/2026-12-23-krytyka-scenariusza.md)
+Status: **zaakceptowany przez Adriana** (2026-12-23), bez ściągi, z częścią o zmianie roli. Strona: [artefakt/index.html](artefakt/index.html). Raport: [przeglądy](przeglady/2026-12-23-krytyka-scenariusza.md)
 
 | | |
 | --- | --- |
