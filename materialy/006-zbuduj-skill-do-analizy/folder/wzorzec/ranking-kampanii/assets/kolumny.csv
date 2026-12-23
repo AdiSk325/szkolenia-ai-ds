@@ -1,0 +1,17 @@
+kolumna;do_rankingu;znak_braku;dozwolone;uwaga
+age;tak;;15..100;wiek
+job;tak;;admin.|blue-collar|entrepreneur|housemaid|management|retired|self-employed|services|student|technician|unemployed|unknown;zawód
+marital;tak;;divorced|married|single|unknown;stan cywilny
+education;tak;;primary|secondary|tertiary|unknown;wykształcenie
+default;tak;;no|yes;zaległość w spłacie kredytu
+balance;tak;;;średnie roczne saldo w euro
+housing;tak;;no|yes|unknown;kredyt mieszkaniowy
+loan;tak;;no|yes|unknown;kredyt osobisty
+contact;tak;;cellular|telephone|unknown;rodzaj telefonu
+day;nie;;1..31;dzień miesiąca, mówi kiedy dzwoniono, a nie do kogo
+month;nie;;jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec;miesiąc, mówi kiedy dzwoniono, a nie do kogo
+duration;nie;;;długość rozmowy, znana dopiero po telefonie
+campaign;nie;;;liczba telefonów w tej kampanii łącznie z ostatnim, przed startem nieznana
+pdays;tak;-1;;dni od kontaktu w poprzedniej kampanii, o samym kontakcie mówi previous
+previous;tak;;;liczba kontaktów w poprzednich kampaniach
+poutcome;tak;;failure|other|success|unknown;wynik poprzedniej kampanii

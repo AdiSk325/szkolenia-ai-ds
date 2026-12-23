@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Czym jest skill, skoro mam już prompty, pliki i narzędzia?</title>
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#1d2125);--ink:light-dark(#172b4d,#d5dae0);--mut:light-dark(#505f79,#9fadbc);
+--line:light-dark(#dcdfe4,#3a434c);--link:light-dark(#0c66e4,#85b8ff);--soft:light-dark(#f7f8f9,#282e33);
+--info:light-dark(#e9f2ff,#1c2b41);--good:light-dark(#dcfff1,#1c3329);--mark:light-dark(#fff0b3,#5a4a12);
+--hero:light-dark(#0c66e4,#0b4aa8);--key:light-dark(#0747a6,#a9cbff);--keybg:light-dark(#deebff,#123263)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",Ubuntu,"Helvetica Neue",sans-serif;overflow-x:clip}
+a{color:var(--link)}
+.page{max-width:1180px;margin:0 auto;padding:32px 20px 72px;display:grid;grid-template-columns:minmax(0,1fr);gap:0 56px}
+main{max-width:820px}
+h1{font-size:clamp(28px,5vw,38px);line-height:1.15;margin:0 0 8px;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:25px;line-height:1.25;margin:52px 0 12px;text-wrap:balance}
+h3{font-size:19px;margin:32px 0 8px}
+p,ul,ol{margin:0 0 14px}li{margin-bottom:5px}
+.by{color:var(--mut);font-size:14px;margin-bottom:24px}
+.panel{background:var(--info);border-radius:6px;padding:16px 20px;margin:20px 0}
+.panel>:last-child{margin-bottom:0}
+.good{background:var(--good)}
+.small{font-size:14px;color:var(--mut)}
+table{width:100%;border-collapse:collapse;margin:16px 0}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600}
+details{border:1px solid var(--line);border-radius:6px;margin:16px 0;padding:0 16px}
+summary{cursor:pointer;padding:11px 0;font-weight:600}
+summary:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+button{font:600 14px/1 inherit;font-family:inherit;min-height:44px;padding:0 16px;margin-top:10px;border-radius:4px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--link)}
+/* centrum strony */
+.core{border:2px solid var(--hero);border-radius:10px;margin:52px 0 28px;overflow:hidden}
+.core header{background:var(--hero);color:#fff;padding:22px 24px}
+.core h2{margin:0 0 6px;font-size:clamp(25px,4.4vw,34px);line-height:1.15}
+.core header p{margin:0;max-width:60ch}
+.core table{margin:0}
+.core th,.core td{border-width:0 0 1px;padding:13px 16px;vertical-align:middle}
+.core th:first-child,.core td:first-child{padding-left:24px}
+.miss{background:var(--keybg);color:var(--key);font-weight:800;font-size:21px;line-height:1.2}
+.five{padding:22px 24px 24px;background:var(--info)}
+.five h3{margin:0 0 6px;font-size:23px;line-height:1.25}
+.five p{margin:0}.five p.after{margin-top:12px}
+sup{line-height:0;font-size:12px}sup a{text-decoration:none;padding:3px 2px}sup a:hover{text-decoration:underline}
+.src li{margin-bottom:8px;padding-left:4px}
+:target:is(.src li,sup a){background:var(--mark)}
+.back{text-decoration:none;padding:4px}
+nav{display:none}
+@media(min-width:1080px){.page{grid-template-columns:minmax(0,820px) 240px}nav{display:block;position:sticky;top:32px;align-self:start;font-size:14px;border-left:2px solid var(--line);padding-left:16px}nav b{display:block;margin-bottom:8px}nav a{display:block;padding:5px 0;color:var(--mut);text-decoration:none}nav a:hover{color:var(--link)}nav a.k{color:var(--link);font-weight:700}}
+@media(max-width:600px){.core thead{display:none}.core tr{display:block;border-bottom:1px solid var(--line);padding:14px 18px}.core tr td,.core tr td:first-child{display:block;border:0;padding:0}.core tr td.miss:first-child{display:inline-block;margin:0 0 8px;padding:5px 10px;border-radius:4px}.core td[data-l]{margin-top:6px}.core td[data-l]:before{content:attr(data-l) ": ";font-weight:600}.core header,.five{padding:18px}table{font-size:14px}th,td{padding:8px}}
+@media print{nav,button{display:none}.page{display:block;padding:0}main{max-width:none}.core,.panel,.cut,tr{break-inside:avoid}body{font-size:12px}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+/* skill rozłożony na części */
+.skill{border:1px solid var(--line);border-radius:6px;overflow:hidden;margin:20px 0}
+.skill>p{margin:0;padding:9px 16px;background:var(--soft);border-bottom:1px solid var(--line);font:600 14px/1.5 ui-monospace,Consolas,Menlo,monospace}
+.cut{display:grid;border-bottom:1px solid var(--line)}.cut:last-child{border:0}
+.cut pre{margin:0;padding:14px 16px;font:14px/1.6 ui-monospace,Consolas,Menlo,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.cut pre mark{background:var(--mark);color:inherit;border-radius:3px;padding:1px 2px}
+.why{padding:14px 16px;background:var(--soft);font-size:15px;line-height:1.5}.why p{margin:0 0 10px}.why p:last-child{margin:0}
+.n{display:inline-block;width:22px;height:22px;border-radius:50%;background:var(--hero);color:#fff;font:700 13px/22px -apple-system,"Segoe UI",sans-serif;text-align:center;margin-right:4px}
+@media(min-width:700px){.cut{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}.why{border-left:1px solid var(--line)}}
+.role td:first-child{white-space:nowrap}
+.core tr td.miss[data-l]:before{content:none}
+.opt{margin:10px 0}.big{font-size:19px;line-height:1.45}
+.prompt{margin:14px 0 0;border:1px solid var(--line);border-radius:6px;padding:14px 18px;background:var(--soft)}.prompt p:last-child{margin:0}
+.core .foot{padding:16px 24px;background:var(--info);margin:0}
+.core tr:last-child td{border-bottom:0}
+@media(max-width:600px){.role thead{display:none}.role tr{display:block;border:1px solid var(--line);border-radius:6px;margin-bottom:12px;padding:12px 14px}.role td{display:block;border:0;padding:0}.role td[data-l]{margin-top:6px}.role td[data-l]:before{content:attr(data-l) ": ";font-weight:600}.core .foot{padding:16px 18px}.core tr.sk{background:var(--keybg)}.core tr.sk td.miss,.core tr.sk td.miss:first-child{display:block;padding:0;margin:0 0 6px;background:none}}
+</style>
+</head>
+<body>
+<div class="page">
+<main>
+<h1>Czym jest skill, skoro mam już prompty, pliki i narzędzia?</h1>
+<p class="by">Około 10 minut czytania, potem 10 minut na własne zadanie. <a href="#cztery-pytania">Masz minutę? Przejdź do czterech pytań</a></p>
+<p>Wyobraź sobie, że potrzebujesz na slajd jednej liczby: o ile konsultanci z AI pracowali lepiej niż ci bez niego. Pytasz AI. Odpowiedź: jakość wyższa o <strong>ponad 40%</strong>, z nazwiskami autorów i linkiem do badania. Otwierasz link. Zgadza się.</p>
+<p>A jednak na slajd powinno trafić <strong>32%</strong>. Link prowadził do wersji roboczej z 2023 roku, a w wersji opublikowanej liczba jest niższa. Do tego dotyczy ona tylko zadań, z którymi ówczesne AI dobrze sobie radziło.<sup><a id="r1-1" href="#z1" aria-label="Źródło 1">[1]</a></sup></p>
+<p>AI niczego tu nie zmyśliło, a sprytniejszy prompt nie pomoże, jeśli nie wiesz, że masz pytać o wersję. Ktoś, kto raz się na tym naciął, już wie. <strong>Gdzie zapisać tę wiedzę, żeby zadziałała następnym razem, także u kogoś innego?</strong></p>
+<p>Między innymi do tego służy skill.</p>
+
+<h2 id="jedno-zdanie">1. Skill w jednym zdaniu</h2>
+<div class="panel big"><p><strong>Skill to folder z instrukcją dla AI: kiedy zabrać się za dane zadanie, jak je wykonać, na co uważać i których gotowych narzędzi użyć.</strong></p></div>
+<p>Najważniejszy jest w nim zwykły plik tekstowy o nazwie <code>SKILL.md</code>. Obok mogą leżeć szablony, dokumenty i skrypty, czyli małe programy, które robią jedną rzecz.<sup><a id="r3-1" href="#z3" aria-label="Źródło 3">[3]</a></sup></p>
+<p>Hasło „nie budujcie agentów, budujcie skille” padło na wystąpieniu dwóch osób z Anthropic pod koniec 2025 roku. Ich argument: AI dużo umie, ale brakuje mu fachowej wiedzy o konkretnej robocie. Zamiast budować osobnego agenta, czyli AI samodzielnie wykonujące zadania, do każdej dziedziny, lepiej dać tę wiedzę jednemu.<sup><a id="r2-1" href="#z2" aria-label="Źródło 2">[2]</a></sup></p>
+
+<h2 id="czesci">2. Prawdziwy skill rozłożony na części</h2>
+<p>Tym skillem sprawdzamy źródła do naszych materiałów. Pokazujemy jego fragment, prostszymi słowami niż w oryginale:</p>
+<div class="skill"><p>SKILL.md</p>
+<div class="cut"><pre>---
+name: research-zrodel
+description: Szuka źródeł i sprawdza fakty przed publikacją. Użyj, gdy trzeba znaleźć dowód, sprawdzić liczbę lub cytat.
+---</pre><div class="why"><p><span class="n">1</span> <strong>Nazwa i opis.</strong> AI widzi je od początku i po nich poznaje, że skill pasuje do prośby. Resztę czyta dopiero wtedy.<sup><a id="r3-2" href="#z3" aria-label="Źródło 3">[3]</a></sup></p></div></div>
+<div class="cut"><pre>## Sprawdzanie przed publikacją
+1. Wypisz źródła do sprawdzenia: <mark>uruchom audyt.py</mark> <span class="n">3</span>
+2. Otwórz każde źródło i porównaj z tym, co piszemy.
+3. Oceń: potwierdzone, zmienione, niedostępne albo nie da się sprawdzić.
+4. Zapisz wynik w tabeli według szablonu.</pre><div class="why"><p><span class="n">2</span> <strong>Kroki.</strong> Kolejność i to, jak ma wyglądać wynik.</p><p><span class="n">3</span> <strong>Odesłanie do narzędzia.</strong> <code>audyt.py</code> to mały program, który wypisuje źródła niesprawdzone albo sprawdzone dawno temu. Zawsze tak samo. Nie musisz umieć go czytać.</p></div></div>
+<div class="cut"><pre>## Pułapki, które już się zdarzyły
+- Wersja robocza badania podaje inną liczbę niż opublikowana. Cytujemy opublikowaną i piszemy, skąd różnica.
+- Badanie firmy o jej własnym produkcie oznaczamy jako „badanie dostawcy”.</pre><div class="why"><p><span class="n">4</span> <strong>Pułapki.</strong> To, co AI pomija, choć mogłoby wiedzieć, i to, czego nie wie, bo tak umówiliśmy się u nas.</p></div></div>
+</div>
+<p><strong>Tu najczęściej robi się zamieszanie:</strong> skrypt i szablon mogą leżeć w folderze skilla, ale nim nie są. Skrypt <strong>wykonuje</strong> jeden krok. Skill <strong>mówi</strong>, kiedy go użyć, co zrobić z wynikiem i czego skrypt nie sprawdzi.</p>
+<h3>„Przecież mogę po prostu…”</h3>
+<p><strong>„…wrzucić plik albo skrypt do czatu”.</strong> Możesz, i przy jednorazowej robocie to najlepsze wyjście. Przy piątym razie znowu dopowiadasz, po co ten plik jest, czego w nim nie ruszać i jak sprawdzić wynik. A gdy robi to ktoś inny, nie wie, co dopowiedzieć. Skill to te dopowiedzenia, zapisane raz.</p>
+<p><strong>„…zapisać sobie dobry prompt”.</strong> Też możesz. Najprostszy skill to właśnie zapisana instrukcja. Zyskujesz trzy rzeczy: AI może samo po niego sięgnąć, skrypty i szablony leżą obok, a poprawka jednej osoby trafia do wszystkich, którzy korzystają z tego samego pliku. Uwaga: AI może też skill przeoczyć, więc ważny wywołuj z nazwy.</p>
+
+<h2 id="rola">3. Narzędzia zostają, zmienia się Twoja rola</h2>
+<p>Arkusze, skrypty, notebooki i procedury nie tracą znaczenia. Skill bez nich miałby niewiele do zrobienia. Zmienia się to, <strong>kto przechodzi przez kolejne kroki</strong>. Tak wygląda to przy sprawdzaniu źródeł:</p>
+<table class="role"><thead><tr><th></th><th>Gdy robisz to sam</th><th>Gdy masz dobry skill</th></tr></thead><tbody>
+<tr><td><strong>Przed</strong></td><td data-l="Sam">Przypominasz sobie, jak to szło ostatnio</td><td data-l="Ze skillem">Wiedza jest już zapisana: kroki, zasady, pułapki</td></tr>
+<tr><td><strong>W trakcie</strong></td><td data-l="Sam">Otwierasz trzydzieści linków i porównujesz liczby</td><td data-l="Ze skillem">AI uruchamia skrypt, otwiera źródła i porównuje. Ty odpowiadasz na pytania: „Są dwie wersje pracy z różnymi liczbami. Którą cytujemy?”</td></tr>
+<tr><td><strong>Na końcu</strong></td><td data-l="Sam">Jesteś zmęczony i ostatnie pięć sprawdzasz pobieżnie</td><td data-l="Ze skillem">Otwierasz źródła liczb, które trafią na slajd, i decydujesz, czy publikujemy</td></tr></tbody></table>
+<div class="panel big"><p><strong>Oddajesz powtarzalne przechodzenie przez kroki. Zostają Ci trzy rzeczy: przekazać wiedzę, podejmować decyzje i sprawdzić wynik.</strong></p></div>
+<p>Dlatego w skillu warto zapisać także to, <strong>kiedy AI ma się zatrzymać i zapytać</strong>. Inaczej zdecyduje samo i możesz się o tym nie dowiedzieć. Odpowiedzialność za wynik też zostaje przy Tobie. Jak go sprawdzać, pokazuje strona <a href="../../002-czy-ai-ma-racje/artefakt/index.html">AI brzmi pewnie. Czy ma rację?</a></p>
+
+<h2 id="gdzie">4. Gdzie to zapiszesz?</h2>
+<p>Masz cztery miejsca:</p>
+<ul><li><strong>Prompt:</strong> prośba na teraz.</li><li><strong>Stała instrukcja:</strong> zasady, które AI dostaje w każdej rozmowie, np. z ustawień czatu albo projektu.</li><li><strong>Skrypt:</strong> mały program albo formuła w arkuszu.</li><li><strong>Skill:</strong> sposób wykonania jednego rodzaju zadania.</li></ul>
+<p>Dopasuj do nich sześć rzeczy z naszej pracy, potem rozwiń odpowiedzi. <strong>Dwie nie pasują do żadnego miejsca.</strong></p>
+<details class="opt"><summary>A. „Znajdź mi trzy badania o AI w obsłudze klienta, na jutro.”</summary><p><strong>Prompt.</strong> Jednorazowa prośba. Nie ma czego zapisywać.</p></details>
+<details class="opt"><summary>B. „Pisz po polsku, a daty podawaj jako 2026-12-23.”</summary><p><strong>Stała instrukcja.</strong> Obowiązuje w każdym zadaniu, więc AI powinno mieć ją przed oczami cały czas. W skillu działałaby tylko wtedy, gdy AI po niego sięgnie.</p></details>
+<details class="opt"><summary>C. „Policz, ile dni minęło od ostatniego sprawdzenia każdego źródła.”</summary><p><strong>Skrypt</strong> albo formuła w arkuszu. Jest jedna dobra odpowiedź i nie ma tu czego oceniać.</p></details>
+<details class="opt"><summary>D. „Gdy źródło jest wersją roboczą, znajdź opublikowaną i porównaj liczby.”</summary><p><strong>Skill.</strong> Wraca, wymaga oceny, a AI samo z siebie często tego nie sprawdzi.</p></details>
+<details class="opt"><summary>E. „Raport ma mieć tabelę z pięcioma kolumnami.”</summary><p><strong>Szablon</strong>, który może leżeć obok skilla. Wzór pokazuje, jak wygląda dobry wynik, a skill mówi, kiedy po niego sięgnąć.</p></details>
+<details class="opt"><summary>F. „AI ma zajrzeć do płatnej bazy artykułów.”</summary><p><strong>Połączenie z bazą.</strong> Tu brakuje dostępu, a skill go nie da. Może potem mówić, jak z tej bazy korzystać.</p></details>
+
+<section class="core" id="cztery-pytania">
+<header><h2>5. Cztery pytania o Twoje zadanie</h2><p>Najpierw upewnij się, że AI ma dostęp do potrzebnych danych. Bez tego nie pomoże żadna z czterech odpowiedzi. Potem pytaj po kolei i zatrzymaj się przy pierwszym „tak”.</p></header>
+<table><thead><tr><th>Pytanie</th><th>Jeśli tak</th></tr></thead><tbody>
+<tr><td><strong>Czy robię to raz?</strong></td><td data-l="Tak"><strong>Prompt.</strong> Dołącz plik, jeśli trzeba, i gotowe</td></tr>
+<tr><td><strong>Czy to zasada, która obowiązuje w każdym zadaniu?</strong></td><td data-l="Tak"><strong>Stała instrukcja</strong> w ustawieniach czatu albo projektu</td></tr>
+<tr><td><strong>Czy wynik ma być za każdym razem identyczny, bez oceniania?</strong></td><td data-l="Tak"><strong>Skrypt, formuła albo makro</strong></td></tr>
+<tr class="sk"><td class="miss">Czy to wraca i zależy od wiedzy, którą AI pomija albo której nie ma?</td><td class="miss" data-l="Tak">Skill</td></tr></tbody></table>
+<p class="foot">Cztery razy „nie”? Zostań przy prompcie. Wynik ma mieć stały układ? Dołóż szablon.</p>
+</section>
+<p>Jedno zadanie często dzieli się na części. W naszym skillu termin sprawdzenia liczy skrypt, a o tym, czy liczba ze źródła znaczy to samo co nasze zdanie, decyduje AI, a potem człowiek. Dobra zasada: <strong>krok, w którym nie może być dowolności, oddaj skryptowi. Tam, gdzie trzeba ocenić sytuację, opisz cel, granice i pułapki.</strong><sup><a id="r4-1" href="#z4" aria-label="Źródło 4">[4]</a></sup></p>
+
+<h2 id="nie-pomoze">6. Skill nie pomoże, jeśli…</h2>
+<ul>
+<li><strong>Nie wnosi nic nowego.</strong> W teście 98 gotowych skilli do programowania przy 92 nie wykryto istotnej różnicy. Pomagały te, które podawały procedurę, jaką AI samo by pominęło.<sup><a id="r6-1" href="#z6" aria-label="Źródło 6">[6]</a></sup></li>
+<li><strong>Napisało go samo AI, bez Twojej wiedzy.</strong> W innym teście skille przygotowane przez ludzi podniosły odsetek wykonanych zadań średnio z 34% do 51%, choć kilkunastu zadaniom zaszkodziły. Skille, które AI napisało sobie samo, pogorszyły wynik, częściowo dlatego, że w ogóle z nich nie korzystało.<sup><a id="r5-1" href="#z5" aria-label="Źródło 5">[5]</a></sup></li>
+<li><strong>Nikt o niego nie dba.</strong> Procedura się zmieni, a skill dalej będzie podawał starą.</li>
+<li><strong>Jest obcy.</strong> Skill może kazać AI uruchomić kod albo wysłać dane. Instaluj tylko z zaufanego źródła, a jeśli nie umiesz ocenić, co jest w środku, poproś kogoś, kto umie.<sup><a id="r7-1" href="#z7" aria-label="Źródło 7">[7]</a></sup></li></ul>
+
+<h2 id="cwiczenie">7. Teraz Ty</h2>
+<p>Wybierz zadanie, które robisz co najmniej raz w miesiącu i przy którym nowa osoba w zespole popełniłaby błąd. Zadaj mu <a href="#cztery-pytania">cztery pytania z części 5</a>.</p>
+<p><strong>Wyszedł skill?</strong> Niech AI Cię o niego wypyta. Ono pyta i spisuje, wiedza jest Twoja. Nie podawaj danych osobowych ani poufnych:</p>
+<div class="prompt" id="wywiad"><p>Chcę opisać powtarzalne zadanie tak, żeby AI umiało je wykonać bez moich dopowiedzeń. Zadanie: [jedno zdanie].</p>
+<p>Zadawaj mi pytania pojedynczo, najwyżej osiem. Pytaj o to, czego sam nie zgadniesz: kiedy zaczynam, co zawsze robię tak samo, o czym decyduję w trakcie i kiedy masz przerwać i mnie zapytać, co już kiedyś poszło źle i po czym poznaję dobry wynik.</p>
+<p>Na końcu napisz krótki plik SKILL.md. Na górze, między liniami z trzema myślnikami, daj pola name (małe litery bez polskich znaków, słowa połączone myślnikiem) i description (co robi i kiedy go użyć). Niżej: kroki, decyzje, które zostają po mojej stronie, pułapki, sprawdzenie wyniku. Niczego nie dopisuj od siebie. Gdzie brakuje informacji, wpisz „DO UZUPEŁNIENIA”.</p></div><button data-copy="wywiad">Kopiuj prośbę</button>
+<p style="margin-top:20px"><strong>Sprawdź szkic:</strong> otwórz nową rozmowę, wklej plik i poproś o wykonanie zadania na zmyślonym przykładzie. Każde miejsce, w którym musisz coś dopowiedzieć, to brakujące zdanie w skillu.</p>
+<p><strong>Gdzie go potem trzymać?</strong> Na początek w zwykłym pliku tekstowym, który wklejasz na początku rozmowy. To działa w każdym czacie. Potem poszukaj w ustawieniach albo pomocy swojego narzędzia słowa „skills” lub „umiejętności”. Jeśli je obsługuje, zapisz skill tam, a AI będzie mogło sięgać po niego samo.</p>
+<details class="opt"><summary>Nie wyszedł skill</summary><p>To też dobry wynik. Zapisz stałą zasadę w ustawieniach czatu, poproś AI o formułę do arkusza albo zostań przy prompcie.</p></details>
+<div class="panel good" id="komentarz"><h3 style="margin-top:0">Podziel się jednym zdaniem</h3>
+<p><strong>Czego o Twoim zadaniu AI samo nie zgadnie?</strong> Napisz w komentarzu pod stroną, bez nazwisk i danych poufnych.</p>
+<p class="small">Przykład: Że w raporcie za grudzień zawsze brakuje dwóch ostatnich dni i trzeba poczekać do 5 stycznia.</p></div>
+
+<h2 id="dalej">Dalej na własną rękę</h2>
+<p><strong>Zacznij tutaj:</strong> <a href="https://www.youtube.com/watch?v=WHSBMVaWsNo">Twórz SKILLE, które PRACUJĄ za Ciebie</a>, kanał AI bez jaj (PL, 17 minut, sierpień 2026). O tym, jak w zwykłej rozmowie zauważyć materiał na skill.</p>
+<ul>
+<li><strong>Od twórców:</strong> <a href="https://www.youtube.com/watch?v=bjdBVZa66oU">What are skills?</a> (EN, 3 minuty).</li>
+<li><strong>Spoza Anthropic:</strong> <a href="https://www.youtube.com/watch?v=Lg-meK5IU8Q">What AI Agent Skills Are and How They Work</a>, IBM Technology (EN, 12 minut).</li>
+<li><strong>Rozmowa:</strong> <a href="https://www.youtube.com/watch?v=S_oN3vlzpMw">How AI agents &amp; Claude skills work</a>, Greg Isenberg (EN, 35 minut), dla osób nietechnicznych.</li>
+<li><strong>Kurs:</strong> <a href="https://academy.claude.com/courses/introduction-to-agent-skills">Introduction to agent skills</a>, Claude Academy (EN), dla osób pracujących z kodem.</li></ul>
+
+<h2 id="zrodla">Źródła</h2>
+<ol class="src">
+<li id="z1">Dell'Acqua i in., 2026, <a href="https://doi.org/10.1287/orsc.2025.21838">Navigating the Jagged Technological Frontier</a>, „Organization Science”. Badanie: 758 konsultantów, model z 2023 r. 32% to ocena jakości w zadaniach, z którymi AI sobie radziło. <a href="https://mitsloan.mit.edu/sites/default/files/2023-10/SSRN-id4573321.pdf">Wersja robocza z 2023 r.</a> podaje ponad 40%. <a class="back" href="#r1-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+<li id="z2">Zhang, Murag, 2025, <a href="https://www.youtube.com/watch?v=CEvIs9y1uog">Don't Build Agents, Build Skills Instead</a>. Wystąpienie twórców formatu. <a class="back" href="#r2-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+<li id="z3"><a href="https://agentskills.io/specification">Agent Skills: Specification</a>. Dokumentacja otwartego standardu. <a class="back" href="#r3-1" aria-label="Wróć do tekstu, miejsce 1">↩</a> <a class="back" href="#r3-2" aria-label="Wróć do tekstu, miejsce 2">↩</a></li>
+<li id="z4">Anthropic, <a href="https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices">Skill authoring best practices</a>. Dokumentacja dostawcy. <a class="back" href="#r4-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+<li id="z5">Li i in., 2026, <a href="https://arxiv.org/abs/2602.12670">SkillsBench</a>. Test porównawczy: 87 zadań, głównie technicznych. Odrzucano zadania, w których nie było widać różnicy, więc zysk może być zawyżony. W 13 zadaniach skill zaszkodził. Skille napisane przez AI sprawdzono na trzech zestawach modelu i narzędzia. <a class="back" href="#r5-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+<li id="z6">Han i in., 2026, <a href="https://arxiv.org/abs/2603.15401">SWE-Skills-Bench</a>. Test porównawczy: tylko programowanie. „Nie wykryto różnicy” to nie to samo co „na pewno jej nie ma”. <a class="back" href="#r6-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+<li id="z7">Anthropic, 2025, <a href="https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills">Equipping agents for the real world with Agent Skills</a>. Artykuł dostawcy. <a class="back" href="#r7-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+</ol>
+</main>
+<nav aria-label="Na tej stronie"><b>Na tej stronie</b><a href="#jedno-zdanie">1. Skill w jednym zdaniu</a><a href="#czesci">2. Skill rozłożony na części</a><a href="#rola">3. Zmienia się Twoja rola</a><a href="#gdzie">4. Gdzie to zapiszesz?</a><a class=k href="#cztery-pytania">5. Cztery pytania</a><a href="#nie-pomoze">6. Skill nie pomoże, jeśli…</a><a href="#cwiczenie">7. Teraz Ty</a><a href="#dalej">Dalej na własną rękę</a><a href="#zrodla">Źródła</a></nav>
+</div>
+<script>{
+const $=i=>document.getElementById(i);
+for(const b of document.querySelectorAll('[data-copy]'))b.addEventListener('click',async()=>{
+  const e=$(b.dataset.copy),old=b.textContent;
+  try{await navigator.clipboard.writeText(e.innerText.trim());b.textContent='Skopiowane'}
+  catch{getSelection().selectAllChildren(e);b.textContent='Zaznaczone, naciśnij Ctrl+C'}
+  setTimeout(()=>b.textContent=old,2500)});
+const open=()=>{const d=$(location.hash.slice(1))?.closest('details');if(d){d.open=true;$(location.hash.slice(1)).scrollIntoView({block:'center'})}};
+addEventListener('hashchange',open);open();
+addEventListener('beforeprint',()=>document.querySelectorAll('details').forEach(d=>d.open=true));
+}</script>
+</body>
+</html>
