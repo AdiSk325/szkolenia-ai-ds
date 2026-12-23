@@ -14,4 +14,6 @@ Pełny obraz ze sporami i lukami: [strona tematu](../../wiedza/tematy/prompty.md
 
 **Nasze własne zasady, bez źródła:** próg „dwie uwagi, potem nowa rozmowa” podział „drobiazg w rozmowie, reszta od nowa”, tabela objawów oraz lista „kiedy prompt nie pomoże”. W materiale są nazwane praktycznymi zasadami.
 
+**Przypisy na stronie:** T1 = 9; T2 = 1, 2; T3 = 8; T4 = 7; T5 = 1, 6; T6 = 3, 4; T7 = 5, 6.
+
 **Odpowiedzi modelu w przykładach** są prawdziwe: Claude (model Sonnet), 23 grudnia 2026, po jednej próbie na prośbę, cytowane dosłownie z zaznaczonym skrótem. Model widział też instrukcje tego projektu, więc zwykły czat może odpowiedzieć inaczej. Osoby i firma są zmyślone.

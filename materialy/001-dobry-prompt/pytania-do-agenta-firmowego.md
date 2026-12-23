@@ -8,10 +8,11 @@ Wklej pytania do agenta w środowisku służbowym razem z tekstem samouczka. Odp
 | Jakich informacji nie wolno wklejać do tego narzędzia? Podaj po trzy przykłady z pracy biurowej. | Ostrzeżenie w części 5 |
 | Czy mam dostęp tylko do Copilot Chat, czy też do pełnej licencji Microsoft 365 Copilot? Do jakich maili, plików i spotkań narzędzie ma wtedy dostęp? | „Co wiem ja, a czego nie wie AI” w części 2 |
 | Jak w naszym narzędziu otworzyć nową rozmowę i czy pamięta ono wcześniejsze czaty? | Część 4 i krok 3 ćwiczenia |
-| Podaj trzy typowe wiadomości, które nasz zespół często pisze. Użyj zmyślonych nazwisk i danych. | Zamiana przykładu Tomka w częściach 1–3 |
+| Podaj trzy typowe wiadomości, które nasz zespół często pisze. Użyj zmyślonych nazwisk i danych. | Zamiana przykładu Bartosza i pani Alicji w częściach 1–3 |
 | Jakie mamy zasady stylu: zwroty, podpis, długość maila, słowa, których unikamy? | Część „Wynik” i ściąga |
 | Gdzie w firmie trzymamy sprawdzone prompty i kto się nimi opiekuje? | Zakończenie: gdzie zapisać dobrą prośbę |
-| Jakich makr mogę użyć w naszym Confluence: panel, sekcja rozwijana, blok kodu, HTML? | Sposób przeniesienia strony |
+| Jakich makr mogę użyć w naszym Confluence: panel, sekcja rozwijana, blok kodu, kotwica, HTML? Czy mamy dodatek do przypisów? | Sposób przeniesienia strony i przypisów |
+| Czy czytelnicy tej przestrzeni mogą komentować strony? | „Podziel się jednym zdaniem” w części 5 |
 
 **Prośba zbiorcza:**
 

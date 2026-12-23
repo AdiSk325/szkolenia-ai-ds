@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ściąga: dobry prompt</title>
+<meta name="claude:search" content="Ściąga po polsku na jedną kartkę A4: cztery pytania przed wysłaniem prośby do AI, tabela, czego brakuje w prośbie, i szablon prompta do uzupełnienia.">
+<style>
+:root{color-scheme:light}*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:#172b4d;font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",Ubuntu,"Helvetica Neue",sans-serif}
+main{max-width:800px;margin:0 auto;padding:24px 20px}
+h1{font-size:28px;line-height:1.15;margin:0 0 4px}h2{font-size:18px;margin:18px 0 6px}
+a{color:#0c66e4}p{margin:0 0 8px}
+table{width:100%;border-collapse:collapse}th,td{border:1px solid #dcdfe4;padding:7px 10px;text-align:left;vertical-align:top}th{background:#f7f8f9}
+.core th{background:#0c66e4;color:#fff;border-color:#0c66e4}.core td{vertical-align:middle}.core b{font-size:18px;color:#0747a6}.core td:nth-child(2){background:#deebff}
+.five{background:#e9f2ff;border-radius:6px;padding:12px 16px;margin:14px 0}.five b{font-size:18px}
+.two{display:grid;gap:0 24px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.t{border:1px solid #dcdfe4;border-radius:6px;padding:10px 14px;background:#f7f8f9}
+@page{size:A4;margin:12mm}
+@media print{body{font-size:12.5px;print-color-adjust:exact;-webkit-print-color-adjust:exact}main{padding:0;max-width:none}.web{display:none}}
+</style>
+</head>
+<body><main>
+<p class="web"><a href="index.html">Wróć do samouczka</a></p>
+<h1>Dobry prompt: ściąga</h1>
+<h2>Zanim wyślesz</h2>
+<table><tr><th>Część</th><th>Pytanie</th><th>Przykład</th></tr>
+<tr><td><b>Cel</b></td><td>Co ma się wydarzyć dzięki temu tekstowi?</td><td>Klientka akceptuje nowy termin</td></tr>
+<tr><td><b>Kontekst</b></td><td>Co wiem ja, a czego nie wie AI?</td><td>Boi się, że nie zdąży przed walentynkami</td></tr>
+<tr><td><b>Wynik</b></td><td>Jaka długość, układ i ton?</td><td>Do 120 słów, termin na początku</td></tr>
+<tr><td><b>Granice</b></td><td>Czego nie wolno zrobić ani dopisać?</td><td>Bez rabatu i zmyślonych przyczyn</td></tr></table>
+<p style="margin-top:6px">Do prostej prośby wystarczy cel.</p>
+<h2>Zamiast „popraw to”: znajdź, czego brakuje</h2>
+<table class="core"><tr><th>Co widzisz</th><th>Czego brakuje</th><th>Co dopisać</th></tr>
+<tr><td>Pasuje do każdego</td><td><b>Kontekstu</b></td><td>„Czyta to… i najbardziej obchodzi ją…”</td></tr>
+<tr><td>Nie o to chodziło</td><td><b>Celu</b></td><td>„Po przeczytaniu odbiorca ma…”</td></tr>
+<tr><td>Za długie, zły układ</td><td><b>Opisu wyniku</b></td><td>„Najwyżej… słów, zacznij od…”</td></tr>
+<tr><td>Zmyślone fakty</td><td><b>Granic</b> albo danych</td><td>„Korzystaj tylko z tego, co podałem”</td></tr>
+<tr><td>Obcy styl</td><td><b>Przykładu</b></td><td>„Tak piszę: …” i dwa własne zdania</td></tr></table>
+<div class="five"><p>Nie wiesz, czego brakuje? Dopisz:</p><b>„Zanim zaczniesz, zadaj mi 5 pytań, które pomogą Ci zrobić to dobrze”.</b></div>
+<div class="two"><div><h2>Poprawiać czy od nowa?</h2><p><strong>Drobiazg</strong> popraw w rozmowie. <strong>Po dwóch nietrafionych uwagach</strong> zbierz ustalenia w jedną prośbę i zacznij nową rozmowę.</p></div>
+<div><h2>Zawsze</h2><p>Nie wklejaj danych poufnych ani osobowych. Sprawdź fakty, daty, liczby i nazwiska.</p></div></div>
+<h2>Szablon</h2>
+<div class="t"><strong>[Co zrobić].</strong><br><strong>Cel:</strong> …<br><strong>Kontekst:</strong> …<br><strong>Wynik:</strong> …<br><strong>Granice:</strong> …<br><strong>Przykład mojego stylu:</strong> …<br>Jeśli czegoś brakuje, zapytaj, zanim zaczniesz.</div>
+</main></body></html>
