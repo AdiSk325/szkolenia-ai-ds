@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Przeglądarka dopuści połączenia wyłącznie z api.nbp.pl. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src https://api.nbp.pl; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<link rel="icon" href="data:,">
+<title>Kursy walut NBP</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --tlo: #f9f9f9; --karta: #fff; --tekst: #191919; --tekst2: #666; --siatka: #e7e7e7;
+  --os: #c2c2c2; --linia: #257de0; --akcent: #1b64be; --blad: #dc3c3d;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --tlo: #0b0b0b; --karta: #191919; --tekst: #efefef; --tekst2: #9c9c9c; --siatka: #303030;
+    --os: #474747; --linia: #338ced; --akcent: #6aabf1; --blad: #eb6263;
+  }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--tlo); color: var(--tekst); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 1000px; margin: 0 auto; padding: 28px 16px 40px; }
+h1 { font-size: 28px; line-height: 1.2; margin: 0 0 4px; }
+.opis, .stopka { color: var(--tekst2); margin: 0; }
+.opis { margin-bottom: 20px; }
+.stopka { font-size: 14px; margin-top: 20px; }
+form { display: flex; flex-wrap: wrap; gap: 14px 32px; align-items: flex-end; margin-bottom: 16px; }
+fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+legend { padding: 0; font-size: 14px; color: var(--tekst2); margin-bottom: 4px; }
+.opcje { display: flex; flex-wrap: wrap; gap: 6px; }
+.opcje label { position: relative; display: block; cursor: pointer; }
+.opcje input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.opcje span { display: block; padding: 7px 14px; border: 1px solid var(--os); border-radius: 6px; background: var(--karta); }
+.opcje input:checked + span { border-color: var(--akcent); box-shadow: inset 0 0 0 1px var(--akcent); color: var(--akcent); font-weight: 600; }
+.opcje input:focus-visible + span, button:focus-visible, svg:focus-visible, summary:focus-visible { outline: 3px solid var(--linia); outline-offset: 2px; }
+#daty { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; }
+#daty label { font-size: 14px; color: var(--tekst2); }
+#daty input { display: block; margin-top: 4px; font: inherit; color: var(--tekst); background: var(--karta); border: 1px solid var(--os); border-radius: 6px; padding: 6px 8px; }
+button { font: inherit; padding: 7px 16px; border: 1px solid var(--akcent); border-radius: 6px; background: transparent; color: var(--akcent); cursor: pointer; }
+#stan { min-height: 24px; margin: 0 0 12px; color: var(--tekst2); }
+.blad { border: 1px solid var(--blad); border-left-width: 5px; border-radius: 6px; background: var(--karta); padding: 12px 16px; margin-bottom: 16px; }
+.blad p { margin: 0 0 8px; }
+.karta { background: var(--karta); border: 1px solid var(--siatka); border-radius: 8px; padding: 18px 20px; margin-bottom: 16px; }
+.karta h2 { font-size: 20px; margin: 0; }
+.karta > p { margin: 0; color: var(--tekst2); font-size: 14px; }
+dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px 20px; margin: 14px 0; }
+dt, dd small { font-size: 14px; color: var(--tekst2); }
+dd { margin: 0; font-size: 20px; font-weight: 600; line-height: 1.3; }
+dd small { display: block; font-weight: 400; }
+.wykres { position: relative; }
+svg { display: block; width: 100%; height: 240px; touch-action: pan-y; }
+svg text { fill: var(--tekst2); font-size: 13px; font-variant-numeric: tabular-nums; }
+.dymek { position: absolute; top: 0; pointer-events: none; background: var(--karta); border: 1px solid var(--os); border-radius: 6px; padding: 4px 10px; font-size: 14px; white-space: nowrap; }
+.dymek b { display: block; font-size: 16px; }
+summary { cursor: pointer; color: var(--akcent); font-size: 14px; margin-top: 8px; width: fit-content; }
+.przewijana { max-height: 300px; overflow: auto; margin-top: 8px; }
+table { border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 4px 28px 4px 0; border-bottom: 1px solid var(--siatka); }
+th { position: sticky; top: 0; background: var(--karta); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+<h1>Kursy walut NBP</h1>
+<p class="opis">Kursy średnie z tabeli A, w złotych za 1 jednostkę waluty.</p>
+
+<form id="filtry" novalidate>
+  <fieldset><legend>Waluty</legend><div class="opcje">
+    <label><input type="checkbox" name="waluta" value="EUR" checked><span>EUR</span></label>
+    <label><input type="checkbox" name="waluta" value="USD"><span>USD</span></label>
+    <label><input type="checkbox" name="waluta" value="CHF"><span>CHF</span></label>
+    <label><input type="checkbox" name="waluta" value="GBP"><span>GBP</span></label>
+  </div></fieldset>
+  <fieldset><legend>Okres</legend><div class="opcje">
+    <label><input type="radio" name="okres" value="30" checked><span>30 dni</span></label>
+    <label><input type="radio" name="okres" value="90"><span>90 dni</span></label>
+    <label><input type="radio" name="okres" value="rok"><span>Rok</span></label>
+    <label><input type="radio" name="okres" value="wlasny"><span>Własne daty</span></label>
+  </div></fieldset>
+  <div id="daty" hidden>
+    <label>Od <input type="date" id="od"></label>
+    <label>Do <input type="date" id="do"></label>
+    <button type="submit">Pokaż</button>
+  </div>
+</form>
+
+<p id="stan" role="status"></p>
+<div id="bledy" role="alert"></div>
+<div id="wyniki"></div>
+<p class="stopka">Źródło: api.nbp.pl. NBP nie publikuje kursów w weekendy i święta. Tych dni nie uzupełniamy: punkty to notowania, a linia tylko łączy kolejne. Każdy wykres ma własną skalę, która nie zaczyna się od zera.</p>
+</main>
+
+<script>
+'use strict';
+const API = 'https://api.nbp.pl/api/exchangerates/rates/a';
+const MAKS_DNI = 93;            // limit jednego zapytania
+const PIERWSZY_DZIEN = '2002-01-02'; // początek archiwum w API
+const DOBA = 86400000;
+const NAZWY = { EUR: 'euro', USD: 'dolar amerykański', CHF: 'frank szwajcarski', GBP: 'funt szterling' };
+const $ = id => document.getElementById(id);
+
+// --- daty (RRRR-MM-DD, liczone w UTC, żeby zmiana czasu nie przesuwała dni) ---
+const naMs = d => Date.parse(d + 'T00:00:00Z');
+const naDate = ms => new Date(ms).toISOString().slice(0, 10);
+const dodajDni = (d, n) => naDate(naMs(d) + n * DOBA);
+const ileDni = (od, doD) => Math.round((naMs(doD) - naMs(od)) / DOBA) + 1;
+const dzisiaj = () => {
+  const cz = Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: 'Europe/Warsaw', year: 'numeric', month: '2-digit', day: '2-digit' })
+    .formatToParts(new Date()).map(c => [c.type, c.value]));
+  return `${cz.year}-${cz.month}-${cz.day}`;
+};
+const rokTemu = d => {
+  const wynik = `${+d.slice(0, 4) - 1}${d.slice(4)}`;
+  return wynik.endsWith('02-29') ? wynik.slice(0, 5) + '02-28' : wynik;
+};
+const fmtDaty = opcje => { const f = new Intl.DateTimeFormat('pl-PL', { timeZone: 'UTC', ...opcje }); return d => f.format(naMs(d)); };
+const dataPelna = fmtDaty({ day: 'numeric', month: 'long', year: 'numeric' });
+const dataZDniem = fmtDaty({ weekday: 'short', day: 'numeric', month: 'long', year: 'numeric' });
+const dataKrotka = fmtDaty({ day: '2-digit', month: '2-digit' });
+const dataZRokiem = fmtDaty({ month: '2-digit', year: 'numeric' });
+
+// --- liczby ---
+const kurs = x => x.toLocaleString('pl-PL', { minimumFractionDigits: 4, maximumFractionDigits: 4 });
+const procent = x => {
+  const z = Math.round(x * 100) / 100;
+  return (z > 0 ? '+' : z < 0 ? '−' : '') + Math.abs(z).toLocaleString('pl-PL', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + '%';
+};
+const notowan = n => n === 1 ? '1 notowania' : `${n} notowań`;
+
+// --- pobieranie ---
+// Równe części: ostatni kawałek nie wychodzi jednodniowy, np. na sam weekend.
+function podziel(od, doD) {
+  const dni = ileDni(od, doD), n = Math.ceil(dni / MAKS_DNI);
+  return Array.from({ length: n }, (_, i) => [
+    dodajDni(od, Math.floor(i * dni / n)),
+    dodajDni(od, Math.floor((i + 1) * dni / n) - 1)
+  ]);
+}
+
+async function pobierzCzesc(waluta, od, doD, sygnal) {
+  let odp, tresc;
+  try {
+    odp = await fetch(`${API}/${waluta.toLowerCase()}/${od}/${doD}/?format=json`,
+      { cache: 'no-store', signal: AbortSignal.any([sygnal, AbortSignal.timeout(20000)]) });
+    tresc = await odp.text();
+  } catch (e) {
+    if (sygnal.aborted) throw e;
+    throw new Error(e.name === 'TimeoutError'
+      ? 'API NBP nie odpowiedziało w ciągu 20 sekund.'
+      : 'Nie udało się połączyć z api.nbp.pl. Sprawdź internet albo to, czy sieć firmowa nie blokuje tego adresu.');
+  }
+  if (odp.status === 404 && /brak danych/i.test(tresc)) return []; // w tych dniach nie było notowań
+  if (!odp.ok) throw new Error(`API NBP zwróciło błąd ${odp.status}: ${tresc.replace(/<[^>]*>/g, ' ').trim().slice(0, 200) || 'bez opisu'}`);
+  let dane;
+  try { dane = JSON.parse(tresc); } catch { /* obsłużone niżej */ }
+  const ok = dane && dane.code === waluta && Array.isArray(dane.rates) &&
+    dane.rates.every(r => r.effectiveDate >= od && r.effectiveDate <= doD && Number.isFinite(r.mid) && r.mid > 0);
+  if (!ok) throw new Error('Odpowiedź z api.nbp.pl ma nieoczekiwany format, więc jej nie pokazujemy.');
+  return dane.rates.map(r => ({ data: r.effectiveDate, kurs: r.mid }));
+}
+
+async function pobierz(waluta, od, doD, sygnal, postep) {
+  const wynik = [];
+  for (const [a, b] of podziel(od, doD)) {
+    wynik.push(...await pobierzCzesc(waluta, a, b, sygnal));
+    postep();
+  }
+  return wynik.sort((x, y) => x.data < y.data ? -1 : 1);
+}
+
+function statystyki(n) {
+  const pierwszy = n[0], ostatni = n[n.length - 1];
+  return {
+    pierwszy, ostatni,
+    min: n.reduce((a, b) => b.kurs < a.kurs ? b : a),
+    maks: n.reduce((a, b) => b.kurs > a.kurs ? b : a),
+    srednia: n.reduce((s, x) => s + x.kurs, 0) / n.length,
+    zmiana: n.length > 1 ? (ostatni.kurs / pierwszy.kurs - 1) * 100 : null
+  };
+}
+
+// --- widok ---
+function el(nazwa, atrybuty = {}, ...dzieci) {
+  const e = document.createElement(nazwa);
+  for (const [k, v] of Object.entries(atrybuty)) e.setAttribute(k, v);
+  e.append(...dzieci);
+  return e;
+}
+function svgEl(nazwa, atrybuty, tekst) {
+  const e = document.createElementNS('http://www.w3.org/2000/svg', nazwa);
+  for (const [k, v] of Object.entries(atrybuty)) e.setAttribute(k, v);
+  if (tekst != null) e.textContent = tekst;
+  return e;
+}
+
+let wykresy = []; // { rysuj, wskaz } — wspólny celownik dla wszystkich walut
+
+function podzialkaY(min, maks) {
+  const zapas = (maks - min) * 0.08 || maks * 0.005;
+  const a = min - zapas, b = maks + zapas, surowy = (b - a) / 4;
+  const p = 10 ** Math.floor(Math.log10(surowy));
+  const krok = [1, 2, 2.5, 5, 10].map(m => m * p).find(k => k >= surowy);
+  const d = Math.floor(a / krok), g = Math.ceil(b / krok);
+  return { min: d * krok, maks: g * krok, krok, wartosci: Array.from({ length: g - d + 1 }, (_, i) => (d + i) * krok) };
+}
+
+function utworzWykres(waluta, dane, st, od, doD) {
+  const pole = el('div', { class: 'wykres' });
+  const dymek = el('div', { class: 'dymek' }); dymek.hidden = true;
+  const svg = svgEl('svg', { role: 'img', tabindex: 0, 'aria-label':
+    `Wykres kursu ${waluta}: od ${kurs(st.pierwszy.kurs)} (${dataPelna(st.pierwszy.data)}) do ${kurs(st.ostatni.kurs)} (${dataPelna(st.ostatni.data)}). Strzałki w lewo i w prawo przechodzą po notowaniach.` });
+  pole.append(svg, dymek);
+  let x, y, celownik, kropka, wybrany = null, W;
+  const H = 240, m = { l: 58, p: 14, g: 10, d: 28 };
+
+  function rysuj() {
+    W = pole.clientWidth;
+    svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    svg.replaceChildren();
+    const t0 = naMs(od), t1 = naMs(doD), osY = podzialkaY(st.min.kurs, st.maks.kurs);
+    x = d => t1 === t0 ? (m.l + W - m.p) / 2 : m.l + (naMs(d) - t0) / (t1 - t0) * (W - m.l - m.p);
+    y = k => H - m.d - (k - osY.min) / (osY.maks - osY.min) * (H - m.g - m.d);
+    const miejsca = Math.max(2, Math.min(4, Math.ceil(-Math.log10(osY.krok) + 0.41)));
+    for (const w of osY.wartosci) {
+      svg.append(svgEl('line', { x1: m.l, x2: W - m.p, y1: y(w), y2: y(w), stroke: 'var(--siatka)' }),
+        svgEl('text', { x: m.l - 8, y: y(w) + 4, 'text-anchor': 'end' }, w.toLocaleString('pl-PL', { minimumFractionDigits: miejsca, maximumFractionDigits: miejsca })));
+    }
+    // Podpisy osi X stoją tylko przy dniach z notowaniem.
+    const zRokiem = ileDni(od, doD) > 300, odstep = zRokiem ? 85 : 60;
+    const ile = Math.max(1, Math.floor((W - m.l - m.p) / (odstep * 1.5)));
+    let poprzedni = -Infinity;
+    for (let i = 0; i <= ile; i++) {
+      const cel = m.l + i / ile * (W - m.l - m.p);
+      const p = najblizszy(cel), px = x(p.data);
+      if (px - poprzedni < odstep) continue;
+      poprzedni = px;
+      svg.append(svgEl('line', { x1: px, x2: px, y1: H - m.d, y2: H - m.d + 5, stroke: 'var(--os)' }),
+        svgEl('text', { x: Math.min(px, W - (zRokiem ? 27 : 19)), y: H - 8, 'text-anchor': 'middle' }, (zRokiem ? dataZRokiem : dataKrotka)(p.data)));
+    }
+    svg.append(svgEl('line', { x1: m.l, x2: W - m.p, y1: H - m.d, y2: H - m.d, stroke: 'var(--os)' }),
+      svgEl('polyline', { points: dane.map(p => `${x(p.data).toFixed(1)},${y(p.kurs).toFixed(1)}`).join(' '), fill: 'none', stroke: 'var(--linia)', 'stroke-width': 2, 'stroke-linejoin': 'round' }));
+    if (dane.length === 1 || (W - m.l - m.p) / dane.length > 9)
+      for (const p of dane) svg.append(svgEl('circle', { cx: x(p.data), cy: y(p.kurs), r: 3, fill: 'var(--linia)' }));
+    celownik = svgEl('line', { y1: m.g, y2: H - m.d, stroke: 'var(--tekst2)', visibility: 'hidden' });
+    kropka = svgEl('circle', { r: 5, fill: 'var(--linia)', stroke: 'var(--karta)', 'stroke-width': 2, visibility: 'hidden' });
+    svg.append(celownik, kropka);
+    wskaz(null);
+  }
+  function najblizszy(px) {
+    return dane.reduce((a, b) => Math.abs(x(b.data) - px) < Math.abs(x(a.data) - px) ? b : a);
+  }
+  function wskaz(data) {
+    const p = data && dane.find(d => d.data === data);
+    wybrany = p || null;
+    dymek.hidden = !p;
+    for (const e of [celownik, kropka]) e.setAttribute('visibility', p ? 'visible' : 'hidden');
+    if (!p) return;
+    const px = x(p.data);
+    celownik.setAttribute('x1', px); celownik.setAttribute('x2', px);
+    kropka.setAttribute('cx', px); kropka.setAttribute('cy', y(p.kurs));
+    dymek.replaceChildren(el('b', {}, `${kurs(p.kurs)} zł`), dataZDniem(p.data));
+    const s = dymek.offsetWidth;
+    dymek.style.left = (px + 12 + s > W ? Math.max(0, px - 12 - s) : px + 12) + 'px';
+  }
+  const wszystkie = data => wykresy.forEach(w => w.wskaz(data));
+  svg.addEventListener('pointermove', e => wszystkie(najblizszy(e.clientX - svg.getBoundingClientRect().left).data));
+  svg.addEventListener('pointerdown', e => wszystkie(najblizszy(e.clientX - svg.getBoundingClientRect().left).data));
+  svg.addEventListener('pointerleave', () => wszystkie(null));
+  svg.addEventListener('blur', () => wszystkie(null));
+  svg.addEventListener('keydown', e => {
+    const krok = { ArrowLeft: -1, ArrowRight: 1 }[e.key];
+    if (!krok) return;
+    e.preventDefault();
+    const i = wybrany ? dane.indexOf(wybrany) + krok : dane.length - 1;
+    wszystkie(dane[Math.max(0, Math.min(dane.length - 1, i))].data);
+  });
+  return { pole, rysuj, wskaz };
+}
+
+function karta(waluta, dane, od, doD) {
+  const k = el('section', { class: 'karta' }, el('h2', {}, `${waluta}, ${NAZWY[waluta]}`));
+  if (!dane.length) {
+    k.append(el('p', {}, 'NBP nie opublikował żadnego kursu w tym okresie (weekend, święto albo dzisiejsza tabela jeszcze się nie ukazała). Wybierz dłuższy okres.'));
+    return k;
+  }
+  const st = statystyki(dane);
+  const pozycja = (nazwa, wartosc, opis) => el('div', {}, el('dt', {}, nazwa), el('dd', {}, wartosc, el('small', {}, opis)));
+  k.append(
+    el('p', {}, `Statystyki z ${notowan(dane.length)}, od ${dataPelna(st.pierwszy.data)} do ${dataPelna(st.ostatni.data)}`),
+    el('dl', {},
+      pozycja('Ostatni kurs', kurs(st.ostatni.kurs), dataPelna(st.ostatni.data)),
+      pozycja('Najniższy', kurs(st.min.kurs), dataPelna(st.min.data)),
+      pozycja('Najwyższy', kurs(st.maks.kurs), dataPelna(st.maks.data)),
+      pozycja('Średnia', kurs(st.srednia), 'arytmetyczna'),
+      st.zmiana === null ? pozycja('Zmiana', '–', 'potrzebne są 2 notowania')
+        : pozycja('Zmiana', procent(st.zmiana), 'od pierwszego do ostatniego notowania')));
+  const w = utworzWykres(waluta, dane, st, od, doD);
+  wykresy.push(w);
+  const cialo = el('tbody');
+  for (const p of [...dane].reverse()) cialo.append(el('tr', {}, el('td', {}, dataZDniem(p.data)), el('td', {}, kurs(p.kurs))));
+  k.append(w.pole, el('details', {}, el('summary', {}, 'Wszystkie notowania w tabeli'),
+    el('div', { class: 'przewijana', tabindex: 0 }, el('table', {}, el('thead', {}, el('tr', {}, el('th', {}, 'Data'), el('th', {}, 'Kurs (zł)'))), cialo))));
+  return k;
+}
+
+function pokazBlad(tekst, ponow) {
+  const b = el('div', { class: 'blad' }, el('p', {}, tekst));
+  if (ponow) {
+    const g = el('button', { type: 'button' }, 'Spróbuj ponownie');
+    g.addEventListener('click', odswiez);
+    b.append(g);
+  } else b.firstChild.style.margin = 0;
+  $('bledy').append(b);
+}
+
+function wybranyOkres() {
+  const dzis = dzisiaj(), o = document.querySelector('[name=okres]:checked').value;
+  if (o === 'rok') return [rokTemu(dzis), dzis];
+  if (o !== 'wlasny') return [dodajDni(dzis, 1 - Number(o)), dzis];
+  const od = $('od').value, doD = $('do').value;
+  if (!od || !doD) throw new Error('Podaj obie daty: od i do.');
+  if (od > doD) throw new Error('Data „od” jest późniejsza niż data „do”. Popraw daty.');
+  if (doD > dzis) throw new Error('Data „do” jest w przyszłości. Wybierz najpóźniej dzisiejszą.');
+  if (od < PIERWSZY_DZIEN) throw new Error(`API NBP udostępnia kursy od ${dataPelna(PIERWSZY_DZIEN)}. Wybierz późniejszą datę „od”.`);
+  return [od, doD];
+}
+
+let biezace = null;
+async function odswiez() {
+  if (biezace) biezace.abort();           // odpowiedź na poprzedni wybór już nas nie interesuje
+  const sterownik = biezace = new AbortController();
+  wykresy = [];
+  $('wyniki').replaceChildren(); $('bledy').replaceChildren(); $('stan').textContent = '';
+
+  const waluty = [...document.querySelectorAll('[name=waluta]:checked')].map(i => i.value);
+  if (!waluty.length) { $('stan').textContent = 'Wybierz co najmniej jedną walutę.'; return; }
+  let od, doD;
+  try { [od, doD] = wybranyOkres(); } catch (e) { pokazBlad(e.message); return; }
+
+  const razem = podziel(od, doD).length * waluty.length;
+  let gotowe = 0;
+  const postep = () => { gotowe++; if (sterownik === biezace) $('stan').textContent = `Pobieram kursy z NBP: ${gotowe} z ${razem}`; };
+  $('stan').textContent = 'Pobieram kursy z NBP…';
+  const wyniki = await Promise.allSettled(waluty.map(w => pobierz(w, od, doD, sterownik.signal, postep)));
+  if (sterownik !== biezace) return;
+
+  $('stan').textContent = `Okres: ${dataPelna(od)} – ${dataPelna(doD)}`;
+  const bledy = new Map(); // ten sam błąd kilku walut pokazujemy raz
+  wyniki.forEach((r, i) => {
+    if (r.status === 'fulfilled') $('wyniki').append(karta(waluty[i], r.value, od, doD));
+    else bledy.set(r.reason.message, [...(bledy.get(r.reason.message) || []), waluty[i]]);
+  });
+  for (const [tekst, lista] of bledy) pokazBlad(`Brak kursów ${lista.join(', ')}. ${tekst}`, true);
+  wykresy.forEach(w => w.rysuj());
+}
+
+$('filtry').addEventListener('submit', e => { e.preventDefault(); odswiez(); });
+$('filtry').addEventListener('change', e => {
+  if (e.target.type === 'date') return;   // własne daty zatwierdza przycisk „Pokaż”
+  const wlasne = document.querySelector('[name=okres]:checked').value === 'wlasny';
+  $('daty').hidden = !wlasne;
+  if (wlasne && !$('od').value) { $('do').value = dzisiaj(); $('od').value = dodajDni(dzisiaj(), -29); }
+  $('od').max = $('do').max = dzisiaj(); $('od').min = $('do').min = PIERWSZY_DZIEN;
+  odswiez();
+});
+let zegar;
+addEventListener('resize', () => { clearTimeout(zegar); zegar = setTimeout(() => wykresy.forEach(w => w.rysuj()), 100); });
+odswiez();
+</script>
+</body>
+</html>
