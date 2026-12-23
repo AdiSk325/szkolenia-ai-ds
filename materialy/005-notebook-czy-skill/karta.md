@@ -1,6 +1,6 @@
 # Karta materiału 005: notebook czy skill?
 
-Status: **forma do wyboru** (2026-12-23). [Scenariusz](scenariusz.md) w proponowanej formie jest po krytyce, do akceptacji. Część [serii o skillach](../cykl-skille.md).
+Status: **forma wybrana: trzy rozmowy obok siebie** (Adrian, 2026-12-23). [Scenariusz](scenariusz.md) jest po krytyce, do akceptacji. Część [serii o skillach](../cykl-skille.md).
 
 | | |
 | --- | --- |
@@ -25,7 +25,7 @@ Ta sama prośba, trzy sposoby, dwa kolejne pliki z danymi, 15 prób.
 
 To mała próba z jednym agentem i musi to być widać na stronie.
 
-## Propozycja: trzy rozmowy obok siebie
+## Forma: trzy rozmowy obok siebie
 
 Strona na około 10 minut. Czytelnik śledzi prawdziwe fragmenty trzech rozmów o tych samych danych. Przed każdą odsłoną sam decyduje, co by zrobił. Potem widzi, co zostało po zamknięciu rozmowy, i dostaje krótki test dla własnego notebooka: kiedy zostać przy nim, kiedy zapisać prośbę, kiedy zrobić skill.
 
