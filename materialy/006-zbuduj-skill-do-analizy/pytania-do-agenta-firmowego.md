@@ -4,7 +4,7 @@ Odpowiedzi o zasadach potwierdź w źródle albo u właściciela narzędzia.
 
 | Pytanie do wklejenia | Co zmieni w materiale |
 | --- | --- |
-| Czy w naszym VS Code skille Copilota są włączone? W jakim trybie agenta i kto to ustawia? | Krok 4 i zrzuty ekranu |
+| Czy w naszym VS Code skille Copilota są włączone? Którego agenta można wybrać i kto to ustawia? | Krok 4 i zrzuty ekranu |
 | Czy agent może u nas uruchamiać skrypty Pythona? Co wymaga zatwierdzenia? | Kroki 1, 5 i 7 |
 | Skąd instalujemy biblioteki i jak zakładamy środowisko Pythona? | „Zanim zaczniesz” |
 | Czy Genie Code jest dostępny w naszym Databricks? Kto może dodać wspólny skill i czy można wskazać folder z Git? | Krok 8 |

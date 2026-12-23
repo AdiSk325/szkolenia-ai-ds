@@ -97,6 +97,7 @@ def sprawdz(sciezka):
 
 
 def main():
+    sys.stdout.reconfigure(errors="replace")  # Windows bez polskiej strony kodowej
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("dane")
     _, _, decyzje, info = sprawdz(p.parse_args().dane)

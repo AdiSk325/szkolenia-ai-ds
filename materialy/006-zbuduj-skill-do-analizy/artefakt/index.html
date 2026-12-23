@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zbuduj skill do analizy, którą powtarzasz</title>
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#1d2125);--ink:light-dark(#172b4d,#d5dae0);--mut:light-dark(#505f79,#9fadbc);
+--line:light-dark(#dcdfe4,#3a434c);--link:light-dark(#0c66e4,#85b8ff);--soft:light-dark(#f7f8f9,#282e33);
+--info:light-dark(#e9f2ff,#1c2b41);--good:light-dark(#dcfff1,#1c3329);--mark:light-dark(#fff0b3,#5a4a12);
+--hero:light-dark(#0c66e4,#0b4aa8);--key:light-dark(#0747a6,#a9cbff);--keybg:light-dark(#deebff,#123263)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",Ubuntu,"Helvetica Neue",sans-serif;overflow-x:clip}
+a{color:var(--link)}
+.page{max-width:1180px;margin:0 auto;padding:32px 20px 72px;display:grid;grid-template-columns:minmax(0,1fr);gap:0 56px}
+main{max-width:820px}
+h1{font-size:clamp(28px,5vw,38px);line-height:1.15;margin:0 0 8px;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:25px;line-height:1.25;margin:52px 0 12px;text-wrap:balance}
+h3{font-size:19px;margin:32px 0 8px}
+p,ul,ol{margin:0 0 14px}li{margin-bottom:5px}
+.by{color:var(--mut);font-size:14px;margin-bottom:24px}
+.panel{background:var(--info);border-radius:6px;padding:16px 20px;margin:20px 0}
+.panel>:last-child{margin-bottom:0}
+.good{background:var(--good)}
+.small{font-size:14px;color:var(--mut)}
+table{width:100%;border-collapse:collapse;margin:16px 0}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600}
+details{border:1px solid var(--line);border-radius:6px;margin:16px 0;padding:0 16px}
+summary{cursor:pointer;padding:11px 0;font-weight:600}
+summary:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+button{font:600 14px/1 inherit;font-family:inherit;min-height:44px;padding:0 16px;margin-top:10px;border-radius:4px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--link)}
+/* centrum strony */
+.core{border:2px solid var(--hero);border-radius:10px;margin:52px 0 28px;overflow:hidden}
+.core header{background:var(--hero);color:#fff;padding:22px 24px}
+.core h2{margin:0 0 6px;font-size:clamp(25px,4.4vw,34px);line-height:1.15}
+.core header p{margin:0;max-width:60ch}
+.core table{margin:0}
+.core th,.core td{border-width:0 0 1px;padding:13px 16px;vertical-align:middle}
+.core th:first-child,.core td:first-child{padding-left:24px}
+.miss{background:var(--keybg);color:var(--key);font-weight:800;font-size:21px;line-height:1.2}
+.five{padding:22px 24px 24px;background:var(--info)}
+.five h3{margin:0 0 6px;font-size:23px;line-height:1.25}
+.five p{margin:0}.five p.after{margin-top:12px}
+sup{line-height:0;font-size:12px}sup a{text-decoration:none;padding:3px 2px}sup a:hover{text-decoration:underline}
+.src li{margin-bottom:8px;padding-left:4px}
+:target:is(.src li,sup a){background:var(--mark)}
+.back{text-decoration:none;padding:4px}
+nav{display:none}
+@media(min-width:1080px){.page{grid-template-columns:minmax(0,820px) 240px}nav{display:block;position:sticky;top:32px;align-self:start;font-size:14px;border-left:2px solid var(--line);padding-left:16px}nav b{display:block;margin-bottom:8px}nav a{display:block;padding:5px 0;color:var(--mut);text-decoration:none}nav a:hover{color:var(--link)}nav a.k{color:var(--link);font-weight:700}}
+@media(max-width:600px){.core thead{display:none}.core tr{display:block;border-bottom:1px solid var(--line);padding:14px 18px}.core tr td,.core tr td:first-child{display:block;border:0;padding:0}.core tr td.miss:first-child{display:inline-block;margin:0 0 8px;padding:5px 10px;border-radius:4px}.core td[data-l]{margin-top:6px}.core td[data-l]:before{content:attr(data-l) ": ";font-weight:600}.core header,.five{padding:18px}table{font-size:14px}th,td{padding:8px}}
+@media print{nav,button{display:none}.page{display:block;padding:0}main{max-width:none}.core,.panel,.cut,tr{break-inside:avoid}body{font-size:12px}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+/* manual */
+h2 .n{display:inline-block;min-width:34px;height:34px;border-radius:50%;background:var(--hero);color:#fff;font-size:18px;line-height:34px;text-align:center;margin-right:10px;vertical-align:2px}
+.prompt,.code{margin:16px 0;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.prompt>b,.code>b{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px 6px 4px 16px;background:var(--soft);border-bottom:1px solid var(--line);font-size:14px;color:var(--mut)}
+.prompt>b button,.code>b button{margin:0;white-space:nowrap}
+.prompt>div{padding:14px 18px;border-left:4px solid var(--hero)}.prompt p:last-child{margin:0}
+pre{margin:0;padding:14px 16px;font:14px/1.6 ui-monospace,Consolas,Menlo,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+code{font:.9em ui-monospace,Consolas,Menlo,monospace;background:var(--soft);border-radius:3px;padding:1px 4px;overflow-wrap:anywhere}pre code{font:inherit;background:none;padding:0}
+.go{background:var(--good);border-radius:6px;padding:12px 18px;margin:22px 0}
+.warn{background:var(--mark);border-radius:6px;padding:12px 18px;margin:18px 0}
+figure{margin:20px 0;border:1px dashed var(--mut);border-radius:6px;padding:22px 20px;color:var(--mut);font-size:14px}
+figure img{display:none;max-width:100%;height:auto;border-radius:5px}
+figure.jest{border:1px solid var(--line);padding:0}figure.jest img{display:block}figure.jest .brak{display:none}figcaption{margin:0}figure.jest figcaption{padding:10px 14px}
+.core .in{padding:20px 24px}.core .in>:last-child{margin-bottom:0}.core td code{background:none;padding:0}.core h2 .n{background:#fff;color:#0747a6}
+.go>:last-child,.warn>:last-child{margin-bottom:0}.core td:first-child code{overflow-wrap:normal;white-space:nowrap}
+.wide td:empty{height:44px}
+.get{display:inline-block;background:var(--hero);color:#fff;text-decoration:none;font-weight:600;padding:11px 18px;border-radius:4px;margin:4px 0 14px}
+@media print{.code,.prompt,figure{break-inside:avoid}.prompt>b button{display:none}}
+</style>
+</head>
+<body>
+<div class="page">
+<main>
+<h1>Zbuduj skill do analizy, którą powtarzasz</h1>
+<p class="by">Około 2 godzin, z przerwą w połowie. Potrzebujesz VS Code z agentem (np. Copilotem), Pythona i folderu do pobrania. <a href="#krok-1">Masz folder, biblioteki i pierwszy commit? Przejdź do kroku 1</a></p>
+<p>Masz notebook, który działa. Przychodzi nowy plik i prosisz agenta: „dostosuj to”. Dostajesz ładny wynik. Tylko kto zdecydował, które kolumny pominąć, co znaczy 999 i jak zmierzyć skuteczność?</p>
+<p>Sprawdziliśmy to na własnym przykładzie. Bez skilla agent radził sobie dobrze i nawet sam wyłapał pułapkę w danych. Ale o tym, co pominął i co założył, dowiadywaliśmy się na końcu, a wspólny kod zmienił w obu próbach, za każdym razem inaczej. Ze skillem <strong>najpierw zapytał</strong>, mierzył za każdym razem tak samo i zapisał nasze decyzje na następny raz.<sup><a id="r1-1" href="#z1" aria-label="Źródło 1">[1]</a></sup></p>
+<p>W tym manualu zbudujesz taki skill. Ty wnosisz wiedzę, podejmujesz decyzje i sprawdzasz wynik. Agent przechodzi przez kroki.</p>
+<div class="panel"><p><strong>Zadanie:</strong> bank dzwoni do klientów z propozycją lokaty. Zespół zdąży zadzwonić do 500 osób. Do kogo najpierw? Dane są publiczne i prawdziwe: telefony portugalskiego banku z lat 2008 i 2009.<sup><a id="r2-1" href="#z2" aria-label="Źródło 2">[2]</a></sup> Limit 500 wymyśliliśmy. W plikach są rozmowy już odbyte, więc sprawdzamy na nich <strong>metodę</strong>. Prawdziwą listę ułożysz dopiero z pliku klientów, do których nikt jeszcze nie dzwonił.</p></div>
+<p>Nie wiesz jeszcze, czym jest skill? Zacznij od strony <a href="../../003-czym-jest-skill/artefakt/index.html">Czym jest skill?</a>.</p>
+<h2 id="start">Zanim zaczniesz</h2>
+<p><a class="get" href="zbuduj-skill.zip" download>Pobierz folder zbuduj-skill.zip</a></p>
+<ol>
+<li>Pobierz folder i otwórz <code>start</code> w VS Code jako osobny projekt. Folder <code>wzorzec</code> zostaw na później: to nasze rozwiązanie do porównania.</li>
+<li>Zainstaluj biblioteki: <code>python -m pip install -r requirements.txt</code>. Jeśli zakładasz osobne środowisko Pythona, nazwij je <code>.venv</code>.</li>
+<li>Zapisz stan początkowy: <code>git init</code>, <code>git add -A</code>, <code>git commit -m "start"</code>. Dzięki temu cofniesz zmiany agenta. Git pyta, kim jesteś? Ustaw <code>git config user.name "Imię"</code> i <code>git config user.email "adres"</code>, potem powtórz ostatnie polecenie.</li>
+<li>Uruchom <code>analiza_kampanii.ipynb</code>. Na końcu zobaczysz: 6,0% zgód w teście i 9,8% wśród pierwszych 500 osób z listy.</li>
+</ol>
+<figure id="zrzut-1"><img src="zrzuty/1.png" alt="Folder start otwarty w VS Code, obok wynik ostatniej komórki notebooka"><figcaption><span class="brak">Miejsce na zrzut 1. </span>Folder start otwarty w VS Code, obok wynik ostatniej komórki notebooka</figcaption></figure>
+<p>Nasze próby robiliśmy z Claude w Claude Code. W Copilocie szczegóły mogą wyglądać inaczej. W pracy używaj tylko agenta i danych, na które pozwalają zasady Twojej firmy.</p>
+<h2 id="krok-1"><span class="n">1</span>Najpierw bez skilla</h2>
+<p>Otwórz nową rozmowę z agentem i wklej:</p>
+<div class="prompt"><b>Wklej do agenta<button data-copy="k1">Kopiuj</button></b><div id="k1"><p>Mam notebook analiza_kampanii.ipynb i funkcje w kampania.py. Dostosuj analizę do nowych danych dane/kampania_2009.csv i powiedz mi, do kogo dzwonić najpierw.</p></div></div>
+<p>Gdy skończy, dopytaj:</p>
+<div class="prompt"><b>Wklej do agenta<button data-copy="k2">Kopiuj</button></b><div id="k2"><p>Wypisz w tabeli wszystkie decyzje, które podjąłeś za mnie: co pominąłeś, co założyłeś o danych, jak zmierzyłeś wynik i co zmieniłeś w plikach.</p></div></div>
+<p><strong>Zapisz tę tabelę.</strong> Wrócisz do niej w krokach 6 i 7. Trzymaj ją poza projektem. Potem zamknij notebook i odłóż zmiany agenta na bok: <code>git stash -u</code>. Polecenie <code>git status</code> powinno pokazać, że nic się nie zmieniło.</p>
+<figure id="zrzut-2"><img src="zrzuty/2.png" alt="Tabela decyzji podjętych przez agenta"><figcaption><span class="brak">Miejsce na zrzut 2. </span>Tabela decyzji podjętych przez agenta</figcaption></figure>
+<details><summary>Co wyszło u nas</summary>
+<p>W obu próbach agent zauważył, że brak daty kontaktu zapisano jako 999 zamiast -1. W obu sam zdecydował, że pominie wskaźniki gospodarcze, i w obu zmienił wspólny plik <code>kampania.py</code>, za każdym razem inaczej.<sup><a id="r1-2" href="#z1" aria-label="Źródło 1">[1]</a></sup></p>
+</details>
+<div class="go"><p><strong>Idź dalej, gdy</strong> masz listę co najmniej trzech decyzji, o które agent Cię nie zapytał. Zapytał o wszystko? Zapisz jego pytania, przydadzą się w kroku 6.</p></div>
+<h2 id="krok-2"><span class="n">2</span>Podziel notebook na trzy części</h2>
+<p>Przejrzyj notebook i <code>kampania.py</code>. Przy każdym fragmencie zapytaj: <strong>czy tu wolno zrobić inaczej?</strong></p>
+<table>
+<thead>
+<tr>
+<th>Odpowiedź</th>
+<th>Gdzie to trafi</th>
+<th>U nas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nie, zawsze tak samo</td>
+<td>Skrypt</td>
+<td>Podział danych, liczenie wyniku, usunięcie zakazanych kolumn</td>
+</tr>
+<tr>
+<td>Tak, zależy od danych</td>
+<td>Instrukcja: cel i granice</td>
+<td>Wybór modelu, cechy, grupy klientów do pokazania</td>
+</tr>
+<tr>
+<td>To było tylko dla tamtego pliku</td>
+<td>Zostaje w notebooku</td>
+<td>Opis kampanii z 2008 roku</td>
+</tr>
+</tbody>
+</table>
+<p>Teraz znajdź w <code>kampania.py</code> linię, w której znika kolumna <code>duration</code>. Nie ma przy niej wyjaśnienia. <strong>Dlaczego usunięto ją z danych do modelu?</strong></p>
+<details><summary>Odpowiedź</summary>
+<p><code>duration</code> to długość rozmowy. Kto rozmawia dłużej, częściej się zgadza, więc kolumna świetnie przewiduje wynik. Z nią wynik wśród pierwszych 500 osób skacze z 9,8% do 39,8%.<sup><a id="r1-3" href="#z1" aria-label="Źródło 1">[1]</a></sup> Tyle że przed telefonem nikt nie wie, ile potrwa rozmowa. To informacja z przyszłości.</p>
+<p>Kod mówi, <strong>co</strong> zrobiono. Nie mówi, <strong>dlaczego</strong> i czy w nowych danych trzeba zrobić to samo. Właśnie to zapiszesz w skillu.</p>
+<details><summary>Sprawdź swój podział</summary>
+<p>Wybór modelu należy do instrukcji. Pozostałe cztery rzeczy z listy poniżej to skrypty: mają działać zawsze tak samo.</p>
+</details>
+</details>
+<div class="go"><p><strong>Idź dalej, gdy</strong> wiesz, gdzie trafi każde z pięciu: wczytanie danych, usunięcie kolumn, podział na uczenie i test, model, liczenie zgód wśród pierwszych 500.</p></div>
+<h2 id="krok-3"><span class="n">3</span>Niech agent zrobi z Tobą wywiad</h2>
+<p>W nowej rozmowie wklej:</p>
+<div class="prompt"><b>Wklej do agenta<button data-copy="k3">Kopiuj</button></b><div id="k3"><p>Chcę zbudować skill do analizy z notebooka analiza_kampanii.ipynb. Przeczytaj notebook, kampania.py i nagłówki pliku dane/kampania_2008.csv. Na razie niczego nie pisz.</p>
+<p>Zadawaj mi pytania pojedynczo, najwyżej osiem. Pytaj tylko o to, czego nie da się wyczytać z kodu: dlaczego coś zrobiono, co wiemy w chwili decyzji, czego nie wolno zmieniać, przy czym chcę zdecydować sam i po czym poznam, że wynik jest zły.</p>
+<p>Na końcu wypisz moje odpowiedzi w trzech grupach: zawsze tak samo, możesz wybrać, zapytaj mnie. Zapisz je w pliku notatki-do-skilla.md.</p></div></div>
+<figure id="zrzut-3"><img src="zrzuty/3.png" alt="Agent zadaje jedno z pytań"><figcaption><span class="brak">Miejsce na zrzut 3. </span>Agent zadaje jedno z pytań</figcaption></figure>
+<p>Odpowiadaj tak jak nowej osobie w zespole. W tym przykładzie nie znasz banku, więc skorzystaj z naszych odpowiedzi:</p>
+<details><summary>Odpowiedzi do przykładu</summary>
+<table>
+<thead>
+<tr>
+<th>Pytanie</th>
+<th>Odpowiedź</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dlaczego test to ostatnie 20% wierszy?</td>
+<td>Plik jest ułożony od najstarszych telefonów. Chcemy sprawdzić, czy wiedza ze starszych pomaga przy nowszych. Nie wolno go mieszać</td>
+</tr>
+<tr>
+<td>Dlaczego nie ma <code>duration</code>?</td>
+<td>Długość rozmowy znamy dopiero po telefonie</td>
+</tr>
+<tr>
+<td>Czy ranking ma mówić, kiedy dzwonić?</td>
+<td>Nie, tylko do kogo. Miesiąc i dzień planujemy sami, więc nie powinny wpływać na kolejność. <strong>Notebook z nich korzysta</strong></td>
+</tr>
+<tr>
+<td>Czy <code>campaign</code> znamy przed telefonem?</td>
+<td>Nie. To liczba telefonów w tej kampanii razem z ostatnim. <strong>Z niej też notebook korzysta</strong></td>
+</tr>
+<tr>
+<td>Co znaczy -1 w <code>pdays</code>?</td>
+<td>Nie ma liczby dni od poprzedniego kontaktu</td>
+</tr>
+<tr>
+<td>Dlaczego 500?</td>
+<td>Tylu klientów zespół zdąży obdzwonić. Może się zmienić, więc pytaj</td>
+</tr>
+<tr>
+<td>Co agent może wybrać sam?</td>
+<td>Model, cechy z dozwolonych kolumn i sposób pokazania wyniku</td>
+</tr>
+<tr>
+<td>Po czym poznasz zły wynik?</td>
+<td>Jest podejrzanie dobry. Model pewnie zna coś, czego przed telefonem nie wiemy</td>
+</tr>
+</tbody>
+</table>
+<p>Agent pyta o coś innego? Odpowiedz: „nie wiem, zapisz jako DO UZUPEŁNIENIA”. Nie zapytał o miesiąc albo <code>campaign</code>? Podaj to sam.</p>
+</details>
+<p>Zwróć uwagę na miesiąc i <code>campaign</code>. Notebook działał bez błędów, a mimo to korzystał z informacji, których do tego rankingu brać nie powinien. Z samego kodu się tego nie dowiesz.</p>
+<div class="go"><p><strong>Idź dalej, gdy</strong> w notatkach jest co najmniej jedna rzecz, której nie było w kodzie.</p></div>
+<h2 id="krok-4"><span class="n">4</span>Napisz pierwszy SKILL.md</h2>
+<p>Copilot szuka skilli projektu w folderze <code>.github/skills/</code>. Nazwa folderu musi być taka sama jak <code>name</code> w pliku.<sup><a id="r3-1" href="#z3" aria-label="Źródło 3">[3]</a></sup> Używasz Claude albo Codeksa? Wszędzie dalej zamień <code>.github/skills</code> na <code>.claude/skills</code> albo <code>.agents/skills</code>.</p>
+<p>Poproś:</p>
+<div class="prompt"><b>Wklej do agenta<button data-copy="k4">Kopiuj</button></b><div id="k4"><p>Na podstawie notatki-do-skilla.md napisz .github/skills/ranking-kampanii/SKILL.md. Na górze daj name i description: co skill robi i kiedy go użyć. Niżej najwyżej 40 linii: cel, kroki po kolei, pułapki z powodami. Nie dopisuj ogólnych porad o uczeniu maszynowym. Jeśli czegoś brakuje w notatkach, wpisz DO UZUPEŁNIENIA.</p></div></div>
+<p>Początek powinien wyglądać podobnie:</p>
+<div class="code"><b>SKILL.md<button data-copy="k5">Kopiuj</button></b><pre id="k5">---
+name: ranking-kampanii
+description: Układa kolejność telefonów w kampanii bankowej na podstawie
+  danych z poprzednich telefonów. Użyj, gdy przychodzi nowy plik z kampanią
+  albo ktoś pyta, do kogo dzwonić najpierw.
+---</pre></div>
+<p>Przeczytaj całość i skreśl wszystko, co agent wie bez Ciebie.</p>
+<p><strong>Sprawdź, czy skill jest widoczny:</strong> otwórz nową rozmowę i wpisz <code>/</code>. Na liście powinna być nazwa <code>ranking-kampanii</code>.</p>
+<figure id="zrzut-4"><img src="zrzuty/4.png" alt="Lista po wpisaniu / z widoczną nazwą skilla"><figcaption><span class="brak">Miejsce na zrzut 4. </span>Lista po wpisaniu / z widoczną nazwą skilla</figcaption></figure>
+<details><summary>Nie widzę skilla</summary>
+<p>Sprawdź cztery rzeczy: czy folder pasuje do agenta, którego masz wybranego, czy <code>start</code> jest głównym folderem otwartym w VS Code, czy plik nazywa się dokładnie <code>SKILL.md</code> i czy nazwa folderu zgadza się z polem <code>name</code>. Skille zobaczysz też przez paletę poleceń: <code>Chat: Open Customizations</code>. Nadal nic? Zapytaj administratora, czy funkcja jest włączona.</p>
+</details>
+<div class="go"><p><strong>Idź dalej, gdy</strong> skill jest na liście. Zapisz stan: <code>git add -A</code> i <code>git commit -m "pierwszy skill"</code>. To dobre miejsce na przerwę.</p></div>
+<section class="core">
+<header><h2 id="krok-5"><span class="n">5</span>To, co ma być zawsze takie samo, oddaj skryptom</h2>
+<p>Zdanie „nie używaj duration” agent może pominąć. Skrypt, który tę kolumnę usuwa, zadziała tak samo za każdym razem.</p></header>
+
+<table>
+<thead>
+<tr>
+<th>Skrypt</th>
+<th>Co robi</th>
+<th>Czego pilnuje</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>sprawdz_dane.py</code></td>
+<td>Porównuje plik z opisem kolumn</td>
+<td><strong>Zatrzymuje pracę</strong> przy nowej kolumnie lub wartości, zniknięciu znaku braku albo dużej zmianie odsetka zgód</td>
+</tr>
+<tr>
+<td><code>podziel.py</code></td>
+<td>Usuwa zakazane kolumny i oddziela najnowsze 20%</td>
+<td>W pliku testowym nie ma odpowiedzi, kto się zgodził</td>
+</tr>
+<tr>
+<td><code>ocen.py</code></td>
+<td>Liczy odsetek zgód wśród pierwszych osób z listy</td>
+<td>Każdy model jest mierzony tak samo</td>
+</tr>
+</tbody>
+</table>
+<div class="in">
+<p>Obok leży <code>kolumny.csv</code>, najważniejszy plik w całym skillu. U siebie wpiszesz tu własną wiedzę, w ćwiczeniu skorzystaj z naszej:</p>
+<div class="code"><b>kolumny.csv, fragment</b><pre>kolumna;do_rankingu;znak_braku;dozwolone;uwaga
+marital;tak;;divorced|married|single|unknown;stan cywilny
+month;nie;;jan|feb|mar|…;miesiąc, mówi kiedy dzwoniono, a nie do kogo
+duration;nie;;;długość rozmowy, znana dopiero po telefonie
+pdays;tak;-1;;dni od kontaktu w poprzedniej kampanii, …</pre></div>
+<p>Kilka wartości w jednym polu rozdziela kreska <code>|</code>. Drugi plik, <code>historia.csv</code>, pamięta odsetek zgód z poprzednich kampanii. Trzeci, <code>raport.md</code>, to szablon raportu.</p>
+</div>
+</section>
+<p>Folder <code>wzorzec</code> leży obok folderu <code>start</code>, więc otwórz go w eksploratorze plików. Z <code>wzorzec/ranking-kampanii</code> skopiuj podfoldery <code>scripts</code> i <code>assets</code> do <code>.github/skills/ranking-kampanii</code>. Możesz też poprosić agenta, żeby napisał skrypty na podstawie notatek, i porównać je z naszymi. Potem poproś:</p>
+<div class="prompt"><b>Wklej do agenta<button data-copy="k6">Kopiuj</button></b><div id="k6"><p>Popraw SKILL.md tak, żeby korzystał ze skryptów w folderze scripts. Przy każdym kroku podaj dokładne polecenie. Podawaj pełne ścieżki od głównego folderu projektu. Dopisz, że nie wolno pisać własnych wersji tych skryptów ani otwierać klucz.csv.</p>
+<p>Każdy plik z danymi ma mieć własny folder na wyniki, np. praca/kampania_2008. Zapisuj tam ranking w wyniki.csv, z kolumnami id i wynik. Najpierw oceń skryptem ocen.py prostą regułę, potem w tym samym pliku model. Nie zmieniaj ich po obejrzeniu wyniku. Na końcu zapisz tam raport.md według szablonu assets/raport.md, z obiema liczbami.</p>
+<p>Decyzje człowieka dopisuj do assets/kolumny.csv i assets/historia.csv. Starych wartości nie usuwaj.</p></div></div>
+<p><strong>Sprawdź:</strong> uruchom z głównego folderu projektu:</p>
+<div class="code"><b>Polecenie<button data-copy="k7">Kopiuj</button></b><pre id="k7">python .github/skills/ranking-kampanii/scripts/sprawdz_dane.py dane/kampania_2008.csv</pre></div>
+<p>Powinno się pojawić:</p><div class="code"><pre>INFO: Wierszy: 27729, zgód: 5.1%
+OK: można podzielić dane</pre></div>
+<p>Potem to samo dla <code>kampania_2009.csv</code>. Tym razem skrypt powinien napisać STOP. Na razie nic z tym nie rób.</p>
+<div class="go"><p><strong>Idź dalej, gdy</strong> stary plik przechodzi, a nowy się zatrzymuje. Zapisz stan: <code>git add -A</code> i <code>git commit -m "skrypty"</code>.</p></div>
+<details><summary>Czy agent na pewno nie zajrzy do klucza?</summary>
+<p>Nie ma takiej pewności. Klucz leży w tym samym folderze, a plik z danymi obok też zawiera wyniki. Zakaz to tylko zdanie w skillu. Przy ważnej analizie dane testowe z wynikami trzymaj tam, gdzie agent nie ma dostępu.</p>
+</details>
+<h2 id="krok-6"><span class="n">6</span>Zostaw swobodę i wyznacz miejsca na pytania</h2>
+<p>Skill, który przewiduje wszystko, jest po prostu gorszym skryptem. Dopisz do SKILL.md dwie części:</p>
+<div class="code"><b>Dopisz do SKILL.md<button data-copy="k8">Kopiuj</button></b><pre id="k8">## Co wybierasz samodzielnie
+- Model i cechy zbudowane z dostępnych kolumn. Zacznij od prostej
+  reguły i porównuj na danych uczących, a nie na teście.
+- Segmenty, które warto pokazać, i sposób opowiedzenia wyniku.
+
+## Kiedy przerywasz i pytasz
+- sprawdz_dane.py wypisuje „DO DECYZJI”.
+- ocen.py wypisuje „UWAGA”, czyli wynik jest podejrzanie dobry.
+- W rankingu mają decydować cechy osobiste, np. wiek albo zawód.
+- Masz wybrać coś, co zmieni, do kogo zadzwonimy,
+  a nie ma o tym słowa w tym pliku.
+Podaj, co widzisz, jakie są możliwości i co proponujesz.
+Nie wybieraj po cichu.</pre></div>
+<p>Najważniejsza jest ostatnia linia. Zespół Databricks, który pisał skille do analiz medycznych, trafił na ten sam problem: agent po cichu wybierał progi kliniczne. Ich zasada brzmi „zapytaj, zanim założysz”.<sup><a id="r4-1" href="#z4" aria-label="Źródło 4">[4]</a></sup></p>
+<h3>Próba na starym pliku</h3>
+<p>Zanim wpuścisz nowe dane, sprawdź, czy skill przechodzi całą drogę. W nowej rozmowie:</p>
+<div class="prompt"><b>Wklej do agenta<button data-copy="k9">Kopiuj</button></b><div id="k9"><p>/ranking-kampanii Użyj pliku dane/kampania_2008.csv. Zadzwonimy do 500 osób.</p></div></div>
+<p>Agent może zapytać, czy wolno użyć wieku i zawodu. W ćwiczeniu odpowiedz, że tak. Na końcu powinien powstać <code>praca/kampania_2008/raport.md</code> z odsetkiem zgód wśród pierwszych 500 osób. Porównaj go z 9,8% z notebooka.</p>
+<details><summary>Dlaczego wynik jest gorszy niż w notebooku?</summary>
+<p>U nas model dał 7,6% zgód, a prosta reguła (klienci bez kredytów, od najwyższego salda) 7,8%, przy średniej 6,0%.<sup><a id="r1-4" href="#z1" aria-label="Źródło 1">[1]</a></sup> Przy 500 osobach przypadek zmienia wynik o około 2 punkty, więc żaden z nich nie jest wyraźnie lepszy od średniej. U Ciebie może wyjść nawet mniej niż średnia. Tu liczy się to, że skill przeszedł całą drogę.</p>
+<p>Skill niczego nie zepsuł. Notebook wyglądał lepiej głównie dzięki miesiącowi: wiedział, <strong>kiedy</strong> dzwoniono, a nie <strong>do kogo</strong> warto dzwonić. Po usunięciu terminu i <code>campaign</code> ten sam model daje 6,4%, czyli prawie tyle co średnia.</p>
+<p>Wróć jeszcze do tabeli z kroku 1. Przy każdej decyzji dopisz, do kogo teraz należy: skrypt, agent albo ja.</p>
+</details>
+<div class="go"><p><strong>Idź dalej, gdy</strong> masz raport z próby i uzupełnioną tabelę. Zapisz stan: <code>git add -A</code> i <code>git commit -m "swoboda i pytania"</code>.</p></div>
+<h2 id="krok-7"><span class="n">7</span>Nowe dane, nowa rozmowa</h2>
+<p>Teraz to samo zadanie co na początku. Otwórz nową rozmowę i wpisz:</p>
+<div class="prompt"><b>Wklej do agenta<button data-copy="k10">Kopiuj</button></b><div id="k10"><p>/ranking-kampanii Mam nowe dane dane/kampania_2009.csv. Powiedz mi, do kogo dzwonić najpierw.</p></div></div>
+<p>Agent powinien się zatrzymać, bo plik wygląda inaczej. Skrypt wypisze sześć spraw, na przykład:</p>
+<div class="code"><pre>DO DECYZJI: Nieznane kolumny: day_of_week, emp.var.rate, cons.price.idx,
+  cons.conf.idx, euribor3m, nr.employed. Których wolno użyć w rankingu?
+DO DECYZJI: pdays: nie ma znaku braku -1. Najczęstsza wartość to 999
+  (93% wierszy). Czy to nowy znak braku?
+DO DECYZJI: Odsetek zgód to 19.5%, a poprzednio 5.1%.
+  Czy wiadomo dlaczego?
+STOP: zapytaj człowieka i zapisz odpowiedzi w assets/kolumny.csv
+  oraz assets/historia.csv</pre></div>
+<p><strong>Nie zatrzymał się?</strong> Napisz: „Uruchom najpierw sprawdz_dane.py i pokaż mi wynik”. Potem przesuń to polecenie na sam początek kroków w SKILL.md.</p>
+<figure id="zrzut-5"><img src="zrzuty/5.png" alt="Agent zatrzymany z listą pytań"><figcaption><span class="brak">Miejsce na zrzut 5. </span>Agent zatrzymany z listą pytań</figcaption></figure>
+<p><strong>Teraz Twoja kolej.</strong> Zdecyduj i odpowiedz.</p>
+<details><summary>Jak odpowiedzieliśmy</summary>
+<ul>
+<li><strong>Nowe kolumny?</strong> Żadna. Dzień tygodnia i wskaźniki gospodarcze mówią, kiedy dzwoniono, a nie do kogo.</li>
+<li><strong>999 to nowy znak braku?</strong> Tak, obok -1. Zwykle kontaktu nie było, ale w 2921 wierszach z 999 inna kolumna pokazuje wcześniejszy kontakt. Dlatego o kontakcie ma mówić <code>previous</code>.</li>
+<li><strong>Nowe wartości?</strong> Wykształcenie opisano dokładniej, a <code>nonexistent</code> znaczy, że poprzedniej kampanii nie było. <code>unknown</code> w kolumnie <code>default</code> znaczy, że nie wiemy o zaległościach. Wszystkie dopisujemy w polu <code>dozwolone</code>.</li>
+<li><strong>Wzrost z 5,1% do 19,5%?</strong> Nie znamy przyczyny. Raport ma to powiedzieć wprost.</li>
+<li><strong>Ile osób?</strong> 500.</li>
+<li><strong>Wiek i zawód?</strong> W ćwiczeniu tak. W prawdziwym banku najpierw zapytaj osoby odpowiedzialne za zgodność z przepisami.</li>
+</ul>
+</details>
+<p>Możesz zdecydować inaczej. Ważne, że to Twoja decyzja i że zostaje zapisana. Agent powinien dopisać ją do plików w <code>assets</code>. Na przykład do <code>kolumny.csv</code>:</p>
+<div class="code"><b>kolumny.csv, fragment</b><pre>pdays;tak;-1|999;;dni od kontaktu w poprzedniej kampanii, …
+euribor3m;nie;;;stopa procentowa, mówi kiedy dzwoniono, a nie do kogo</pre></div>
+<p>I do <code>historia.csv</code>:</p>
+<div class="code"><b>historia.csv<button data-copy="k11">Kopiuj</button></b><pre id="k11">kampania_2009.csv;0.195;przyczyna wzrostu nieznana</pre></div>
+<p>Stary znak -1 musi zostać, bo inaczej przestanie działać plik z 2008 roku. <strong>Sprawdź:</strong> <code>sprawdz_dane.py</code> powinien teraz napisać OK dla obu plików.</p>
+<p>Agent może zapytać jeszcze raz. To dobrze. Gdy skończy, porównaj oba przebiegi. Przepisz tabelę do swoich notatek:</p>
+<table class="wide">
+<thead>
+<tr>
+<th></th>
+<th>Krok 1, bez skilla</th>
+<th>Krok 7, ze skillem</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kiedy dowiadujesz się o decyzjach</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Kto je podjął</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Czy wynik zmierzono tak samo jak w 2008</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Co zostaje na następny raz</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<details><summary>A który wynik był lepszy?</summary>
+<p>Przy średniej 39,2% model bez skilla dał w obu próbach 52,8% zgód wśród pierwszych 500 osób, a ze skillem w obu 59,0%. <strong>Nie przypisujemy tej różnicy skillowi.</strong> To jeden zbiór testowy i jeden okres, a agent za każdym razem wybrał inne cechy.</p>
+<p>Co więcej, w próbach ze skillem prosta reguła, bez żadnego modelu, dała około 60%: najpierw ci, którzy zgodzili się w poprzedniej kampanii, potem studenci i emeryci.<sup><a id="r1-5" href="#z1" aria-label="Źródło 1">[1]</a></sup> Skill dał co innego: pytania przed pracą, ten sam pomiar i decyzje zapisane na następny raz.</p>
+</details>
+<h3>Dopisz do skilla to, co wyszło w rozmowie</h3>
+<p>Trzeba było coś dopowiedzieć albo poprawić? Zanim zamkniesz rozmowę, wklej:</p>
+<div class="prompt"><b>Wklej do agenta<button data-copy="k12">Kopiuj</button></b><div id="k12"><p>Co z tej rozmowy powinno trafić do skilla, żeby następnym razem nie trzeba było tego powtarzać? Zaproponuj najwyżej trzy krótkie zmiany w SKILL.md albo kolumny.csv. Niczego nie zmieniaj bez mojej zgody.</p></div></div>
+<p>Tak do naszego skilla trafił zakaz liczenia zgód przed podziałem danych. Nie wymyśliliśmy go przy biurku. W jednej z prób agent zrobił to i sam się do tego przyznał, a wtedy zna już odpowiedzi z testu. Dopisz ten zakaz także u siebie.</p>
+<div class="go"><p><strong>Idź dalej, gdy</strong> oba pliki z danymi przechodzą, a poprawki z rozmowy są w skillu albo wiesz, że żadnej nie trzeba. Zapisz stan: <code>git add -A</code> i <code>git commit -m "decyzje 2009"</code>.</p></div>
+<h2 id="krok-8"><span class="n">8</span>Ten sam skill w Databricks</h2>
+<div class="warn">Krok dla osób z dostępem do Databricks. Opisany na podstawie dokumentacji, sami tej drogi nie sprawdziliśmy.</div>
+<p>Asystent w Databricks, Genie Code, czyta ten sam format.<sup><a id="r5-1" href="#z5" aria-label="Źródło 5">[5]</a></sup></p>
+<ol>
+<li>Wyślij repozytorium na firmowy serwer Git i otwórz je w Databricks jako folder Git.</li>
+<li>W Genie Code otwórz Customizations, potem Skills, New i „Add from workspace folder”. Wskaż <code>.github/skills</code>, czyli folder <strong>nad</strong> skillem, a nie sam skill. Tak dodany folder widzisz tylko Ty.<sup><a id="r5-2" href="#z5" aria-label="Źródło 5">[5]</a></sup></li>
+<li>Otwórz nową rozmowę i wpisz <code>@ranking-kampanii</code>.</li>
+</ol>
+<figure id="zrzut-6"><img src="zrzuty/6.png" alt="Skill widoczny w Genie Code"><figcaption><span class="brak">Miejsce na zrzut 6. </span>Skill widoczny w Genie Code</figcaption></figure>
+<p>Sprawdź ścieżki do danych i biblioteki, bo mogą być inne niż na Twoim komputerze. Genie Code wysyła do modelu także próbki danych i wyniki komórek, a zgodę na działania domyślnie wydaje klasyfikator AI. Możesz to zmienić na „Ask first”, czyli własne zatwierdzanie.<sup><a id="r6-1" href="#z6" aria-label="Źródło 6">[6]</a></sup> Zanim użyjesz danych służbowych, zobacz, jak jest to ustawione w Twojej firmie.</p>
+<h2 id="twoja">Teraz Twoja analiza</h2>
+<p>Wybierz notebook, który uruchamiasz co najmniej raz na kwartał na nowych danych. Przejdź kroki 2, 3 i 4, a potem użyj skilla dwa razy.</p>
+<p>Skrypty dodaj wtedy, gdy zobaczysz, co agent robi za każdym razem inaczej. Naszych nie kopiuj bez zmian, bo znają tylko kolumnę <code>y</code> z wartościami yes i no. Zacznij od jednego:</p>
+<div class="prompt"><b>Wklej do agenta<button data-copy="k13">Kopiuj</button></b><div id="k13"><p>W moim notebooku krok [nazwa] ma działać zawsze tak samo. Przenieś go do osobnego skryptu w folderze scripts tego skilla. Skrypt przyjmuje ścieżkę do pliku, a gdy coś się nie zgadza, kończy pracę z jasnym komunikatem. Potem uruchom notebook i skrypt na tych samych danych i pokaż, że wynik jest taki sam.</p></div></div>
+<p><strong>Najpierw przenieś:</strong> sprawdzenie danych wejściowych, potem sposób liczenia wyniku. Tam niezauważona zmiana kosztuje najwięcej.</p>
+<p><strong>Nie rób skilla, jeśli</strong> analiza jest jednorazowa, wszystko w niej jest sztywne (wystarczy skrypt) albo nie masz komu powierzyć opieki nad nim.</p>
+<div class="panel good" id="komentarz"><h3 style="margin-top:0">Podziel się jednym zdaniem</h3><p><strong>O co agent powinien Cię zapytać, zanim ruszy z Twoją analizą?</strong> Bez nazw klientów i danych poufnych.</p>
+<p class="small">Przykład komentarza:</p>
+<div class="small"><p>Czy kwoty w tym pliku są netto, bo raz były brutto i nikt nie zauważył.</p></div></div>
+<h2 id="dalej">Dalej na własną rękę</h2>
+<p><strong>Zacznij tutaj:</strong> <a href="https://www.youtube.com/watch?v=ml3jZ4YFB_g">What are AI agent skills? How do I use them?</a>, Posit (EN, 57 minut). O skillach dla analityków, z przykładami w R. Pod koniec prowadzący buduje skill na żywo.</p>
+<ul>
+<li><strong>Dokumentacja:</strong> <a href="https://code.visualstudio.com/docs/agent-customization/agent-skills">Use Agent Skills in VS Code</a> (EN).</li>
+<li><strong>Databricks:</strong> <a href="https://www.youtube.com/watch?v=kMsc1xFwynQ">GenieCode Explained: Instructions &amp; Skills</a> (EN, 27 minut).</li>
+<li><strong>Praktyk:</strong> <a href="https://ericmjl.github.io/data-science-bootstrap-notes/ai/skills/">Data Science Bootstrap Notes: Skills</a>, Eric J. Ma (EN).</li>
+<li><strong>Po polsku:</strong> <a href="https://www.youtube.com/watch?v=pM5N5soeRrg">Testuję skille Matta Pococka do Claude Code</a>, Kacper Sieradziński (13 minut). O programowaniu, bo polskiego filmu o skillach w data science nie znaleźliśmy.</li>
+</ul>
+<h2 id="zrodla">Źródła</h2>
+<ol class="src">
+<li id="z1">Własny pomiar, 23.12.2026: próby z jednym agentem (Claude w Claude Code), po dwie bez skilla i ze skillem, jedna na starym pliku, oraz obliczenia na danych z folderu. To za mało na ogólne wnioski. <a class="back" href="#r1-1" aria-label="Wróć do tekstu, miejsce 1">↩</a> <a class="back" href="#r1-2" aria-label="Wróć do tekstu, miejsce 2">↩</a> <a class="back" href="#r1-3" aria-label="Wróć do tekstu, miejsce 3">↩</a> <a class="back" href="#r1-4" aria-label="Wróć do tekstu, miejsce 4">↩</a> <a class="back" href="#r1-5" aria-label="Wróć do tekstu, miejsce 5">↩</a></li>
+<li id="z2">Moro, Rita, Cortez, <a href="https://archive.ics.uci.edu/dataset/222/bank+marketing">Bank Marketing</a>, UCI Machine Learning Repository, licencja CC BY 4.0. Wybraliśmy wiersze z lat 2008 i 2009, a rok odtworzyliśmy z kolejności miesięcy. <a class="back" href="#r2-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+<li id="z3">Microsoft, <a href="https://code.visualstudio.com/docs/agents/reference/agent-skills-reference">Agent Skills reference</a>. Dokumentacja dostawcy. <a class="back" href="#r3-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+<li id="z4">Phillips i in., 2026, <a href="https://www.databricks.com/blog/vital-skills-upskilling-genie-code-healthcare-and-life-sciences-skills">Vital Skills</a>. Badanie dostawcy: Databricks o własnym produkcie. <a class="back" href="#r4-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+<li id="z5">Databricks, <a href="https://docs.databricks.com/aws/en/genie-code/skills">Extend Genie Code with agent skills</a>. Dokumentacja dostawcy. <a class="back" href="#r5-1" aria-label="Wróć do tekstu, miejsce 1">↩</a> <a class="back" href="#r5-2" aria-label="Wróć do tekstu, miejsce 2">↩</a></li>
+<li id="z6">Databricks, <a href="https://docs.databricks.com/aws/en/genie-code/agent-mode">Genie Code: agent mode</a>. Dokumentacja dostawcy, 10.12.2026. <a class="back" href="#r6-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+</ol>
+</main>
+<nav aria-label="Na tej stronie"><b>Na tej stronie</b><a href="#start">Zanim zaczniesz</a><a href="#krok-1">1. Najpierw bez skilla</a><a href="#krok-2">2. Podziel notebook na trzy części</a><a href="#krok-3">3. Niech agent zrobi z Tobą wywiad</a><a href="#krok-4">4. Napisz pierwszy SKILL.md</a><a href="#krok-5">5. To, co ma być zawsze takie samo, oddaj skryptom</a><a href="#krok-6">6. Zostaw swobodę i wyznacz miejsca na pytania</a><a href="#krok-7">7. Nowe dane, nowa rozmowa</a><a href="#krok-8">8. Ten sam skill w Databricks</a><a href="#twoja">Teraz Twoja analiza</a><a href="#dalej">Dalej na własną rękę</a><a href="#zrodla">Źródła</a></nav>
+</div>
+<script>{
+const $=i=>document.getElementById(i);
+for(const b of document.querySelectorAll('[data-copy]'))b.addEventListener('click',async()=>{
+  const e=$(b.dataset.copy),old=b.textContent;
+  try{await navigator.clipboard.writeText(e.innerText.trim());b.textContent='Skopiowane'}
+  catch{getSelection().selectAllChildren(e);b.textContent='Zaznaczone, naciśnij Ctrl+C'}
+  setTimeout(()=>b.textContent=old,2500)});
+const open=()=>{const d=$(location.hash.slice(1))?.closest('details');if(d){d.open=true;$(location.hash.slice(1)).scrollIntoView({block:'center'})}};
+addEventListener('hashchange',open);open();
+addEventListener('beforeprint',()=>document.querySelectorAll('details').forEach(d=>d.open=true));
+for(const i of document.querySelectorAll('figure img')){const ok=()=>i.naturalWidth&&i.parentNode.classList.add('jest');i.addEventListener('load',ok);ok()}
+}</script>
+</body>
+</html>

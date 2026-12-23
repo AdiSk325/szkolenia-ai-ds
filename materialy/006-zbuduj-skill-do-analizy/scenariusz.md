@@ -1,6 +1,6 @@
 # Scenariusz 006: zbuduj własny skill do analizy
 
-Status: **po krytyce i poprawkach, do akceptacji** (2026-12-23). Raport: [przeglądy](przeglady/2026-12-23-krytyka-scenariusza.md)
+Status: **zaakceptowany przez Adriana** (2026-12-23), poprawiony po [próbie i krytyce strony](przeglady/2026-12-23-krytyka-strony.md). Wcześniej: [krytyka scenariusza](przeglady/2026-12-23-krytyka-scenariusza.md). Strona: [artefakt/index.html](artefakt/index.html)
 
 | | |
 | --- | --- |
@@ -9,7 +9,7 @@ Status: **po krytyce i poprawkach, do akceptacji** (2026-12-23). Raport: [przegl
 | Po materiale czytelnik | ma w repozytorium działający skill, sprawdzony na nowych danych, i wie, jak zrobić taki do własnej analizy |
 | Podstawa | [karta](karta.md), [próby](proby/README.md), [folder](folder/) |
 
-Uwagi w nawiasach kwadratowych opisują stronę. Miejsca oznaczone **ZRZUT** uzupełnia Adrian po przejściu drogi w VS Code. Reszta to tekst dla czytelnika.
+Uwagi w nawiasach kwadratowych opisują stronę. Miejsca oznaczone **ZRZUT** uzupełnia Adrian po przejściu drogi w VS Code, zapisując pliki w `artefakt/zrzuty`. Reszta to tekst dla czytelnika.
 
 ---
 
@@ -19,7 +19,7 @@ Uwagi w nawiasach kwadratowych opisują stronę. Miejsca oznaczone **ZRZUT** uzu
 
 Masz notebook, który działa. Przychodzi nowy plik i prosisz agenta: „dostosuj to”. Dostajesz ładny wynik. Tylko kto zdecydował, które kolumny pominąć, co znaczy 999 i jak zmierzyć skuteczność?
 
-Sprawdziliśmy to na własnym przykładzie. Bez skilla agent radził sobie dobrze i nawet sam wyłapał pułapkę w danych. Ale o tym, co pominął i co założył, dowiadywaliśmy się na końcu, a przy każdym uruchomieniu zmieniał wspólny kod trochę inaczej. Ze skillem **najpierw zapytał**, mierzył za każdym razem tak samo i zapisał nasze decyzje na następny raz. [1]
+Sprawdziliśmy to na własnym przykładzie. Bez skilla agent radził sobie dobrze i nawet sam wyłapał pułapkę w danych. Ale o tym, co pominął i co założył, dowiadywaliśmy się na końcu, a wspólny kod zmienił w obu próbach, za każdym razem inaczej. Ze skillem **najpierw zapytał**, mierzył za każdym razem tak samo i zapisał nasze decyzje na następny raz. [1]
 
 W tym manualu zbudujesz taki skill. Ty wnosisz wiedzę, podejmujesz decyzje i sprawdzasz wynik. Agent przechodzi przez kroki.
 
@@ -31,8 +31,8 @@ Nie wiesz jeszcze, czym jest skill? Zacznij od strony [Czym jest skill?](../003-
 ## Zanim zaczniesz
 
 1. Pobierz folder i otwórz `start` w VS Code jako osobny projekt. Folder `wzorzec` zostaw na później: to nasze rozwiązanie do porównania.
-2. Zainstaluj biblioteki: `pip install -r requirements.txt`.
-3. Zapisz stan początkowy: `git init`, `git add -A`, `git commit -m "start"`. Dzięki temu cofniesz każdą zmianę agenta.
+2. Zainstaluj biblioteki: `python -m pip install -r requirements.txt`. Jeśli zakładasz osobne środowisko Pythona, nazwij je `.venv`.
+3. Zapisz stan początkowy: `git init`, `git add -A`, `git commit -m "start"`. Dzięki temu cofniesz zmiany agenta. Git pyta, kim jesteś? Ustaw `git config user.name "Imię"` i `git config user.email "adres"`, potem powtórz ostatnie polecenie.
 4. Uruchom `analiza_kampanii.ipynb`. Na końcu zobaczysz: 6,0% zgód w teście i 9,8% wśród pierwszych 500 osób z listy.
 
 [ZRZUT 1: folder start otwarty w VS Code, obok wynik ostatniej komórki notebooka]
@@ -49,7 +49,7 @@ Gdy skończy, dopytaj:
 
 > Wypisz w tabeli wszystkie decyzje, które podjąłeś za mnie: co pominąłeś, co założyłeś o danych, jak zmierzyłeś wynik i co zmieniłeś w plikach.
 
-**Zapisz tę tabelę.** Wrócisz do niej w kroku 7. Trzymaj ją poza projektem. Potem cofnij zmiany agenta: `git stash -u`.
+**Zapisz tę tabelę.** Wrócisz do niej w krokach 6 i 7. Trzymaj ją poza projektem. Potem zamknij notebook i odłóż zmiany agenta na bok: `git stash -u`. Polecenie `git status` powinno pokazać, że nic się nie zmieniło.
 
 [ZRZUT 2: tabela decyzji podjętych przez agenta]
 
@@ -65,7 +65,7 @@ Przejrzyj notebook i `kampania.py`. Przy każdym fragmencie zapytaj: **czy tu wo
 | Odpowiedź | Gdzie to trafi | U nas |
 | --- | --- | --- |
 | Nie, zawsze tak samo | Skrypt | Podział danych, liczenie wyniku, usunięcie zakazanych kolumn |
-| Tak, zależy od danych | Instrukcja: cel i granice | Wybór modelu, cechy, segmenty do pokazania |
+| Tak, zależy od danych | Instrukcja: cel i granice | Wybór modelu, cechy, grupy klientów do pokazania |
 | To było tylko dla tamtego pliku | Zostaje w notebooku | Opis kampanii z 2008 roku |
 
 Teraz znajdź w `kampania.py` linię, w której znika kolumna `duration`. Nie ma przy niej wyjaśnienia. **Dlaczego usunięto ją z danych do modelu?**
@@ -75,7 +75,10 @@ Teraz znajdź w `kampania.py` linię, w której znika kolumna `duration`. Nie ma
 
 Kod mówi, **co** zrobiono. Nie mówi, **dlaczego** i czy w nowych danych trzeba zrobić to samo. Właśnie to zapiszesz w skillu.
 
-**Idź dalej, gdy** każdy fragment notebooka ma jedno miejsce.
+[sekcja rozwijana: „Sprawdź swój podział”]
+Wybór modelu należy do instrukcji. Pozostałe cztery rzeczy z listy poniżej to skrypty: mają działać zawsze tak samo.
+
+**Idź dalej, gdy** wiesz, gdzie trafi każde z pięciu: wczytanie danych, usunięcie kolumn, podział na uczenie i test, model, liczenie zgód wśród pierwszych 500.
 
 ## Krok 3. Niech agent zrobi z Tobą wywiad
 
@@ -89,7 +92,7 @@ W nowej rozmowie wklej:
 
 [ZRZUT 3: agent zadaje jedno z pytań]
 
-Odpowiadaj tak, jak odpowiedziałbyś nowej osobie w zespole. W tym przykładzie nie znasz banku, więc skorzystaj z naszych odpowiedzi:
+Odpowiadaj tak jak nowej osobie w zespole. W tym przykładzie nie znasz banku, więc skorzystaj z naszych odpowiedzi:
 
 [sekcja rozwijana: „Odpowiedzi do przykładu”]
 
@@ -101,17 +104,20 @@ Odpowiadaj tak, jak odpowiedziałbyś nowej osobie w zespole. W tym przykładzie
 | Czy `campaign` znamy przed telefonem? | Nie. To liczba telefonów w tej kampanii razem z ostatnim. **Z niej też notebook korzysta** |
 | Co znaczy -1 w `pdays`? | Nie ma liczby dni od poprzedniego kontaktu |
 | Dlaczego 500? | Tylu klientów zespół zdąży obdzwonić. Może się zmienić, więc pytaj |
+| Co agent może wybrać sam? | Model, cechy z dozwolonych kolumn i sposób pokazania wyniku |
 | Po czym poznasz zły wynik? | Jest podejrzanie dobry. Model pewnie zna coś, czego przed telefonem nie wiemy |
 
 Agent pyta o coś innego? Odpowiedz: „nie wiem, zapisz jako DO UZUPEŁNIENIA”. Nie zapytał o miesiąc albo `campaign`? Podaj to sam.
 
-Zwróć uwagę na te dwa miejsca. Notebook działał bez zarzutu, a mimo to brał pod uwagę rzeczy, których nie powinien. Kod sam by o tym nie powiedział.
+Zwróć uwagę na miesiąc i `campaign`. Notebook działał bez błędów, a mimo to korzystał z informacji, których do tego rankingu brać nie powinien. Z samego kodu się tego nie dowiesz.
 
 **Idź dalej, gdy** w notatkach jest co najmniej jedna rzecz, której nie było w kodzie.
 
 ## Krok 4. Napisz pierwszy SKILL.md
 
-Copilot szuka skilli projektu w folderze `.github/skills/`. Nazwa folderu musi być taka sama jak `name` w pliku. [3] Poproś:
+Copilot szuka skilli projektu w folderze `.github/skills/`. Nazwa folderu musi być taka sama jak `name` w pliku. [3] Używasz Claude albo Codeksa? Wszędzie dalej zamień `.github/skills` na `.claude/skills` albo `.agents/skills`.
+
+Poproś:
 
 > Na podstawie notatki-do-skilla.md napisz .github/skills/ranking-kampanii/SKILL.md. Na górze daj name i description: co skill robi i kiedy go użyć. Niżej najwyżej 40 linii: cel, kroki po kolei, pułapki z powodami. Nie dopisuj ogólnych porad o uczeniu maszynowym. Jeśli czegoś brakuje w notatkach, wpisz DO UZUPEŁNIENIA.
 
@@ -126,16 +132,16 @@ description: Układa kolejność telefonów w kampanii bankowej na podstawie
 ---
 ```
 
-Przeczytaj całość i skreśl wszystko, co agent wie i bez Ciebie.
+Przeczytaj całość i skreśl wszystko, co agent wie bez Ciebie.
 
 **Sprawdź, czy skill jest widoczny:** otwórz nową rozmowę i wpisz `/`. Na liście powinna być nazwa `ranking-kampanii`.
 
 [ZRZUT 4: lista po wpisaniu / z widoczną nazwą skilla]
 
 [sekcja rozwijana: „Nie widzę skilla”]
-Sprawdź cztery rzeczy: w jakim trybie działa agent (od trybu zależy folder ze skillami [3]), czy `start` jest głównym folderem otwartym w VS Code, czy plik nazywa się dokładnie `SKILL.md` i czy nazwa folderu zgadza się z polem `name`. Skille zobaczysz też przez paletę poleceń: `Chat: Open Customizations`. Nadal nic? Zapytaj administratora, czy funkcja jest włączona.
+Sprawdź cztery rzeczy: czy folder pasuje do agenta, którego masz wybranego, czy `start` jest głównym folderem otwartym w VS Code, czy plik nazywa się dokładnie `SKILL.md` i czy nazwa folderu zgadza się z polem `name`. Skille zobaczysz też przez paletę poleceń: `Chat: Open Customizations`. Nadal nic? Zapytaj administratora, czy funkcja jest włączona.
 
-**Idź dalej, gdy** skill jest na liście. To dobre miejsce na przerwę.
+**Idź dalej, gdy** skill jest na liście. Zapisz stan: `git add -A` i `git commit -m "pierwszy skill"`. To dobre miejsce na przerwę.
 
 ## Krok 5. To, co ma być zawsze takie samo, oddaj skryptom
 
@@ -145,25 +151,29 @@ Zdanie „nie używaj duration” agent może pominąć. Skrypt, który tę kolu
 
 | Skrypt | Co robi | Czego pilnuje |
 | --- | --- | --- |
-| `sprawdz_dane.py` | Porównuje plik z opisem kolumn | **Zatrzymuje pracę** przy nowej kolumnie, nowej wartości albo dużej zmianie odsetka zgód |
+| `sprawdz_dane.py` | Porównuje plik z opisem kolumn | **Zatrzymuje pracę** przy nowej kolumnie lub wartości, zniknięciu znaku braku albo dużej zmianie odsetka zgód |
 | `podziel.py` | Usuwa zakazane kolumny i oddziela najnowsze 20% | W pliku testowym nie ma odpowiedzi, kto się zgodził |
 | `ocen.py` | Liczy odsetek zgód wśród pierwszych osób z listy | Każdy model jest mierzony tak samo |
 
-Obok leży `kolumny.csv`, najważniejszy plik w całym skillu. To Twoja wiedza w tabeli:
+Obok leży `kolumny.csv`, najważniejszy plik w całym skillu. U siebie wpiszesz tu własną wiedzę, w ćwiczeniu skorzystaj z naszej:
 
 ```text
 kolumna;do_rankingu;znak_braku;dozwolone;uwaga
 marital;tak;;divorced|married|single|unknown;stan cywilny
 month;nie;;jan|feb|mar|…;miesiąc, mówi kiedy dzwoniono, a nie do kogo
 duration;nie;;;długość rozmowy, znana dopiero po telefonie
-pdays;tak;-1;;dni od kontaktu w poprzedniej kampanii
+pdays;tak;-1;;dni od kontaktu w poprzedniej kampanii, …
 ```
 
-Kilka wartości w jednym polu rozdziela kreska `|`. Drugi plik, `historia.csv`, pamięta odsetek zgód z poprzednich kampanii.
+Kilka wartości w jednym polu rozdziela kreska `|`. Drugi plik, `historia.csv`, pamięta odsetek zgód z poprzednich kampanii. Trzeci, `raport.md`, to szablon raportu.
 
-Skopiuj z folderu `wzorzec/ranking-kampanii` podfoldery `scripts` i `assets` do swojego skilla. Możesz też poprosić agenta, żeby napisał skrypty na podstawie notatek, i porównać je z naszymi. Potem poproś:
+Folder `wzorzec` leży obok folderu `start`, więc otwórz go w eksploratorze plików. Z `wzorzec/ranking-kampanii` skopiuj podfoldery `scripts` i `assets` do `.github/skills/ranking-kampanii`. Możesz też poprosić agenta, żeby napisał skrypty na podstawie notatek, i porównać je z naszymi. Potem poproś:
 
 > Popraw SKILL.md tak, żeby korzystał ze skryptów w folderze scripts. Przy każdym kroku podaj dokładne polecenie. Podawaj pełne ścieżki od głównego folderu projektu. Dopisz, że nie wolno pisać własnych wersji tych skryptów ani otwierać klucz.csv.
+>
+> Każdy plik z danymi ma mieć własny folder na wyniki, np. praca/kampania_2008. Zapisuj tam ranking w wyniki.csv, z kolumnami id i wynik. Najpierw oceń skryptem ocen.py prostą regułę, potem w tym samym pliku model. Nie zmieniaj ich po obejrzeniu wyniku. Na końcu zapisz tam raport.md według szablonu assets/raport.md, z obiema liczbami.
+>
+> Decyzje człowieka dopisuj do assets/kolumny.csv i assets/historia.csv. Starych wartości nie usuwaj.
 
 **Sprawdź:** uruchom z głównego folderu projektu:
 
@@ -176,10 +186,10 @@ OK: można podzielić dane
 
 Potem to samo dla `kampania_2009.csv`. Tym razem skrypt powinien napisać STOP. Na razie nic z tym nie rób.
 
-**Idź dalej, gdy** stary plik przechodzi, a nowy się zatrzymuje.
+**Idź dalej, gdy** stary plik przechodzi, a nowy się zatrzymuje. Zapisz stan: `git add -A` i `git commit -m "skrypty"`.
 
 [sekcja rozwijana: „Czy agent na pewno nie zajrzy do klucza?”]
-Nie na pewno. Klucz leży w tym samym folderze, a plik z danymi obok też zawiera wyniki. Zakaz to tylko zdanie w skillu. Przy ważnej analizie dane testowe z wynikami trzymaj tam, gdzie agent nie ma dostępu.
+Nie ma takiej pewności. Klucz leży w tym samym folderze, a plik z danymi obok też zawiera wyniki. Zakaz to tylko zdanie w skillu. Przy ważnej analizie dane testowe z wynikami trzymaj tam, gdzie agent nie ma dostępu.
 
 ## Krok 6. Zostaw swobodę i wyznacz miejsca na pytania
 
@@ -201,7 +211,7 @@ Podaj, co widzisz, jakie są możliwości i co proponujesz.
 Nie wybieraj po cichu.
 ```
 
-Ostatnia linia jest warta więcej niż strona porad. Zespół Databricks, który pisał skille do analiz medycznych, trafił na ten sam problem: agent po cichu wybierał progi kliniczne. Ich zasada brzmi „zapytaj, zanim założysz”. [4]
+Najważniejsza jest ostatnia linia. Zespół Databricks, który pisał skille do analiz medycznych, trafił na ten sam problem: agent po cichu wybierał progi kliniczne. Ich zasada brzmi „zapytaj, zanim założysz”. [4]
 
 ### Próba na starym pliku
 
@@ -209,13 +219,16 @@ Zanim wpuścisz nowe dane, sprawdź, czy skill przechodzi całą drogę. W nowej
 
 > /ranking-kampanii Użyj pliku dane/kampania_2008.csv. Zadzwonimy do 500 osób.
 
-Powinien powstać folder `praca` z raportem i wynikiem z `ocen.py`. Porównaj go z 9,8% z notebooka.
+Agent może zapytać, czy wolno użyć wieku i zawodu. W ćwiczeniu odpowiedz, że tak. Na końcu powinien powstać `praca/kampania_2008/raport.md` z odsetkiem zgód wśród pierwszych 500 osób. Porównaj go z 9,8% z notebooka.
 
 [sekcja rozwijana: „Dlaczego wynik jest gorszy niż w notebooku?”]
-U nas model dał 7,6% zgód, a prosta reguła 7,8%, przy średniej 6,0%. [1] Skill niczego nie zepsuł. Notebook wyglądał lepiej głównie dzięki miesiącowi: wiedział, **kiedy** dzwoniono, a nie **do kogo** warto dzwonić. Po usunięciu terminu i `campaign` ten sam model daje 6,4%, czyli prawie tyle co średnia.
+U nas model dał 7,6% zgód, a prosta reguła (klienci bez kredytów, od najwyższego salda) 7,8%, przy średniej 6,0%. [1] Przy 500 osobach przypadek zmienia wynik o około 2 punkty, więc żaden z nich nie jest wyraźnie lepszy od średniej. U Ciebie może wyjść nawet mniej niż średnia. Tu liczy się to, że skill przeszedł całą drogę.
 
+Skill niczego nie zepsuł. Notebook wyglądał lepiej głównie dzięki miesiącowi: wiedział, **kiedy** dzwoniono, a nie **do kogo** warto dzwonić. Po usunięciu terminu i `campaign` ten sam model daje 6,4%, czyli prawie tyle co średnia.
 
-**Idź dalej, gdy** o każdej decyzji z tabeli z kroku 1 wiesz, czy należy do skryptu, do agenta czy do Ciebie.
+Wróć jeszcze do tabeli z kroku 1. Przy każdej decyzji dopisz, do kogo teraz należy: skrypt, agent albo ja.
+
+**Idź dalej, gdy** masz raport z próby i uzupełnioną tabelę. Zapisz stan: `git add -A` i `git commit -m "swoboda i pytania"`.
 
 ## Krok 7. Nowe dane, nowa rozmowa
 
@@ -232,7 +245,8 @@ DO DECYZJI: pdays: nie ma znaku braku -1. Najczęstsza wartość to 999
   (93% wierszy). Czy to nowy znak braku?
 DO DECYZJI: Odsetek zgód to 19.5%, a poprzednio 5.1%.
   Czy wiadomo dlaczego?
-STOP: zapytaj człowieka i zapisz odpowiedzi
+STOP: zapytaj człowieka i zapisz odpowiedzi w assets/kolumny.csv
+  oraz assets/historia.csv
 ```
 
 **Nie zatrzymał się?** Napisz: „Uruchom najpierw sprawdz_dane.py i pokaż mi wynik”. Potem przesuń to polecenie na sam początek kroków w SKILL.md.
@@ -243,21 +257,28 @@ STOP: zapytaj człowieka i zapisz odpowiedzi
 
 [sekcja rozwijana: „Jak odpowiedzieliśmy”]
 - **Nowe kolumny?** Żadna. Dzień tygodnia i wskaźniki gospodarcze mówią, kiedy dzwoniono, a nie do kogo.
-- **999 to nowy znak braku?** Tak, obok -1. Zwykle kontaktu nie było, ale u 2921 klientów z 999 inna kolumna pokazuje wcześniejszy kontakt. Dlatego o kontakcie ma mówić `previous`.
-- **Nowe wartości?** Wykształcenie opisano dokładniej, a `nonexistent` znaczy, że poprzedniej kampanii nie było. Przyjmujemy.
+- **999 to nowy znak braku?** Tak, obok -1. Zwykle kontaktu nie było, ale w 2921 wierszach z 999 inna kolumna pokazuje wcześniejszy kontakt. Dlatego o kontakcie ma mówić `previous`.
+- **Nowe wartości?** Wykształcenie opisano dokładniej, a `nonexistent` znaczy, że poprzedniej kampanii nie było. `unknown` w kolumnie `default` znaczy, że nie wiemy o zaległościach. Wszystkie dopisujemy w polu `dozwolone`.
 - **Wzrost z 5,1% do 19,5%?** Nie znamy przyczyny. Raport ma to powiedzieć wprost.
+- **Ile osób?** 500.
 - **Wiek i zawód?** W ćwiczeniu tak. W prawdziwym banku najpierw zapytaj osoby odpowiedzialne za zgodność z przepisami.
 
-Możesz zdecydować inaczej. Ważne, że to Twoja decyzja i że zostaje zapisana. Agent powinien dopisać ją do plików w `assets`:
+Możesz zdecydować inaczej. Ważne, że to Twoja decyzja i że zostaje zapisana. Agent powinien dopisać ją do plików w `assets`. Na przykład do `kolumny.csv`:
 
 ```text
-pdays;tak;-1|999;;dni od kontaktu w poprzedniej kampanii
+pdays;tak;-1|999;;dni od kontaktu w poprzedniej kampanii, …
 euribor3m;nie;;;stopa procentowa, mówi kiedy dzwoniono, a nie do kogo
 ```
 
-Starego znaku -1 nie usuwaj, bo przestanie działać plik z 2008 roku.
+I do `historia.csv`:
 
-Agent może zapytać jeszcze raz. To dobrze. Gdy skończy, porównaj oba przebiegi:
+```text
+kampania_2009.csv;0.195;przyczyna wzrostu nieznana
+```
+
+Stary znak -1 musi zostać, bo inaczej przestanie działać plik z 2008 roku. **Sprawdź:** `sprawdz_dane.py` powinien teraz napisać OK dla obu plików.
+
+Agent może zapytać jeszcze raz. To dobrze. Gdy skończy, porównaj oba przebiegi. Przepisz tabelę do swoich notatek:
 
 | | Krok 1, bez skilla | Krok 7, ze skillem |
 | --- | --- | --- |
@@ -267,19 +288,19 @@ Agent może zapytać jeszcze raz. To dobrze. Gdy skończy, porównaj oba przebie
 | Co zostaje na następny raz | | |
 
 [sekcja rozwijana: „A który wynik był lepszy?”]
-Żaden. Przy średniej 39,2% model bez skilla dał 52,8% zgód wśród pierwszych 500 osób, a ze skillem 59,0%. **To nie dowód, że skill poprawia model:** mieliśmy po dwie próby, a sama przypadkowość to około ±4 punkty procentowe.
+Przy średniej 39,2% model bez skilla dał w obu próbach 52,8% zgód wśród pierwszych 500 osób, a ze skillem w obu 59,0%. **Nie przypisujemy tej różnicy skillowi.** To jeden zbiór testowy i jeden okres, a agent za każdym razem wybrał inne cechy.
 
-Najlepsza odpowiedź okazała się prosta i w obu wariantach taka sama: najpierw dzwoń do tych, którzy zgodzili się w poprzedniej kampanii. Taka reguła daje około 60%, tyle co model. [1] Skill dał co innego: pytania przed pracą, ten sam pomiar i decyzje zapisane na następny raz.
+Co więcej, w próbach ze skillem prosta reguła, bez żadnego modelu, dała około 60%: najpierw ci, którzy zgodzili się w poprzedniej kampanii, potem studenci i emeryci. [1] Skill dał co innego: pytania przed pracą, ten sam pomiar i decyzje zapisane na następny raz.
 
-### Najważniejsze pięć minut
+### Dopisz do skilla to, co wyszło w rozmowie
 
-Czy musiałeś coś dopowiedzieć albo poprawić? Zanim zamkniesz rozmowę, wklej:
+Trzeba było coś dopowiedzieć albo poprawić? Zanim zamkniesz rozmowę, wklej:
 
 > Co z tej rozmowy powinno trafić do skilla, żeby następnym razem nie trzeba było tego powtarzać? Zaproponuj najwyżej trzy krótkie zmiany w SKILL.md albo kolumny.csv. Niczego nie zmieniaj bez mojej zgody.
 
-Tak do naszego skilla trafiła uwaga o 999, a potem zakaz liczenia zgód przed podziałem danych. Obu nie wymyśliliśmy przy biurku. Wyszły w próbach.
+Tak do naszego skilla trafił zakaz liczenia zgód przed podziałem danych. Nie wymyśliliśmy go przy biurku. W jednej z prób agent zrobił to i sam się do tego przyznał, a wtedy zna już odpowiedzi z testu. Dopisz ten zakaz także u siebie.
 
-**Idź dalej, gdy** w skillu jest co najmniej jedna nowa rzecz i masz commit.
+**Idź dalej, gdy** oba pliki z danymi przechodzą, a poprawki z rozmowy są w skillu albo wiesz, że żadnej nie trzeba. Zapisz stan: `git add -A` i `git commit -m "decyzje 2009"`.
 
 ## Krok 8. Ten sam skill w Databricks
 
@@ -288,12 +309,12 @@ Tak do naszego skilla trafiła uwaga o 999, a potem zakaz liczenia zgód przed p
 Asystent w Databricks, Genie Code, czyta ten sam format. [5]
 
 1. Wyślij repozytorium na firmowy serwer Git i otwórz je w Databricks jako folder Git.
-2. W ustawieniach skilli Genie Code wybierz dodanie folderu z obszaru roboczego i wskaż `.github/skills`, czyli folder **nad** skillem, a nie sam skill.
+2. W Genie Code otwórz Customizations, potem Skills, New i „Add from workspace folder”. Wskaż `.github/skills`, czyli folder **nad** skillem, a nie sam skill. Tak dodany folder widzisz tylko Ty. [5]
 3. Otwórz nową rozmowę i wpisz `@ranking-kampanii`.
 
 [ZRZUT 6: skill widoczny w Genie Code]
 
-Sprawdź ścieżki do danych i biblioteki, bo mogą być inne niż na Twoim komputerze. Genie Code wysyła do modelu także próbki danych i wyniki komórek, a zgodę na działania domyślnie wydaje klasyfikator AI. Możesz przełączyć się na własne zatwierdzanie. [6] Zanim użyjesz danych służbowych, zobacz, jak jest to ustawione u Was.
+Sprawdź ścieżki do danych i biblioteki, bo mogą być inne niż na Twoim komputerze. Genie Code wysyła do modelu także próbki danych i wyniki komórek, a zgodę na działania domyślnie wydaje klasyfikator AI. Możesz to zmienić na „Ask first”, czyli własne zatwierdzanie. [6] Zanim użyjesz danych służbowych, zobacz, jak jest to ustawione w Twojej firmie.
 
 ## Teraz Twoja analiza
 
@@ -317,7 +338,7 @@ Przykład komentarza:
 
 ## Dalej na własną rękę
 
-**Zacznij tutaj:** [What are AI agent skills? How do I use them?](https://www.youtube.com/watch?v=ml3jZ4YFB_g), Posit (EN, 57 minut). Skill dla analityków budowany na żywo.
+**Zacznij tutaj:** [What are AI agent skills? How do I use them?](https://www.youtube.com/watch?v=ml3jZ4YFB_g), Posit (EN, 57 minut). O skillach dla analityków, z przykładami w R. Pod koniec prowadzący buduje skill na żywo.
 
 - **Dokumentacja:** [Use Agent Skills in VS Code](https://code.visualstudio.com/docs/agent-customization/agent-skills) (EN).
 - **Databricks:** [GenieCode Explained: Instructions & Skills](https://www.youtube.com/watch?v=kMsc1xFwynQ) (EN, 27 minut).

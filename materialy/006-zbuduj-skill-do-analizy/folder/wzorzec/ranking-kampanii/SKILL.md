@@ -11,14 +11,14 @@ Plik z wynikami rozmów służy do sprawdzenia metody. Prawdziwą listę układa
 
 ## Kroki
 
-Polecenia uruchamiaj z głównego folderu projektu. `SKILL` oznacza `.github/skills/ranking-kampanii`.
+Polecenia uruchamiaj z głównego folderu projektu. `SKILL` oznacza `.github/skills/ranking-kampanii`, a `PRACA` folder na wyniki z tego pliku, np. `praca/kampania_2008`.
 
 1. `python SKILL/scripts/sprawdz_dane.py DANE.csv`. Jeśli wypisze „DO DECYZJI”, przerwij i zapytaj człowieka. Odpowiedzi zapisz według części „Jak zapisać decyzję” i uruchom skrypt jeszcze raz.
 2. Zapytaj, do ilu klientów zespół zdąży zadzwonić. Bez odpowiedzi przyjmij 500 i napisz o tym w raporcie.
-3. `python SKILL/scripts/podziel.py DANE.csv praca/`. Od tej chwili korzystaj tylko z `praca/uczenie.csv` i `praca/test.csv`.
-4. Naucz model na `praca/uczenie.csv`. Zapisz `praca/wyniki.csv` z kolumnami `id` i `wynik` dla każdego wiersza z `praca/test.csv`.
-5. `python SKILL/scripts/ocen.py praca/ --ile LICZBA`.
-6. Zapisz `praca/raport.md` według `SKILL/assets/raport.md`.
+3. `python SKILL/scripts/podziel.py DANE.csv PRACA`. Od tej chwili korzystaj tylko z `PRACA/uczenie.csv` i `PRACA/test.csv`.
+4. Naucz model na `PRACA/uczenie.csv`. Zapisz `PRACA/wyniki.csv` z kolumnami `id` i `wynik` dla każdego wiersza z `PRACA/test.csv`.
+5. `python SKILL/scripts/ocen.py PRACA --ile LICZBA`. Najpierw oceń prostą regułę, potem w tym samym pliku model. Nie zmieniaj ich po obejrzeniu wyniku.
+6. Zapisz `PRACA/raport.md` według `SKILL/assets/raport.md`.
 
 ## Czego nie zmieniasz
 
@@ -52,7 +52,7 @@ Podaj, co widzisz, jakie są możliwości i co proponujesz. Nie wybieraj po cich
 - **`duration` to długość rozmowy.** Świetnie przewiduje wynik, ale przed telefonem jej nie znamy.
 - **Plik nie ma pełnej daty, ale jest ułożony od najstarszych telefonów.** Nie sortuj go i nie mieszaj przed podziałem.
 - **Pusty `pdays` nie zawsze znaczy, że kontaktu nie było.** Czasem nieznana jest tylko liczba dni. O wcześniejszym kontakcie mówi `previous`.
-- **Odsetki zgód liczone przed podziałem zdradzają wynik testu.** Grupy porównuj tylko na `praca/uczenie.csv`.
+- **Odsetki zgód liczone przed podziałem zdradzają wynik testu.** Grupy porównuj tylko na `PRACA/uczenie.csv`.
 - **Miesiąc poprawia wynik, bo zgód przybywa z czasem.** To nie pomaga wybrać klienta.
 
 ## Gotowe, gdy

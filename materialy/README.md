@@ -19,6 +19,6 @@ Trener decyduje trzy razy: o formie, o scenariuszu i przy odbiorze materiału.
 | 002 | [AI brzmi pewnie. Skąd mam wiedzieć, czy ma rację, zanim wyślę to dalej?](002-czy-ai-ma-racje/karta.md) | [Strona](002-czy-ai-ma-racje/artefakt/index.html) i [ściąga](002-czy-ai-ma-racje/artefakt/sciaga.html) gotowe |
 | 003 | [Czym jest skill, skoro mam już prompty, pliki i narzędzia?](003-czym-jest-skill/karta.md) | [Strona](003-czym-jest-skill/artefakt/index.html) gotowa |
 | 004 | [Mam agenta w VS Code. Jak zlecić mu pierwsze zadanie i nie stracić kontroli nad kodem?](004-od-kodu-do-agentow/karta.md) | [Strona](004-od-kodu-do-agentow/artefakt/index.html) i [ściąga](004-od-kodu-do-agentow/artefakt/sciaga.html) gotowe |
-| 006 | [Jak krok po kroku zbudować skill do analizy, którą powtarzam?](006-zbuduj-skill-do-analizy/karta.md) | [Scenariusz](006-zbuduj-skill-do-analizy/scenariusz.md) do akceptacji, [folder](006-zbuduj-skill-do-analizy/folder/) gotowy |
+| 006 | [Jak krok po kroku zbudować skill do analizy, którą powtarzam?](006-zbuduj-skill-do-analizy/karta.md) | [Strona](006-zbuduj-skill-do-analizy/artefakt/index.html) z [paczką do ćwiczenia](006-zbuduj-skill-do-analizy/artefakt/zbuduj-skill.zip) do testu w VS Code |
 
 Materiał 003 otwiera [serię o skillach](cykl-skille.md). Należą do niej też 005, 006 i 007.
