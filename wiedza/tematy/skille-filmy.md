@@ -32,6 +32,15 @@ Stan na 23 grudnia 2026. Tytuł, kanał, długość i liczbę wyświetleń spraw
 | [3 Claude Code Skills for Data Scientists](https://www.youtube.com/watch?v=C-XhRCnyb4U) | Andres Vourakis | 23:11 | 6 tys. | ok. VII 2026 | Mało popularny, ale dokładnie na temat |
 | [What are AI agent skills? How do I use them?](https://www.youtube.com/watch?v=ml3jZ4YFB_g) | Posit | 57:18 | 2 tys. | 24.06.2026 | Skill budowany na żywo dla analityków |
 
+## Databricks
+
+| Film | Kanał | Długość | Wyświetlenia | Kiedy | Po co |
+| --- | --- | --- | --- | --- | --- |
+| [Agent Skills Tutorial: Demo with Claude Code and Databricks Genie Code](https://www.youtube.com/watch?v=pNDkLkqAmeo) | DataBeli | 40:41 | 15 tys. | ok. XI 2026 | Ten sam skill w dwóch środowiskach |
+| [GenieCode Explained: Instructions & Skills](https://www.youtube.com/watch?v=kMsc1xFwynQ) | Databricks Skill Builder | 27:06 | 1,5 tys. | X 2026 | Oficjalnie: czym instrukcje różnią się od skilli |
+| [Agentic machine learning with Genie Code](https://www.youtube.com/watch?v=C1rEj2VQtwU) | Databricks | 23:12 | 6,5 tys. | ok. VII 2026 | Uczenie maszynowe z agentem w notebooku |
+| [Databricks Agent Skills Tutorial 2026](https://www.youtube.com/watch?v=MW04lIKPHCM) | Data Science Basics | 42:42 | 1,5 tys. | ok. IX 2026 | Instalacja i budowa własnego skilla |
+
 ## Po polsku
 
 | Film | Kanał | Długość | Wyświetlenia | Kiedy | Po co |

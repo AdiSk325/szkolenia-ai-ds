@@ -1,6 +1,6 @@
 # Temat: czym są skille i kiedy się przydają
 
-Stan na 23 grudnia 2026. Podstawa: 28 kart źródeł. Strona zasila serię materiałów o skillach ([propozycja podziału](../../materialy/cykl-skille.md)). Filmy i kanały: [skille-filmy.md](skille-filmy.md).
+Stan na 23 grudnia 2026. Podstawa: 28 kart źródeł i osiem kolejnych o Databricks. Strona zasila serię materiałów o skillach ([propozycja podziału](../../materialy/cykl-skille.md)). Filmy i kanały: [skille-filmy.md](skille-filmy.md).
 
 ## W trzech zdaniach
 
@@ -84,4 +84,4 @@ Tabela to nasza synteza. Najbliższy jej dowód: w [Anthropic](../zrodla/anthrop
 
 ## Pozostałe karty
 
-Jak pisać i sprawdzać: [agentskills-ocena-skilli](../zrodla/agentskills-ocena-skilli.md), [agentskills-skrypty](../zrodla/agentskills-skrypty.md), [pocock-2026-dobre-skille](../zrodla/pocock-2026-dobre-skille.md). Data science: [dong-2026-skille-w-data-science](../zrodla/dong-2026-skille-w-data-science.md), [ma-skille-w-notatkach-ds](../zrodla/ma-skille-w-notatkach-ds.md), [aden-buie-2026-skille-dla-ds](../zrodla/aden-buie-2026-skille-dla-ds.md), [databricks-skille-genie-code](../zrodla/databricks-skille-genie-code.md). Tło: [willison-2025-skille](../zrodla/willison-2025-skille.md).
+Jak pisać i sprawdzać: [agentskills-ocena-skilli](../zrodla/agentskills-ocena-skilli.md), [agentskills-skrypty](../zrodla/agentskills-skrypty.md), [pocock-2026-dobre-skille](../zrodla/pocock-2026-dobre-skille.md). Databricks: [osobna strona](skille-databricks.md). Data science: [dong-2026-skille-w-data-science](../zrodla/dong-2026-skille-w-data-science.md), [ma-skille-w-notatkach-ds](../zrodla/ma-skille-w-notatkach-ds.md), [aden-buie-2026-skille-dla-ds](../zrodla/aden-buie-2026-skille-dla-ds.md). Tło: [willison-2025-skille](../zrodla/willison-2025-skille.md).
