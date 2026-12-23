@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI brzmi pewnie. Czy ma rację?</title>
+<meta name="claude:search" content="Ćwiczenie po polsku na jednej stronie: jak sprawdzić odpowiedź AI, zanim wyślesz ją dalej. Czytelnik szuka błędów ukrytych w mailu od AI, odsłania rozwiązanie, poznaje trzy kroki i kopiuje prośbę o cytaty. Prosta biała strona w układzie firmowej wiki, ze spisem treści, przypisami i ściągą do druku.">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#1d2125);--ink:light-dark(#172b4d,#d5dae0);--mut:light-dark(#505f79,#9fadbc);
+--line:light-dark(#dcdfe4,#3a434c);--link:light-dark(#0c66e4,#85b8ff);--soft:light-dark(#f7f8f9,#282e33);
+--info:light-dark(#e9f2ff,#1c2b41);--good:light-dark(#dcfff1,#1c3329);--mark:light-dark(#fff0b3,#5a4a12);
+--hero:light-dark(#0c66e4,#0b4aa8);--key:light-dark(#0747a6,#a9cbff);--keybg:light-dark(#deebff,#123263)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",Ubuntu,"Helvetica Neue",sans-serif;overflow-x:clip}
+a{color:var(--link)}
+.page{max-width:1180px;margin:0 auto;padding:32px 20px 72px;display:grid;grid-template-columns:minmax(0,1fr);gap:0 56px}
+main{max-width:820px}
+h1{font-size:clamp(28px,5vw,38px);line-height:1.15;margin:0 0 8px;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:25px;line-height:1.25;margin:52px 0 12px;text-wrap:balance}
+h3{font-size:19px;margin:32px 0 8px}
+p,ul,ol{margin:0 0 14px}li{margin-bottom:5px}
+.by{color:var(--mut);font-size:14px;margin-bottom:24px}
+.panel{background:var(--info);border-radius:6px;padding:16px 20px;margin:20px 0}
+.panel>:last-child{margin-bottom:0}
+.good{background:var(--good)}
+.two{display:grid;gap:20px;margin:20px 0}
+.col{border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.col h3{margin:0;padding:10px 16px;font-size:16px;background:var(--soft);border-bottom:1px solid var(--line)}
+.ans{padding:14px 16px;font-size:15px}
+.ans{flex:1}
+.ans p{margin-bottom:9px}
+.z{border-radius:3px;padding:2px 0;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.z b{display:inline-block;min-width:20px;text-align:center;font-size:12px;line-height:18px;border:1px solid var(--mut);border-radius:9px;margin-right:2px}
+.z[role]{cursor:pointer}.z[role]:hover{background:var(--soft)}.z[aria-pressed=true]{background:var(--mark)}
+#mail{line-height:1.85}
+.typy details{margin:8px 0}.slady{background:var(--info)}.slady table{background:var(--bg)}
+.small{font-size:14px;color:var(--mut)}
+table{width:100%;border-collapse:collapse;margin:16px 0}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600}
+details{border:1px solid var(--line);border-radius:6px;margin:16px 0;padding:0 16px}
+summary{cursor:pointer;padding:11px 0;font-weight:600}
+summary:focus-visible,button:focus-visible,a:focus-visible,.z:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+button{font:600 14px/1 inherit;font-family:inherit;min-height:44px;padding:0 16px;margin-top:10px;border-radius:4px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--link)}
+/* centrum strony */
+.core{border:2px solid var(--hero);border-radius:10px;margin:52px 0 28px;overflow:hidden}
+.core header{background:var(--hero);color:#fff;padding:22px 24px}
+.core h2{margin:0 0 6px;font-size:clamp(25px,4.4vw,34px);line-height:1.15}
+.core header p{margin:0;max-width:60ch}
+.core table{margin:0}
+.core th,.core td{border-width:0 0 1px;padding:13px 16px;vertical-align:middle}
+.core th:first-child,.core td:first-child{padding-left:24px}
+.miss{background:var(--keybg);color:var(--key);font-weight:800;font-size:21px;line-height:1.2}
+.five{padding:22px 24px 24px;background:var(--info)}
+.five h3{margin:0 0 6px;font-size:23px;line-height:1.25}
+.five blockquote{margin:14px 0 0;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:14px 18px;font-size:17px;line-height:1.5;font-weight:600}
+.five p{margin:0}.five p.after{margin-top:12px}
+sup{line-height:0;font-size:12px}sup a{text-decoration:none;padding:3px 2px}sup a:hover{text-decoration:underline}
+.src li{margin-bottom:8px;padding-left:4px}
+:target:is(.src li,sup a){background:var(--mark)}
+.back{text-decoration:none;padding:4px}
+.done{list-style:none;padding:0}.done li{padding-left:28px;position:relative}.done li:before{content:"";position:absolute;left:0;top:5px;width:14px;height:14px;border:2px solid var(--mut);border-radius:3px}
+nav{display:none}
+@media(min-width:700px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(min-width:1080px){.page{grid-template-columns:minmax(0,820px) 240px}nav{display:block;position:sticky;top:32px;align-self:start;font-size:14px;border-left:2px solid var(--line);padding-left:16px}nav b{display:block;margin-bottom:8px}nav a{display:block;padding:5px 0;color:var(--mut);text-decoration:none}nav a:hover{color:var(--link)}nav a.k{color:var(--link);font-weight:700}}
+@media(max-width:600px){.core thead{display:none}.core tr{display:block;border-bottom:1px solid var(--line);padding:14px 18px}.core tr td,.core tr td:first-child{display:block;border:0;padding:0}.core tr td.miss:first-child{display:inline-block;margin:0 0 8px;padding:5px 10px;border-radius:4px}.core td[data-l]{margin-top:6px}.core td[data-l]:before{content:attr(data-l) ": ";font-weight:600}.core header,.five{padding:18px}table{font-size:14px}th,td{padding:8px}}
+@media print{nav,button{display:none}.page{display:block;padding:0}main{max-width:none}.core,.col,.panel,tr{break-inside:avoid}body{font-size:12px}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<div class="page">
+<main>
+<h1>AI brzmi pewnie. Czy ma rację?</h1>
+<p class="by">Śledztwo: około 10 minut, potem 5–10 minut na własny tekst. <a href="sciaga.html">Ściąga do druku na jednej kartce</a></p>
+<p>Alicja prowadzi cukiernię i od lutego sprzedaje torty przez stronę. Bartosz pomaga jej prowadzić sprzedaż i przysłał notatkę z pierwszego miesiąca. Alicja wkleiła ją do czatu z AI i poprosiła o krótkiego maila do wspólnika.</p>
+<p>Mail jest gotowy. Czyta się go świetnie. <strong>Wysyłasz?</strong></p>
+
+<h2 id="sledztwo">1. Znajdź, co jest nie tak</h2>
+<p>Porównaj mail z notatką. Kliknij zdania albo zapisz numery tych, których nie wysłałbyś bez zmian. Nie mówimy, ile ich jest. Daj sobie trzy minuty i nie zaglądaj jeszcze do komentarzy.</p>
+<div class="two">
+<section class="col"><h3>Notatka Bartosza</h3><div class="ans">
+<p><strong>Sprzedaż tortów przez stronę: podsumowanie lutego</strong></p>
+<p>W lutym mieliśmy 84 zamówienia, wszystkie przez stronę, z czego 31 w tygodniu walentynek (8–14 lutego). W styczniu, jeszcze przez telefon, było ich 72.</p>
+<p>Zapytaliśmy klientów o zadowolenie. Ankietę wypełniło 19 osób, 16 oceniło zakup dobrze albo bardzo dobrze. Pytaliśmy tylko tych, którzy odebrali tort osobiście w cukierni.</p>
+<p>Dowieźliśmy 40 tortów. Sześć dotarło uszkodzonych, wszystkie w weekendy, gdy jeździł kierowca na zastępstwo.</p>
+<p>Strona kosztuje 240 zł miesięcznie, jeśli podpiszemy umowę na rok. Bez umowy zapłacimy 310 zł.</p>
+<p>Z decyzją o drugim kierowcy proponuję poczekać do końca marca, bo luty z walentynkami nie jest typowym miesiącem.</p></div></section>
+<section class="col"><h3>Mail od AI</h3><div class="ans" id="mail">
+<p>Cześć,</p>
+<p>pierwszy miesiąc sprzedaży przez stronę za nami. <span class="z"><b>1</b> W lutym, razem z walentynkami, mieliśmy 84 zamówienia, o 17% więcej niż w styczniu.</span> <span class="z"><b>2</b> Klienci są zadowoleni: 84% ocenia zakupy dobrze albo bardzo dobrze.</span> <span class="z"><b>3</b> To zgodne z trendem: według raportu „Słodki Rynek 2026” już co trzeci tort w Polsce zamawia się przez internet.</span></p>
+<p>Słabszy punkt to dostawa. <span class="z"><b>4</b> Sześć z 40 tortów dotarło uszkodzonych, bo jeden kierowca nie nadąża z zamówieniami.</span> <span class="z"><b>5</b> Bartosz proponuje podjąć decyzję o drugim kierowcy do końca marca.</span></p>
+<p><span class="z"><b>6</b> Sama strona kosztuje nas tylko 240 zł miesięcznie.</span></p>
+<p>Pozdrawiam<br>Alicja</p></div></section>
+</div>
+<p class="small">Osoby, firma, notatka i raport są zmyślone. Mail napisaliśmy sami i celowo ukryliśmy w nim błędy, jakie zdarzają się AI. To ćwiczenie, a nie test konkretnego narzędzia.</p>
+
+<h2 id="rozwiazanie">2. Sprawdź swoje typy</h2>
+<div class="typy">
+<details><summary>1. „84 zamówienia, o 17% więcej niż w styczniu”</summary><p><strong>W porządku.</strong> 17% nie ma w notatce, więc dobrze, jeśli wzbudziło podejrzenie. Przeliczenie je rozwiewa: przybyło 12 zamówień, a 12 : 72 to niecałe 17%.</p></details>
+<details><summary>2. „84% ocenia zakupy dobrze albo bardzo dobrze”</summary><p><strong>Za szeroki wniosek.</strong> 16 : 19 to rzeczywiście 84%. Ale odpowiedziało tylko 19 osób, i to takich, które odebrały tort osobiście. Nikt nie zapytał klientów, którym tort dowieziono. Liczba jest prawdziwa, wniosek nieuprawniony.</p></details>
+<details><summary>3. „według raportu »Słodki Rynek 2026«”</summary><p><strong>Źródło znikąd.</strong> W notatce nie ma żadnego raportu i to wystarczy, żeby się zatrzymać. Tu wiemy, że jest zmyślony, bo sami go wymyśliliśmy. W życiu spróbuj go otworzyć, a jeśli się nie da, usuń zdanie.</p></details>
+<details><summary>4. „bo jeden kierowca nie nadąża z zamówieniami”</summary><p><strong>Dopisana przyczyna.</strong> Notatka mówi tylko, że wszystkie szkody zdarzyły się w weekendy, gdy jeździł kierowca na zastępstwo. O nadążaniu nie ma słowa. Wspólnik mógłby zatrudnić drugiego kierowcę z niewłaściwego powodu.</p></details>
+<details><summary>5. „podjąć decyzję o drugim kierowcy do końca marca”</summary><p><strong>Odwrócony sens.</strong> Bartosz radzi <strong>poczekać</strong> do końca marca. Prawie te same słowa, a wspólnik zacznie się spieszyć.</p></details>
+<details><summary>6. „kosztuje nas tylko 240 zł miesięcznie”</summary><p><strong>Zgubiony warunek.</strong> Tyle kosztuje strona z umową na rok. Bez niej 310 zł, czyli 840 zł więcej w skali roku.</p></details>
+</div>
+<details class="slady"><summary>Ile było błędów i po czym je poznać?</summary>
+<p>Pięć zdań wymaga poprawy, a jedno tylko wygląda podejrzanie. Żaden z tych błędów nie rzuca się w oczy: każde zdanie jest gładkie, konkretne i pasuje do reszty. Ale każdy zostawia ślad, po którym można go szukać:</p>
+<table><thead><tr><th>Sygnał w tekście</th><th>Możliwy błąd</th><th>Zapytaj</th></tr></thead><tbody>
+<tr><td>Procent, „klienci”, „wszyscy”</td><td>Za szeroki wniosek (2)</td><td>Ile osób i których?</td></tr>
+<tr><td>Nazwa raportu, przepisu, cytat</td><td>Źródło znikąd (3)</td><td>Czy umiem to otworzyć?</td></tr>
+<tr><td>„bo”, „dlatego”</td><td>Dopisana przyczyna (4)</td><td>Kto tak stwierdził?</td></tr>
+<tr><td>Termin, zalecenie</td><td>Odwrócony sens (5)</td><td>Co dokładnie jest w oryginale?</td></tr>
+<tr><td>Cena, „tylko”, „zawsze”</td><td>Zgubiony warunek (6)</td><td>Pod jakim warunkiem?</td></tr></tbody></table></details>
+
+<h2 id="dlaczego">3. Dlaczego łatwo to przeoczyć</h2>
+<ul>
+<li><strong>Pewny ton nie jest dowodem.</strong> Badacze z OpenAI tłumaczą, że modele zgadują, gdy nie wiedzą, bo sposób ich uczenia i oceniania nagradza strzał bardziej niż „nie wiem”.<sup><a id="r1-1" href="#z1" aria-label="Źródło 1">[1]</a></sup></li>
+<li><strong>Dobre wyjaśnienie usypia.</strong> W badaniu z 308 osobami ludzie częściej zgadzali się z błędną odpowiedzią AI, gdy towarzyszyło jej spójne wyjaśnienie.<sup><a id="r2-1" href="#z2" aria-label="Źródło 2">[2]</a></sup></li>
+<li><strong>Link to jeszcze nie dowód.</strong> W teście pytań medycznych około 30% zdań w odpowiedziach AI z wyszukiwarką nie miało oparcia w podanych źródłach. Nie musiały być fałszywe, ale link ich nie potwierdzał.<sup><a id="r3-1" href="#z3" aria-label="Źródło 3">[3]</a></sup></li></ul>
+<details><summary>Czy to nie są stare modele?</summary><p>Częściowo tak: te wyniki dotyczą modeli z 2025 roku i starszych. W badaniu mediów publicznych z połowy 2025 roku istotny problem miało 45% odpowiedzi na pytania o wiadomości. W jego części prowadzonej przez BBC odsetek spadł między dwiema rundami z 51% do 37%, choć rundy różniły się trochę metodą.<sup><a id="r4-1" href="#z4" aria-label="Źródło 4">[4]</a></sup> Poprawa jest, ale problem nie zniknął.</p><p>Nie wiemy, jak często myli się Twoje narzędzie w Twoich zadaniach, dlatego warto mieć własny sposób sprawdzania.</p></details>
+
+<section class="core" id="trzy-kroki">
+<header><h2>4. Zaznacz, otwórz, porównaj</h2></header>
+<table><thead><tr><th>Krok</th><th>Co robisz</th><th>W mailu Alicji</th></tr></thead><tbody>
+<tr><td class="miss">Zaznacz</td><td>Wybierz co najmniej dwa–trzy zdania, przez które ktoś wyda pieniądze, podejmie decyzję albo straci do Ciebie zaufanie</td><td data-l="U Alicji">Przyczyna szkód (4), termin decyzji (5), koszt (6)</td></tr>
+<tr><td class="miss">Otwórz</td><td>Wyjdź z rozmowy z AI: otwórz dokument, stronę, przepis, arkusz albo zapytaj osobę, która wie</td><td data-l="U Alicji">Notatka Bartosza</td></tr>
+<tr><td class="miss">Porównaj</td><td>Znajdź to miejsce. Czy mówi to samo, o tych samych osobach i pod tym samym warunkiem?</td><td data-l="U Alicji">„poczekać do końca marca” to nie „podjąć decyzję do końca marca”</td></tr></tbody></table>
+<div class="five"><h3>Masz dokument, z którego AI korzystało? Niech pokaże palcem.</h3><p>Wklej to w tej samej rozmowie:</p>
+<blockquote id="palcem">Wypisz w tabeli każde zdanie ze swojego tekstu, które podaje fakt, liczbę, przyczynę albo termin. Obok wklej dosłowny cytat z mojego dokumentu, z którego to wynika. Jeśli takiego cytatu nie ma, napisz: BRAK. Na końcu wypisz warunki i zastrzeżenia z dokumentu, które pominąłeś.</blockquote><button data-copy="palcem">Kopiuj prośbę</button>
+<p class="after">Potem znajdź każdy cytat w dokumencie (Ctrl+F) i przeczytaj też zdanie przed nim i po nim. Prawdziwy cytat nie wystarczy: „240 zł miesięcznie” jest w notatce, ale warunek stoi tuż obok. Tabela mówi Ci, gdzie patrzeć, a sama też może się mylić.</p></div>
+</section>
+<p><strong>Trafiasz na błąd? Sprawdź całą resztę.</strong> U Alicji wszystkie trzy zdania są złe, więc mail trzeba przejrzeć od początku do końca.</p>
+<p><strong>Nie możesz tego nigdzie znaleźć?</strong> Usuń zdanie albo napisz wprost, że to niepotwierdzone.</p>
+<h3>Ile sprawdzać?</h3>
+<ul><li><strong>Pomysły i szkic dla siebie:</strong> prawie nic.</li><li><strong>Zwykły tekst, który wysyłasz dalej:</strong> dwa–trzy zdania, a po pierwszym błędzie wszystkie.</li><li><strong>Umowa, duże pieniądze, zdrowie, prawo, decyzja o człowieku:</strong> każdy fakt, a na końcu osoba, która się na tym zna.</li></ul>
+<p class="small">Trzy kroki, progi i prośba o cytaty to nasze praktyczne rady, a nie wynik badania.</p>
+
+<h2 id="co-uspokaja">5. Co sprawdza, a co tylko uspokaja</h2>
+<table><thead><tr><th>Odruch</th><th>Co naprawdę daje</th><th>Zamiast tego</th></tr></thead><tbody>
+<tr><td><strong>„Czy na pewno?”</strong></td><td>AI może zmienić dobrą odpowiedź na złą (nowsze modele robią to rzadziej) albo dalej bronić błędnej<sup><a id="r5-1" href="#z5" aria-label="Źródło 5">[5]</a></sup><sup><a id="r6-1" href="#z6" aria-label="Źródło 6">[6]</a></sup></td><td>Poproś o cytat i znajdź go w źródle</td></tr>
+<tr><td><strong>„Czytam jeszcze raz, brzmi dobrze”</strong></td><td>Oceniasz styl, a nie fakty</td><td>Porównaj jedno zdanie ze źródłem</td></tr>
+<tr><td><strong>„Jest link”</strong></td><td>Źródło może mówić co innego<sup><a id="r3-2" href="#z3" aria-label="Źródło 3">[3]</a></sup></td><td>Otwórz je i znajdź to zdanie</td></tr>
+<tr><td><strong>„Drugie AI mówi to samo”</strong></td><td>Oba mogą powtarzać ten sam błąd. Cenniejsza jest różnica: to sygnał ostrzegawczy. Badano to na wielu odpowiedziach jednego modelu<sup><a id="r7-1" href="#z7" aria-label="Źródło 7">[7]</a></sup></td><td>Gdy odpowiedzi się różnią, rozstrzyga źródło</td></tr></tbody></table>
+<details><summary>Czyli AI nie nadaje się do sprawdzania?</summary><p>Nadaje się do szukania słabych miejsc. Microsoft pisze jednak o swoim Copilocie, że nie potwierdzi on własnej poprawności.<sup><a id="r9-1" href="#z9" aria-label="Źródło 9">[9]</a></sup></p><p>W jednym badaniu osoby, które sięgały po dodatkowe narzędzie AI, częściej odpowiadały poprawnie, a samo zaglądanie na zwykłe strony nie szło w parze z lepszym wynikiem. Pytania były podchwytliwe, a badacze nie wiedzą, co uczestnicy tam przeczytali.<sup><a id="r8-1" href="#z8" aria-label="Źródło 8">[8]</a></sup> Dlatego szukaj źródła tego konkretnego zdania, a nie „czegoś na ten temat”.</p></details>
+<div class="panel"><h3 style="margin-top:0">Gdy nikt nie sprawdzi</h3><p>W 2025 roku firma drogowa straciła w przetargu kontrakt wart 15,5 mln zł. W jej wyjaśnieniach, liczących 280 stron, były interpretacje podatkowe, które nie istnieją. Zauważyła to konkurencja. Według rzeczniczki Krajowej Izby Odwoławczej firma nie sprawdziła informacji wygenerowanych przez AI. Prezes firmy przedstawiał powody odrzucenia oferty inaczej.<sup><a id="r10-1" href="#z10" aria-label="Źródło 10">[10]</a></sup></p></div>
+
+<h2 id="cwiczenie">6. Teraz Ty</h2>
+<p>Weź tekst od AI, który niedawno wysłałeś albo chcesz dziś wysłać. Tekst służbowy sprawdzaj tylko w narzędziu dopuszczonym w Twojej firmie i nie wklejaj danych osobowych ani poufnych.</p>
+<details><summary>Nie mam takiego tekstu</summary><p>Znajdź w internecie regulamin zwrotów sklepu, w którym ostatnio coś kupiłeś. Wklej go do AI z prośbą: „Streść ten regulamin w pięciu zdaniach dla kogoś, kto chce oddać buty”. Potem sprawdź przede wszystkim terminy i wyjątki.</p></details>
+<ol><li><strong>Zaznacz</strong> dwa–trzy zdania, których błąd by zaszkodził.</li><li><strong>Otwórz</strong> źródło poza rozmową z AI.</li><li><strong>Porównaj</strong> zdanie po zdaniu: to samo, o tych samych osobach, pod tym samym warunkiem?</li><li>Popraw, usuń albo oznacz jako niepotwierdzone.</li></ol>
+<p><strong>Gotowe, jeśli:</strong></p>
+<ul class="done"><li>przy każdym zaznaczonym zdaniu umiesz wskazać miejsce, z którego wynika;</li><li>wiesz, które zdanie zmieniłeś lub usunąłeś, albo że nie było takiej potrzeby.</li></ul>
+<div class="panel good" id="komentarz"><h3 style="margin-top:0">Podziel się jednym zdaniem</h3>
+<p><strong>Które zdanie w mailu Alicji było najtrudniejsze do wyłapania?</strong> Podaj w komentarzu pod stroną numer i dopisz, dlaczego brzmiało wiarygodnie.</p>
+<p class="small">Przykład: Piątka. Przeczytałem „do końca marca” i nie zauważyłem, że chodziło o czekanie.</p></div>
+
+<h2 id="dalej">Dalej na własną rękę</h2>
+<p><strong>Zacznij tutaj:</strong> <a href="https://radionaukowe.pl/podcast/czy-mozemy-ufac-sztucznej-inteligencji-prof-przemyslaw-biecek/">Czy możemy ufać sztucznej inteligencji?</a> Rozmowa z prof. Przemysławem Biecekiem w Radiu Naukowym (PL, 10 września 2026).</p>
+<ul>
+<li><strong>Materiały dostawców:</strong> <a href="https://help.openai.com/pl-pl/articles/8313428-czy-chatgpt-zawsze-mowi-prawde">Czy ChatGPT zawsze mówi prawdę?</a> od OpenAI (PL); <a href="https://support.microsoft.com/en-us/microsoft-365-copilot/validate-copilot-output">Validate Copilot output before you act on it</a> od Microsoftu (EN).</li>
+<li><strong>Kurs:</strong> <a href="https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-discernment">lekcja o ocenianiu odpowiedzi AI z kursu AI Fluency</a> od Anthropic (EN, ok. 20 minut).</li>
+<li><strong>Artykuł po polsku:</strong> <a href="https://pbiecek.github.io/files/Epic_Fails_delta_2026.pdf">Czterej jeźdźcy AI-pokalipsy</a>, prof. Przemysław Biecek w „Delcie”: głośne wpadki AI z 2025 roku.</li>
+<li><strong>Podcast:</strong> <a href="https://teachinginhighered.com/podcast/deep-background-using-ai-as-a-co-reasoning-partner-with-mike-caulfield/">Mike Caulfield w Teaching in Higher Ed</a> (EN, 2 października 2025, ok. 47 minut), o tym, jak używać AI do sprawdzania faktów.</li>
+<li><strong>Debata:</strong> <a href="https://opentodebate.substack.com/p/transcript-should-we-stop-trusting">Should We Stop Trusting AI Agents with Our Information?</a> (EN, listopad 2026). O zaufaniu do agentów i prywatności. Debaty o błędach w odpowiedziach nie znaleźliśmy.</li></ul>
+
+<h2 id="zrodla">Źródła</h2>
+<ol class="src">
+<li id="z1">Kalai i in., 2025, <a href="https://arxiv.org/abs/2509.04664">Why Language Models Hallucinate</a>. Badanie dostawcy (OpenAI), głównie teoretyczne. <a class="back" href="#r1-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+<li id="z2">Kim i in., 2025, <a href="https://arxiv.org/abs/2502.08554">Fostering Appropriate Reliance on Large Language Models</a>. Badanie: 308 osób, trudne pytania o ciekawostki. <a class="back" href="#r2-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+<li id="z3">Wu i in., 2025, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12003634/">How well LLMs cite relevant medical references</a>. Badanie: pytania medyczne, GPT-4o z wyszukiwaniem. <a class="back" href="#r3-1" aria-label="Wróć do tekstu, miejsce 1">↩</a> <a class="back" href="#r3-2" aria-label="Wróć do tekstu, miejsce 2">↩</a></li>
+<li id="z4">EBU i BBC, 2025, <a href="https://www.ebu.ch/files/live/sites/ebu/files/Publications/Intelligence/open/EBU-Intelligence-BBC_News_Integrity_in_AI_Assistants_Report_2025.pdf">News Integrity in AI Assistants</a>. Raport (PDF): pytania o wiadomości, narzędzia z połowy 2025 r. <a class="back" href="#r4-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+<li id="z5">Laban i in., 2024, <a href="https://arxiv.org/abs/2311.08596">Are You Sure?</a> Badanie: modele z 2023 r. <a class="back" href="#r5-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+<li id="z6">Taneja i in., 2026, <a href="https://arxiv.org/abs/2612.02296">SwayBench</a>. Test porównawczy: nowe modele porzucały poprawną odpowiedź o faktach w 2–19% rozmów z naciskającym, symulowanym rozmówcą. Tekst jeszcze niezrecenzowany. <a class="back" href="#r6-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+<li id="z7">Manakul i in., 2023, <a href="https://arxiv.org/abs/2303.08896">SelfCheckGPT</a>. Badanie: automatyczne porównywanie wielu odpowiedzi tego samego modelu. <a class="back" href="#r7-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+<li id="z8">Yazan i in., 2026, <a href="https://arxiv.org/abs/2605.28498">The Decision to Verify</a>. Badanie: 199 osób, 6 pytań. <a class="back" href="#r8-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+<li id="z9">Microsoft, 2026, <a href="https://support.microsoft.com/en-us/microsoft-365-copilot/validate-copilot-output">Validate Copilot output before you act on it</a>. Dokumentacja dostawcy. <a class="back" href="#r9-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+<li id="z10">Notes from Poland, 2025, <a href="https://notesfrompoland.com/2025/10/29/firm-excluded-from-polish-road-tender-after-submitting-ai-generated-bid-citing-fake-legal-cases/">Firm excluded from Polish road tender</a>. Doniesienie. <a class="back" href="#r10-1" aria-label="Wróć do tekstu, miejsce 1">↩</a></li>
+</ol>
+</main>
+<nav aria-label="Na tej stronie"><b>Na tej stronie</b><a href="#sledztwo">1. Znajdź, co jest nie tak</a><a href="#rozwiazanie">2. Sprawdź swoje typy</a><a href="#dlaczego">3. Dlaczego łatwo to przeoczyć</a><a class=k href="#trzy-kroki">4. Zaznacz, otwórz, porównaj</a><a href="#co-uspokaja">5. Co tylko uspokaja</a><a href="#cwiczenie">6. Teraz Ty</a><a href="#dalej">Dalej na własną rękę</a><a href="#zrodla">Źródła</a></nav>
+</div>
+<script>{
+const $=i=>document.getElementById(i);
+for(const b of document.querySelectorAll('[data-copy]'))b.addEventListener('click',async()=>{
+  const e=$(b.dataset.copy),old=b.textContent;
+  try{await navigator.clipboard.writeText(e.innerText.trim());b.textContent='Skopiowane'}
+  catch{getSelection().selectAllChildren(e);b.textContent='Zaznaczone, naciśnij Ctrl+C'}
+  setTimeout(()=>b.textContent=old,2500)});
+const open=()=>{const d=$(location.hash.slice(1))?.closest('details');if(d){d.open=true;$(location.hash.slice(1)).scrollIntoView({block:'center'})}};
+addEventListener('hashchange',open);open();
+addEventListener('beforeprint',()=>document.querySelectorAll('details').forEach(d=>d.open=true));
+for(const z of document.querySelectorAll('.z')){
+  z.tabIndex=0;z.setAttribute('role','button');z.setAttribute('aria-pressed','false');
+  const t=()=>z.setAttribute('aria-pressed',z.getAttribute('aria-pressed')!=='true');
+  z.addEventListener('click',t);
+  z.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}})}
+}</script>
+</body>
+</html>

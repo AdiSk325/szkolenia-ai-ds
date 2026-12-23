@@ -16,4 +16,4 @@ Trener decyduje trzy razy: o formie, o scenariuszu i przy odbiorze materiału.
 | Nr | Pytanie | Etap |
 | --- | --- | --- |
 | 001 | [Jak w praktyce napisać dobrego prompta i co to znaczy go poprawiać?](001-dobry-prompt/karta.md) | [Strona](001-dobry-prompt/artefakt/index.html) i [ściąga](001-dobry-prompt/artefakt/sciaga.html) do akceptacji |
-| 002 | [AI brzmi pewnie. Skąd mam wiedzieć, czy ma rację, zanim wyślę to dalej?](002-czy-ai-ma-racje/karta.md) | [Scenariusz](002-czy-ai-ma-racje/scenariusz.md) do akceptacji |
+| 002 | [AI brzmi pewnie. Skąd mam wiedzieć, czy ma rację, zanim wyślę to dalej?](002-czy-ai-ma-racje/karta.md) | [Strona](002-czy-ai-ma-racje/artefakt/index.html) i [ściąga](002-czy-ai-ma-racje/artefakt/sciaga.html) do odbioru |

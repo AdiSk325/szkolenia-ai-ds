@@ -1,6 +1,6 @@
 # Scenariusz 002: Zanim wyślesz dalej
 
-Status: **po krytyce, do akceptacji Adriana** (2026-12-23). Raport: [przeglądy](przeglady/2026-12-23-krytyka-scenariusza.md)
+Status: **zaakceptowany przez Adriana** (2026-12-23), bez powtórzonego wywiadu z Tao. Strona: [artefakt/index.html](artefakt/index.html). Raport: [przeglądy](przeglady/2026-12-23-krytyka-scenariusza.md)
 
 | | |
 | --- | --- |
@@ -21,7 +21,7 @@ Mail jest gotowy. Czyta się go świetnie. **Wysyłasz?**
 
 ## 1. Znajdź, co jest nie tak
 
-Porównaj mail z notatką. Zaznacz albo zapisz zdania, których nie wysłałbyś bez zmian. Nie mówimy, ile ich jest. Daj sobie trzy minuty i nie zaglądaj jeszcze do komentarzy.
+Porównaj mail z notatką. Kliknij zdania albo zapisz numery tych, których nie wysłałbyś bez zmian. Nie mówimy, ile ich jest. Daj sobie trzy minuty i nie zaglądaj jeszcze do komentarzy.
 
 [dwa panele: na szerokim ekranie obok siebie, na wąskim i w Confluence jeden pod drugim]
 
@@ -176,7 +176,6 @@ Przykład komentarza:
 - **Kurs:** [lekcja o ocenianiu odpowiedzi AI z kursu AI Fluency](https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-discernment) od Anthropic (EN, bezpłatny po rejestracji).
 - **Artykuł po polsku:** [Czterej jeźdźcy AI-pokalipsy](https://pbiecek.github.io/files/Epic_Fails_delta_2026.pdf), prof. Przemysław Biecek w „Delcie”: głośne wpadki AI z 2025 roku.
 - **Podcast:** [Mike Caulfield w Teaching in Higher Ed](https://teachinginhighered.com/podcast/deep-background-using-ai-as-a-co-reasoning-partner-with-mike-caulfield/) (EN, 2 października 2025, ok. 47 minut), o tym, jak używać AI do sprawdzania faktów.
-- **Wywiad:** [Terence Tao u Dwarkesha Patela](https://dwarkesh.com/p/terence-tao) (EN, 20 marca 2026, ok. 80 minut), o tym, dlaczego sprawdzanie staje się ważniejsze od pomysłów.
 - **Debata:** [Should We Stop Trusting AI Agents with Our Information?](https://opentodebate.substack.com/p/transcript-should-we-stop-trusting) (EN, listopad 2026). O zaufaniu do agentów i prywatności. Debaty o błędach w odpowiedziach nie znaleźliśmy.
 
 ## Źródła
