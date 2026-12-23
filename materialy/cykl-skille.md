@@ -1,6 +1,6 @@
-# Skille: propozycja podziału na materiały
+# Skille: podział na materiały
 
-Status: **do decyzji trenera** (23.12.2026). Podstawa: [strona tematu](../wiedza/tematy/skille.md).
+Status: **podział zaakceptowany przez Adriana** (23.12.2026). W toku: [003](003-czym-jest-skill/karta.md). Podstawa: [strona tematu](../wiedza/tematy/skille.md).
 
 Temat dzielimy według pytania, z którym ktoś przychodzi, a nie według budowy skilla. Każdy materiał działa osobno i kończy się czymś do użycia.
 

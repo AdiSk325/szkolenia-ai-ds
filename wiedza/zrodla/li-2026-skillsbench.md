@@ -29,4 +29,6 @@ surowka: "szkolenia-ai/baza-wiedzy/surowka/2602.12670.pdf"
 
 - Starsze omówienia podają inne liczby (84 zadania, +16,2), bo opisują wcześniejszą wersję pracy.
 - Skille były dopasowane do zadań. W zwykłej pracy trzeba je dopiero znaleźć: [liu-2026-skille-w-terenie](liu-2026-skille-w-terenie.md).
+- Zadania bez mierzalnej różnicy między warunkami odrzucano, więc zysk może być zawyżony.
+- W prześledzonych próbach z Codexem i Gemini CLI agent w 10 z 12 przypadków w ogóle nie użył skilla, który sam napisał. Słaby wynik to więc nie tylko kwestia treści.
 - Autorzy przyznają, że część zysku może pochodzić z samego dodatkowego kontekstu. Nie porównali skilla z tą samą treścią wklejoną do prompta.

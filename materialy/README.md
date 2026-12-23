@@ -17,7 +17,6 @@ Trener decyduje trzy razy: o formie, o scenariuszu i przy odbiorze materiału.
 | --- | --- | --- |
 | 001 | [Jak w praktyce napisać dobrego prompta i co to znaczy go poprawiać?](001-dobry-prompt/karta.md) | [Strona](001-dobry-prompt/artefakt/index.html) i [ściąga](001-dobry-prompt/artefakt/sciaga.html) do akceptacji |
 | 002 | [AI brzmi pewnie. Skąd mam wiedzieć, czy ma rację, zanim wyślę to dalej?](002-czy-ai-ma-racje/karta.md) | [Strona](002-czy-ai-ma-racje/artefakt/index.html) i [ściąga](002-czy-ai-ma-racje/artefakt/sciaga.html) do odbioru |
+| 003 | [Czym jest skill, skoro mam już prompty, pliki i narzędzia?](003-czym-jest-skill/karta.md) | [Scenariusz](003-czym-jest-skill/scenariusz.md) do akceptacji |
 
-## W przygotowaniu
-
-Skille: baza wiedzy gotowa, [propozycja podziału na cztery materiały](cykl-skille.md) do decyzji trenera. Rezerwuje numery 003 i 005–007.
+Materiał 003 otwiera [serię o skillach](cykl-skille.md). Kolejne części dostaną numery 005–007.
