@@ -15,4 +15,4 @@ Trener decyduje trzy razy: o formie, o scenariuszu i przy odbiorze materiału.
 
 | Nr | Pytanie | Etap |
 | --- | --- | --- |
-| 001 | [Jak w praktyce napisać dobrego prompta i co to znaczy go poprawiać?](001-dobry-prompt/karta.md) | Forma do decyzji |
+| 001 | [Jak w praktyce napisać dobrego prompta i co to znaczy go poprawiać?](001-dobry-prompt/karta.md) | Scenariusz do akceptacji |

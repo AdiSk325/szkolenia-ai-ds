@@ -1,6 +1,6 @@
 # Karta materiału 001: dobry prompt
 
-Status: **forma do decyzji Adriana** (2026-12-23)
+Status: **forma wybrana: samouczek ze ściągą** (Adrian, 2026-12-23). Scenariusz: [scenariusz.md](scenariusz.md)
 
 | | |
 | --- | --- |
@@ -10,7 +10,7 @@ Status: **forma do decyzji Adriana** (2026-12-23)
 | Wiedza | [Strona tematu: prompty](../../wiedza/tematy/prompty.md) |
 | Narzędzie | Dowolny czat z AI. Szczegóły Copilot Chat trafią do pytań do firmowego agenta |
 
-## Propozycja: samouczek ze ściągą
+## Forma: samouczek ze ściągą
 
 Pytanie brzmi „jak w praktyce”, więc czytelnik chce zdobyć umiejętność. Najmocniejszy dowód w bazie mówi, że działa ćwiczenie formułowania wymagań, a nie lista chwytów.
 
@@ -21,7 +21,7 @@ Pytanie brzmi „jak w praktyce”, więc czytelnik chce zdobyć umiejętność.
 5. Ćwiczenie na własnej prośbie i samoocena.
 6. Ściąga na jedną stronę.
 
-## Alternatywa: studium przypadku
+## Odrzucona alternatywa: studium przypadku
 
 Jeden prompt pokazany w pięciu wersjach, z komentarzem do każdej zmiany. Czyta się go szybciej i łatwiej go zapamiętać, ale czytelnik mniej ćwiczy.
 

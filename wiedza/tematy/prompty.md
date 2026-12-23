@@ -10,7 +10,7 @@ Dobry prompt to jasno opisane wymagania, a nie magiczna formuła. Poprawianie to
 
 | Teza | Źródła | Pewność |
 | --- | --- | --- |
-| Najwięcej daje jasne sformułowanie wymagań. Trening wymagań dał około 20% poprawy, zwykły kurs promptowania 1% | [ma-2025-wymagania-rope](../zrodla/ma-2025-wymagania-rope.md); kierunek zgodny z [liu-2026-rozminiecie-intencji](../zrodla/liu-2026-rozminiecie-intencji.md) | Średnia: liczby z jednego źródła, 30 osób |
+| Najwięcej daje jasne sformułowanie wymagań. Trening wymagań dał około 20 punktów na 100 (z 22 do 41), zwykły kurs promptowania około 1 punkt | [ma-2025-wymagania-rope](../zrodla/ma-2025-wymagania-rope.md); kierunek zgodny z [liu-2026-rozminiecie-intencji](../zrodla/liu-2026-rozminiecie-intencji.md) | Średnia: liczby z jednego źródła, 30 osób |
 | Dostawcy zgadzają się co do części prośby: cel, kontekst, oczekiwany wynik. Czwarta część to źródła (Microsoft) albo granice (OpenAI) | [microsoft-prompty-copilot](../zrodla/microsoft-prompty-copilot.md), [openai-prompting-chatgpt](../zrodla/openai-prompting-chatgpt.md) | Wysoka jako opis zaleceń |
 | Nie każda prośba potrzebuje wszystkich części. Wymagany jest tylko cel | [microsoft-prompty-copilot](../zrodla/microsoft-prompty-copilot.md), [openai-prompting-chatgpt](../zrodla/openai-prompting-chatgpt.md), [anthropic-2025-najlepsze-praktyki](../zrodla/anthropic-2025-najlepsze-praktyki.md) | Wysoka jako opis zaleceń |
 | Chwyty takie jak groźby, napiwki i uprzejmość nie działają w sposób, na którym można polegać | [meincke-2025-grozby-i-napiwki](../zrodla/meincke-2025-grozby-i-napiwki.md), [meincke-2025-prompt-zalezny](../zrodla/meincke-2025-prompt-zalezny.md) | Średnia: jeden zespół, testy akademickie |
