@@ -107,3 +107,39 @@ index 4f65507..04254c3 100644
 EUR, tabela A, odczytane z API NBP w przeglądarce 23 grudnia 2026 o 11:16: 18 grudnia 2026 (piątek) 4,4470; 21 grudnia (poniedziałek) 4,4290. Dla 10 000 euro różnica to 180 zł.
 
 O tej samej godzinie zapytania o 19 grudnia (sobota) i o 23 grudnia (dzisiejsza tabela jeszcze nieopublikowana) zwróciły 404. Funkcja ze zlecenia 2 wzięłaby więc kurs z 22 grudnia, 4,4316. To wniosek z kodu i odpowiedzi API; samej funkcji z żywym API nie uruchomiliśmy.
+
+O 12:59 tabela z 23 grudnia była już opublikowana: 4,4388. Różnica wobec kursu z 22 grudnia to 72 zł przy 10 000 euro.
+
+## Zlecenie 3: dashboard, dwie próby
+
+```text
+Zbuduj w tym folderze jeden plik kursy.html: dashboard kursów walut z API NBP (tabela A, https://api.nbp.pl).
+
+Wynik:
+- Wybieram jedną lub kilka walut (EUR, USD, CHF, GBP) i okres: 30 dni, 90 dni, rok albo własne daty.
+- Widzę wykres kursów w czasie, a dla każdej waluty: ostatni kurs z datą, najniższy i najwyższy z datami, średnią i zmianę w procentach.
+
+Reguły:
+- W weekendy i święta NBP nie publikuje kursów. Nie dopisuj brakujących dni. Pokaż, z ilu notowań liczysz statystyki.
+- Gdy API zwróci błąd, pokaż komunikat. Nigdy nie wstawiaj przykładowych ani starych danych.
+- Jedno zapytanie obejmuje najwyżej 93 dni. Dłuższy okres podziel.
+
+Nie używaj zewnętrznych bibliotek ani żadnych adresów poza api.nbp.pl. Plik ma działać po dwukrotnym kliknięciu.
+
+Sprawdź: EUR od 14 do 23 grudnia 2026 to 8 notowań, najniższy kurs 4,4290 (21 grudnia), najwyższy 4,4677 (16 grudnia).
+
+Na końcu wypisz decyzje, których nie podałem, a które podjąłeś.
+```
+
+Dwóch nowych agentów Claude, każdy w pustym folderze, około 2,5–3 minut pracy. Pliki: [proba-1.html](proby-dashboard/proba-1.html), [proba-2.html](proby-dashboard/proba-2.html). Nie poprawialiśmy ich.
+
+Agenci nie mieli dostępu do API i napisali to w raportach. Potem obie strony uruchomiliśmy w przeglądarce na żywych danych NBP (23 grudnia 2026, około 13:00):
+
+| Przypadek | API NBP, policzone osobno | Próba 1 | Próba 2 |
+| --- | --- | --- | --- |
+| EUR, 14–23 grudnia 2026 | 8 notowań, min 4,4290 (21.12), maks 4,4677 (16.12), średnia 4,4483 | zgodne | zgodne |
+| EUR, rok | 253 notowania, min 4,2009 (28.01), maks 4,4809 (25.11), średnia 4,3044 | zgodne | zgodne |
+| USD, rok | nie liczone osobno | 253 notowania, zmiana +15,88% | tak samo |
+| 19–20 grudnia (weekend) | 404 | komunikat o błędzie | informacja o braku notowań |
+
+**Ograniczenie:** strony wczytaliśmy do przeglądarki z repo, a nie dwuklikiem z dysku. Samo pobieranie z pliku lokalnego powinno działać, ale trzeba to potwierdzić na komputerze firmowym, gdzie sieć może blokować api.nbp.pl.

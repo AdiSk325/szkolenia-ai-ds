@@ -1,12 +1,12 @@
 # Scenariusz 004: Agent napisał kod. Co zdecydował za Ciebie?
 
-Status: **po jednej rundzie krytyki, do akceptacji trenera**. Raport: [przeglądy](przeglady/2026-12-23-krytyka-scenariusza.md)
+Status: **po jednej rundzie krytyki; część 5 zmieniona po uwadze Adriana (dashboard kursów walut), do akceptacji**. Raport: [przeglądy](przeglady/2026-12-23-krytyka-scenariusza.md)
 
 | | |
 | --- | --- |
 | Forma | strona HTML w układzie Confluence |
-| Czas czytelnika | około 12 minut czytania, potem 20–30 minut na własne zadanie (szacunek) |
-| Po materiale czytelnik | rozpoznaje, na którym z czterech etapów pracuje, zleca agentowi jedno małe zadanie we własnym repo i znajduje w wyniku decyzję, której nie zlecił |
+| Czas czytelnika | około 12 minut czytania, potem 20–30 minut na dashboard (szacunek) |
+| Po materiale czytelnik | rozpoznaje, na którym z czterech etapów pracuje, buduje z agentem dashboard kursów walut, sprawdza go na znanych liczbach i znajduje w wyniku decyzję, której nie zlecił |
 | Wiedza | [wiedza.md](wiedza.md), próby: [proby.md](proby.md) |
 
 Uwagi w nawiasach kwadratowych opisują stronę. Reszta to tekst dla czytelnika.
@@ -105,7 +105,7 @@ Sobota działa, testy przechodzą. Agent dołączył listę dziesięciu własnyc
 - „Kurs z danego dnia, nie z poprzedniego dnia roboczego. Jeśli raporty mają służyć rozliczeniom, trzeba to potwierdzić”.
 - **„Data dzisiejsza przed publikacją tabeli nie jest osobno blokowana. Funkcja weźmie ostatni dostępny kurs. Widać to tylko po zwróconej dacie”.**
 
-Zatrzymaj się przy trzeciej. 23 grudnia o 11:16 zapytaliśmy NBP o kurs z tego samego dnia. Tabeli jeszcze nie było, więc API odpowiedziało tak samo jak w sobotę: 404 [3]. Funkcja uznałaby to za dzień bez tabeli i wzięła kurs z 22 grudnia. Ten sam raport uruchomiony po południu mógłby pokazać inną kwotę.
+Zatrzymaj się przy trzeciej. 23 grudnia o 11:16 zapytaliśmy NBP o kurs z tego samego dnia. Tabeli jeszcze nie było, więc API odpowiedziało tak samo jak w sobotę: 404 [3]. Funkcja uznałaby to za dzień bez tabeli i wzięła kurs z 22 grudnia. Przed trzynastą tabela już była, z kursem 4,4388. Ten sam raport pokazałby rano 44 316 zł, a po południu 44 388 zł za te same 10 000 euro.
 
 Agent zrobił dokładnie to, co napisaliśmy, więc luka była w naszym zleceniu. Zamyka ją jedna reguła, na przykład:
 
@@ -122,26 +122,63 @@ Lista może być niepełna, więc nie zastąpi czytania zmian. Podpowiada, gdzie
 
 [mały druk] Drugie zlecenie wykonaliśmy raz. Rada o liście decyzji pochodzi z naszych prób, nie z badań. Dokumentacja VS Code proponuje podobną prośbę jeszcze przed pisaniem kodu [8].
 
-## 5. Teraz Ty: pierwsze zlecenie
+## 5. Teraz Ty: dashboard kursów walut
 
-Wybierz w swoim repo zadanie, które umiesz sprawdzić: jedna funkcja, jeden plik, istniejące testy.
+Zbuduj z agentem stronę, na której wybierasz waluty i okres, a widzisz wykres i statystyki. Dane są publiczne, API NBP nie wymaga konta ani klucza, a wynik to jeden plik HTML, który otwierasz dwuklikiem.
 
-1. **Otwórz agenta.** W VS Code naciśnij Ctrl+Alt+I i zacznij nowy czat. Ustaw: Session Target „Copilot”, Agent „Agent”, Permissions „Manual permissions” [7]. Nie masz tych opcji? Mogą być wyłączone w Twojej firmie. Wklej wtedy to samo zlecenie i potrzebny kod do zwykłego czatu: listę decyzji też dostaniesz.
-2. **Zapisz stan w Git.** Cofniesz wtedy zmiany w zapisanych plikach, ale nie w plikach spoza Git ani skutki poleceń z terminala.
-3. **Wklej wypełniony szablon.** Przy większej albo niejasnej zmianie poprzedź go poleceniem `/plan` i popraw plan, zanim powstanie kod [8].
-4. **Czytaj, na co się zgadzasz.** Agent pyta przed uruchomieniem narzędzi, ale pliki projektu może zmieniać bez pytania [7]. Nawet wśród programistów, którzy deklarują staranne czytanie kodu, 61% często zatwierdza jakieś działania agenta bez uważnego sprawdzenia [5].
-5. **Przeczytaj zmiany i uruchom testy.** Szukaj osłabionych testów, zmian ponad prośbę i logiki, której nie umiesz wyjaśnić [6]. W 9 z 13 obserwowanych sesji doświadczeni programiści sprawdzali każdą zmianę [4].
-6. **Sprawdź jeden przypadek poza testami,** na prawdziwych danych.
+[zrzut dashboardu z próby, EUR i USD za rok]
 
-**Szablon zlecenia i przykład**
+1. **Przygotuj pusty folder.** Otwórz go w VS Code i uruchom w nim `git init`. Po każdej działającej wersji zrób commit, żeby mieć do czego wrócić.
+2. **Otwórz agenta.** Naciśnij Ctrl+Alt+I i zacznij nowy czat. Ustaw: Session Target „Copilot”, Agent „Agent”, Permissions „Manual permissions” [7]. Nie masz tych opcji? Mogą być wyłączone w Twojej firmie. Wklej wtedy zlecenie do zwykłego czatu i zapisz odpowiedź jako `kursy.html`.
+3. **Wklej zlecenie.**
 
-| Pole | Przykład: czyszczenie danych |
-| --- | --- |
-| **Zrób** | W `czyszczenie.py` dodaj funkcję, która usuwa zduplikowane transakcje |
-| **Reguły dla nietypowych przypadków** | Duplikat to ten sam numer i ta sama kwota. Ten sam numer z inną kwotą: zostaw oba i wypisz ostrzeżenie. Brak numeru: nie usuwaj |
-| **Nie zmieniaj** | Kolejności wierszy i nazw kolumn |
-| **Sprawdź** | Test na pustej tabeli i na każdej z trzech reguł |
-| **Zawsze na końcu** | Wypisz decyzje, których nie podałem, a które podjąłeś |
+   > Zbuduj w tym folderze jeden plik kursy.html: dashboard kursów walut z API NBP (tabela A, https://api.nbp.pl).
+   >
+   > Wynik:
+   > - Wybieram jedną lub kilka walut (EUR, USD, CHF, GBP) i okres: 30 dni, 90 dni, rok albo własne daty.
+   > - Widzę wykres kursów w czasie, a dla każdej waluty: ostatni kurs z datą, najniższy i najwyższy z datami, średnią i zmianę w procentach.
+   >
+   > Reguły:
+   > - W weekendy i święta NBP nie publikuje kursów. Nie dopisuj brakujących dni. Pokaż, z ilu notowań liczysz statystyki.
+   > - Gdy API zwróci błąd, pokaż komunikat. Nigdy nie wstawiaj przykładowych ani starych danych.
+   > - Jedno zapytanie obejmuje najwyżej 93 dni. Dłuższy okres podziel.
+   >
+   > Nie używaj zewnętrznych bibliotek ani żadnych adresów poza api.nbp.pl. Plik ma działać po dwukrotnym kliknięciu.
+   >
+   > Sprawdź: EUR od 14 do 23 grudnia 2026 to 8 notowań, najniższy kurs 4,4290 (21 grudnia), najwyższy 4,4677 (16 grudnia).
+   >
+   > Na końcu wypisz decyzje, których nie podałem, a które podjąłeś.
+
+4. **Czytaj, na co się zgadzasz.** Agent pyta przed uruchomieniem narzędzi, ale pliki w folderze może zmieniać bez pytania [7]. Nawet wśród programistów, którzy deklarują staranne czytanie kodu, 61% często zatwierdza jakieś działania agenta bez uważnego sprawdzenia [5].
+5. **Sprawdź wynik na liczbach, które znasz.** Otwórz plik, wybierz EUR i daty od 14 do 23 grudnia 2026. Masz zobaczyć 8 notowań, najniższy kurs 4,4290 i najwyższy 4,4677. Potem wybierz sam weekend, 19–20 grudnia. Strona ma powiedzieć, że nie ma notowań, a nie pokazać zero albo pusty wykres.
+6. **Przeczytaj listę decyzji** i zmień jedną, z którą się nie zgadzasz.
+
+[sekcja rozwijana: „Co zdecydowali nasi agenci?” – otwórz po własnej próbie]
+
+To samo zlecenie dostało dwóch agentów. Oba dashboardy przeszły sprawdzian z kroku 5 na żywych danych NBP, a jednak się różnią:
+
+| Decyzja | Agent 1 | Agent 2 |
+| --- | --- | --- |
+| Kilka walut naraz | jeden wspólny wykres i przełącznik na zmianę w % | osobny wykres dla każdej waluty, każdy z własną skalą |
+| Sam weekend | komunikat o błędzie i przycisk „Spróbuj ponownie” | spokojna informacja, że NBP nic nie opublikował |
+| „Zmiana w procentach” | od pierwszego do ostatniego notowania w okresie | tak samo |
+
+Na wspólnym wykresie EUR i USD widać, która waluta jest droższa. Na osobnych lepiej widać wahania każdej z nich, ale łatwo uznać, że obie zmieniły się tak samo, choć przez rok euro zdrożało o 5,00%, a dolar o 15,88%. Żaden wybór nie jest błędem. Trzeba tylko wiedzieć, że ktoś go dokonał.
+
+[mały druk] Dwie próby, agent Claude, nie Copilot. Agenci nie mieli dostępu do API i sami to napisali. Na żywych danych sprawdziliśmy strony osobno, 23 grudnia 2026.
+
+**Rozbuduj go jednym poleceniem.** Pomysły: porównanie dwóch okresów, średnia z 7 notowań, eksport do CSV, cena złota z tego samego API. Za każdym razem dopisz reguły dla nietypowych przypadków i to samo ostatnie zdanie.
+
+**Potem zrób to we własnym repo.** Wybierz jedną funkcję w jednym pliku, który ma testy. Przeczytaj zmiany i szukaj osłabionych testów, zmian ponad prośbę i logiki, której nie umiesz wyjaśnić [6]. W 9 z 13 obserwowanych sesji doświadczeni programiści sprawdzali każdą zmianę [4]. Przy większej albo niejasnej zmianie zacznij od polecenia `/plan` i popraw plan, zanim powstanie kod [8].
+
+**Szablon na kolejne zlecenia**
+
+> Zbuduj albo zmień: [jedna rzecz i miejsce].
+> Wynik: [co ma być widać albo co ma działać].
+> Reguły: [brak danych, błąd, dzisiejsza data].
+> Nie używaj, nie zmieniaj: [granice].
+> Sprawdź: [przypadek, którego wynik znasz].
+> Na końcu wypisz decyzje, których nie podałem, a które podjąłeś.
 
 **Podziel się w komentarzu:** jaką decyzję podjął za Ciebie agent?
 

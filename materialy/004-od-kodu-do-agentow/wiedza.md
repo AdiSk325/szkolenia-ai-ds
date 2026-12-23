@@ -15,6 +15,6 @@ Pełny obraz: [strona tematu](../../wiedza/tematy/agenci-kodujacy.md). Tu są ty
 | 9 | Zlecanie całości a zrozumienie nowego kodu | [shen-2026](../../wiedza/zrodla/shen-2026-nauka-kodowania.md) | 52 osoby, czat zamiast agenta |
 | 10 | Okno agentów | [vscode-okno-agentow](../../wiedza/zrodla/vscode-okno-agentow.md) | Dostępność zależy od firmy |
 
-**Własny pomiar:** [proby.md](proby.md). Trzy próby pierwszego zlecenia i jedna drugiego, agent Claude.
+**Własny pomiar:** [proby.md](proby.md). Trzy próby pierwszego zlecenia, jedna drugiego i dwie dashboardu, agent Claude.
 
-**Nasze własne zasady, bez źródła:** prośba o listę niezleconych decyzji po wykonaniu, próg jednego pliku na pierwsze zadanie, przykłady w tabeli etapów i w szablonie.
+**Nasze własne zasady, bez źródła:** prośba o listę niezleconych decyzji po wykonaniu, sprawdzanie na liczbach, które znasz, przykłady w tabeli etapów i w szablonie.

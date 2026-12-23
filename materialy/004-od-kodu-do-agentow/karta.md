@@ -6,7 +6,7 @@ Status: **forma wybrana: jedno zadanie, cztery etapy** (Adrian, 2026-12-23). Sce
 | --- | --- |
 | Pytanie | Mam agenta w VS Code. Jak zlecić mu pierwsze zadanie i nie stracić kontroli nad kodem? |
 | Odbiorca | Osoby, które piszą kod (programiści, analitycy, data scientist) i mają GitHub Copilota w VS Code, ale używają go głównie do podpowiedzi albo czatu |
-| Po materiale czytelnik | rozpoznaje, na którym z czterech etapów pracuje, zleca agentowi jedno małe zadanie we własnym repo i znajduje w diffie decyzję, której nie zlecił |
+| Po materiale czytelnik | rozpoznaje, na którym z czterech etapów pracuje, buduje z agentem dashboard kursów walut z API NBP i znajduje w wyniku decyzję, której nie zlecił |
 | Wiedza | [Strona tematu: agenci kodujący](../../wiedza/tematy/agenci-kodujacy.md) |
 | Poza zakresem | Wybór narzędzia (T3 Code, Cursor, Claude Code), budowa skilli, praca wielu agentów |
 
@@ -31,7 +31,7 @@ Strona prowadzi jedno prawdziwe zadanie przez cztery etapy ArjanCodes. Na każdy
 1. Film, po którym widzowie odchodzili z kanału: o co poszło.
 2. Cztery etapy na jednym zadaniu.
 3. Decyzja ukryta w diffie: znajdź ją, zanim odsłonisz odpowiedź.
-4. Pierwsze zlecenie we własnym repo: mały zakres, zapis w Git, ręczne zgody, plan, diff, testy.
+4. Pierwsze zlecenie: dashboard kursów walut w jednym pliku HTML, sprawdzony na znanych liczbach. Wybór Adriana, 2026-12-23.
 5. Kiedy zostać przy ręcznej edycji.
 6. Pytanie do komentarza: „Jaką decyzję podjął za Ciebie agent?”.
 
