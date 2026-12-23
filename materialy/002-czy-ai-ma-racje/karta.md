@@ -1,6 +1,6 @@
 # Karta materiału 002: czy AI ma rację?
 
-Status: **forma wybrana: śledztwo ze ściągą** (Adrian, 2026-12-23). Scenariusz zaakceptowany: [scenariusz.md](scenariusz.md). Strona do odbioru: [artefakt/index.html](artefakt/index.html)
+Status: **forma wybrana: śledztwo ze ściągą** (Adrian, 2026-12-23). Scenariusz zaakceptowany: [scenariusz.md](scenariusz.md). Gotowe: [artefakt/index.html](artefakt/index.html)
 
 | | |
 | --- | --- |

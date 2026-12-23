@@ -1,6 +1,6 @@
 # Karta materiału 001: dobry prompt
 
-Status: **forma wybrana: samouczek ze ściągą** (Adrian, 2026-12-23). Scenariusz: [scenariusz.md](scenariusz.md)
+Status: **forma wybrana: samouczek ze ściągą** (Adrian, 2026-12-23). Scenariusz zaakceptowany: [scenariusz.md](scenariusz.md). Gotowe: [artefakt/index.html](artefakt/index.html)
 
 | | |
 | --- | --- |

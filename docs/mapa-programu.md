@@ -1,5 +1,7 @@
 # Mapa programu
 
+> Od 23 grudnia 2026 nowe materiały zaczynają się od pytania i powstają w [materialy/](../materialy/README.md). Ten plan zostaje jako mapa tematów.
+
 Cykl ma 13 modułów na pięciu poziomach i pięć ścieżek. Otwiera go 30-minutowy kick-off 00 dla wszystkich zainteresowanych pracowników. Wspólny rdzeń (01–04) przechodzi każdy. Potem ścieżki się rozchodzą: Chapter Leaderzy idą w prowadzenie zespołu (05), Product Ownerzy w pracę z backlogiem i odkrywaniem potrzeb (12), techniczni w kodowanie i agentów, zespół danych w VS Code i Databricks. Każde szkolenie kończy się „wędką”: sprawdzonymi, bezpłatnymi materiałami po polsku i po angielsku z [biblioteki materiałów otwartych](materialy-otwarte.md), od których uczestnik zacznie szukać dalej. Nie powielamy szkoleń, których w internecie jest mnóstwo. Moduł 11 o modelach otwartych i własnej infrastrukturze jest do wyboru dla ścieżek technicznych, IT i osób decydujących o narzędziach. Pojęcia z całego cyklu zbiera [słownik](slownik.md). Każdy uczestnik przez cały cykl pracuje na jednym własnym zadaniu („zadanie kotwica”) i rozbudowuje jeden własny zestaw narzędzi, więc kolejne moduły dokładają warstwę do tego samego, zamiast zaczynać od zera.
 
 ## Poziomy i zależności

@@ -4,7 +4,9 @@ Instrukcje dla agentów AI pracujących w tym repo (Claude Code, Codex, Gemini C
 
 ## Projekt
 
-Repozytorium trenera: cykl 13 szkoleń o AI dla pracowników korporacji, po polsku: 30-minutowy kick-off dla wszystkich, wspólny rdzeń i ścieżki (Chapter Leader, Product Owner, twórcy, dane). Mapa: [README.md](README.md) i [docs/mapa-programu.md](docs/mapa-programu.md). Źródłem prawdy są pliki Markdown w repo; eksporty (PDF, HTML, pptx) robimy z nich.
+Repozytorium trenera, po polsku. Adrian zadaje pytanie albo stawia problem, a agent szuka wiedzy, dobiera formę i buduje materiał, który najlepiej na nie odpowiada. Cel: poszerzać wiedzę o AI i jej używanie. Odbiorcy: Adrian, znajomi i ludzie w firmie. Lista materiałów: [materialy/README.md](materialy/README.md). Źródłem prawdy są pliki w repo; eksporty (PDF, pptx) robimy z nich.
+
+Repo jest publiczne. Nie trafiają do niego cudze teksty, dane firmowe ani wersje firmowe materiałów.
 
 ## Od pytania do materiału
 
@@ -13,17 +15,27 @@ Od 23 grudnia 2026 nowa praca zaczyna się od pytania, a nie od modułu ani prez
 1. **Wiedza:** najpierw [wiedza/](wiedza/README.md), potem sieć. Każde źródło dostaje kartę, a temat stronę syntezy. Cudzych tekstów nie wkładamy do repo, bo jest publiczne.
 2. **Forma:** karta w [materialy/](materialy/README.md) z propozycją formy i alternatywą. Decyduje trener.
 3. **Scenariusz:** pełna treść, krytyka w czystym kontekście, poprawki. Akceptuje trener.
-4. **Materiał:** dopiero z zaakceptowanego scenariusza. Domyślnie prosta strona HTML z elementów, które mają odpowiednik w Confluence.
+4. **Materiał:** dopiero z zaakceptowanego scenariusza. Domyślnie prosta strona HTML z elementów, które mają odpowiednik w Confluence. Prezentacja PPTX tylko wtedy, gdy pasuje do zadania; lekki test albo ankieta HTML, gdy się przyda.
+
+Nie przechodź do następnego kroku, dopóki poprzedni nie jest gotowy.
+
+**Praktyka:** odbiorca wychodzi z czymś, czego użyje od jutra. W materiale dla uczestnika nie ma uwag dla trenera.
+
+**Wersja firmowa:** Adrian dopracowuje ją sam w środowisku służbowym. Gdy coś zależy od firmy, dodaj w folderze materiału `pytania-do-agenta-firmowego.md` (tytuł: „O co zapytać firmowego agenta AI, aby zcustomizować szkolenie w środowisku służbowym”).
+
+**Obrazy:** zamiast grafik z generatorów AI wybieraj obrazy na otwartych licencjach.
 
 **Przykłady:** lekki przykład z codzienności (jak cukiernia w 001 i 002) pasuje do materiałów na start, ale nie wracamy do niego bez końca. Każdy materiał dostaje nowy kontekst, najlepiej wzięty z kart i stron tematów w `wiedza/`: prawdziwy przypadek, wynik badania, dane. W materiałach dla zaawansowanych i ekspertów bez lekkich metafor: konkret z ich dziedziny, który pokazuje fachowość. Tych samych pozycji w „Dalej na własną rękę” nie powtarzamy w kolejnych materiałach, jeśli da się tego uniknąć.
 
-Moduły w `moduly/` są mapą tematów i zapasem treści. Kick-off 00 jest zamrożony na v11. Skille poniżej opisują jeszcze pracę z modułami; dostosujemy je po pilotażu 001.
+Moduły w `moduly/` (plan cyklu 13 szkoleń, [mapa](docs/mapa-programu.md)) są mapą tematów i zapasem treści. Kick-off 00 jest zamrożony na v11.
 
 ## Skille
 
-Praca nad materiałami idzie przez skille w [.agents/skills/](.agents/skills/) (standard Agent Skills; `.claude/skills` to dowiązanie do tego samego katalogu). Architektura i to, jak skille się łączą: [.agents/skills/README.md](.agents/skills/README.md).
+Większość skilli opisuje jeszcze pracę z modułami i prezentacjami. Przy materiale z `materialy/` prowadzą cztery kroki powyżej, a ze skilli bierz to, co pasuje (np. `research-zrodel`, `straznik-slownika`, `dobor-grafik`).
 
-- Prośba o cały moduł, edycję, przegląd albo „co dalej”: zacznij od skilla `orkiestrator-szkolen`.
+Praca nad modułami idzie przez skille w [.agents/skills/](.agents/skills/) (standard Agent Skills; `.claude/skills` to dowiązanie do tego samego katalogu). Architektura i to, jak skille się łączą: [.agents/skills/README.md](.agents/skills/README.md).
+
+- Prośba o cały moduł, jego edycję albo przegląd: zacznij od skilla `orkiestrator-szkolen`.
 - Wąska czynność (jedno źródło, jedno ćwiczenie, jeden pptx): użyj skilla wykonawczego wprost.
 - Oceniające skille (`audytor-materialow`, `krytyk-narracji`, `krytyk-uczestnika`, `krytyk-trenera`, `krytyk-wizualny`) uruchamiaj w czystym kontekście (subagent albo nowa sesja) i nie poprawiaj materiałów w tym samym kroku.
 
@@ -70,4 +82,5 @@ Python 3.9+. Skrypt pptx potrzebuje `pip install python-pptx pyyaml`; PDF materi
 
 - Pracujemy na gałęziach i przez pull requesty z opisem po polsku. Nie scalamy bez zgody właściciela repo.
 - Commit opisuje, co zmieniło się dla uczestnika albo trenera, nie tylko jakie pliki.
+- Plików wideo i audio (`*.mp4`, `*.wav`) nie dodajemy do repo.
 - Po zmianie w module: wpis w sekcji „Historia edycji” konspektu.
