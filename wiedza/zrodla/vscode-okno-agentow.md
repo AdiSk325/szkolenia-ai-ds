@@ -2,7 +2,7 @@
 id: "vscode-okno-agentow"
 tytul: "Agents window"
 autor: "Microsoft (VS Code)"
-data: "2026-11-04"
+data: "2026-12-15"
 link: "https://code.visualstudio.com/docs/agents/run/agents-window"
 rodzaj: "dokumentacja"
 sila: "średnia"
@@ -19,10 +19,9 @@ surowka: ""
 ## Co mówi
 
 - Osobne okno VS Code do zlecania większych zadań, prowadzenia kilku sesji naraz i przeglądania wyników. Działa obok zwykłego edytora, a sesję można przenosić między nimi.
-- Sesja może pracować na osobnej kopii repo (worktree). Taka sesja działa z uprawnieniem „Allow all”, bez pytania o zgodę.
-- Worktree oddziela pliki, ale nie ogranicza poleceń ani dostępu do sieci.
+- Sesja może pracować na osobnej kopii repo (worktree). Worktree oddziela pliki, ale nie ogranicza dostępu agenta do komputera ani usług.
 
 ## Czego nie mówi
 
-- Kopia strony z 4 listopada 2026. Przed publikacją sprawdzić na żywo.
+- W wersji z 4 listopada strona mówiła, że sesje w worktree działają z „Allow all”. W wersji z 15 grudnia tego zdania już nie ma, więc go nie używamy.
 - Dostępność w firmie zależy od administratora.

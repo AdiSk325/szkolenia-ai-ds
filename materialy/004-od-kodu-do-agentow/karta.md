@@ -1,6 +1,6 @@
 # Karta materiału 004: od pisania kodu do agentów
 
-Status: **wiedza zebrana, forma do decyzji**
+Status: **forma wybrana: jedno zadanie, cztery etapy** (Adrian, 2026-12-23). Scenariusz: [scenariusz.md](scenariusz.md)
 
 | | |
 | --- | --- |
@@ -22,7 +22,7 @@ Status: **wiedza zebrana, forma do decyzji**
 
 Kolejne części powstaną dopiero, gdy trener je wybierze.
 
-## Proponowana forma: jedno zadanie, cztery etapy
+## Forma: jedno zadanie, cztery etapy
 
 Strona prowadzi jedno prawdziwe zadanie przez cztery etapy ArjanCodes. Na każdym widać to samo: co robi człowiek, co robi AI i co trzeba sprawdzić.
 
@@ -37,14 +37,13 @@ Strona prowadzi jedno prawdziwe zadanie przez cztery etapy ArjanCodes. Na każdy
 
 **Dlaczego tak:** czytelnik widzi zmianę roli na kodzie, a nie w opowieści o trendach. Przykład jest z finansów, na publicznych danych i sprawdza się w kilka minut.
 
-**Ryzyko:** nie wiemy jeszcze, co agent naprawdę zrobi z dniem bez kursu. Przed scenariuszem uruchomimy zadanie kilka razy i pokażemy prawdziwy wynik. Jeśli agent sam zapyta o ten przypadek, haczyk trzeba będzie zmienić.
+**Co pokazały próby:** agent nie podstawił po cichu kursu z innego dnia. Zgłosił błąd i napisał o tym w raporcie. Haczyk przesunął się więc z „agent ukrył decyzję” na „nowa reguła tworzy nową lukę”. Zapis: [proby.md](proby.md).
 
-## Alternatywa: test „Na którym etapie jesteś?”
+## Odrzucona alternatywa: test „Na którym etapie jesteś?”
 
 Osiem krótkich sytuacji z pracy nad kodem, na końcu wskazany etap i jeden następny krok. Szybszy i dobry do dyskusji w zespole, ale mniej uczy samej pracy z agentem. Wymaga skryptu, więc w Confluence może nie działać.
 
 ## Czego jeszcze potrzebujemy
 
-- Decyzji o formie.
-- Kilku prób zadania z agentem i zapisu wyników.
-- Otwarcia na żywo stron VS Code znanych z kopii.
+- Powtórzenia zadania w VS Code z Copilotem i z prawdziwym API. Nasze próby zrobił agent Claude na udawanych odpowiedziach NBP.
+- Próby na 2–3 osobach, które piszą kod.

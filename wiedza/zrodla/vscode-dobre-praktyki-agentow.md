@@ -21,7 +21,7 @@ surowka: ""
 - Pięć sposobów pracy do wyboru: podpowiedzi w trakcie pisania, czat w linii do małej zmiany, agent do zadania w wielu plikach, plan przed większą zmianą, gotowe akcje jednym kliknięciem.
 - Przy zmianie w wielu plikach: poznaj kod, zaplanuj, wykonaj z testami, sprawdź diff.
 - Pierwsze zadanie ma być małe, w znanym projekcie, z zapisanym stanem w Git i jasnym wynikiem.
-- Edytuj ręcznie, gdy nie umiesz sprawdzić ryzykownej zmiany. Przestań poprawiać promptem, gdy dwie–trzy poprawki nie zbliżają do celu.
+- Edytuj ręcznie, gdy zmiana jest mała i dokładnie ją znasz albo gdy nie umiesz sprawdzić ryzykownej zmiany; dokumentacja podaje przykład logowania i rozliczeń. Przestań poprawiać promptem, gdy dwie–trzy poprawki nie zbliżają do celu.
 - W diffie szukaj: osłabionych testów, zmian ponad prośbę, zmyślonych API, brakujących przypadków brzegowych i logiki, której nie umiesz wyjaśnić.
 
 ## Czego nie mówi

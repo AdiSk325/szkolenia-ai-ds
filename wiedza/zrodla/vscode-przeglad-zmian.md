@@ -24,4 +24,4 @@ surowka: ""
 
 ## Czego nie mówi
 
-- Kopia strony z 4 listopada 2026. Przed publikacją sprawdzić na żywo.
+- Kopia z 23 grudnia potwierdza „Keep”, „Undo” i punkty przywracania, ale streszczenie nie wymienia ich ograniczeń; te znamy z kopii z listopada i ze strony dobrych praktyk.

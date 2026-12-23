@@ -34,7 +34,7 @@ To nie jest drabina, na której wyżej znaczy lepiej. Dokumentacja VS Code zalec
 
 1. **Zacznij mało:** jedno zadanie w znanym projekcie, stan zapisany w Git, jasny wynik: [vscode-dobre-praktyki-agentow](../zrodla/vscode-dobre-praktyki-agentow.md).
 2. **Zostań na ręcznych zgodach.** To ustawienie domyślne: [vscode-zgody-agentow](../zrodla/vscode-zgody-agentow.md).
-3. **Większą zmianę najpierw zaplanuj:** poznaj kod, plan, wykonanie z testami, diff.
+3. **Większą zmianę najpierw zaplanuj:** poznaj kod, plan, wykonanie z testami, diff: [vscode-planowanie](../zrodla/vscode-planowanie.md).
 4. **Reaguj od razu,** gdy agent zbacza: [vscode-agent-zbacza](../zrodla/vscode-agent-zbacza.md).
 5. **Sprawdź diff i uruchom testy.** Punkt przywracania nie cofnie poleceń z terminala: [vscode-przeglad-zmian](../zrodla/vscode-przeglad-zmian.md).
 6. **Kilka sesji naraz dopiero potem.** Osobna kopia repo chroni pliki, ale nie ogranicza poleceń ani sieci: [vscode-okno-agentow](../zrodla/vscode-okno-agentow.md).
@@ -56,6 +56,6 @@ To nie jest drabina, na której wyżej znaczy lepiej. Dokumentacja VS Code zalec
 - Co dokładnie pisali widzowie. Komentarze były ukryte w trybie ograniczonego dostępu, a dyskusji o tych filmach poza YouTube nie znaleźliśmy.
 - Co jest włączone w firmowym VS Code: okno agentów, poziomy zgód, inne środowiska niż Copilot. Zależy to od administratora: [vscode-srodowiska-agentow](../zrodla/vscode-srodowiska-agentow.md).
 - Jak praca z agentem wpływa na jakość kodu po miesiącach. Badania powyżej to pojedyncze sesje i ankiety.
-- Część stron VS Code znamy z kopii z października i listopada. Trzeba je otworzyć na żywo przed budową strony.
+- Większość stron VS Code znamy ze streszczeń. Na żywo otworzyliśmy planowanie i pierwsze zadanie.
 
 Wątek poboczny: skille opisuje osobna strona tematu, przygotowywana równolegle.
