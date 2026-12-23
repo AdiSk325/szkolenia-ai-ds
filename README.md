@@ -6,6 +6,10 @@ Repozytorium trenera. Zawiera plan cyklu 13 komplementarnych szkoleń o AI, od 3
 
 > **Zastrzeżenie.** To prywatne repozytorium autora. Styl wizualny (kolory, krój Inter, układy) jawnie opiera się na publicznej identyfikacji wizualnej Erste Group ([komunikat prasowy, 27.12.2022](https://www.erstegroup.com/en/news-media/press-releases/2022/12/27/new-brand-identity-erste-group)). Treści, układy i pomysły na szkolenia są prywatną pracą autora. To nie są oficjalne materiały Erste Group ani żadnej spółki z grupy i nie wyrażają ich stanowiska. Nie używamy logo ani innych znaków firmowych.
 
+## Nowy kierunek (grudzień 2026)
+
+Nowe materiały powstają od pytania: wiedza, forma, scenariusz, a na końcu materiał. Zacznij od [bazy wiedzy](wiedza/README.md) i [listy materiałów](materialy/README.md). Moduły poniżej zostają jako mapa tematów.
+
 ## Od czego zacząć
 
 | Plik | Po co |
