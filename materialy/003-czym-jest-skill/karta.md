@@ -1,6 +1,6 @@
 # Karta materiału 003: czym jest skill?
 
-Status: **strona do odbioru** (2026-12-23): [artefakt/index.html](artefakt/index.html). Scenariusz zaakceptowany: [scenariusz.md](scenariusz.md). Pierwszy z czterech materiałów [serii o skillach](../cykl-skille.md).
+Status: **przyjęty przez Adriana** (2026-12-23), strona: [artefakt/index.html](artefakt/index.html). Scenariusz zaakceptowany: [scenariusz.md](scenariusz.md). Pierwszy z czterech materiałów [serii o skillach](../cykl-skille.md).
 
 | | |
 | --- | --- |

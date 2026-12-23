@@ -1,6 +1,6 @@
 # Karta materiału 006: zbuduj własny skill do analizy
 
-Status: **propozycja formy, czeka na wybór Adriana** (2026-12-23). Część [serii o skillach](../cykl-skille.md). Osobny manual, nie dodatek do 003.
+Status: **forma wybrana: manual, w którym wywiad prowadzi agent** (Adrian, 2026-12-23). Scenariusz w toku. Część [serii o skillach](../cykl-skille.md). Osobny manual, nie dodatek do 003.
 
 | | |
 | --- | --- |

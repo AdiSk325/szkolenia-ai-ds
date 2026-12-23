@@ -1,6 +1,6 @@
 # Skille: podział na materiały
 
-Status: **podział zaakceptowany przez Adriana** (23.12.2026). [003](003-czym-jest-skill/karta.md): strona do odbioru. Następny jest manual [006](006-zbuduj-skill-do-analizy/karta.md), o który Adrian poprosił 23.12; 005 powstanie po nim i skorzysta z tego samego folderu. Podstawa: [strona tematu](../wiedza/tematy/skille.md).
+Status: **podział zaakceptowany przez Adriana** (23.12.2026). [003](003-czym-jest-skill/karta.md): gotowy. Następny jest manual [006](006-zbuduj-skill-do-analizy/karta.md), o który Adrian poprosił 23.12; 005 powstanie po nim i skorzysta z tego samego folderu. Podstawa: [strona tematu](../wiedza/tematy/skille.md).
 
 Temat dzielimy według pytania, z którym ktoś przychodzi, a nie według budowy skilla. Każdy materiał działa osobno i kończy się czymś do użycia.
 

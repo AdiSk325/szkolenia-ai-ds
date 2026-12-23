@@ -1,0 +1,17 @@
+kolumna;przed_telefonem;znak_braku;uwaga
+age;tak;;wiek
+job;tak;;zawód
+marital;tak;;stan cywilny
+education;tak;;wykształcenie
+default;tak;;zaległość w spłacie kredytu
+balance;tak;;średnie roczne saldo w euro
+housing;tak;;kredyt mieszkaniowy
+loan;tak;;kredyt osobisty
+contact;tak;;rodzaj telefonu
+day;tak;;dzień miesiąca, planujemy go sami
+month;tak;;miesiąc, planujemy go sami
+duration;nie;;długość rozmowy, znana dopiero po telefonie
+campaign;nie;;liczba telefonów w tej kampanii łącznie z ostatnim, przed startem nieznana
+pdays;tak;-1;dni od kontaktu w poprzedniej kampanii, o samym kontakcie mówi previous
+previous;tak;;liczba kontaktów w poprzednich kampaniach
+poutcome;tak;;wynik poprzedniej kampanii
