@@ -17,4 +17,4 @@ Trener decyduje trzy razy: o formie, o scenariuszu i przy odbiorze materiału.
 | --- | --- | --- |
 | 001 | [Jak w praktyce napisać dobrego prompta i co to znaczy go poprawiać?](001-dobry-prompt/karta.md) | [Strona](001-dobry-prompt/artefakt/index.html) i [ściąga](001-dobry-prompt/artefakt/sciaga.html) do akceptacji |
 | 002 | [AI brzmi pewnie. Skąd mam wiedzieć, czy ma rację, zanim wyślę to dalej?](002-czy-ai-ma-racje/karta.md) | [Strona](002-czy-ai-ma-racje/artefakt/index.html) i [ściąga](002-czy-ai-ma-racje/artefakt/sciaga.html) do odbioru |
-| 004 | [Mam agenta w VS Code. Jak zlecić mu pierwsze zadanie i nie stracić kontroli nad kodem?](004-od-kodu-do-agentow/karta.md) | [Scenariusz](004-od-kodu-do-agentow/scenariusz.md) do akceptacji |
+| 004 | [Mam agenta w VS Code. Jak zlecić mu pierwsze zadanie i nie stracić kontroli nad kodem?](004-od-kodu-do-agentow/karta.md) | [Strona](004-od-kodu-do-agentow/artefakt/index.html) i [ściąga](004-od-kodu-do-agentow/artefakt/sciaga.html) do odbioru |

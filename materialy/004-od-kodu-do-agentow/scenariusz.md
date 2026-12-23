@@ -1,10 +1,10 @@
 # Scenariusz 004: Agent napisał kod. Co zdecydował za Ciebie?
 
-Status: **po jednej rundzie krytyki; część 5 zmieniona po uwadze Adriana (dashboard kursów walut), do akceptacji**. Raport: [przeglądy](przeglady/2026-12-23-krytyka-scenariusza.md)
+Status: **zaakceptowany przez Adriana (2026-12-23), [strona](artefakt/index.html) i [ściąga](artefakt/sciaga.html) gotowe do odbioru**. Raport: [przeglądy](przeglady/2026-12-23-krytyka-scenariusza.md)
 
 | | |
 | --- | --- |
-| Forma | strona HTML w układzie Confluence |
+| Forma | strona HTML w układzie Confluence, a do niej ściąga A4 do druku |
 | Czas czytelnika | około 12 minut czytania, potem 20–30 minut na dashboard (szacunek) |
 | Po materiale czytelnik | rozpoznaje, na którym z czterech etapów pracuje, buduje z agentem dashboard kursów walut, sprawdza go na znanych liczbach i znajduje w wyniku decyzję, której nie zlecił |
 | Wiedza | [wiedza.md](wiedza.md), próby: [proby.md](proby.md) |
@@ -105,7 +105,7 @@ Sobota działa, testy przechodzą. Agent dołączył listę dziesięciu własnyc
 - „Kurs z danego dnia, nie z poprzedniego dnia roboczego. Jeśli raporty mają służyć rozliczeniom, trzeba to potwierdzić”.
 - **„Data dzisiejsza przed publikacją tabeli nie jest osobno blokowana. Funkcja weźmie ostatni dostępny kurs. Widać to tylko po zwróconej dacie”.**
 
-Zatrzymaj się przy trzeciej. 23 grudnia o 11:16 zapytaliśmy NBP o kurs z tego samego dnia. Tabeli jeszcze nie było, więc API odpowiedziało tak samo jak w sobotę: 404 [3]. Funkcja uznałaby to za dzień bez tabeli i wzięła kurs z 22 grudnia. Przed trzynastą tabela już była, z kursem 4,4388. Ten sam raport pokazałby rano 44 316 zł, a po południu 44 388 zł za te same 10 000 euro.
+Zatrzymaj się przy decyzji o dzisiejszej dacie: funkcja nie traktuje jej osobno. 23 grudnia o 11:16 zapytaliśmy NBP o kurs z tego samego dnia. Tabeli jeszcze nie było, więc API odpowiedziało tak samo jak w sobotę: 404 [3]. Funkcja uznałaby to za dzień bez tabeli i wzięła kurs z 22 grudnia. Przed trzynastą tabela już była, z kursem 4,4388. Ten sam raport pokazałby rano 44 316 zł, a po południu 44 388 zł za te same 10 000 euro.
 
 Agent zrobił dokładnie to, co napisaliśmy, więc luka była w naszym zleceniu. Zamyka ją jedna reguła, na przykład:
 
@@ -126,7 +126,7 @@ Lista może być niepełna, więc nie zastąpi czytania zmian. Podpowiada, gdzie
 
 Zbuduj z agentem stronę, na której wybierasz waluty i okres, a widzisz wykres i statystyki. Dane są publiczne, API NBP nie wymaga konta ani klucza, a wynik to jeden plik HTML, który otwierasz dwuklikiem.
 
-[zrzut dashboardu z próby, EUR i USD za rok]
+[zrzut dashboardu pierwszego agenta, EUR i USD za rok; w sekcji rozwijanej zrzut drugiego]
 
 1. **Przygotuj pusty folder.** Otwórz go w VS Code i uruchom w nim `git init`. Po każdej działającej wersji zrób commit, żeby mieć do czego wrócić.
 2. **Otwórz agenta.** Naciśnij Ctrl+Alt+I i zacznij nowy czat. Ustaw: Session Target „Copilot”, Agent „Agent”, Permissions „Manual permissions” [7]. Nie masz tych opcji? Mogą być wyłączone w Twojej firmie. Wklej wtedy zlecenie do zwykłego czatu i zapisz odpowiedź jako `kursy.html`.
@@ -213,3 +213,47 @@ Na wspólnym wykresie EUR i USD widać, która waluta jest droższa. Na osobnych
 8. Microsoft, 2026, [Plan work with agents in VS Code](https://code.visualstudio.com/docs/agents/run/planning). Dokumentacja dostawcy.
 9. Shen i Tamkin, 2026, [How AI Impacts Skill Formation](https://arxiv.org/abs/2601.20245). Badanie dostawcy (Anthropic): 52 osoby, jedna biblioteka Pythona.
 10. Microsoft, 2026, [Agents window](https://code.visualstudio.com/docs/agents/run/agents-window). Dokumentacja dostawcy.
+
+---
+
+# Ściąga (jedna strona A4)
+
+**Kod może napisać agent. Reguły ustalasz Ty.**
+
+
+## Co wpisać do zlecenia
+
+| Część | Co podajesz | Przykład: dashboard kursów walut |
+| --- | --- | --- |
+| Zbuduj albo zmień | Jedna rzecz i miejsce | Jeden plik kursy.html z danymi z API NBP |
+| Wynik | Co ma być widać albo co ma działać | Wykres, ostatni kurs, minimum, maksimum, średnia, zmiana w % |
+| Reguły | Brak danych, błąd, dzisiejsza data | Weekend: nie dopisuj dni. Błąd API: pokaż komunikat, nie wstawiaj starych danych |
+| Granice | Czego nie używać i nie zmieniać | Bez zewnętrznych bibliotek i adresów poza api.nbp.pl |
+| Sprawdź | Przypadek, którego wynik znasz | EUR, 14–23 grudnia 2026: 8 notowań, od 4,4290 do 4,4677 |
+
+I zawsze na końcu:
+
+> Na końcu wypisz decyzje, których nie podałem, a które podjąłeś.
+
+Lista może być niepełna. Podpowiada, gdzie zacząć czytanie zmian, ale go nie zastąpi.
+
+## Zanim zlecisz
+
+- Zrób commit, żeby mieć do czego wrócić.
+- Ustaw „Manual permissions”. Agent zapyta przed uruchomieniem narzędzi, ale pliki w folderze może zmieniać bez pytania.
+- Większa albo niejasna zmiana: zacznij od **/plan** i popraw plan, zanim powstanie kod.
+
+## Czego szukać w zmianach
+
+- Co się stanie, gdy danych nie ma albo jeszcze nie ma?
+- Jaki typ zwraca stary kod, a jaki nowy?
+- Gdzie i kiedy wynik jest zaokrąglany?
+- Czy testy nie zostały osłabione?
+- Czy są zmiany ponad prośbę albo logika, której nie umiesz wyjaśnić?
+
+## Kiedy zostać przy klawiaturze
+
+- Zmiana jest mała i dokładnie wiesz, jaka.
+- Nie umiesz sprawdzić wyniku, a pomyłka kosztuje.
+- Dwie–trzy poprawki nie zbliżyły agenta do celu.
+- Uczysz się czegoś nowego. Proś wtedy o wyjaśnienia, a nie o całość.

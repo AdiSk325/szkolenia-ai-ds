@@ -1,6 +1,6 @@
 # Karta materiału 004: od pisania kodu do agentów
 
-Status: **forma wybrana: jedno zadanie, cztery etapy** (Adrian, 2026-12-23). Scenariusz: [scenariusz.md](scenariusz.md)
+Status: **forma wybrana: jedno zadanie, cztery etapy** (Adrian, 2026-12-23). [Scenariusz](scenariusz.md) zaakceptowany, [strona](artefakt/index.html) i [ściąga](artefakt/sciaga.html) gotowe do odbioru
 
 | | |
 | --- | --- |
